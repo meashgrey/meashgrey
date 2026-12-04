@@ -73,7 +73,7 @@ start_recording() {
   if is_recording; then
     local file
     file=$(current_file)
-    notify_warn "已在录制" "按同一快捷键停止 · ${file##*/}"
+    notify_warn "Already recording" "Press the same shortcut to stop - ${file##*/}"
     return 0
   fi
 
@@ -81,7 +81,7 @@ start_recording() {
   rm -f "$state_file"
 
   local dir=${RECORD_DIR:-$HOME/Videos/Recordings}
-  mkdir -p "$dir" || { notify_error "无法创建目录" "$dir"; return 1; }
+  mkdir -p "$dir" || { notify_error "Cannot create directory" "$dir"; return 1; }
 
   local name file
   name="$(date +%Y-%m-%d_%H-%M-%S)"
@@ -101,19 +101,19 @@ start_recording() {
   sleep 0.35
   if ! kill -0 "$pid" 2>/dev/null; then
     rm -f "$state_file"
-    notify_error "录像启动失败" "wf-recorder 已退出，请检查 WAYLAND_DISPLAY"
+    notify_error "Failed to start recording" "wf-recorder exited; check WAYLAND_DISPLAY"
     return 1
   fi
 
   local extra=""
-  [[ ${RECORD_AUDIO:-0} == 1 ]] && extra=" · 含麦克风"
-  notify_info "开始录制${extra}" "再按一次停止 · 保存到 ${file##*/}"
+  [[ ${RECORD_AUDIO:-0} == 1 ]] && extra=" - with microphone"
+  notify_info "Recording started${extra}" "Press again to stop - saving to ${file##*/}"
 }
 
 stop_recording() {
   if ! is_recording; then
     rm -f "$state_file"
-    notify_warn "当前没有录制" "按快捷键开始录制"
+    notify_warn "Not recording" "Press the shortcut to start recording"
     return 0
   fi
 
@@ -135,7 +135,7 @@ stop_recording() {
     kill -TERM "$pid" 2>/dev/null
     sleep 0.5
     kill -KILL "$pid" 2>/dev/null
-    notify_warn "强制结束录制" "文件可能不完整"
+    notify_warn "Recording force-stopped" "The file may be incomplete"
   fi
 
   rm -f "$state_file"
@@ -146,13 +146,13 @@ stop_recording() {
     size=$(du -h "$file" 2>/dev/null | cut -f1)
     # A zero-byte or missing moov atom usually means the encoder never started.
     if [[ ! -s $file ]]; then
-      notify_error "录制失败" "文件为空：${file##*/}"
+      notify_error "Recording failed" "Empty file: ${file##*/}"
       return 1
     fi
-    notify_info "录制完成" "$(human_duration "$duration") · ${size:-?} · ${file##*/}"
+    notify_info "Recording finished" "$(human_duration "$duration") - ${size:-?} - ${file##*/}"
     printf '%s\n' "$file"
   else
-    notify_error "录制文件丢失" "$file"
+    notify_error "Recording file missing" "$file"
     return 1
   fi
 }

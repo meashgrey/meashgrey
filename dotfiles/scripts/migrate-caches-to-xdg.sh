@@ -17,7 +17,7 @@ esac
 cache_home=${XDG_CACHE_HOME:-"$HOME/.cache"}
 home=$HOME
 
-# "<source>|<target>" — target parent dirs are created as needed.
+# "<source>|<target>" - target parent dirs are created as needed.
 moves=(
   "$home/.gradle|$cache_home/gradle"
   "$home/.npm|$cache_home/npm"

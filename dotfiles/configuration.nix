@@ -313,7 +313,7 @@
     # shell tools
     # alacritty / kitty / fzf / zoxide / wl-clipboard come from home-manager
     # (programs.alacritty, programs.kitty, home/fish.nix), so they are not
-    # listed here — two copies on PATH is exactly how `which` and version
+    # listed here - two copies on PATH is exactly how `which` and version
     # skew start lying. `vim` stays system-wide for root/emergency edits.
     nushell
     vim
