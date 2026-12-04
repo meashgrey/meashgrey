@@ -10,21 +10,11 @@
       ./modules/test-vm.nix
     ];
 
-  # home-manager configurations
+  # home-manager is wired up in flake.nix (it also passes extraSpecialArgs).
 
-  nixpkgs.config.packageOverrides = pkgs: {
-    nur = import (builtins.fetchTarball {
-      url = "https://github.com/nix-community/NUR/archive/main.tar.gz";
-    }) {
-      inherit pkgs;
-    };
-  };
-
-  home-manager = {
-    useGlobalPkgs = true;
-    useUserPackages = true;
-    users.ashgrey = import ./home.nix;
-  };
+  # NUR comes from the pinned flake input via nixpkgs.overlays (see flake.nix).
+  # Do not re-import it here with builtins.fetchTarball: that would be unpinned,
+  # would hit the network during evaluation, and nothing consumes `pkgs.nur`.
 
   nix.settings.experimental-features = [
     "nix-command"
@@ -128,6 +118,8 @@
   };
   systemd.tmpfiles.rules = [
     "d /var/lib/steam/ashgrey/Steam 0700 ashgrey users -"
+    # Target directory for `record-screen` captures.
+    "d /home/ashgrey/Videos/Recordings 0755 ashgrey users -"
   ];
 
   # Docker for container-based development. Membership in the docker group is
@@ -229,6 +221,16 @@
   programs.yazi.enable = true;
   programs.fish.enable = true;
 
+  # OBS Studio. On Wayland/Niri screen capture goes through the PipeWire
+  # screencast portal, which Niri provides; wlrobs gives an extra
+  # wlroots-native capture source.
+  programs.obs-studio = {
+    enable = true;
+    plugins = with pkgs.obs-studio-plugins; [
+      wlrobs
+    ];
+  };
+
   # System defaults; Codex can write user preferences to ~/.codex/config.toml.
   environment.etc."codex/config.toml".source =
     (pkgs.formats.toml { }).generate "codex-config.toml" {
@@ -248,11 +250,37 @@
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 
-  # Mirror websites
+  # Mirror websites.
+  # `substituters` is already append-merged with the NixOS default
+  # (https://cache.nixos.org/), so listing it again here duplicates it.
   nix.settings.substituters = [
     "https://mirrors.tuna.tsinghua.edu.cn/nix-channels/store?priority=10"
-    "https://cache.nixos.org"
   ];
+
+  # Reclaim store space automatically and deduplicate identical files.
+  nix.gc = {
+    automatic = true;
+    dates = "weekly";
+    randomizedDelaySec = "45min";
+    options = "--delete-older-than 14d";
+  };
+  nix.settings.auto-optimise-store = true;
+
+  # Bound log and crash-dump growth instead of letting them run unbounded.
+  services.journald.settings.Journal = {
+    SystemMaxUse = "500M";
+    SystemMaxFileSize = "50M";
+    MaxRetentionSec = "2week";
+  };
+  systemd.coredump.settings.Coredump = {
+    Storage = "none";
+  };
+
+  # Verify btrfs checksums on a schedule; scrub otherwise only ever runs by hand.
+  services.btrfs.autoScrub = {
+    enable = true;
+    interval = "monthly";
+  };
 
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
@@ -260,9 +288,7 @@
     (import ./home/dms/bibata-cursors.nix { inherit pkgs; })
     (callPackage ./packages/steam-tui { })
     (callPackage ./packages/noir { })
-    (callPackage ./packages/openpencil { })
     inputs.ferref.packages.${pkgs.stdenv.hostPlatform.system}.default
-    vim
     wget
     appimage-run
     codex
@@ -279,18 +305,27 @@
     # GTK currently selects breeze; make the theme available to DMS as well.
     kdePackages.breeze-icons
 
+    # Screen recording: `record-screen` toggles wf-recorder start/stop.
+    # Bound to Super+Shift+O in home/niri; recordings go to ~/Videos/Recordings.
+    (callPackage ./packages/record-screen { })
+    wf-recorder
+
     # shell tools
+    # alacritty / kitty / fzf / zoxide / wl-clipboard come from home-manager
+    # (programs.alacritty, programs.kitty, home/fish.nix), so they are not
+    # listed here — two copies on PATH is exactly how `which` and version
+    # skew start lying. `vim` stays system-wide for root/emergency edits.
     nushell
-    alacritty
-    kitty
+    vim
     # Niri uses this to provide X11 compatibility for Steam and other XWayland apps.
     xwayland-satellite
     tmux
     dust
     bottom
     btop
-    fzf
-    zoxide
+    # Inspect which gc-roots occupy the nix store; `dot` renders its output.
+    nix-du
+    graphviz
     navi
     doxx
     fastfetch

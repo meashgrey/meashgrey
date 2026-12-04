@@ -9,8 +9,8 @@
 
   imports = [
     ./home/niri.nix
+    ./home/niri-recording.nix
     ./home/dms.nix
-    ./home/fcitx5.nix
     ./home/vim.nix
     ./home/fish.nix
   ];
@@ -20,7 +20,10 @@
   programs.home-manager.enable = true;
 
   # Keep Codex user skills in the dotfiles repository and expose them globally.
-  home.file = lib.mapAttrs' (name: _:
+  # With empty `programs.starship.settings` home-manager does not generate a
+  # config, but it still exports STARSHIP_CONFIG=$XDG_CONFIG_HOME/starship.toml,
+  # so ship an (empty) file to avoid a dangling reference.
+  home.file = (lib.mapAttrs' (name: _:
     lib.nameValuePair ".agents/skills/${name}" {
       source = ./home/skills/${name};
       force = true;
@@ -28,7 +31,12 @@
   ) (lib.filterAttrs (name: type:
     type == "directory"
     && builtins.pathExists (./home/skills + "/${name}/SKILL.md")
-  ) (builtins.readDir ./home/skills));
+  ) (builtins.readDir ./home/skills))) // {
+    ".config/starship.toml".text = ''
+      # Managed by home-manager. Add settings here or via
+      # programs.starship.settings (which then takes over this file).
+    '';
+  };
 
   # Replace pre-existing copied skill directories with the managed links, but
   # only when their contents exactly match the repository copy. Keep a backup

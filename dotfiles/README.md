@@ -32,17 +32,16 @@ installations, run the synchronization script as the desktop user:
 ```
 
 The script copies the Niri config and five included DMS fragments, DMS
-settings, and the Fcitx5 profile into this repository, then requests sudo
+settings into this repository, then requests sudo
 authorization and copies the repository into `/etc/nixos` (excluding `.git`
 and the `result` build link). Existing files with matching names are replaced;
 unrelated files in `/etc/nixos` are retained. `--dry-run` only reports changes
 and does not request sudo or copy files. The script respects `XDG_CONFIG_HOME`,
 skips missing files without deleting the old seeds, and stops before deployment
 if any are missing. It does not run a rebuild or back up learned data and
-session state. Review its changes,
-especially monitor settings, paths, and the Fcitx5 input method list. If
-MSIME has not yet been added to the live profile, syncing that profile will
-replace the repository's MSIME default with the current list.
+session state. Review its changes, especially monitor settings and paths.
+The Fcitx5 profile is not synced: it is generated from
+`i18n.inputMethod.fcitx5.settings` in `configuration.nix`.
 
 The dynamically generated `home/niri/dms/colors.kdl` is excluded from the
 sync script. Its tracked copy is a first-install seed; DMS updates the live
@@ -94,12 +93,13 @@ user data stay in `~/.local/share/fcitx5-wetypex/`; the settings are under
 `~/.config/fcitx5/`. They are not included in this repository or flake.
 
 Fcitx5 and its addons are managed by NixOS. The MSIME upstream NixOS module
-installs the Fcitx5 plugin, setup command, and provider user units. The
-user's input method group is seeded from `home/fcitx5/profile` only if no
-profile exists. The seed includes US keyboard, MSIME (default), WeTypeX, and
-Mozc. An existing profile is left intact, so newly installed input methods
-may need to be added in Fcitx5 Configuration. General Fcitx5 settings, learned dictionaries and
-DMS-generated themes remain user data and are not reset by this configuration.
+installs the Fcitx5 plugin, setup command, and provider user units. The input
+method group comes from `i18n.inputMethod.fcitx5.settings` in
+`configuration.nix`; NixOS writes it to `/etc/xdg/fcitx5/profile`, which
+Fcitx5 reads when the user has no profile of their own. Newly installed input
+methods may need to be added in Fcitx5 Configuration. General Fcitx5 settings,
+learned dictionaries and DMS-generated themes remain user data and are not
+reset by this configuration.
 
 MSIME's source revision is pinned in `flake.nix` and all flake inputs are
 locked in `flake.lock`. Keep the repository and `/etc/nixos` lock files in
@@ -130,3 +130,45 @@ The first setup downloads MSIME's dictionaries into the user's data directory
 and creates user runtime state; these are not included in the flake. Back up
 MSIME's user configuration and learned data separately. After future system
 switches, log out and back in, or run `fcitx5 -rd` from a newly opened terminal.
+
+## Screen recording
+
+Two independent paths are available:
+
+**Quick toggle (recommended).** `record-screen` wraps `wf-recorder` and is bound
+to `Super+Shift+O`: press once to start, press the same shortcut again to stop
+and finalise the file. A desktop toast reports start/stop, the duration, and
+the file size. Recordings are written to `~/Videos/Recordings/` as
+`YYYY-MM-DD_HH-MM-SS.mp4` (H.264, hardware-independent software encoding).
+The state file lives in `$XDG_RUNTIME_DIR`, so a crash or reboot leaves nothing
+stale behind; a stale state file is detected and ignored automatically.
+
+It also works from a terminal:
+
+```sh
+record-screen            # toggle (start, or stop if already recording)
+record-screen start      # start, no-op if already recording
+record-screen stop       # stop, no-op if not recording
+record-screen status     # print the active file, or "idle" (exit 1)
+```
+
+Optional environment overrides: `RECORD_DIR` (output directory),
+`RECORD_AUDIO=1` (include the default microphone; the file then carries an AAC
+track), `RECORD_FRAMERATE` (force a constant framerate instead of the default
+damage-driven variable framerate, which keeps idle screens small).
+
+The bind lives in `home/niri/recording.kdl`, which Home Manager manages
+outright and includes from `config.kdl`. Niri's own `dms/binds.kdl` is seeded
+once and then owned by the user, so keep unrelated binds there.
+
+**OBS Studio.** Installed through `programs.obs-studio` with the `wlrobs`
+plugin for wlroots-native capture. On Wayland, OBS captures the screen through
+the PipeWire screencast portal provided by Niri's `xdg-desktop-portal`
+configuration; pick a Screen Capture source and choose the niri monitor in the
+portal dialog. Use OBS when you need scenes, multiple sources, overlays, or
+streaming rather than a plain capture.
+
+Note that the machine has no working VA-API encode driver, so both paths encode
+with x264 on the CPU. Recording 1080p60 is fine on this CPU; if you need
+hardware encoding later, add `intel-media-driver` and switch the codec to
+`h264_vaapi`.

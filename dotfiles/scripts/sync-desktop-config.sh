@@ -45,7 +45,9 @@ for fragment in alttab binds cursor layout outputs; do
   sync_file "$config_dir/niri/dms/$fragment.kdl" "$repo_dir/home/niri/dms/$fragment.kdl"
 done
 sync_file "$config_dir/DankMaterialShell/settings.json" "$repo_dir/home/dms/settings.json"
-sync_file "$config_dir/fcitx5/profile" "$repo_dir/home/fcitx5/profile"
+# The Fcitx5 profile is generated from `i18n.inputMethod.fcitx5.settings` in
+# configuration.nix (written to /etc/xdg/fcitx5/profile). There is no
+# repository seed any more, so do not try to sync the live user copy back.
 sync_file "$config_dir/VSCodium/User/settings.json" "$repo_dir/home/vscodium/settings.json"
 sync_file "$config_dir/VSCodium/User/keybindings.json" "$repo_dir/home/vscodium/keybindings.json"
 if [[ $dry_run == true ]]; then

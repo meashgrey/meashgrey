@@ -1,17 +1,17 @@
 {
-    "workbench.colorTheme": "Dynamic Base16 DankShell (Dark)",
+    "workbench.colorTheme": "Dark Modern",
     "editor.tabFocusMode": false,
     "window.menuBarVisibility": "toggle",
     "terminal.integrated.fontFamily": "Cascadia Code",
-    "terminal.integrated.fontLigatures.enabled": true,
     "terminal.integrated.initialHint": false,
+    "editor.fontLigatures": true,
     "workbench.navigationControl.enabled": false,
     "workbench.browser.showInTitleBar": false,
     "window.commandCenter": false,
     "workbench.statusBar.visible": false,
-    "workbench.iconTheme": "catppuccin-mocha",
+    "workbench.iconTheme": "catppuccin-macchiato",
     "editor.fontFamily": "Cascadia Code",
-    "editor.fontLigatures": true,
+    "editor.renderWhitespace": "all",
     "breadcrumbs.enabled": false,
     "editor.stickyScroll.enabled": false,
     "editor.cursorSmoothCaretAnimation": "explicit",
@@ -25,7 +25,11 @@
     "vim.normalModeKeyBindings": [
         {
             "before": ["Shift+x"],
-            "command": ["workbench.action.closeActiveEditor"]
+            "commands": ["workbench.action.closeActiveEditor"]
+        },
+        {
+            "before": ["<space>", "k"],
+            "commands": ["editor.action.showHover"]
         }
     ],
     "explorer.confirmPasteNative": false,
@@ -34,4 +38,5 @@
     "gitlens.statusBar.enabled": false,
     "catppuccin.italicComments": false,
     "catppuccin.italicKeywords": false,
+    "clangd.path": "/home/ashgrey/.config/VSCodium/User/globalStorage/llvm-vs-code-extensions.vscode-clangd/install/23.1.0/clangd_23.1.0/bin/clangd",
 }

@@ -1,0 +1,7 @@
+// Managed by home-manager (home/niri-recording.nix). Do not edit by hand:
+// changes here are overwritten on every activation.
+binds {
+    // Toggle screen recording: first press starts, second press stops and
+    // finalises the file in ~/Videos/Recordings.
+    Super+Shift+O hotkey-overlay-title="Record Screen (toggle)" { spawn "record-screen" "toggle"; }
+}

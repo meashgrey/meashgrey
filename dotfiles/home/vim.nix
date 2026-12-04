@@ -1,9 +1,7 @@
-{ pkgs, ... }:
+{ ... }:
 
 {
-  home.packages = with pkgs; [
-    wl-clipboard
-  ];
+  # wl-clipboard is provided by home/fish.nix's home.packages; keep it there only.
 
   programs.vim = {
     enable = true;

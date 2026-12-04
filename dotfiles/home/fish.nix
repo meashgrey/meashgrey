@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ config, pkgs, ... }:
 
 {
   # Keep user-installed tools and Cargo-installed binaries on PATH.
@@ -75,4 +75,23 @@
     zoxide
     wl-clipboard
   ];
+
+  # Keep tool caches under $XDG_CACHE_HOME instead of littering $HOME.
+  # Only variables that relocate *cache* data are set here; install/state
+  # directories (~/.cargo/bin, ~/.bun/install, ~/go/bin) stay where upstream
+  # expects them.
+  #
+  # CARGO_HOME is deliberately NOT set: it would also relocate ~/.cargo/bin
+  # (on PATH) and ~/.cargo/config.toml. Cargo's registry/git caches are moved
+  # by scripts/migrate-caches-to-xdg.sh, which leaves symlinks at the legacy
+  # paths, so cargo keeps working without any environment variable.
+  home.sessionVariables = {
+    GRADLE_USER_HOME = "${config.xdg.cacheHome}/gradle";
+    NPM_CONFIG_CACHE = "${config.xdg.cacheHome}/npm";
+    PUB_CACHE = "${config.xdg.cacheHome}/pub";
+    XMAKE_GLOBALDIR = "${config.xdg.cacheHome}/xmake";
+    BUN_INSTALL_CACHE_DIR = "${config.xdg.cacheHome}/bun/cache";
+    GOCACHE = "${config.xdg.cacheHome}/go-build";
+    GOMODCACHE = "${config.xdg.cacheHome}/go/pkg/mod";
+  };
 }
