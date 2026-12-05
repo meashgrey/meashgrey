@@ -231,6 +231,12 @@
     ];
   };
 
+  # BitTorrent runs as a *user* service instead (see home/transmission.nix):
+  # the system module sandboxes the daemon with ProtectHome=read-only and a
+  # RootDirectory= chroot, so it cannot download into a project directory.
+  # Enabling both would also fight over the RPC and peer ports.
+  services.transmission.enable = false;
+
   # System defaults; Codex can write user preferences to ~/.codex/config.toml.
   environment.etc."codex/config.toml".source =
     (pkgs.formats.toml { }).generate "codex-config.toml" {
@@ -292,14 +298,11 @@
     appimage-run
     codex
     vscodium
-    (symlinkJoin {
-      name = "wechat-cursor-size";
-      paths = [ wechat ];
-      nativeBuildInputs = [ makeWrapper ];
-      postBuild = ''
-        wrapProgram "$out/bin/wechat" --set XCURSOR_SIZE 22
-      '';
-    })
+    # WeChat used to be wrapped with XCURSOR_SIZE=22 to work around its
+    # oversized cursor. The real cause was a missing physical cursor size in
+    # the Bibata themes (see home/dms/bibata-cursors.nix), so it now inherits
+    # the normal size like every other app.
+    wechat
     adw-gtk3
     # GTK currently selects breeze; make the theme available to DMS as well.
     kdePackages.breeze-icons
@@ -308,6 +311,18 @@
     # Bound to Super+Shift+O in home/niri; recordings go to ~/Videos/Recordings.
     (callPackage ./packages/record-screen { })
     wf-recorder
+
+    # Video player. mpv is also set as the default handler for video MIME
+    # types in home.nix.
+    mpv
+
+    # Terminal BitTorrent client (frontend for the transmission daemon above).
+    stig
+    # `btt` wraps stig with the RPC endpoint pre-set (stig needs an rcfile).
+    (callPackage ./packages/stig-launcher { })
+
+    # Resumable multi-connection HTTP/FTP downloader.
+    axel
 
     # shell tools
     # alacritty / kitty / fzf / zoxide / wl-clipboard come from home-manager

@@ -11,6 +11,7 @@
     ./home/niri.nix
     ./home/niri-recording.nix
     ./home/dms.nix
+    ./home/transmission.nix
     ./home/vim.nix
     ./home/fish.nix
   ];
@@ -137,6 +138,16 @@
       "x-scheme-handler/unknown" = "firefox.desktop";
       "x-scheme-handler/clash" = "clash-verge.desktop";
       "x-scheme-handler/clash-verge" = "clash-verge.desktop";
+      # mpv plays every common video container.
+      "video/mp4" = "mpv.desktop";
+      "video/x-matroska" = "mpv.desktop";
+      "video/webm" = "mpv.desktop";
+      "video/x-msvideo" = "mpv.desktop";
+      "video/quicktime" = "mpv.desktop";
+      "video/mpeg" = "mpv.desktop";
+      "video/ogg" = "mpv.desktop";
+      "video/x-flv" = "mpv.desktop";
+      "video/3gpp" = "mpv.desktop";
     };
   };
 
