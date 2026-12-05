@@ -147,6 +147,20 @@ showed a white panel. `home/dms/fix-fcitx5-theme.sh` rasterises the theme's
 theme after a wallpaper colour change. The PNGs live next to the SVGs in
 `~/.local/share/fcitx5/themes/dms/` and are not committed.
 
+## Git over SSH
+
+`programs.ssh.settings."github.com"` pins GitHub to IPv4 (`AddressFamily
+inet`). With Clash's fake-IP DNS and IPv6 enabled, `github.com` resolves to
+both a fake IPv4 and fake IPv6 address. SSH prefers IPv6, where the handshake
+completes but the session then stalls, so `git push` hangs until it times out.
+The block also fixes the key and a 10-second connect timeout. If pushes hang
+again, check whether a different proxy/network re-enabled IPv6 resolution:
+
+```sh
+getent ahostsv6 github.com
+ssh -T git@github.com
+```
+
 ## Screen recording
 
 Two independent paths are available:

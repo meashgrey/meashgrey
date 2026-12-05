@@ -146,6 +146,24 @@
     };
   };
 
+  programs.ssh = {
+    enable = true;
+    # Clash runs with fake-IP and IPv6 enabled, so github.com resolves to both
+    # 198.18.0.x and fdfe:dcba:9876::x. SSH prefers the IPv6 address, where the
+    # session authenticates and then stalls (no reply after hostkeys), so pushes
+    # hang until they time out. Force IPv4 for GitHub; see the README note.
+    settings."github.com" = {
+      HostName = "github.com";
+      User = "git";
+      IdentityFile = "~/.ssh/id_ed25519_github";
+      IdentitiesOnly = true;
+      AddressFamily = "inet";
+      ConnectTimeout = 10;
+      ServerAliveInterval = 15;
+      ServerAliveCountMax = 4;
+    };
+  };
+
   programs.git = {
     enable = true;
     settings = {
