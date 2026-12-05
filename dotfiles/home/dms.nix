@@ -95,10 +95,6 @@ in {
   };
   xdg.configFile."matugen/config.toml".text = ''
     [config]
-    [templates.stylus]
-    input_path = '${config.xdg.configHome}/matugen/templates/dms-web.user.css'
-    output_path = '${config.xdg.configHome}/stylus/dms-web.user.css'
-
     [templates.bibata]
     input_path = '${config.xdg.configHome}/matugen/templates/bibata-color.txt'
     output_path = '${config.xdg.configHome}/matugen/bibata-color'
@@ -109,13 +105,8 @@ in {
     output_path = '${config.xdg.configHome}/kitty/matugen.conf'
     post_hook = '${kittyThemeHook}'
   '';
-  xdg.configFile."matugen/templates/dms-web.user.css".source = ./dms/dms-web.user.css;
   xdg.configFile."matugen/templates/bibata-color.txt".text = "{{colors.primary.default.hex}}";
   xdg.configFile."matugen/templates/kitty.conf".source = ./dms/kitty.conf;
-
-  home.activation.createStylusThemeDir = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
-    run mkdir -p ${lib.escapeShellArg "${config.xdg.configHome}/stylus"}
-  '';
 
   # Keep desktop-managed settings writable while adding DMS color integration.
   home.activation.configureDmsAppColors = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
