@@ -27,9 +27,17 @@ rebuilding does not undo those changes. To update the defaults for future
 installations, run the synchronization script as the desktop user:
 
 ```sh
-~/Projects/nixos-dotfiles/scripts/sync-desktop-config.sh --dry-run
-~/Projects/nixos-dotfiles/scripts/sync-desktop-config.sh
+~/Projects/meashgrey/scripts/sync-desktop-config.sh --dry-run
+~/Projects/meashgrey/scripts/sync-desktop-config.sh
 ```
+
+The cursor theme follows the wallpaper palette through the `bibata` Matugen
+template in `home/dms.nix`. `home/dms/bibata-cursors.nix` rebuilds the Bibata
+themes with the physical cursor sizes (`logical * 2`) that Qt's Wayland
+backend asks for; without them Qt fell back to drawing a smaller bitmap 1:1
+and the pointer looked oversized in WeChat. WeChat keeps the cursor theme it
+loaded at startup in memory, so changing the wallpaper while it runs updates
+every other app's cursor but not WeChat's until it is restarted.
 
 The script copies the Niri config and five included DMS fragments, DMS
 settings into this repository, then requests sudo
@@ -130,6 +138,14 @@ The first setup downloads MSIME's dictionaries into the user's data directory
 and creates user runtime state; these are not included in the flake. Back up
 MSIME's user configuration and learned data separately. After future system
 switches, log out and back in, or run `fcitx5 -rd` from a newly opened terminal.
+
+The DMS theme is generated with SVG panel images. WeChat draws the candidate
+window itself with Qt's bundled image readers, which have no SVG support, so it
+showed a white panel. `home/dms/fix-fcitx5-theme.sh` rasterises the theme's
+`panel.svg` and `highlight.svg` to PNG and rewrites `theme.conf` to use them;
+`systemd.user.paths.dms-fcitx5-theme` reruns it whenever DMS regenerates the
+theme after a wallpaper colour change. The PNGs live next to the SVGs in
+`~/.local/share/fcitx5/themes/dms/` and are not committed.
 
 ## Screen recording
 

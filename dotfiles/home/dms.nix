@@ -23,6 +23,12 @@ let
       echo "Preserving existing cursor default: $cursor_index" >&2
     fi
     ${pkgs.glib}/bin/gsettings set org.gnome.desktop.interface cursor-theme "$theme" || true
+    # Long-lived children of the user manager (terminals, the DMS shell) inherit
+    # the session environment. Keep its XCURSOR_THEME in sync so apps started
+    # from an old terminal do not keep the previous theme.
+    if ${pkgs.systemd}/bin/systemctl --user show-environment >/dev/null 2>&1; then
+      ${pkgs.systemd}/bin/systemctl --user set-environment XCURSOR_THEME="$theme" || true
+    fi
   '';
   kittyThemeHook = pkgs.writeShellScript "matugen-kitty-reload" ''
     set -eu
@@ -32,6 +38,15 @@ let
       ${pkgs.kitty}/bin/kitty @ --to "unix:$socket" set-colors --all \
         ${lib.escapeShellArg "${config.xdg.configHome}/kitty/matugen.conf"} || true
     done
+  '';
+  # DMS writes the Fcitx5 theme with SVG panel images. WeChat draws the
+  # candidate window itself with Qt's bundled image readers, which cannot read
+  # SVG, so it falls back to a white panel. Convert the images to PNG and point
+  # theme.conf at them; see fix-fcitx5-theme.sh.
+  fcitx5ThemeDir = "${config.xdg.dataHome}/fcitx5/themes/dms";
+  fcitx5ThemeFix = pkgs.writeShellScript "dms-fcitx5-theme-png" ''
+    export PATH=${lib.makeBinPath [ pkgs.librsvg pkgs.dbus pkgs.coreutils pkgs.gnused pkgs.diffutils ]}:"$PATH"
+    exec ${pkgs.bash}/bin/bash ${./dms/fix-fcitx5-theme.sh} ${lib.escapeShellArg fcitx5ThemeDir}
   '';
 in {
   home.packages = [ bibataThemes ];
@@ -57,6 +72,25 @@ in {
         fi
       '';
     };
+    Install.WantedBy = [ "graphical-session.target" ];
+  };
+
+  # Rasterise the Fcitx5 theme images to PNG once per login and whenever DMS
+  # regenerates the theme (wallpaper colour change).
+  systemd.user.services.dms-fcitx5-theme = {
+    Unit = {
+      Description = "Convert the DMS Fcitx5 theme images to PNG for Qt clients";
+      After = [ "graphical-session.target" ];
+    };
+    Service = {
+      Type = "oneshot";
+      ExecStart = fcitx5ThemeFix;
+    };
+    Install.WantedBy = [ "graphical-session.target" ];
+  };
+  systemd.user.paths.dms-fcitx5-theme = {
+    Unit.Description = "Watch the DMS Fcitx5 theme for regeneration";
+    Path.PathChanged = fcitx5ThemeDir;
     Install.WantedBy = [ "graphical-session.target" ];
   };
   xdg.configFile."matugen/config.toml".text = ''
