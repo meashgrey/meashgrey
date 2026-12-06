@@ -194,6 +194,11 @@
     enable = true;
     settings = {
       include = "${config.xdg.configHome}/kitty/matugen.conf";
+      # Nerd Font variant, for pigma's Powerline/icon glyphs (\ue0b2 etc).
+      font_family = "Cascadia Code NF";
+      bold_font = "Cascadia Code NF Bold";
+      italic_font = "Cascadia Code NF Italic";
+      bold_italic_font = "Cascadia Code NF Bold Italic";
       allow_remote_control = "socket-only";
       listen_on = "unix:$XDG_RUNTIME_DIR/kitty";
       # Kitty measures padding in points; 8pt is approximately 10px at the
@@ -219,11 +224,11 @@
       font = {
         size = 11.0;
         normal = {
-          family = "monospace";
+          family = "Cascadia Code NF";
           style = "Regular";
         };
         bold = {
-          family = "monospace";
+          family = "Cascadia Code NF";
           style = "Bold";
         };
       };

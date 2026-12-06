@@ -39,6 +39,14 @@ let
         ${lib.escapeShellArg "${config.xdg.configHome}/kitty/matugen.conf"} || true
     done
   '';
+  # Matugen renders the theme block to matugen/pigma-theme.toml; splice it into
+  # pigma's own config.toml, keeping the settings pigma writes there.
+  pigmaThemeHook = pkgs.writeShellScript "matugen-pigma-theme" ''
+    set -eu
+    ${pkgs.bash}/bin/bash ${./matugen/merge-pigma-theme.sh} \
+      ${lib.escapeShellArg "${config.xdg.configHome}/matugen/pigma-theme.toml"} \
+      ${lib.escapeShellArg "${config.xdg.configHome}/pigma/config.toml"}
+  '';
   # DMS writes the Fcitx5 theme with SVG panel images. WeChat draws the
   # candidate window itself with Qt's bundled image readers, which cannot read
   # SVG, so it falls back to a white panel. Convert the images to PNG and point
@@ -104,9 +112,15 @@ in {
     input_path = '${config.xdg.configHome}/matugen/templates/kitty.conf'
     output_path = '${config.xdg.configHome}/kitty/matugen.conf'
     post_hook = '${kittyThemeHook}'
+
+    [templates.pigma]
+    input_path = '${config.xdg.configHome}/matugen/templates/pigma-theme.toml'
+    output_path = '${config.xdg.configHome}/matugen/pigma-theme.toml'
+    post_hook = '${pigmaThemeHook}'
   '';
   xdg.configFile."matugen/templates/bibata-color.txt".text = "{{colors.primary.default.hex}}";
   xdg.configFile."matugen/templates/kitty.conf".source = ./dms/kitty.conf;
+  xdg.configFile."matugen/templates/pigma-theme.toml".source = ./matugen/pigma-theme.toml;
 
   # Keep desktop-managed settings writable while adding DMS color integration.
   home.activation.configureDmsAppColors = lib.hm.dag.entryAfter [ "writeBoundary" ] ''

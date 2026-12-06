@@ -321,6 +321,11 @@
     # `btt` wraps stig with the RPC endpoint pre-set (stig needs an rcfile).
     (callPackage ./packages/stig-launcher { })
 
+    # Instant messaging.
+    telegram-desktop                 # native C++/Qt6 client with Telegram's own tdlib
+    (callPackage ./packages/discord-phoenix { })  # Discord, Rust + GPUI (no Electron)
+    (callPackage ./packages/pigma { })         # NetEase Cloud Music, Rust + Ratatui TUI
+
     # Resumable multi-connection HTTP/FTP downloader.
     axel
 
@@ -352,6 +357,7 @@
     nodejs_22
     wrangler
     (callPackage ./packages/wordcraft { })
+    (callPackage ./packages/tuillem { })      # terminal AI chat client (TUI)
     python3
     uv
     touying
@@ -380,6 +386,7 @@
 
   fonts.fontconfig.defaultFonts.emoji = [ "Noto Color Emoji" ];
   fonts.fontconfig.defaultFonts.monospace = [
+    "Cascadia Code NF"
     "Cascadia Code"
     "emoji"
   ];
