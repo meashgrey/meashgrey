@@ -172,6 +172,9 @@
         email = "ashgrey.huaier@gmail.com";
       };
       init.defaultBranch = "main";
+      # Rebase on divergent pull instead of creating merge commits; keeps the
+      # history linear and avoids "you have divergent branches" prompts.
+      pull.rebase = true;
     };
   };
 

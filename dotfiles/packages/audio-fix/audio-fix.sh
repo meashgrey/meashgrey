@@ -43,6 +43,27 @@ for control in 'Left Headphone Mixer Left DAC Switch' 'Right Headphone Mixer Rig
   fi
 done
 
+# The ES8336 'Headphone' control is the hardware playback attenuator and the
+# real ceiling on output level: it only has four coarse steps (0/-48 dB,
+# 1/-24 dB, 2/-12 dB, 3/0 dB). PipeWire volume can sit at 100% while this
+# control is left at a lower step, which is what makes the maximum volume
+# sound much quieter than expected. Treat anything below the top step as a
+# fault and reset it.
+headphone_max=$(amixer -c "$card" sget Headphone | sed -n 's/^ *Limits: Playback 0 - \([0-9]*\)$/\1/p')
+if [[ -n "$headphone_max" ]]; then
+  if ! amixer -c "$card" sget Headphone | grep -q 'Front Left: Playback [0-9]* \[100%\]'; then
+    if [[ "$mode" == check ]]; then
+      printf 'FAULT: Headphone hardware volume below maximum\n'
+      healthy=false
+    else
+      amixer -c "$card" sset Headphone "$headphone_max" >/dev/null
+      printf 'FIXED: Headphone hardware volume = %s (0.00dB)\n' "$headphone_max"
+    fi
+  else
+    printf 'OK: Headphone hardware volume = %s (0.00dB)\n' "$headphone_max"
+  fi
+fi
+
 if [[ "$mode" == hardware ]]; then
   exit 0
 fi
