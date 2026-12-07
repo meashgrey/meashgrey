@@ -33,6 +33,14 @@ rsvg="${rsvgConvert:-rsvg-convert}"
 [ -f "$conf" ] || exit 0
 command -v "$rsvg" >/dev/null 2>&1 || exit 0
 
+# The path unit can fire several times for one Matugen run (theme.conf, then
+# each SVG). Serialise concurrent invocations so they do not interleave reads
+# and writes; a later run still sees the finished result.
+if command -v flock >/dev/null 2>&1; then
+  exec 9>"${TMPDIR:-/tmp}/dms-fcitx5-theme.lock"
+  flock -w 20 9 || exit 0
+fi
+
 newest_svg_mtime() {
   local newest=0 mtime
   for svg in "$theme_dir"/*.svg; do
@@ -90,7 +98,7 @@ for svg in "$theme_dir"/*.svg; do
   fi
 done
 
-tmp="$(mktemp "$conf.XXXXXX")"
+tmp="$(mktemp "${TMPDIR:-/tmp}/dms-fcitx5-theme.XXXXXX")"
 trap 'rm -f "$tmp"' EXIT
 sed -E 's/^(Image=.*)\.svg$/\1.png/' "$conf" > "$tmp"
 

@@ -1,7 +1,7 @@
 {
   "currentThemeName": "dynamic",
   "currentThemeCategory": "dynamic",
-  "matugenSmartMode": true,
+  "matugenSmartMode": false,
   "niriLayoutGapsOverride": 15,
   "niriLayoutRadiusOverride": 12,
   "niriLayoutBorderSize": 2,
