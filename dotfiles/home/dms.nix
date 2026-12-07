@@ -47,6 +47,12 @@ let
       ${lib.escapeShellArg "${config.xdg.configHome}/matugen/pigma-theme.toml"} \
       ${lib.escapeShellArg "${config.xdg.configHome}/pigma/config.toml"}
   '';
+  # btop re-reads the active theme file on SIGUSR2 (the same code path as
+  # Ctrl+R), so a running btop picks up the new wallpaper colours without a
+  # restart.
+  btopThemeHook = pkgs.writeShellScript "matugen-btop-reload" ''
+    ${pkgs.procps}/bin/pkill -USR2 -x btop || true
+  '';
   # DMS writes the Fcitx5 theme with SVG panel images. WeChat draws the
   # candidate window itself with Qt's bundled image readers, which cannot read
   # SVG, so it falls back to a white panel. Convert the images to PNG and point
@@ -117,10 +123,16 @@ in {
     input_path = '${config.xdg.configHome}/matugen/templates/pigma-theme.toml'
     output_path = '${config.xdg.configHome}/matugen/pigma-theme.toml'
     post_hook = '${pigmaThemeHook}'
+
+    [templates.btop]
+    input_path = '${config.xdg.configHome}/matugen/templates/btop.theme'
+    output_path = '${config.xdg.configHome}/btop/themes/dms.theme'
+    post_hook = '${btopThemeHook}'
   '';
   xdg.configFile."matugen/templates/bibata-color.txt".text = "{{colors.primary.default.hex}}";
   xdg.configFile."matugen/templates/kitty.conf".source = ./dms/kitty.conf;
   xdg.configFile."matugen/templates/pigma-theme.toml".source = ./matugen/pigma-theme.toml;
+  xdg.configFile."matugen/templates/btop.theme".source = ./dms/btop.theme;
 
   # Keep desktop-managed settings writable while adding DMS color integration.
   home.activation.configureDmsAppColors = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
@@ -139,6 +151,19 @@ in {
     run mkdir -p "$configDir"
     if [ ! -e "$targetFile" ] && [ ! -L "$targetFile" ]; then
       run install -m 644 ${./dms/settings.json} "$targetFile"
+    fi
+  '';
+
+  # btop owns btop.conf but the theme is ours. Point color_theme at the
+  # generated "dms" theme on activation; btop keeps the rest of the file.
+  home.activation.setBtopTheme = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
+    btop_conf=${lib.escapeShellArg "${config.xdg.configHome}/btop/btop.conf"}
+    run mkdir -p ${lib.escapeShellArg "${config.xdg.configHome}/btop/themes"}
+    if [ -f "$btop_conf" ]; then
+      run ${pkgs.gnused}/bin/sed -i -E 's/^color_theme[[:space:]]*=.*/color_theme = "dms"/' "$btop_conf"
+      if ! ${pkgs.gnugrep}/bin/grep -q '^color_theme[[:space:]]*=[[:space:]]*"dms"' "$btop_conf"; then
+        run printf 'color_theme = "dms"\n' >> "$btop_conf"
+      fi
     fi
   '';
 }
