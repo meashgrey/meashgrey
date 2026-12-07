@@ -53,6 +53,18 @@ let
   btopThemeHook = pkgs.writeShellScript "matugen-btop-reload" ''
     ${pkgs.procps}/bin/pkill -USR2 -x btop || true
   '';
+  # KDE apps (Okular, Kate, ...) read inline colours from kdeglobals, not the
+  # scheme file referenced by `[General] ColorScheme`. Matugen only rewrites
+  # DankMatugen.colors, so copy its values into kdeglobals on every wallpaper
+  # change. This does not touch running windows: KDE applications read the
+  # palette once at startup and cannot be rethemed in place, so a restart would
+  # be required for an already-open window. The new colours therefore show up
+  # the next time an application is launched.
+  kdeGlobalsApply = pkgs.writeShellScript "matugen-kde-colors" ''
+    exec ${pkgs.python3}/bin/python3 ${./dms/apply-kde-color-scheme.py} \
+      ${lib.escapeShellArg "${config.xdg.dataHome}/color-schemes/DankMatugen.colors"} \
+      ${lib.escapeShellArg "${config.xdg.configHome}/kdeglobals"}
+  '';
   # DMS writes the Fcitx5 theme with SVG panel images. WeChat draws the
   # candidate window itself with Qt's bundled image readers, which cannot read
   # SVG, so it falls back to a white panel. Convert the images to PNG and point
@@ -128,20 +140,36 @@ in {
     input_path = '${config.xdg.configHome}/matugen/templates/btop.theme'
     output_path = '${config.xdg.configHome}/btop/themes/dms.theme'
     post_hook = '${btopThemeHook}'
+
+    # DMS writes DankMatugen.colors itself; this template only exists so the
+    # post_hook below runs on every wallpaper change and copies those values
+    # into kdeglobals for KDE applications.
+    [templates.kdeglobals]
+    input_path = '${config.xdg.configHome}/matugen/templates/kde-noop.txt'
+    output_path = '${config.xdg.configHome}/matugen/kde-noop.txt'
+    post_hook = '${kdeGlobalsApply}'
   '';
   xdg.configFile."matugen/templates/bibata-color.txt".text = "{{colors.primary.default.hex}}";
   xdg.configFile."matugen/templates/kitty.conf".source = ./dms/kitty.conf;
   xdg.configFile."matugen/templates/pigma-theme.toml".source = ./matugen/pigma-theme.toml;
   xdg.configFile."matugen/templates/btop.theme".source = ./dms/btop.theme;
+  # Matugen requires an existing input template; the content is unused because
+  # the hook only reads DMS's own DankMatugen.colors.
+  xdg.configFile."matugen/templates/kde-noop.txt".text = "kde\n";
 
   # Keep desktop-managed settings writable while adding DMS color integration.
   home.activation.configureDmsAppColors = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
     run ${pkgs.python3}/bin/python3 ${./dms/configure-app-colors.py} \
       ${lib.escapeShellArg config.xdg.configHome}
 
-    # KDE Frameworks apps (including Okular) read their active scheme from kdeglobals.
+    # KDE Frameworks apps (including Okular) read their active scheme from
+    # kdeglobals. Declare the scheme, then copy its colours in as inline values
+    # so a wallpaper change is reflected even before matugen runs again.
     run ${pkgs.kdePackages.kconfig}/bin/kwriteconfig6 \
       --file kdeglobals --group General --key ColorScheme DankMatugen
+    if [ -f ${lib.escapeShellArg "${config.xdg.dataHome}/color-schemes/DankMatugen.colors"} ]; then
+      run ${kdeGlobalsApply}
+    fi
   '';
 
   # Install defaults only if no user configuration exists.
