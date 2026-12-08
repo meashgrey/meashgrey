@@ -31,6 +31,30 @@ installations, run the synchronization script as the desktop user:
 ~/Projects/meashgrey/scripts/sync-desktop-config.sh
 ```
 
+## Project dev shells
+
+`dev` enters a project's dev shell and keeps its profile under
+`~/.local/state/nix/project-devshells/<name>`, the same directory
+`nix-projects-protect` uses for GC roots. One profile per project means the
+environment is built once and reused; stale generations are wiped after each
+entry.
+
+```sh
+dev                 # dev shell of the project above the current directory
+dev pawingo         # dev shell of ~/Projects/pawingo
+dev pawingo just run
+dev --list          # projects that expose a default devShell
+```
+
+The first entry builds the environment once; later entries reuse the same
+profile. To keep build caches valid between sessions, a project whose toolchain
+writes paths under `TMPDIR` (xmake does) should pin its own cache directory in
+the dev shell; Pawingo's `flake.nix` sets `XMAKE_TMPDIR` for that reason, since
+`nix develop` hands out a fresh `TMPDIR` on every invocation.
+
+`nix-projects-protect` regenerates a GC root for every project flake under
+`~/Projects`; run it after adding a project or changing a flake.
+
 The cursor theme follows the wallpaper palette through the `bibata` Matugen
 template in `home/dms.nix`. `home/dms/bibata-cursors.nix` rebuilds the Bibata
 themes with the physical cursor sizes (`logical * 2`) that Qt's Wayland

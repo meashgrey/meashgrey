@@ -44,6 +44,11 @@
 
   services.gnome.gnome-keyring.enable = true;
 
+  # Exposes org.freedesktop.UPower.PowerProfiles on the system bus so DMS's
+  # Battery widget and power-profile switcher can set power-saver / balanced /
+  # performance. Conflicts with TLP and auto-cpufreq (neither is enabled here).
+  services.power-profiles-daemon.enable = true;
+
   # Enable networking
   networking.networkmanager.enable = true;
 

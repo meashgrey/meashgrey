@@ -39,4 +39,11 @@
     "catppuccin.italicComments": false,
     "catppuccin.italicKeywords": false,
     "clangd.path": "/home/ashgrey/.config/VSCodium/User/globalStorage/llvm-vs-code-extensions.vscode-clangd/install/23.1.0/clangd_23.1.0/bin/clangd",
+
+    // The Bun extension binds a unix socket and caches its path in global
+    // state. A second window then reuses the same path, hits EADDRINUSE
+    // inside a promise that never settles, and the extension host stops
+    // activating anything after it — vim included. Nothing needs the socket
+    // unless you debug Bun, so turn it off.
+    "bun.diagnosticsSocket.enabled": false,
 }
