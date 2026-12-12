@@ -7,6 +7,7 @@
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
       ./modules/audio-fix.nix
+      ./modules/audio-ucm-es8336.nix
       ./modules/test-vm.nix
     ];
 
@@ -330,6 +331,7 @@
     telegram-desktop                 # native C++/Qt6 client with Telegram's own tdlib
     (callPackage ./packages/discord-phoenix { })  # Discord, Rust + GPUI (no Electron)
     (callPackage ./packages/pigma { })         # NetEase Cloud Music, Rust + Ratatui TUI
+    (callPackage ./packages/cloudy { })        # NetEase Cloud Music, Go + MyGo GUI
 
     # Resumable multi-connection HTTP/FTP downloader.
     axel
@@ -371,6 +373,13 @@
     cargo
     typst
     poppler-utils
+
+    # Android phone debugging over USB. `android-tools` provides adb/fastboot;
+    # `scrcpy` mirrors and controls the device screen. Device access needs no
+    # extra udev rules or groups: systemd's built-in 70-uaccess.rules already
+    # tags Android ADB/fastboot interfaces for the logged-in user.
+    android-tools
+    scrcpy
   ];
 
   environment.sessionVariables.TERMINAL = "alacritty";

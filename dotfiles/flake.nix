@@ -63,6 +63,10 @@
                     outputHash = "sha256-prx9dX7kUvs/E3zopkaPk5LXh3xJAy5sZeum/W8L7cA=";
                   });
                 });
+
+                # nixpkgs master still ships 0.175.0. Use the upstream 0.177.3
+                # prebuilt release instead of recompiling the Rust tree.
+                codex = final.callPackage ./packages/codex { };
               })
             ];
 

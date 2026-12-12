@@ -12,6 +12,7 @@
     ./home/niri-recording.nix
     ./home/dms.nix
     ./home/transmission.nix
+    ./home/audio.nix
     ./home/vim.nix
     ./home/fish.nix
   ];
