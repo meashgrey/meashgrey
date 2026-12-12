@@ -322,6 +322,12 @@
     # types in home.nix.
     mpv
 
+    # Minecraft launcher. HMCL manages versions, mod loaders and modpacks
+    # itself, downloading them at runtime into ~/.hmcl; NixOS only provides the
+    # launcher and its Java/GL/X11/Wayland runtime. Steam is enabled above, so
+    # 32-bit graphics support is already in place for the game itself.
+    hmcl
+
     # Terminal BitTorrent client (frontend for the transmission daemon above).
     stig
     # `btt` wraps stig with the RPC endpoint pre-set (stig needs an rcfile).
