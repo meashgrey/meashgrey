@@ -1,0 +1,24 @@
+# Fallback Ghostty theme. The home-manager service regenerates this file from
+# DMS's generated Alacritty theme whenever the wallpaper palette changes.
+background = #0f1417
+foreground = #dfe3e7
+cursor-color = #8bd0f0
+cursor-text = #0f1417
+selection-background = #004d64
+selection-foreground = #dfe3e7
+palette = 0=#0f1417
+palette = 1=#ff729f
+palette = 2=#78f085
+palette = 3=#fff672
+palette = 4=#70bfe3
+palette = 5=#004d64
+palette = 6=#8bd0f0
+palette = 7=#ecf8fc
+palette = 8=#3d4345
+palette = 9=#ff9fbe
+palette = 10=#a5ffaf
+palette = 11=#fff9a5
+palette = 12=#a3e2ff
+palette = 13=#b3e7ff
+palette = 14=#ceefff
+palette = 15=#f8fdff

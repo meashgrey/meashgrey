@@ -335,6 +335,12 @@
 
     # Instant messaging.
     telegram-desktop                 # native C++/Qt6 client with Telegram's own tdlib
+    # Tencent's official Linux client (NTQQ, Electron). The nixpkgs package
+    # builds with disableAutoUpdate so the version stays Nix-managed instead of
+    # silently replacing itself with a store-external binary. nixpkgs pins a
+    # build whose download directory Tencent has since removed, so
+    # packages/qq overrides the source with the current release.
+    (callPackage ./packages/qq { })
     (callPackage ./packages/discord-phoenix { })  # Discord, Rust + GPUI (no Electron)
     (callPackage ./packages/pigma { })         # NetEase Cloud Music, Rust + Ratatui TUI
     (callPackage ./packages/cloudy { })        # NetEase Cloud Music, Go + MyGo GUI

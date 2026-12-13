@@ -317,6 +317,12 @@ recent-windows {
     }
 }
 
+// The bloom-capable terminal used for the Neovim setup. Mod+T remains the
+// Alacritty fallback provided by DMS.
+binds {
+    Mod+Shift+T hotkey-overlay-title="Open Ghostty" { spawn "ghostty"; }
+}
+
 // Include dms files
 include "dms/colors.kdl"
 include "dms/layout.kdl"
