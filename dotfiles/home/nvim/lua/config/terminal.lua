@@ -4,8 +4,8 @@ local term_buf
 local term_win
 
 local function opts()
-  local width = math.max(80, math.floor(vim.o.columns * 0.76))
-  local height = math.max(20, math.floor(vim.o.lines * 0.7))
+  local width = math.max(80, math.floor(vim.o.columns * 0.8))
+  local height = math.max(20, math.floor(vim.o.lines * 0.8))
   return {
     relative = "editor",
     anchor = "NW",

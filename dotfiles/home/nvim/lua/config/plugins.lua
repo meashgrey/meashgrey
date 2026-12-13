@@ -1,6 +1,19 @@
 local M = {}
 
 function M.setup()
+  -- Open buffers rendered as tabs. Colours come from tokyonight's
+  -- bufferline integration; <leader>j/k cycle them (see config/keymaps.lua).
+  require("bufferline").setup({
+    options = {
+      mode = "buffers",
+      separator_style = "slant",
+      show_buffer_close_icons = false,
+      show_close_icon = false,
+      diagnostics = "nvim_lsp",
+      tab_size = 0,
+    },
+  })
+
   require("ibl").setup({
     indent = { char = "│", highlight = "IblIndent" },
     scope = { enabled = true, show_start = false, show_end = false },
@@ -52,6 +65,8 @@ function M.setup()
     { "<leader>f", group = "find" },
     { "<leader>b", group = "buffer" },
     { "<leader>h", group = "git hunk" },
+    { "<leader>c", group = "code" },
+    { "<leader>m", group = "render" },
     { "<leader>e", desc = "File tree" },
     { "<leader>t", desc = "Floating terminal" },
     { "<leader>w", desc = "Write" },

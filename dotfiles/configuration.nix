@@ -383,6 +383,7 @@
     gcc
     rustc
     cargo
+    go
     typst
     poppler-utils
 

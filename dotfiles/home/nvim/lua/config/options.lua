@@ -40,3 +40,16 @@ opt.winborder = "rounded"
 opt.pumheight = 10
 opt.completeopt = "menuone,noselect"
 opt.fillchars = { eob = " ", fold = " ", vert = "│", diff = "╱" }
+
+-- Visible whitespace. Tabs render as a small arrow padded to the next tabstop;
+-- spaces (including trailing ones via `trail`) as a middle dot. Toggle the
+-- whole thing with :set list! .
+opt.list = true
+opt.listchars = {
+  space = "·",
+  tab = "→ ",
+  trail = "·",
+  nbsp = "␣",
+  extends = "›",
+  precedes = "‹",
+}

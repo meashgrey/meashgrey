@@ -3,13 +3,24 @@ local M = {}
 function M.setup()
   local map = vim.keymap.set
   local terminal = require("config.terminal")
+  local dock = require("config.dock")
   local builtin = require("telescope.builtin")
 
   -- Insert-mode escape. `jk` behaves exactly like <Esc>.
   map("i", "jk", "<Esc>", { desc = "Escape to normal mode" })
 
   map("n", "<leader>e", "<cmd>NvimTreeToggle<cr>", { desc = "Toggle file tree" })
+  -- Closing buffers: `bdelete` frees the buffer but keeps the window (showing
+  -- the alternate buffer), which is what a tab close usually should do.
+  map("n", "<leader>bd", "<cmd>bdelete<cr>", { desc = "Close buffer" })
+  map("n", "<leader>bo", "<cmd>BufferLineCloseOthers<cr>", { desc = "Close other buffers" })
+  map("n", "<leader>j", "<cmd>BufferLineCyclePrev<cr>", { desc = "Previous tab" })
+  map("n", "<leader>k", "<cmd>BufferLineCycleNext<cr>", { desc = "Next tab" })
   map("n", "<leader>t", terminal.toggle, { desc = "Toggle floating terminal" })
+  map("n", "<leader>d", dock.toggle, { desc = "Dock buffer on the right" })
+  map("n", "<leader>mt", "<cmd>Markview Toggle<cr>", { desc = "Toggle document render" })
+  map("n", "<leader>ms", "<cmd>Markview splitToggle<cr>", { desc = "Toggle side-by-side render" })
+  map("n", "<leader>mh", "<cmd>Markview HybridToggle<cr>", { desc = "Toggle hybrid render" })
   map("n", "<leader>ff", builtin.find_files, { desc = "Find files" })
   map("n", "<leader>fg", builtin.live_grep, { desc = "Live grep" })
   map("n", "<leader>fb", builtin.buffers, { desc = "Buffers" })

@@ -53,8 +53,11 @@ local sections = {
   lualine_y = {
     {
       "progress",
+      -- Must escape the percent sign: the value is spliced into the
+      -- 'statusline' option, where a bare `%` is an E539 error and makes the
+      -- whole statusline fail to apply.
       fmt = function()
-        return string.format("%d%%", math.floor(100 * vim.fn.line(".") / vim.fn.line("$")))
+        return string.format("%d%%%%", math.floor(100 * vim.fn.line(".") / vim.fn.line("$")))
       end,
     },
   },

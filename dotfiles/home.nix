@@ -16,6 +16,8 @@
     ./home/vim.nix
     ./home/neovim.nix
     ./home/ghostty.nix
+    ./home/tmux.nix
+    ./home/opencode.nix
     ./home/fish.nix
   ];
 
