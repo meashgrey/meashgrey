@@ -14,6 +14,8 @@
     ./home/transmission.nix
     ./home/audio.nix
     ./home/vim.nix
+    ./home/neovim.nix
+    ./home/ghostty.nix
     ./home/fish.nix
   ];
 
