@@ -1,3 +1,4 @@
+# shellcheck shell=bash
 # Target the card by its stable ALSA ID, not the changing card/node numbers.
 export LC_ALL=C
 card=sofessx8336

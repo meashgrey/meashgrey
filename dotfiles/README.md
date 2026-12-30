@@ -4,6 +4,16 @@ The flake configures the `nixos` host and the `ashgrey` Home Manager user.
 Copy the contents of this directory to `/etc/nixos`, then run
 `sudo nixos-rebuild build --flake /etc/nixos#nixos` before switching.
 
+## Layout
+
+- `flake.nix` pins inputs via `flake.lock` and wires NixOS to Home Manager.
+- `configuration.nix` holds host settings and imports system modules from `modules/`.
+  Generate the local, Git-ignored `hardware-configuration.nix` for the target machine.
+- `home.nix` imports user modules from `home/`, alongside the application files they manage.
+- `system-packages.nix` lists the host profile packages. `packages/` holds
+  local package definitions. `scripts/` holds operational scripts
+  and the implementation of the packaged `record-screen` command.
+
 ## Codex
 
 System defaults, including the status line, live in `/etc/codex/config.toml`.
@@ -24,36 +34,12 @@ Home Manager copies them only when the corresponding target does not exist.
 Existing files and symlinks, including dangling symlinks, are left untouched
 on activation and rollback. DMS and Niri can modify their files normally;
 rebuilding does not undo those changes. To update the defaults for future
-installations, run the synchronization script as the desktop user:
+installations, run the synchronization script from the repository root as the desktop user:
 
 ```sh
-~/Projects/meashgrey/scripts/sync-desktop-config.sh --dry-run
-~/Projects/meashgrey/scripts/sync-desktop-config.sh
+./dotfiles/scripts/sync-desktop-config.sh --dry-run --pull-only
+./dotfiles/scripts/sync-desktop-config.sh --pull-only
 ```
-
-## Project dev shells
-
-`dev` enters a project's dev shell and keeps its profile under
-`~/.local/state/nix/project-devshells/<name>`, the same directory
-`nix-projects-protect` uses for GC roots. One profile per project means the
-environment is built once and reused; stale generations are wiped after each
-entry.
-
-```sh
-dev                 # dev shell of the project above the current directory
-dev pawingo         # dev shell of ~/Projects/pawingo
-dev pawingo just run
-dev --list          # projects that expose a default devShell
-```
-
-The first entry builds the environment once; later entries reuse the same
-profile. To keep build caches valid between sessions, a project whose toolchain
-writes paths under `TMPDIR` (xmake does) should pin its own cache directory in
-the dev shell; Pawingo's `flake.nix` sets `XMAKE_TMPDIR` for that reason, since
-`nix develop` hands out a fresh `TMPDIR` on every invocation.
-
-`nix-projects-protect` regenerates a GC root for every project flake under
-`~/Projects`; run it after adding a project or changing a flake.
 
 The cursor theme follows the wallpaper palette through the `bibata` Matugen
 template in `home/dms.nix`. `home/dms/bibata-cursors.nix` rebuilds the Bibata
@@ -63,17 +49,18 @@ and the pointer looked oversized in WeChat. WeChat keeps the cursor theme it
 loaded at startup in memory, so changing the wallpaper while it runs updates
 every other app's cursor but not WeChat's until it is restarted.
 
-The script copies the Niri config and five included DMS fragments, DMS
-settings into this repository, then requests sudo
-authorization and copies the repository into `/etc/nixos` (excluding `.git`
-and the `result` build link). Existing files with matching names are replaced;
-unrelated files in `/etc/nixos` are retained. `--dry-run` only reports changes
-and does not request sudo or copy files. The script respects `XDG_CONFIG_HOME`,
-skips missing files without deleting the old seeds, and stops before deployment
-if any are missing. It does not run a rebuild or back up learned data and
-session state. Review its changes, especially monitor settings and paths.
-The Fcitx5 profile is not synced: it is generated from
-`i18n.inputMethod.fcitx5.settings` in `configuration.nix`.
+The script syncs the Niri config and five DMS fragments, DMS settings,
+VSCodium settings and keybindings, and Codex skills into `dotfiles/`.
+It respects `XDG_CONFIG_HOME` for desktop settings and `CODEX_SKILLS_DIR`
+for skills. Missing desktop files leave their existing seeds in place and
+prevent deployment. `--dry-run` previews the changes. `--pull-only` limits
+the operation to syncing into the repository. By default, the script also
+copies `dotfiles/` into `/etc/nixos` via sudo, excluding `.git` and `result`.
+It replaces matching paths, preserves unrelated files, and leaves the
+rebuild to `nixos-rebuild`. Review the synced settings before sharing them.
+
+The Fcitx5 profile comes from `i18n.inputMethod.fcitx5.settings` in
+`modules/input-method.nix`.
 
 The dynamically generated `home/niri/dms/colors.kdl` is excluded from the
 sync script. Its tracked copy is a first-install seed; DMS updates the live
@@ -105,6 +92,30 @@ These directories may contain private data: encrypt backups and do not commit
 credentials or learned dictionaries to a public repository. A Git repository
 or flake alone does not contain or automatically back up those live changes.
 
+## Project dev shells
+
+`dev` enters a project's dev shell and keeps its profile under
+`~/.local/state/nix/project-devshells/<name>`, the same directory
+`nix-projects-protect` uses for GC roots. One profile per project means the
+environment is built once and reused; stale generations are wiped after each
+entry.
+
+```sh
+dev                 # dev shell of the project above the current directory
+dev pawingo         # dev shell of ~/Projects/pawingo
+dev pawingo just run
+dev --list          # projects that expose a default devShell
+```
+
+The first entry builds the environment once; later entries reuse the same
+profile. To keep build caches valid between sessions, a project whose toolchain
+writes paths under `TMPDIR` (xmake does) should pin its own cache directory in
+the dev shell; Pawingo's `flake.nix` sets `XMAKE_TMPDIR` for that reason, since
+`nix develop` hands out a fresh `TMPDIR` on every invocation.
+
+`nix-projects-protect` regenerates a GC root for every project flake under
+`~/Projects`; run it after adding a project or changing a flake.
+
 ## Fcitx5 and MSIME
 
 WeTypeX is installed alongside MSIME through the locked `wetypex` flake input.
@@ -127,7 +138,7 @@ user data stay in `~/.local/share/fcitx5-wetypex/`; the settings are under
 Fcitx5 and its addons are managed by NixOS. The MSIME upstream NixOS module
 installs the Fcitx5 plugin, setup command, and provider user units. The input
 method group comes from `i18n.inputMethod.fcitx5.settings` in
-`configuration.nix`; NixOS writes it to `/etc/xdg/fcitx5/profile`, which
+`modules/input-method.nix`; NixOS writes it to `/etc/xdg/fcitx5/profile`, which
 Fcitx5 reads when the user has no profile of their own. Newly installed input
 methods may need to be added in Fcitx5 Configuration. General Fcitx5 settings,
 learned dictionaries and DMS-generated themes remain user data and are not

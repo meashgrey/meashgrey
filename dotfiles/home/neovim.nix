@@ -76,8 +76,17 @@ in
       dart
       gopls
       clice
-      # nixd's formatter for `<leader>cf`.
+      # Format-on-save tools used by config/format.lua.
       nixfmt-rfc-style
+      stylua
+      prettier
+      ruff
+      gofumpt
+      shfmt
+      clang-tools
+      rustfmt
+      typstyle
+      taplo
 
       # Lean 4: lean.nvim shells out to `lean` / `lake serve`.
       lean4
@@ -111,6 +120,8 @@ in
       nvim-lspconfig
       # Fuzzy completion over LSP, path and buffer sources; Tab accepts.
       blink-cmp
+      # Auto-close brackets and quotes, step over the closer.
+      nvim-autopairs
       # Lean 4: ships the `leanls` LSP config, infoview and abbreviations.
       lean-nvim
       # In-buffer Markdown / Typst renderer (hybrid + splitview).
@@ -118,6 +129,10 @@ in
       # Renders LaTeX/Typst math and document images inline via the Kitty
       # graphics protocol (works in Ghostty). Replaces markview's unicode math.
       snacks-nvim
+      # Neovide-style cursor smear plus window motion.
+      smear-cursor-nvim
+      mini-animate
+      conform-nvim
     ]) ++ treesitterPlugins;
 
     extraLuaConfig = builtins.readFile ./nvim/init.lua;
@@ -125,7 +140,9 @@ in
 
   xdg.configFile = {
     "nvim/lua/config/options.lua".source = ./nvim/lua/config/options.lua;
+    "nvim/lua/config/spell.lua".source = ./nvim/lua/config/spell.lua;
     "nvim/lua/config/theme.lua".source = ./nvim/lua/config/theme.lua;
+    "nvim/lua/config/animate.lua".source = ./nvim/lua/config/animate.lua;
     "nvim/lua/config/statusline.lua".source = ./nvim/lua/config/statusline.lua;
     "nvim/lua/config/plugins.lua".source = ./nvim/lua/config/plugins.lua;
     "nvim/lua/config/terminal.lua".source = ./nvim/lua/config/terminal.lua;
@@ -136,6 +153,8 @@ in
     "nvim/lua/config/markview.lua".source = ./nvim/lua/config/markview.lua;
     "nvim/lua/config/snacks.lua".source = ./nvim/lua/config/snacks.lua;
     "nvim/lua/config/completion.lua".source = ./nvim/lua/config/completion.lua;
+    "nvim/lua/config/format.lua".source = ./nvim/lua/config/format.lua;
     "nvim/lua/config/treesitter.lua".source = ./nvim/lua/config/treesitter.lua;
+    "nvim/lua/config/autopairs.lua".source = ./nvim/lua/config/autopairs.lua;
   };
 }

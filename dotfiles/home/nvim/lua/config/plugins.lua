@@ -65,6 +65,7 @@ function M.setup()
     { "<leader>f", group = "find" },
     { "<leader>b", group = "buffer" },
     { "<leader>h", group = "git hunk" },
+    { "<leader>u", group = "ui" },
     { "<leader>c", group = "code" },
     { "<leader>m", group = "render" },
     { "<leader>e", desc = "File tree" },

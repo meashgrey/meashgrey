@@ -1,3 +1,4 @@
+# shellcheck shell=bash
 # Merge the Matugen-generated theme into pigma's config.toml without clobbering
 # the settings pigma itself writes there (navigation, border, equalizer, ...).
 #

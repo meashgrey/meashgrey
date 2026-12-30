@@ -1,9 +1,8 @@
 #!/bin/sh
+set -e
 
-script_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
-cd "$script_dir"
-
-rm -f ./resume-frontend-zh.pdf ./resume-frontend-en.pdf
+script_dir=$(CDPATH='' cd -- "$(dirname -- "$0")" && pwd)
+cd "$script_dir" || exit 1
 
 files="
   resume-frontend-zh
@@ -29,6 +28,10 @@ for f in $files; do
   esac
 
   echo "Building $f.typ"
-  typst compile "$f.typ"
+  compile_status=0
+  typst compile "$f.typ" || compile_status=$?
   rm "$f.typ"
+  if [ "$compile_status" -ne 0 ]; then
+    exit "$compile_status"
+  fi
 done

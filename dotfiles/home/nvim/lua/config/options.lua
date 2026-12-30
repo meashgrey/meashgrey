@@ -7,7 +7,7 @@ vim.g.loaded_netrwPlugin = 1
 
 opt.termguicolors = true
 opt.number = true
-opt.relativenumber = false
+opt.relativenumber = true
 opt.cursorline = true
 opt.signcolumn = "yes:1"
 opt.wrap = false

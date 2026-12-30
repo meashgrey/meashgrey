@@ -1,3 +1,4 @@
+# shellcheck shell=bash
 # Launch stig against the local transmission-daemon.
 #
 # stig only accepts imperative commands via --rcfile (positional commands are

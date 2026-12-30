@@ -18,6 +18,7 @@
     ./home/ghostty.nix
     ./home/tmux.nix
     ./home/opencode.nix
+    ./home/blender.nix
     ./home/fish.nix
   ];
 

@@ -14,7 +14,7 @@ for arg in "$@"; do
   esac
 done
 
-repo_dir=$(CDPATH= cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd -P)
+repo_dir=$(CDPATH='' cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd -P)
 skills_dir=${CODEX_SKILLS_DIR:-"$HOME/.agents/skills"}
 target_root="$repo_dir/home/skills"
 changed=0
@@ -35,7 +35,10 @@ sync_skill() {
 
   mkdir -p -- "$target_root"
   stage=$(mktemp -d "$target_root/.${name}.sync.XXXXXX")
-  cp -aL -- "$source/." "$stage/"
+  if ! cp -aL -- "$source/." "$stage/"; then
+    rm -rf -- "$stage"
+    return 1
+  fi
 
   if [[ -e "$target" || -L "$target" ]]; then
     backup="${target}.backup.$$"

@@ -72,7 +72,7 @@ function M.setup()
       map("<leader>cr", vim.lsp.buf.rename, "Rename symbol")
       map("<leader>ca", vim.lsp.buf.code_action, "Code action")
       map("<leader>cf", function()
-        vim.lsp.buf.format({ async = true })
+        require("config.format").format()
       end, "Format buffer")
       map("<leader>cd", vim.diagnostic.open_float, "Line diagnostics")
     end,
