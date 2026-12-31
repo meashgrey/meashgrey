@@ -1,0 +1,139 @@
+{
+  "healthcare": [],
+  "healthcare/pharmacy": [],
+  "healthcare/pharmacy/drug-discovery": [],
+  "healthcare/pharmacy/drug-discovery/kinase-inhibitors": [
+    "sokolov2026kinase"
+  ],
+  "healthcare/pharmacy/drug-discovery/multi-omics-ai": [
+    "liu2026multiomics"
+  ],
+  "healthcare/pharmacy/medicinal-chemistry": [],
+  "healthcare/pharmacy/medicinal-chemistry/amantadine": [
+    "schnell2008",
+    "thomaston2015",
+    "thomaston2016",
+    "thomaston2018",
+    "thomaston2019"
+  ],
+  "language-learning": [],
+  "language-learning/japanese": [],
+  "language-learning/japanese/beginner-textbooks": [
+    "feng2013xinshiji_japanese_beginner"
+  ],
+  "mathematics": [],
+  "mathematics/calculus": [],
+  "mathematics/calculus/textbooks": [
+    "hass2018thomascalculus",
+    "tsinghua2010calculus1"
+  ],
+  "natural-science": [],
+  "natural-science/biology": [],
+  "natural-science/biology/biochemistry": [],
+  "natural-science/biology/biochemistry/textbooks": [
+    "nelson2013lehninger"
+  ],
+  "natural-science/biology/cell-biology": [],
+  "natural-science/biology/cell-biology/cell-cell-interactions": [
+    "armingol2024cellcell"
+  ],
+  "natural-science/biology/computational-biology": [],
+  "natural-science/biology/computational-biology/virtual-cell": [
+    "xing2026virtualcell"
+  ],
+  "natural-science/biology/proteomics": [],
+  "natural-science/biology/proteomics/human-proteome": [],
+  "natural-science/biology/proteomics/human-proteome/mass-spectrometry": [
+    "wilhelm2014humanproteome"
+  ],
+  "natural-science/biology/spatial-omics": [],
+  "natural-science/biology/spatial-omics/antibody-drug-conjugates": [
+    "wijerathnayapa2026spatial"
+  ],
+  "natural-science/biology/spatial-omics/spatiotemporal-omics": [
+    "liu2024spatiotemporal"
+  ],
+  "natural-science/biology/synthetic-biology": [],
+  "natural-science/biology/synthetic-biology/expanded-genetic-alphabet": [],
+  "natural-science/biology/synthetic-biology/expanded-genetic-alphabet/semi-synthetic-organisms": [
+    "malyshev2014expandedgenetic"
+  ],
+  "natural-science/chemistry": [],
+  "natural-science/chemistry/organic-chemistry": [],
+  "natural-science/chemistry/organic-chemistry/E1": [
+    "alunni2005",
+    "crowell1968",
+    "hughes1941",
+    "hughes1953a",
+    "hughes1953b",
+    "hughes1953c"
+  ],
+  "natural-science/chemistry/organic-chemistry/E2": [
+    "alunni2005",
+    "banthorpe1960",
+    "biale1970",
+    "bunnett1962",
+    "cristol1960",
+    "crowell1968",
+    "depuy1957",
+    "hughes1941",
+    "hughes1953a",
+    "hughes1953b",
+    "hughes1953c",
+    "skell1957",
+    "wu2010"
+  ],
+  "natural-science/chemistry/organic-chemistry/SN1": [
+    "bateman1940",
+    "deandrade2024",
+    "doering1953",
+    "dostrovsky1946",
+    "dostrovsky1946b",
+    "fainberg1956",
+    "gleave1935",
+    "grunwald1948",
+    "hawdon1952",
+    "hughes1935",
+    "hughes1935b",
+    "hughes1935c",
+    "hughes1937",
+    "hughes1937b",
+    "peters2007",
+    "winstein1956"
+  ],
+  "natural-science/chemistry/organic-chemistry/SN2": [
+    "buchanan2006",
+    "delamare1955",
+    "dostrovsky1946",
+    "gleave1935",
+    "hamlin2018",
+    "hughes1935",
+    "hughes1935b",
+    "hughes1937",
+    "mikosch2008",
+    "walden1896",
+    "wester2021"
+  ],
+  "natural-science/chemistry/organic-chemistry/oxidation-mechanisms": [],
+  "natural-science/chemistry/organic-chemistry/oxidation-mechanisms/permanganate-oxidation": [],
+  "natural-science/chemistry/organic-chemistry/oxidation-mechanisms/permanganate-oxidation-of-alkenes": [],
+  "natural-science/chemistry/organic-chemistry/oxidation-mechanisms/permanganate-oxidation-of-alkenes/3-plus-2-cycloaddition": [
+    "houk1999permanganate",
+    "strassner2001permanganate"
+  ],
+  "natural-science/chemistry/organic-chemistry/oxidation-mechanisms/permanganate-oxidation-of-alkenes/oxidation-kinetics": [
+    "wiberg1966permanganatekinetics"
+  ],
+  "natural-science/chemistry/organic-chemistry/oxidation-mechanisms/permanganate-oxidation/reviews": [
+    "dash2009permanganateoxidation"
+  ],
+  "natural-science/chemistry/organic-chemistry/textbooks": [
+    "clayden2012organicchemistry",
+    "laue2005namedorganicreactions"
+  ],
+  "natural-science/chemistry/organic-chemistry/total-synthesis": [],
+  "natural-science/chemistry/organic-chemistry/total-synthesis/lignans": [],
+  "natural-science/chemistry/organic-chemistry/total-synthesis/lignans/galbulin": [
+    "hong2012galbulin"
+  ]
+}
