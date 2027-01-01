@@ -172,6 +172,9 @@
     ];
   };
 
+  # Mail client. Account-specific settings stay in Thunderbird's profile.
+  programs.thunderbird.enable = true;
+
   # Install firefox.
   programs.firefox.enable = true;
   programs.firefox.nativeMessagingHosts.packages = [

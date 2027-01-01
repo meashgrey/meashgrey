@@ -88,7 +88,6 @@ with pkgs;
   nodejs_22
   wrangler
   (callPackage ./packages/wordcraft { })
-  (callPackage ./packages/tuillem { }) # terminal AI chat client (TUI)
   python3
   uv
   touying
