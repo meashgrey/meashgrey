@@ -1,0 +1,21 @@
+full_name: "rust-ndarray/ndarray"
+owner: "rust-ndarray"
+name: "ndarray"
+url: "https://github.com/rust-ndarray/ndarray"
+description: "ndarray: an N-dimensional array with array views, multidimensional slicing, and efficient operations"
+homepage: "https://docs.rs/ndarray/"
+language: "Rust"
+topics: ["numerics", "rust", "rust-sci", "scientific-computing"]
+license: "Apache-2.0"
+stars: 4361
+forks: 404
+watchers: 4361
+open_issues: 227
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-08-04T09:27:53Z"
+updated_at: "2026-12-31T19:00:02Z"
+pushed_at: "2026-10-27T14:54:56Z"
+starred_at: "2026-08-15T07:07:12Z"
+domain: "science"

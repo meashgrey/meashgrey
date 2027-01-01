@@ -1,0 +1,21 @@
+full_name: "elastic/beats"
+owner: "elastic"
+name: "beats"
+url: "https://github.com/elastic/beats"
+description: ":tropical_fish: Beats - Lightweight shippers for Elasticsearch & Logstash"
+homepage: "https://www.elastic.co/products/beats"
+language: "Go"
+topics: ["filebeat", "heartbeat", "metricbeat", "packetbeat", "winlogbeat"]
+license: "NOASSERTION"
+stars: 12658
+forks: 5018
+watchers: 12658
+open_issues: 1167
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2014-02-05T19:01:02Z"
+updated_at: "2027-01-01T02:13:21Z"
+pushed_at: "2026-12-31T23:44:58Z"
+starred_at: "2026-03-08T03:14:58Z"
+domain: "networking"

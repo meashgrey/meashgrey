@@ -1,0 +1,21 @@
+full_name: "codexu/note-gen"
+owner: "codexu"
+name: "note-gen"
+url: "https://github.com/codexu/note-gen"
+description: "Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI."
+homepage: "https://notegen.top"
+language: "TypeScript"
+topics: ["agent", "ai-notes", "knowledge-base", "knowledge-management", "llm", "local-first", "markdown", "markdown-editor", "mcp", "nextjs", "note-taking", "open-source", "personal-knowledge-management", "rag", "tauri", "webdav"]
+license: "GPL-3.0"
+stars: 13186
+forks: 1013
+watchers: 13186
+open_issues: 108
+fork: false
+archived: false
+default_branch: "dev"
+created_at: "2024-08-06T05:20:16Z"
+updated_at: "2027-01-01T02:58:42Z"
+pushed_at: "2026-12-27T23:23:25Z"
+starred_at: "2025-06-15T18:29:27Z"
+domain: "writing"

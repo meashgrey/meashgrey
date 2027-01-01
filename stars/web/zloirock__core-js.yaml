@@ -1,0 +1,21 @@
+full_name: "zloirock/core-js"
+owner: "zloirock"
+name: "core-js"
+url: "https://github.com/zloirock/core-js"
+description: "Standard Library"
+homepage: "https://core-js.io"
+language: "JavaScript"
+topics: ["ecmascript-proposals", "es2015", "es6", "es7", "esnext", "javascript", "js", "polyfill", "ponyfill", "proposal", "proposals", "shim"]
+license: "MIT"
+stars: 25509
+forks: 1665
+watchers: 25509
+open_issues: 44
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2013-07-17T16:32:27Z"
+updated_at: "2026-12-31T10:12:31Z"
+pushed_at: "2027-01-01T00:03:37Z"
+starred_at: "2025-03-01T09:01:01Z"
+domain: "web"

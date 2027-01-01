@@ -1,0 +1,21 @@
+full_name: "aave/interface"
+owner: "aave"
+name: "interface"
+url: "https://github.com/aave/interface"
+description: "Interface to access the Aave Protocol"
+homepage: "https://app.aave.com"
+language: "TypeScript"
+topics: []
+license: "NOASSERTION"
+stars: 540
+forks: 498
+watchers: 540
+open_issues: 134
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-01-13T13:07:09Z"
+updated_at: "2026-12-30T19:58:42Z"
+pushed_at: "2026-12-30T09:11:39Z"
+starred_at: "2025-04-11T13:03:45Z"
+domain: "networking"

@@ -1,0 +1,21 @@
+full_name: "NanoComp/meep"
+owner: "NanoComp"
+name: "meep"
+url: "https://github.com/NanoComp/meep"
+description: "free finite-difference time-domain (FDTD) software for electromagnetic simulations"
+homepage: ""
+language: "C++"
+topics: []
+license: "GPL-2.0"
+stars: 1907
+forks: 848
+watchers: 1907
+open_issues: 393
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-03-28T18:59:52Z"
+updated_at: "2027-01-01T04:20:15Z"
+pushed_at: "2027-01-01T05:58:30Z"
+starred_at: "2026-09-21T02:00:11Z"
+domain: "science"

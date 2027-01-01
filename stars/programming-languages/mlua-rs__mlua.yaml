@@ -1,0 +1,21 @@
+full_name: "mlua-rs/mlua"
+owner: "mlua-rs"
+name: "mlua"
+url: "https://github.com/mlua-rs/mlua"
+description: "High level Lua 5.5/5.4/5.3/5.2/5.1 (including LuaJIT) and Luau bindings to Rust with async/await support"
+homepage: ""
+language: "Rust"
+topics: ["async", "asynchronous", "lua", "luajit", "luau", "rust", "rust-bindings", "scripting", "wasm"]
+license: "NOASSERTION"
+stars: 3017
+forks: 231
+watchers: 3017
+open_issues: 65
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-11-30T01:20:27Z"
+updated_at: "2026-12-31T08:15:05Z"
+pushed_at: "2026-11-22T22:11:10Z"
+starred_at: "2025-05-23T14:20:57Z"
+domain: "programming-languages"

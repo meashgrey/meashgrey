@@ -1,0 +1,21 @@
+full_name: "lean-dojo/LeanCopilot"
+owner: "lean-dojo"
+name: "LeanCopilot"
+url: "https://github.com/lean-dojo/LeanCopilot"
+description: "LLMs as Copilots for Theorem Proving in Lean"
+homepage: "https://leandojo.org/leancopilot.html"
+language: "C++"
+topics: ["formal-mathematics", "lean", "lean4", "llm", "llm-inference", "machine-learning", "theorem-proving"]
+license: "MIT"
+stars: 1363
+forks: 130
+watchers: 1363
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-09-09T01:52:22Z"
+updated_at: "2026-12-31T02:40:55Z"
+pushed_at: "2026-12-20T05:40:56Z"
+starred_at: "2026-06-23T09:41:19Z"
+domain: "science"

@@ -1,0 +1,21 @@
+full_name: "Textualize/rich"
+owner: "Textualize"
+name: "rich"
+url: "https://github.com/Textualize/rich"
+description: "Rich is a Python library for rich text and beautiful formatting in the terminal."
+homepage: "https://rich.readthedocs.io/en/latest/"
+language: "Python"
+topics: ["ansi-colors", "emoji", "markdown", "progress-bar", "progress-bar-python", "python", "python-library", "python3", "rich", "syntax-highlighting", "tables", "terminal", "terminal-color", "traceback", "tracebacks-rich", "tui"]
+license: "MIT"
+stars: 58293
+forks: 2618
+watchers: 58293
+open_issues: 422
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-11-10T15:28:09Z"
+updated_at: "2027-01-01T04:45:10Z"
+pushed_at: "2026-12-14T10:37:02Z"
+starred_at: "2025-05-07T02:50:01Z"
+domain: "cli"

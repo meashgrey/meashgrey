@@ -1,0 +1,21 @@
+full_name: "trufflesecurity/trufflehog"
+owner: "trufflesecurity"
+name: "trufflehog"
+url: "https://github.com/trufflesecurity/trufflehog"
+description: "Find, verify, and analyze leaked credentials"
+homepage: "https://trufflesecurity.com"
+language: "Go"
+topics: ["credentials", "devsecops", "dynamic-analysis", "precommit", "scanning", "secret", "secret-management", "secrets", "security", "security-tools", "trufflehog", "verification"]
+license: "AGPL-3.0"
+stars: 30470
+forks: 2941
+watchers: 30470
+open_issues: 721
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2016-12-31T05:08:12Z"
+updated_at: "2027-01-01T04:46:15Z"
+pushed_at: "2026-12-31T10:14:23Z"
+starred_at: "2025-03-28T15:03:29Z"
+domain: "security"

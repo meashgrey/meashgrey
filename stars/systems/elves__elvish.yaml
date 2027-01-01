@@ -1,0 +1,21 @@
+full_name: "elves/elvish"
+owner: "elves"
+name: "elvish"
+url: "https://github.com/elves/elvish"
+description: "Powerful scripting language & versatile interactive shell"
+homepage: "https://elv.sh/"
+language: "Go"
+topics: ["go", "programming-language", "shell", "unix"]
+license: "BSD-2-Clause"
+stars: 6411
+forks: 334
+watchers: 6411
+open_issues: 352
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2013-06-16T08:43:32Z"
+updated_at: "2026-12-31T17:58:02Z"
+pushed_at: "2026-03-31T22:04:07Z"
+starred_at: "2025-12-25T05:59:49Z"
+domain: "systems"

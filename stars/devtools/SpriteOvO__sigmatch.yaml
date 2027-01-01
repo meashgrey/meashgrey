@@ -1,0 +1,21 @@
+full_name: "SpriteOvO/sigmatch"
+owner: "SpriteOvO"
+name: "sigmatch"
+url: "https://github.com/SpriteOvO/sigmatch"
+description: "✨ Modern C++ 20 signature match / search library"
+homepage: ""
+language: "C++"
+topics: ["assembler", "binary", "binary-analysis", "compile-time", "cpp", "cpp-library", "cpp20", "cpp20-lib", "cpp20-library", "header-only", "library", "match", "pattern", "reverse-engineering", "search", "security", "signature"]
+license: "Apache-2.0"
+stars: 129
+forks: 18
+watchers: 129
+open_issues: 2
+fork: false
+archived: false
+default_branch: "dev"
+created_at: "2021-08-05T16:01:25Z"
+updated_at: "2026-12-22T03:57:15Z"
+pushed_at: "2024-08-21T10:57:06Z"
+starred_at: "2025-05-29T13:47:46Z"
+domain: "devtools"

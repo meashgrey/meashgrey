@@ -1,0 +1,21 @@
+full_name: "Ardour/ardour"
+owner: "Ardour"
+name: "ardour"
+url: "https://github.com/Ardour/ardour"
+description: "Mirror of Ardour Source Code"
+homepage: "http://ardour.org"
+language: "C++"
+topics: ["audio", "c-plus-plus", "daw", "jack", "lv2", "midi", "vst"]
+license: "NOASSERTION"
+stars: 5576
+forks: 1060
+watchers: 5576
+open_issues: 54
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2013-03-13T17:23:57Z"
+updated_at: "2026-12-31T18:05:12Z"
+pushed_at: "2027-01-01T03:58:51Z"
+starred_at: "2026-04-24T03:20:16Z"
+domain: "media"

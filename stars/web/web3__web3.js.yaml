@@ -1,0 +1,21 @@
+full_name: "web3/web3.js"
+owner: "web3"
+name: "web3.js"
+url: "https://github.com/web3/web3.js"
+description: "Collection of comprehensive TypeScript libraries for Interaction with the Ethereum JSON RPC API and utility functions."
+homepage: "https://web3js.org/"
+language: "TypeScript"
+topics: ["abi-decoders", "abi-encoders", "api", "ethereum", "javascript", "typescript", "web3", "web3js"]
+license: "NOASSERTION"
+stars: 19874
+forks: 5059
+watchers: 19874
+open_issues: 144
+fork: false
+archived: true
+default_branch: "4.x"
+created_at: "2014-09-30T20:50:37Z"
+updated_at: "2026-12-31T09:39:56Z"
+pushed_at: "2025-03-05T08:48:59Z"
+starred_at: "2024-12-21T15:12:50Z"
+domain: "web"

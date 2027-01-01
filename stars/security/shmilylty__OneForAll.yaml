@@ -1,0 +1,21 @@
+full_name: "shmilylty/OneForAll"
+owner: "shmilylty"
+name: "OneForAll"
+url: "https://github.com/shmilylty/OneForAll"
+description: "OneForAll是一款功能强大的子域收集工具"
+homepage: ""
+language: "Python"
+topics: ["altname", "bugbounty", "content-security-policy", "crossdomainxml", "information-gathering", "nsec", "oneforall", "osint", "pentest-tool", "python", "recon", "subdomain", "subdomain-bruteforcing", "subdomain-collection", "subdomain-crawler", "subdomain-enumeration", "subdomain-scanner", "subdomain-takeover", "subdomian-find", "zone-transfers"]
+license: "GPL-3.0"
+stars: 10191
+forks: 1436
+watchers: 10191
+open_issues: 105
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-12-10T09:43:37Z"
+updated_at: "2026-12-31T16:40:35Z"
+pushed_at: "2026-12-02T02:21:31Z"
+starred_at: "2026-05-11T08:57:21Z"
+domain: "security"

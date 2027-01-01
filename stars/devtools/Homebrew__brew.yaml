@@ -1,0 +1,21 @@
+full_name: "Homebrew/brew"
+owner: "Homebrew"
+name: "brew"
+url: "https://github.com/Homebrew/brew"
+description: "🍺 The Package Manager for Everywhere"
+homepage: "https://brew.sh"
+language: "Ruby"
+topics: ["brew", "homebrew", "macos", "package-manager", "ruby"]
+license: "BSD-2-Clause"
+stars: 50702
+forks: 11478
+watchers: 50702
+open_issues: 16
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2016-03-06T05:08:38Z"
+updated_at: "2027-01-01T03:35:56Z"
+pushed_at: "2027-01-01T05:20:10Z"
+starred_at: "2025-03-03T10:22:39Z"
+domain: "devtools"

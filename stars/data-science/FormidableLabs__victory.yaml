@@ -1,0 +1,21 @@
+full_name: "FormidableLabs/victory"
+owner: "FormidableLabs"
+name: "victory"
+url: "https://github.com/FormidableLabs/victory"
+description: "A collection of composable React components for building interactive data visualizations"
+homepage: "http://nearform.com/open-source/victory/"
+language: "HTML"
+topics: ["charts", "d3", "data-visualization", "react"]
+license: "NOASSERTION"
+stars: 11287
+forks: 545
+watchers: 11287
+open_issues: 96
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2015-07-02T22:36:50Z"
+updated_at: "2026-12-31T10:32:29Z"
+pushed_at: "2026-12-27T07:57:48Z"
+starred_at: "2025-04-12T15:47:16Z"
+domain: "data-science"

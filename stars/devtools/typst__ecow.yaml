@@ -1,0 +1,21 @@
+full_name: "typst/ecow"
+owner: "typst"
+name: "ecow"
+url: "https://github.com/typst/ecow"
+description: "Compact, clone-on-write vector and string."
+homepage: ""
+language: "Rust"
+topics: []
+license: "Apache-2.0"
+stars: 329
+forks: 32
+watchers: 329
+open_issues: 7
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-02-20T20:30:29Z"
+updated_at: "2026-12-10T01:20:49Z"
+pushed_at: "2026-11-19T16:38:41Z"
+starred_at: "2025-10-28T16:17:34Z"
+domain: "devtools"

@@ -1,0 +1,21 @@
+full_name: "bkrem/awesome-solidity"
+owner: "bkrem"
+name: "awesome-solidity"
+url: "https://github.com/bkrem/awesome-solidity"
+description: "⟠ A curated list of awesome Solidity resources, libraries, tools and more"
+homepage: "https://bkrem.github.io/awesome-solidity"
+language: null
+topics: ["awesome", "awesome-list", "contract-solidity", "dapps", "ethereum", "linter-solidity", "lists", "resources", "solidity", "solidity-compiler", "solidity-contracts", "solidity-coverage", "solidity-dapps", "solidity-language", "solidity-parser", "solidity-security", "solidity-web", "web3", "web3-dapp", "web3-solidity"]
+license: null
+stars: 7081
+forks: 1035
+watchers: 7081
+open_issues: 26
+fork: false
+archived: false
+default_branch: "gh-pages"
+created_at: "2016-07-08T14:07:27Z"
+updated_at: "2027-01-01T01:42:40Z"
+pushed_at: "2026-12-06T09:36:03Z"
+starred_at: "2025-03-28T09:31:55Z"
+domain: "blockchain"

@@ -1,0 +1,21 @@
+full_name: "jupyter/notebook"
+owner: "jupyter"
+name: "notebook"
+url: "https://github.com/jupyter/notebook"
+description: "Jupyter Interactive Notebook"
+homepage: "https://jupyter-notebook.readthedocs.io/"
+language: "Jupyter Notebook"
+topics: ["closember", "jupyter", "jupyter-notebook", "notebook"]
+license: "BSD-3-Clause"
+stars: 13518
+forks: 5864
+watchers: 13518
+open_issues: 1897
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2015-04-09T06:58:03Z"
+updated_at: "2027-01-01T00:07:39Z"
+pushed_at: "2026-12-29T12:05:22Z"
+starred_at: "2025-12-20T08:54:27Z"
+domain: "data-science"

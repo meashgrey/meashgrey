@@ -1,0 +1,21 @@
+full_name: "gka/chroma.js"
+owner: "gka"
+name: "chroma.js"
+url: "https://github.com/gka/chroma.js"
+description: "JavaScript library for all kinds of color manipulations"
+homepage: "https://gka.github.io/chroma.js/"
+language: "JavaScript"
+topics: ["chroma", "color-conversion", "color-manipulation", "colors", "javascript-library", "manipulate-colors"]
+license: "NOASSERTION"
+stars: 10682
+forks: 598
+watchers: 10682
+open_issues: 74
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2011-12-12T00:33:02Z"
+updated_at: "2027-01-01T04:28:04Z"
+pushed_at: "2026-12-29T12:27:54Z"
+starred_at: "2025-10-28T02:18:45Z"
+domain: "devtools"

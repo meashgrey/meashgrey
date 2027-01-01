@@ -1,0 +1,21 @@
+full_name: "anomalyco/hex"
+owner: "anomalyco"
+name: "hex"
+url: "https://github.com/anomalyco/hex"
+description: "Local voice dictation for mac, windows and linux"
+homepage: "https://anoma.ly/hex"
+language: "Rust"
+topics: ["dictation", "linux", "local-first", "macos", "mcp", "meeting-transcription", "offline", "open-source", "parakeet", "rust", "speech-recognition", "speech-to-text", "voice-control", "voice-dictation", "whisper"]
+license: "MIT"
+stars: 12758
+forks: 1036
+watchers: 12758
+open_issues: 932
+fork: false
+archived: false
+default_branch: "dev"
+created_at: "2026-07-17T23:48:56Z"
+updated_at: "2027-01-01T06:03:21Z"
+pushed_at: "2027-01-01T04:08:02Z"
+starred_at: "2026-11-05T07:11:01Z"
+domain: "media"

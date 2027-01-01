@@ -1,0 +1,21 @@
+full_name: "rustfs/rustfs"
+owner: "rustfs"
+name: "rustfs"
+url: "https://github.com/rustfs/rustfs"
+description: "RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph."
+homepage: "https://rustfs.com/download/"
+language: "Rust"
+topics: ["ai-native", "ai-storage", "amazon-s3", "bigdata", "cloud-native", "filesystem", "minio", "multi-cloud", "object-storage", "objectstorage", "rust", "s3"]
+license: "Apache-2.0"
+stars: 37750
+forks: 1797
+watchers: 37750
+open_issues: 104
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-11-23T13:45:10Z"
+updated_at: "2027-01-01T05:32:05Z"
+pushed_at: "2027-01-01T06:05:47Z"
+starred_at: "2025-07-12T16:13:45Z"
+domain: "databases"

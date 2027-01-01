@@ -1,0 +1,21 @@
+full_name: "RoxasYTB/project-phoenix"
+owner: "RoxasYTB"
+name: "project-phoenix"
+url: "https://github.com/RoxasYTB/project-phoenix"
+description: "Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with GPUI. No Electron, low RAM and CPU, GPU-rendered UI that matches the official client. Linux, Windows and macOS. Beta. Unofficial, not affiliated with Discord Inc."
+homepage: "https://discord.gg/uF3wtckHkN"
+language: "Rust"
+topics: ["chat-client", "desktop-app", "discord", "discord-app", "discord-client", "discord-desktop", "discord-phoenix", "electron-alternative", "gpu-rendering", "gpui", "lightweight", "linux", "macos", "native-app", "open-source", "project-phoenix", "rust", "rust-lang", "voice-chat", "windows"]
+license: "Apache-2.0"
+stars: 220
+forks: 45
+watchers: 220
+open_issues: 22
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-11-22T21:58:58Z"
+updated_at: "2026-12-31T17:38:39Z"
+pushed_at: "2026-12-24T08:38:59Z"
+starred_at: "2026-12-06T15:41:36Z"
+domain: "desktop"

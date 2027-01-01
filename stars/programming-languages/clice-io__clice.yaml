@@ -1,0 +1,21 @@
+full_name: "clice-io/clice"
+owner: "clice-io"
+name: "clice"
+url: "https://github.com/clice-io/clice"
+description: "A C/C++, Objective-C and CUDA language server built on Clang: crash-isolated worker processes, C++20 modules and compilation contexts out of the box, plus a CLI to index, query and refactor whole projects."
+homepage: "https://docs.clice.io/clice/"
+language: "C++"
+topics: ["c", "clang", "cpp", "cpp-modules", "cpp20", "cuda", "language-server", "llvm", "lsp", "neovim", "objective-c", "vscode-extension", "zed"]
+license: "Apache-2.0"
+stars: 2181
+forks: 113
+watchers: 2181
+open_issues: 47
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-07-25T04:42:24Z"
+updated_at: "2027-01-01T05:11:37Z"
+pushed_at: "2026-12-30T09:20:34Z"
+starred_at: "2024-12-26T10:42:59Z"
+domain: "programming-languages"

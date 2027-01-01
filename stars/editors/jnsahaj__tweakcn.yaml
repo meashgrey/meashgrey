@@ -1,0 +1,21 @@
+full_name: "jnsahaj/tweakcn"
+owner: "jnsahaj"
+name: "tweakcn"
+url: "https://github.com/jnsahaj/tweakcn"
+description: "A visual no-code theme editor for shadcn/ui components"
+homepage: "https://tweakcn.com"
+language: "TypeScript"
+topics: ["shadcn", "shadcn-theme", "shadcn-theme-editor", "shadcn-ui", "tailwindcss", "tailwindcss-v4"]
+license: "Apache-2.0"
+stars: 10683
+forks: 674
+watchers: 10683
+open_issues: 60
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-03-13T21:53:42Z"
+updated_at: "2026-12-31T09:37:14Z"
+pushed_at: "2026-09-03T17:06:07Z"
+starred_at: "2025-04-18T13:39:22Z"
+domain: "editors"

@@ -1,0 +1,21 @@
+full_name: "ruoguli/deepcurve"
+owner: "ruoguli"
+name: "deepcurve"
+url: "https://github.com/ruoguli/deepcurve"
+description: "A modern computational chemistry middleware for the age of artificial intelligence."
+homepage: "https://chat.deepcurve.org/"
+language: "JavaScript"
+topics: ["ai4science", "chemistry", "dft", "visualization"]
+license: "NOASSERTION"
+stars: 9
+forks: 0
+watchers: 9
+open_issues: 1
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-07-19T14:49:24Z"
+updated_at: "2026-12-31T08:37:28Z"
+pushed_at: "2026-11-15T00:47:11Z"
+starred_at: "2026-11-08T17:27:27Z"
+domain: "science"

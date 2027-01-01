@@ -1,0 +1,21 @@
+full_name: "theskumar/python-dotenv"
+owner: "theskumar"
+name: "python-dotenv"
+url: "https://github.com/theskumar/python-dotenv"
+description: "Reads key-value pairs from a .env file and can set them as environment variables. It helps in developing applications following the 12-factor principles."
+homepage: "https://saurabh-kumar.com/python-dotenv/"
+language: "Python"
+topics: ["12-factor-app", "configuration", "devops-tools", "dotenv", "env", "environment-variables", "python"]
+license: "BSD-3-Clause"
+stars: 8929
+forks: 681
+watchers: 8929
+open_issues: 167
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2014-09-06T05:35:17Z"
+updated_at: "2026-12-31T03:51:50Z"
+pushed_at: "2026-12-26T03:55:25Z"
+starred_at: "2025-06-23T16:44:47Z"
+domain: "desktop"

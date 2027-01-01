@@ -1,0 +1,21 @@
+full_name: "bytecodealliance/wasmtime"
+owner: "bytecodealliance"
+name: "wasmtime"
+url: "https://github.com/bytecodealliance/wasmtime"
+description: "A lightweight WebAssembly runtime that is fast, secure, and standards-compliant"
+homepage: "https://wasmtime.dev/"
+language: "Rust"
+topics: ["aot", "cranelift", "jit", "lightweight", "portable", "runtime", "rust", "sandbox", "standalone", "wasi", "wasm", "wasmtime", "webassembly"]
+license: "Apache-2.0"
+stars: 19076
+forks: 2022
+watchers: 19076
+open_issues: 882
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2017-08-29T14:01:55Z"
+updated_at: "2027-01-01T02:51:47Z"
+pushed_at: "2026-12-28T17:52:45Z"
+starred_at: "2026-06-21T08:12:17Z"
+domain: "programming-languages"

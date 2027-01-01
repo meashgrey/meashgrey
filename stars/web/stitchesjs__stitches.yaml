@@ -1,0 +1,21 @@
+full_name: "stitchesjs/stitches"
+owner: "stitchesjs"
+name: "stitches"
+url: "https://github.com/stitchesjs/stitches"
+description: "[Not Actively Maintained] CSS-in-JS with near-zero runtime, SSR, multi-variant support, and a best-in-class developer experience."
+homepage: "https://stitches.dev"
+language: "JavaScript"
+topics: ["css", "css-framework", "css-in-js", "react", "stitches"]
+license: "MIT"
+stars: 7748
+forks: 249
+watchers: 7748
+open_issues: 120
+fork: false
+archived: true
+default_branch: "canary"
+created_at: "2020-04-14T07:07:35Z"
+updated_at: "2026-12-30T09:57:36Z"
+pushed_at: "2025-02-10T18:37:23Z"
+starred_at: "2025-05-09T08:56:13Z"
+domain: "web"

@@ -1,0 +1,21 @@
+full_name: "mzmine/mzmine"
+owner: "mzmine"
+name: "mzmine"
+url: "https://github.com/mzmine/mzmine"
+description: "mzmine source code repository"
+homepage: "https://mzio.io/mzmine-news/"
+language: "Java"
+topics: ["computational-chemistry", "computational-mass-spectrometry", "gas-chromatography", "liquid-chromatography", "liquid-chromatography-mass-spectrometry", "mass-spectrometry", "mass-spectrometry-imaging"]
+license: "MIT"
+stars: 316
+forks: 181
+watchers: 316
+open_issues: 308
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-11-20T22:39:19Z"
+updated_at: "2026-12-29T09:34:08Z"
+pushed_at: "2026-12-22T17:21:10Z"
+starred_at: "2026-03-11T02:28:00Z"
+domain: "science"

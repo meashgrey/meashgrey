@@ -1,0 +1,21 @@
+full_name: "ammkrn/nanoda_lib"
+owner: "ammkrn"
+name: "nanoda_lib"
+url: "https://github.com/ammkrn/nanoda_lib"
+description: "Library implementing type inference/checking functionality based on the Lean theorem prover"
+homepage: ""
+language: "Rust"
+topics: []
+license: "Apache-2.0"
+stars: 299
+forks: 55
+watchers: 299
+open_issues: 32
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-02-11T02:42:41Z"
+updated_at: "2026-12-31T17:17:41Z"
+pushed_at: "2026-12-05T12:05:59Z"
+starred_at: "2026-11-21T09:57:57Z"
+domain: "science"

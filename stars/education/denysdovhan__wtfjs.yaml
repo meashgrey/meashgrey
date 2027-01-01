@@ -1,0 +1,21 @@
+full_name: "denysdovhan/wtfjs"
+owner: "denysdovhan"
+name: "wtfjs"
+url: "https://github.com/denysdovhan/wtfjs"
+description: "🤪 A list of funny and tricky JavaScript examples"
+homepage: "http://bit.ly/wtfjavascript"
+language: "JavaScript"
+topics: ["book", "handbook", "javascript", "js", "learning", "notes", "specification", "wtf"]
+license: "WTFPL"
+stars: 37685
+forks: 2659
+watchers: 37685
+open_issues: 51
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-07-14T15:42:12Z"
+updated_at: "2026-12-31T23:45:16Z"
+pushed_at: "2026-10-05T18:17:43Z"
+starred_at: "2025-01-16T13:29:48Z"
+domain: "education"

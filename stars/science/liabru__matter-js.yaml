@@ -1,0 +1,21 @@
+full_name: "liabru/matter-js"
+owner: "liabru"
+name: "matter-js"
+url: "https://github.com/liabru/matter-js"
+description: "a 2D rigid body physics engine for the web ▲● ■"
+homepage: ""
+language: "JavaScript"
+topics: ["canvas", "javascript", "physics", "physics-engine", "rigid-bodies", "web"]
+license: "MIT"
+stars: 18916
+forks: 2049
+watchers: 18916
+open_issues: 291
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-02-19T14:16:17Z"
+updated_at: "2027-01-01T05:26:38Z"
+pushed_at: "2026-09-30T17:14:46Z"
+starred_at: "2024-12-08T07:55:27Z"
+domain: "science"

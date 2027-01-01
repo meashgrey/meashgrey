@@ -1,0 +1,21 @@
+full_name: "keephq/keep"
+owner: "keephq"
+name: "keep"
+url: "https://github.com/keephq/keep"
+description: "The open-source AIOps and alert management platform"
+homepage: "https://keephq.dev"
+language: "Python"
+topics: ["aiops", "alarm", "alarms", "alerting", "alerts", "monitoring", "monitoring-tool", "python", "python3", "workflow-automation"]
+license: "NOASSERTION"
+stars: 12661
+forks: 1601
+watchers: 12661
+open_issues: 760
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-02-04T18:43:27Z"
+updated_at: "2026-12-31T20:57:35Z"
+pushed_at: "2026-12-28T09:08:35Z"
+starred_at: "2025-04-02T07:22:33Z"
+domain: "devtools"

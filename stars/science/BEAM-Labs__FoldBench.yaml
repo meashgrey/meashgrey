@@ -1,0 +1,21 @@
+full_name: "BEAM-Labs/FoldBench"
+owner: "BEAM-Labs"
+name: "FoldBench"
+url: "https://github.com/BEAM-Labs/FoldBench"
+description: "FoldBench is a low-homology benchmark spanning proteins, nucleic acids, ligands, and six major interaction types, enabling assessments that were previously infeasible with task-specific datasets."
+homepage: ""
+language: "Python"
+topics: []
+license: "MIT"
+stars: 169
+forks: 13
+watchers: 169
+open_issues: 1
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-05-22T14:52:22Z"
+updated_at: "2026-12-28T16:26:20Z"
+pushed_at: "2026-12-22T07:28:18Z"
+starred_at: "2026-07-22T09:47:51Z"
+domain: "science"

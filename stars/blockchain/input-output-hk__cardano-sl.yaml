@@ -1,0 +1,21 @@
+full_name: "input-output-hk/cardano-sl"
+owner: "input-output-hk"
+name: "cardano-sl"
+url: "https://github.com/input-output-hk/cardano-sl"
+description: "Cryptographic currency implementing Ouroboros PoS protocol"
+homepage: ""
+language: "Haskell"
+topics: ["cryptocurrency", "haskell", "stake-blockchain-protocol"]
+license: "Apache-2.0"
+stars: 3732
+forks: 606
+watchers: 3732
+open_issues: 188
+fork: false
+archived: true
+default_branch: "develop"
+created_at: "2016-10-14T13:44:38Z"
+updated_at: "2026-12-30T09:54:55Z"
+pushed_at: "2020-07-30T15:22:04Z"
+starred_at: "2024-12-29T09:27:47Z"
+domain: "blockchain"

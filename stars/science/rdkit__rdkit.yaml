@@ -1,0 +1,21 @@
+full_name: "rdkit/rdkit"
+owner: "rdkit"
+name: "rdkit"
+url: "https://github.com/rdkit/rdkit"
+description: "The official sources for the RDKit library"
+homepage: ""
+language: "HTML"
+topics: ["c-plus-plus", "cheminformatics", "python", "rdkit"]
+license: "BSD-3-Clause"
+stars: 3767
+forks: 1149
+watchers: 3767
+open_issues: 183
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2013-05-12T06:19:15Z"
+updated_at: "2026-12-29T15:40:42Z"
+pushed_at: "2026-12-31T12:45:35Z"
+starred_at: "2025-10-27T08:24:46Z"
+domain: "science"

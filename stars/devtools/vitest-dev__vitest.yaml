@@ -1,0 +1,21 @@
+full_name: "vitest-dev/vitest"
+owner: "vitest-dev"
+name: "vitest"
+url: "https://github.com/vitest-dev/vitest"
+description: "Next generation testing framework powered by Vite."
+homepage: "https://vitest.dev"
+language: "TypeScript"
+topics: ["test", "testing-tools", "vite"]
+license: "MIT"
+stars: 17701
+forks: 2316
+watchers: 17701
+open_issues: 441
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-12-03T19:19:49Z"
+updated_at: "2027-01-01T03:43:52Z"
+pushed_at: "2026-12-31T18:58:18Z"
+starred_at: "2025-04-06T01:23:30Z"
+domain: "devtools"

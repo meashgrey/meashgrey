@@ -1,0 +1,21 @@
+full_name: "element-hq/element-web"
+owner: "element-hq"
+name: "element-web"
+url: "https://github.com/element-hq/element-web"
+description: "A glossy Matrix collaboration client for the web."
+homepage: "https://element.io"
+language: "TypeScript"
+topics: ["hacktoberfest", "matrix"]
+license: "AGPL-3.0"
+stars: 13742
+forks: 2881
+watchers: 13742
+open_issues: 3667
+fork: false
+archived: false
+default_branch: "develop"
+created_at: "2015-07-22T05:32:15Z"
+updated_at: "2026-12-31T09:22:27Z"
+pushed_at: "2026-12-31T15:56:12Z"
+starred_at: "2025-03-20T09:26:43Z"
+domain: "science"

@@ -1,0 +1,21 @@
+full_name: "ad-si/Woxi"
+owner: "ad-si"
+name: "Woxi"
+url: "https://github.com/ad-si/Woxi"
+description: "Wolfram Language / Mathematica reimplementation in Rust (Wolfram oxidized)"
+homepage: "https://woxi.ad-si.com/"
+language: "Rust"
+topics: ["algebra", "arithmetic", "astronomy", "calculus", "cas", "chemistry", "engineering", "geometry", "math", "mathematica", "mathematics", "notebook", "physics", "science", "symbolic", "symbolic-computation", "visualization", "wolfram", "wolfram-alpha", "wolfram-language"]
+license: "AGPL-3.0"
+stars: 1020
+forks: 44
+watchers: 1020
+open_issues: 327
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-09-04T01:32:33Z"
+updated_at: "2026-12-28T20:26:13Z"
+pushed_at: "2027-01-01T00:34:10Z"
+starred_at: "2026-04-22T00:12:11Z"
+domain: "science"

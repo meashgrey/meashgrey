@@ -1,0 +1,21 @@
+full_name: "fantaisie-software/purebasic"
+owner: "fantaisie-software"
+name: "purebasic"
+url: "https://github.com/fantaisie-software/purebasic"
+description: "PureBasic OpenSource Projects"
+homepage: "https://www.purebasic.com"
+language: "PureBasic"
+topics: ["debugger", "editor", "ide", "purebasic", "purebasic-ide", "spiderbasic", "spiderbasic-ide"]
+license: "GPL-3.0"
+stars: 170
+forks: 83
+watchers: 170
+open_issues: 2
+fork: false
+archived: false
+default_branch: "devel"
+created_at: "2019-11-26T12:40:36Z"
+updated_at: "2026-12-28T21:56:44Z"
+pushed_at: "2026-12-31T16:58:46Z"
+starred_at: "2025-05-11T17:44:08Z"
+domain: "editors"

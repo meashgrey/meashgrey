@@ -1,0 +1,21 @@
+full_name: "elm/elm-lang.org"
+owner: "elm"
+name: "elm-lang.org"
+url: "https://github.com/elm/elm-lang.org"
+description: "Server and client code for the Elm website."
+homepage: "http://elm-lang.org/"
+language: "Elm"
+topics: ["blog", "elm", "homepage", "website"]
+license: "BSD-3-Clause"
+stars: 2029
+forks: 359
+watchers: 2029
+open_issues: 91
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2012-05-28T22:36:14Z"
+updated_at: "2026-12-31T00:13:38Z"
+pushed_at: "2026-12-09T20:13:45Z"
+starred_at: "2025-04-17T06:20:19Z"
+domain: "web"

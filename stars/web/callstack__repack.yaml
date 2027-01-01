@@ -1,0 +1,21 @@
+full_name: "callstack/repack"
+owner: "callstack"
+name: "repack"
+url: "https://github.com/callstack/repack"
+description: "A webpack-based toolkit to build your React Native application with full support of webpack ecosystem."
+homepage: "https://re-pack.dev"
+language: "TypeScript"
+topics: ["bundler", "code-splitting", "hacktoberfest", "module-federation", "react", "react-native", "typescript", "webpack"]
+license: "MIT"
+stars: 1954
+forks: 187
+watchers: 1954
+open_issues: 32
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-02-19T15:33:39Z"
+updated_at: "2026-12-30T14:30:49Z"
+pushed_at: "2026-12-24T23:17:00Z"
+starred_at: "2025-04-26T14:09:50Z"
+domain: "web"

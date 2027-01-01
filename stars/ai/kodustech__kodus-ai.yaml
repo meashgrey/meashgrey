@@ -1,0 +1,21 @@
+full_name: "kodustech/kodus-ai"
+owner: "kodustech"
+name: "kodus-ai"
+url: "https://github.com/kodustech/kodus-ai"
+description: "Open source, self-hosted AI code review. Bring your own LLM."
+homepage: "https://kodus.io"
+language: "TypeScript"
+topics: ["ai", "ai-agents", "ai-code-review", "ai-coding-tools", "ai-pr-review", "byok", "code-review", "code-review-bot", "coderabbit-alternative", "coding-assistant", "developer-tool", "generative-ai", "open-source", "pull-request-review"]
+license: "NOASSERTION"
+stars: 1784
+forks: 233
+watchers: 1784
+open_issues: 279
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-03-28T17:05:19Z"
+updated_at: "2027-01-01T06:04:48Z"
+pushed_at: "2026-12-30T12:34:43Z"
+starred_at: "2026-01-14T07:42:29Z"
+domain: "ai"

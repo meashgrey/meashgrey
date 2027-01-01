@@ -1,0 +1,21 @@
+full_name: "huacnlee/noop"
+owner: "huacnlee"
+name: "noop"
+url: "https://github.com/huacnlee/noop"
+description: "Your own AI team, so your day can be a no-op."
+homepage: "https://huacnlee.github.io/noop/"
+language: "TypeScript"
+topics: ["ai-agents", "android", "ios", "linux", "macos", "nsh", "windows"]
+license: "MIT"
+stars: 353
+forks: 98
+watchers: 353
+open_issues: 6
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-11-02T07:00:31Z"
+updated_at: "2026-12-31T08:34:45Z"
+pushed_at: "2027-01-01T06:07:24Z"
+starred_at: "2026-12-29T01:19:11Z"
+domain: "mobile"

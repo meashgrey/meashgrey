@@ -1,0 +1,21 @@
+full_name: "dotnet/fsharp"
+owner: "dotnet"
+name: "fsharp"
+url: "https://github.com/dotnet/fsharp"
+description: "The F# compiler, F# core library, F# language service, and F# tooling integration for Visual Studio"
+homepage: "https://dotnet.microsoft.com/languages/fsharp"
+language: "F#"
+topics: ["compiler", "dotnet", "fsharp", "functional-programming", "intellisense", "netcore", "tools", "visual-studio"]
+license: "MIT"
+stars: 4370
+forks: 896
+watchers: 4370
+open_issues: 1320
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2015-01-10T05:58:43Z"
+updated_at: "2026-12-30T23:13:51Z"
+pushed_at: "2027-01-01T05:49:33Z"
+starred_at: "2025-04-17T01:36:59Z"
+domain: "programming-languages"

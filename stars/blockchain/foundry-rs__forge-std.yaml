@@ -1,0 +1,21 @@
+full_name: "foundry-rs/forge-std"
+owner: "foundry-rs"
+name: "forge-std"
+url: "https://github.com/foundry-rs/forge-std"
+description: "A collection of helpful contracts and libraries for use with Forge and Foundry"
+homepage: "https://getfoundry.sh/reference/forge-std/overview/"
+language: "Solidity"
+topics: ["cheatcodes", "ethereum", "evm", "forge", "foundry", "solc", "solidity", "std"]
+license: "Apache-2.0"
+stars: 1067
+forks: 565
+watchers: 1067
+open_issues: 40
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2021-12-24T15:55:24Z"
+updated_at: "2026-12-28T22:18:27Z"
+pushed_at: "2026-12-31T10:56:16Z"
+starred_at: "2025-05-07T16:40:42Z"
+domain: "blockchain"

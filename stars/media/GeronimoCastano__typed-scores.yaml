@@ -1,0 +1,21 @@
+full_name: "GeronimoCastano/typed-scores"
+owner: "GeronimoCastano"
+name: "typed-scores"
+url: "https://github.com/GeronimoCastano/typed-scores"
+description: "Western music notation for Typst, powered by Rust/WASM, CeTZ, and Bravura"
+homepage: "https://typst.app/universe/package/typed-scores"
+language: "Typst"
+topics: ["cetz", "guitar-tablature", "music", "music-engraving", "music-notation", "rust", "sheet-music", "typst", "typst-package", "wasm"]
+license: "MIT"
+stars: 27
+forks: 1
+watchers: 27
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-07-15T08:35:34Z"
+updated_at: "2026-12-29T20:27:24Z"
+pushed_at: "2026-11-12T09:32:26Z"
+starred_at: "2026-10-18T10:34:58Z"
+domain: "media"

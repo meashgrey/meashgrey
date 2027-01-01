@@ -1,0 +1,21 @@
+full_name: "voidzero-dev/vite-plus"
+owner: "voidzero-dev"
+name: "vite-plus"
+url: "https://github.com/voidzero-dev/vite-plus"
+description: "The unified toolchain and entry point for web development."
+homepage: "https://viteplus.dev"
+language: "TypeScript"
+topics: []
+license: "MIT"
+stars: 6847
+forks: 320
+watchers: 6847
+open_issues: 97
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-03-06T13:04:32Z"
+updated_at: "2027-01-01T01:40:21Z"
+pushed_at: "2027-01-01T01:02:24Z"
+starred_at: "2026-05-31T13:13:10Z"
+domain: "web"

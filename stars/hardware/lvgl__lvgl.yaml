@@ -1,0 +1,21 @@
+full_name: "lvgl/lvgl"
+owner: "lvgl"
+name: "lvgl"
+url: "https://github.com/lvgl/lvgl"
+description: "A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. Build UIs with LVML (LVGL XML) using the LVGL Pro Editor and CLI, with AI integration, Figma import, live preview, and runtime UI updates."
+homepage: "https://lvgl.io"
+language: "C"
+topics: ["c", "cpp", "declarative", "e-ink-display", "embedded-ui", "esp32", "graphics-library", "hmi", "linux", "lvgl", "lvgl-pro", "lvml", "nxp", "oled-display", "renesas", "stm32", "tft-display", "ui", "xml", "zephyr"]
+license: "MIT"
+stars: 25533
+forks: 4530
+watchers: 25533
+open_issues: 205
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2016-06-08T04:14:34Z"
+updated_at: "2027-01-01T05:02:50Z"
+pushed_at: "2026-12-30T17:14:39Z"
+starred_at: "2026-12-15T16:45:14Z"
+domain: "hardware"

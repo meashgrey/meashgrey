@@ -1,0 +1,21 @@
+full_name: "nomi-san/parsec-vdd"
+owner: "nomi-san"
+name: "parsec-vdd"
+url: "https://github.com/nomi-san/parsec-vdd"
+description: "✨ Perfect virtual display for game streaming"
+homepage: ""
+language: "C#"
+topics: ["headless-display", "idd", "iddcx", "indirect-display", "parsec", "parsec-client", "parsec-cloud", "parsec-vdd", "vdd", "virtual-display"]
+license: "MIT"
+stars: 5880
+forks: 335
+watchers: 5880
+open_issues: 18
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-11-05T02:44:12Z"
+updated_at: "2027-01-01T02:29:20Z"
+pushed_at: "2026-12-24T15:29:47Z"
+starred_at: "2026-02-26T03:52:17Z"
+domain: "devops"

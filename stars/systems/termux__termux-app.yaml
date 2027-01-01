@@ -1,0 +1,21 @@
+full_name: "termux/termux-app"
+owner: "termux"
+name: "termux-app"
+url: "https://github.com/termux/termux-app"
+description: "Termux - a terminal emulator application for Android OS extendible by variety of packages."
+homepage: "https://f-droid.org/en/packages/com.termux"
+language: "Java"
+topics: ["android", "hacktoberfest", "linux", "terminal", "termux"]
+license: "NOASSERTION"
+stars: 68358
+forks: 8955
+watchers: 68358
+open_issues: 689
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-10-23T09:42:46Z"
+updated_at: "2027-01-01T06:07:11Z"
+pushed_at: "2026-12-19T23:24:42Z"
+starred_at: "2026-03-09T10:58:15Z"
+domain: "systems"

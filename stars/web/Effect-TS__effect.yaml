@@ -1,0 +1,21 @@
+full_name: "Effect-TS/effect"
+owner: "Effect-TS"
+name: "effect"
+url: "https://github.com/Effect-TS/effect"
+description: "Production-ready TypeScript for the AI era."
+homepage: "https://effect.website"
+language: "TypeScript"
+topics: ["cli", "clustering", "concurrency", "dependency-injection", "effect", "error-handling", "javascript", "observability", "opentelemetry", "platform", "schema", "typescript", "workflows"]
+license: "MIT"
+stars: 18113
+forks: 1067
+watchers: 18113
+open_issues: 596
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-11-13T12:49:21Z"
+updated_at: "2027-01-01T02:34:34Z"
+pushed_at: "2027-01-01T05:32:40Z"
+starred_at: "2025-05-10T17:02:57Z"
+domain: "web"

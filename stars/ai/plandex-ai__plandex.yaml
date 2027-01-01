@@ -1,0 +1,21 @@
+full_name: "plandex-ai/plandex"
+owner: "plandex-ai"
+name: "plandex"
+url: "https://github.com/plandex-ai/plandex"
+description: "Open source AI coding agent. Designed for large projects and real world tasks."
+homepage: "https://plandex.ai"
+language: "Go"
+topics: ["ai", "ai-agents", "ai-developer-tools", "ai-tools", "cli", "command-line", "developer-tools", "git", "golang", "gpt-4", "llm", "openai", "polyglot-programming", "terminal", "terminal-based", "terminal-ui"]
+license: "MIT"
+stars: 15943
+forks: 1192
+watchers: 15943
+open_issues: 71
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-10-24T22:11:43Z"
+updated_at: "2026-12-30T08:36:19Z"
+pushed_at: "2025-10-03T21:49:58Z"
+starred_at: "2026-02-27T02:41:59Z"
+domain: "ai"

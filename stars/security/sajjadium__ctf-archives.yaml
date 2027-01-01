@@ -1,0 +1,21 @@
+full_name: "sajjadium/ctf-archives"
+owner: "sajjadium"
+name: "ctf-archives"
+url: "https://github.com/sajjadium/ctf-archives"
+description: " CTF Archives: Collection of CTF Challenges."
+homepage: "https://twitter.com/sajjadium"
+language: "Python"
+topics: []
+license: "MIT"
+stars: 1679
+forks: 218
+watchers: 1679
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-06-10T16:53:52Z"
+updated_at: "2026-12-29T11:30:22Z"
+pushed_at: "2026-12-31T10:33:04Z"
+starred_at: "2025-11-02T16:30:04Z"
+domain: "security"

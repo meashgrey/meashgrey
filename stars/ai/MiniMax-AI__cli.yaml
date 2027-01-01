@@ -1,0 +1,21 @@
+full_name: "MiniMax-AI/cli"
+owner: "MiniMax-AI"
+name: "cli"
+url: "https://github.com/MiniMax-AI/cli"
+description: "Generate text, images, video, speech, and music by MiniMax."
+homepage: "https://platform.minimax.io/subscribe/token-plan"
+language: "TypeScript"
+topics: ["ai"]
+license: null
+stars: 2292
+forks: 204
+watchers: 2292
+open_issues: 60
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-03-25T15:34:45Z"
+updated_at: "2026-12-31T16:27:28Z"
+pushed_at: "2026-12-04T09:06:36Z"
+starred_at: "2026-04-28T09:55:32Z"
+domain: "ai"

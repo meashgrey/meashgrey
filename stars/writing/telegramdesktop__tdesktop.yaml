@@ -1,0 +1,21 @@
+full_name: "telegramdesktop/tdesktop"
+owner: "telegramdesktop"
+name: "tdesktop"
+url: "https://github.com/telegramdesktop/tdesktop"
+description: "Telegram Desktop messaging app"
+homepage: "https://desktop.telegram.org/"
+language: "C++"
+topics: ["messenger", "multi-platform", "telegram", "telegram-desktop", "telegram-solution"]
+license: "GPL-3.0"
+stars: 34102
+forks: 8052
+watchers: 34102
+open_issues: 926
+fork: false
+archived: false
+default_branch: "dev"
+created_at: "2014-05-02T12:36:31Z"
+updated_at: "2027-01-01T04:42:45Z"
+pushed_at: "2027-01-01T05:11:46Z"
+starred_at: "2026-06-08T11:34:06Z"
+domain: "writing"

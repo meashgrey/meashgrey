@@ -1,0 +1,21 @@
+full_name: "motiondivision/motion"
+owner: "motiondivision"
+name: "motion"
+url: "https://github.com/motiondivision/motion"
+description: "A modern animation library for React and JavaScript"
+homepage: "https://motion.dev"
+language: "TypeScript"
+topics: ["animation", "animation-js", "motion", "react", "reactanimations", "spring"]
+license: "MIT"
+stars: 38022
+forks: 1878
+watchers: 38022
+open_issues: 25
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2018-11-16T09:48:38Z"
+updated_at: "2027-01-01T05:17:41Z"
+pushed_at: "2026-12-31T11:35:33Z"
+starred_at: "2025-03-25T03:13:37Z"
+domain: "graphics"

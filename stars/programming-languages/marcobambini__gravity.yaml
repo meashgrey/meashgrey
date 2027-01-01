@@ -1,0 +1,21 @@
+full_name: "marcobambini/gravity"
+owner: "marcobambini"
+name: "gravity"
+url: "https://github.com/marcobambini/gravity"
+description: "Gravity Programming Language"
+homepage: "https://gravity-lang.org"
+language: "C"
+topics: ["bridge", "bytecode", "c", "closure", "fibers", "gravity", "interpreter", "json", "language", "object-oriented", "objective-c", "portable", "pratt-parser", "programming-language", "scripting-language", "virtual-machine"]
+license: "MIT"
+stars: 4601
+forks: 239
+watchers: 4601
+open_issues: 41
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-02-24T14:57:37Z"
+updated_at: "2026-12-30T09:55:14Z"
+pushed_at: "2026-11-16T09:46:45Z"
+starred_at: "2025-09-10T07:12:01Z"
+domain: "programming-languages"

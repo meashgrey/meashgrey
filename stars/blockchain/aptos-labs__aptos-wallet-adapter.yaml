@@ -1,0 +1,21 @@
+full_name: "aptos-labs/aptos-wallet-adapter"
+owner: "aptos-labs"
+name: "aptos-wallet-adapter"
+url: "https://github.com/aptos-labs/aptos-wallet-adapter"
+description: "A monorepo modular wallet adapter for Aptos applications"
+homepage: "https://aptos-labs.github.io/aptos-wallet-adapter/"
+language: "TypeScript"
+topics: ["aptos", "blockchain", "nextjs", "react", "typescript", "wallet", "web3", "web3-wallet"]
+license: "Apache-2.0"
+stars: 124
+forks: 146
+watchers: 124
+open_issues: 12
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-11-21T21:07:34Z"
+updated_at: "2026-12-18T14:56:07Z"
+pushed_at: "2026-12-31T00:47:04Z"
+starred_at: "2025-04-11T05:01:49Z"
+domain: "blockchain"

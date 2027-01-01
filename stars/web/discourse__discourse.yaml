@@ -1,0 +1,21 @@
+full_name: "discourse/discourse"
+owner: "discourse"
+name: "discourse"
+url: "https://github.com/discourse/discourse"
+description: "A platform for community discussion. Free, open, simple."
+homepage: "https://www.discourse.org"
+language: "Ruby"
+topics: ["discourse", "ember", "forum", "javascript", "postgresql", "rails", "ruby"]
+license: "GPL-2.0"
+stars: 48251
+forks: 9066
+watchers: 48251
+open_issues: 396
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2013-01-12T00:25:55Z"
+updated_at: "2027-01-01T02:35:48Z"
+pushed_at: "2027-01-01T04:53:38Z"
+starred_at: "2026-09-30T00:45:45Z"
+domain: "web"

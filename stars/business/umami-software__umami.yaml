@@ -1,0 +1,21 @@
+full_name: "umami-software/umami"
+owner: "umami-software"
+name: "umami"
+url: "https://github.com/umami-software/umami"
+description: "Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud."
+homepage: "https://umami.is"
+language: "TypeScript"
+topics: ["analytics", "audience-segmentation", "charts", "cohort-analysis", "google-analytics", "product-analytics", "statistics", "user-journey", "web-analytics"]
+license: "MIT"
+stars: 41168
+forks: 8989
+watchers: 41168
+open_issues: 226
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-07-17T07:59:00Z"
+updated_at: "2027-01-01T05:50:21Z"
+pushed_at: "2026-12-31T21:09:56Z"
+starred_at: "2026-02-11T05:04:57Z"
+domain: "business"

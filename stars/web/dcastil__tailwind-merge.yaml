@@ -1,0 +1,21 @@
+full_name: "dcastil/tailwind-merge"
+owner: "dcastil"
+name: "tailwind-merge"
+url: "https://github.com/dcastil/tailwind-merge"
+description: "Merge Tailwind CSS classes without style conflicts"
+homepage: "https://npmjs.com/package/tailwind-merge"
+language: "TypeScript"
+topics: ["css", "tailwindcss", "utility-classes"]
+license: "MIT"
+stars: 5714
+forks: 147
+watchers: 5714
+open_issues: 59
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-07-15T08:37:57Z"
+updated_at: "2026-12-30T08:13:47Z"
+pushed_at: "2027-01-01T02:03:09Z"
+starred_at: "2025-04-12T12:21:23Z"
+domain: "web"

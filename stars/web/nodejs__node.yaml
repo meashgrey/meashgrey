@@ -1,0 +1,21 @@
+full_name: "nodejs/node"
+owner: "nodejs"
+name: "node"
+url: "https://github.com/nodejs/node"
+description: "Node.js JavaScript runtime ✨🐢🚀✨"
+homepage: "https://nodejs.org"
+language: "JavaScript"
+topics: ["javascript", "js", "linux", "macos", "mit", "node", "nodejs", "runtime", "windows"]
+license: "NOASSERTION"
+stars: 122876
+forks: 37600
+watchers: 122876
+open_issues: 1380
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2014-11-26T19:57:11Z"
+updated_at: "2027-01-01T06:03:33Z"
+pushed_at: "2027-01-01T05:52:19Z"
+starred_at: "2024-10-21T11:10:17Z"
+domain: "web"

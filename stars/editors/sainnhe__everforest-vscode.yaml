@@ -1,0 +1,21 @@
+full_name: "sainnhe/everforest-vscode"
+owner: "sainnhe"
+name: "everforest-vscode"
+url: "https://github.com/sainnhe/everforest-vscode"
+description: "Everforest Color Scheme for Visual Studio Code"
+homepage: "https://marketplace.visualstudio.com/items?itemName=sainnhe.everforest"
+language: "TypeScript"
+topics: ["green", "theme", "vscode", "vscode-theme"]
+license: "MIT"
+stars: 186
+forks: 47
+watchers: 186
+open_issues: 6
+fork: false
+archived: true
+default_branch: "master"
+created_at: "2020-03-31T01:46:43Z"
+updated_at: "2026-09-22T03:28:42Z"
+pushed_at: "2026-01-12T12:01:59Z"
+starred_at: "2025-07-05T04:45:42Z"
+domain: "editors"

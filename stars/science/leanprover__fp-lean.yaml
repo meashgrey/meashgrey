@@ -1,0 +1,21 @@
+full_name: "leanprover/fp-lean"
+owner: "leanprover"
+name: "fp-lean"
+url: "https://github.com/leanprover/fp-lean"
+description: "Functional Programming in Lean"
+homepage: ""
+language: "Lean"
+topics: []
+license: "NOASSERTION"
+stars: 227
+forks: 92
+watchers: 227
+open_issues: 96
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2022-04-07T15:40:31Z"
+updated_at: "2027-01-01T02:37:59Z"
+pushed_at: "2026-12-23T01:31:14Z"
+starred_at: "2025-06-20T07:24:52Z"
+domain: "science"

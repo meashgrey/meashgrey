@@ -1,0 +1,21 @@
+full_name: "EOSIO/eos"
+owner: "EOSIO"
+name: "eos"
+url: "https://github.com/EOSIO/eos"
+description: "An open source smart contract platform "
+homepage: "https://developers.eos.io/manuals/eos"
+language: "C++"
+topics: ["eosio"]
+license: "MIT"
+stars: 11151
+forks: 3571
+watchers: 11151
+open_issues: 384
+fork: false
+archived: true
+default_branch: "master"
+created_at: "2017-04-05T17:09:53Z"
+updated_at: "2026-12-30T15:17:38Z"
+pushed_at: "2022-07-27T00:17:50Z"
+starred_at: "2025-01-08T08:34:21Z"
+domain: "blockchain"

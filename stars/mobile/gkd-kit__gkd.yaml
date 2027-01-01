@@ -1,0 +1,21 @@
+full_name: "gkd-kit/gkd"
+owner: "gkd-kit"
+name: "gkd"
+url: "https://github.com/gkd-kit/gkd"
+description: "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules"
+homepage: "https://gkd.li"
+language: "Kotlin"
+topics: ["accessibility", "android", "auto", "click", "compose", "compose-multiplatform", "jetpack-compose", "kotlin", "kotlin-js", "kotlin-multiplatform", "webassembly"]
+license: "GPL-3.0"
+stars: 47096
+forks: 2209
+watchers: 47096
+open_issues: 19
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-07-04T03:59:15Z"
+updated_at: "2027-01-01T05:34:20Z"
+pushed_at: "2026-11-13T07:36:02Z"
+starred_at: "2025-10-21T03:58:47Z"
+domain: "mobile"

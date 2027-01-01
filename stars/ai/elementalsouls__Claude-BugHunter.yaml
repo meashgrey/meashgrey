@@ -1,0 +1,21 @@
+full_name: "elementalsouls/Claude-BugHunter"
+owner: "elementalsouls"
+name: "Claude-BugHunter"
+url: "https://github.com/elementalsouls/Claude-BugHunter"
+description: "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
+homepage: "https://elementalsouls.github.io/Claude-BugHunter/"
+language: "Python"
+topics: ["ai-security", "anthropic", "application-security", "bug-bounty", "bugbounty", "bugcrowd", "claude", "claude-code", "claude-skills", "ethical-hacking", "hackerone", "offensive-security", "pentesting", "red-team", "security-tools", "web-security"]
+license: "MIT"
+stars: 41421
+forks: 3596
+watchers: 41421
+open_issues: 49
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-05-05T11:22:32Z"
+updated_at: "2027-01-01T05:49:12Z"
+pushed_at: "2027-01-01T04:29:33Z"
+starred_at: "2026-11-18T03:47:11Z"
+domain: "ai"

@@ -1,0 +1,21 @@
+full_name: "denialwm/droidloom"
+owner: "denialwm"
+name: "droidloom"
+url: "https://github.com/denialwm/droidloom"
+description: "Droidloom - weaving Android into Linux. Run Android Apps inside your Wayland session! Supports arm64 and x86_64 platforms, running arm64-only apps on x86_64 without closed source libraries."
+homepage: ""
+language: "Rust"
+topics: ["android"]
+license: "NOASSERTION"
+stars: 1045
+forks: 69
+watchers: 1045
+open_issues: 54
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-09-06T18:48:29Z"
+updated_at: "2027-01-01T04:52:44Z"
+pushed_at: "2026-12-29T20:42:45Z"
+starred_at: "2026-10-19T03:31:30Z"
+domain: "mobile"

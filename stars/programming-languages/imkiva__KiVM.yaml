@@ -1,0 +1,21 @@
+full_name: "imkiva/KiVM"
+owner: "imkiva"
+name: "KiVM"
+url: "https://github.com/imkiva/KiVM"
+description: "🌟This is a pure C++ implementation of Java Virtual Machine (only Java 8 is supported). Inspired by Hotspot In Action."
+homepage: ""
+language: "C++"
+topics: ["garbage-collector", "interpreter", "java", "jvm", "programming-language", "virtual-machine"]
+license: "MIT"
+stars: 256
+forks: 40
+watchers: 256
+open_issues: 2
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-02-24T18:49:14Z"
+updated_at: "2026-11-06T13:06:08Z"
+pushed_at: "2022-03-10T13:46:49Z"
+starred_at: "2025-05-09T15:47:29Z"
+domain: "programming-languages"

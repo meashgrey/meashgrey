@@ -1,0 +1,21 @@
+full_name: "REditorSupport/vscode-R"
+owner: "REditorSupport"
+name: "vscode-R"
+url: "https://github.com/REditorSupport/vscode-R"
+description: "R Extension for Visual Studio Code"
+homepage: "https://marketplace.visualstudio.com/items?itemName=REditorSupport.r"
+language: "TypeScript"
+topics: ["gitignore", "r", "rmarkdown", "snippets", "vscode", "vscode-extension"]
+license: "MIT"
+stars: 1192
+forks: 164
+watchers: 1192
+open_issues: 66
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2017-03-13T07:59:44Z"
+updated_at: "2026-12-28T22:32:58Z"
+pushed_at: "2026-12-31T23:48:10Z"
+starred_at: "2026-06-26T15:20:51Z"
+domain: "editors"

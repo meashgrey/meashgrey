@@ -1,0 +1,21 @@
+full_name: "numpy/numpy"
+owner: "numpy"
+name: "numpy"
+url: "https://github.com/numpy/numpy"
+description: "The fundamental package for scientific computing with Python."
+homepage: "https://numpy.org"
+language: "Python"
+topics: ["numpy", "python"]
+license: "NOASSERTION"
+stars: 33808
+forks: 13214
+watchers: 33808
+open_issues: 2213
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2010-09-13T23:02:39Z"
+updated_at: "2027-01-01T03:38:36Z"
+pushed_at: "2026-12-31T19:52:32Z"
+starred_at: "2024-12-02T08:22:27Z"
+domain: "data-science"

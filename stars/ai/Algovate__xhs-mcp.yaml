@@ -1,0 +1,21 @@
+full_name: "Algovate/xhs-mcp"
+owner: "Algovate"
+name: "xhs-mcp"
+url: "https://github.com/Algovate/xhs-mcp"
+description: "用于小红书（xiaohongshu.com）的 Model Context Protocol（MCP）服务器与 CLI 工具，支持登录、发布、搜索、推荐等自动化能力"
+homepage: "https://algovate.github.io/xhs-mcp/"
+language: "TypeScript"
+topics: []
+license: "MIT"
+stars: 60
+forks: 15
+watchers: 60
+open_issues: 4
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-09-25T05:26:21Z"
+updated_at: "2026-12-31T20:39:28Z"
+pushed_at: "2026-12-31T04:56:36Z"
+starred_at: "2026-03-04T05:00:24Z"
+domain: "ai"

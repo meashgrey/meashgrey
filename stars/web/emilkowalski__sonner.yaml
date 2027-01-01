@@ -1,0 +1,21 @@
+full_name: "emilkowalski/sonner"
+owner: "emilkowalski"
+name: "sonner"
+url: "https://github.com/emilkowalski/sonner"
+description: "An opinionated toast component for React."
+homepage: "https://sonner.emilkowal.ski"
+language: "TypeScript"
+topics: ["notifications", "react", "toast"]
+license: "MIT"
+stars: 13874
+forks: 551
+watchers: 13874
+open_issues: 111
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-02-23T11:01:18Z"
+updated_at: "2027-01-01T02:56:56Z"
+pushed_at: "2026-12-21T14:51:35Z"
+starred_at: "2025-06-26T16:52:22Z"
+domain: "web"

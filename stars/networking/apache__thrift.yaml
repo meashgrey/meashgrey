@@ -1,0 +1,21 @@
+full_name: "apache/thrift"
+owner: "apache"
+name: "thrift"
+url: "https://github.com/apache/thrift"
+description: "Apache Thrift"
+homepage: "https://thrift.apache.org/"
+language: "C++"
+topics: ["actionscript", "c", "cplusplus", "csharp", "d", "dart", "http", "library", "network-client", "network-server", "thrift"]
+license: "Apache-2.0"
+stars: 10980
+forks: 4133
+watchers: 10980
+open_issues: 108
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2009-09-18T08:00:17Z"
+updated_at: "2026-12-30T14:05:50Z"
+pushed_at: "2026-12-31T17:00:43Z"
+starred_at: "2025-05-12T09:52:18Z"
+domain: "networking"

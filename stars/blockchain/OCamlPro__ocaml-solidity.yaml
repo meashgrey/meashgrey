@@ -1,0 +1,21 @@
+full_name: "OCamlPro/ocaml-solidity"
+owner: "OCamlPro"
+name: "ocaml-solidity"
+url: "https://github.com/OCamlPro/ocaml-solidity"
+description: "Ocaml-solidity provides a Solidity parser and typechecker"
+homepage: "https://ocamlpro.github.io/ocaml-solidity"
+language: "OCaml"
+topics: []
+license: "NOASSERTION"
+stars: 34
+forks: 12
+watchers: 34
+open_issues: 2
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2021-02-23T17:02:10Z"
+updated_at: "2026-07-27T22:53:46Z"
+pushed_at: "2023-09-12T21:27:10Z"
+starred_at: "2025-05-11T15:56:54Z"
+domain: "blockchain"

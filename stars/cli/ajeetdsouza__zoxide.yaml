@@ -1,0 +1,21 @@
+full_name: "ajeetdsouza/zoxide"
+owner: "ajeetdsouza"
+name: "zoxide"
+url: "https://github.com/ajeetdsouza/zoxide"
+description: "A smarter cd command. Supports all major shells."
+homepage: "https://crates.io/crates/zoxide"
+language: "Rust"
+topics: ["autojump", "bash", "cli", "command-line", "command-line-tool", "elvish", "fasd", "fish", "fish-shell", "fzf", "hacktoberfest", "jump", "nushell", "powershell", "rust", "shell", "xonsh", "xontrib", "z", "zsh"]
+license: "MIT"
+stars: 41388
+forks: 1094
+watchers: 41388
+open_issues: 191
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-03-05T13:11:40Z"
+updated_at: "2027-01-01T05:24:37Z"
+pushed_at: "2026-12-03T10:33:45Z"
+starred_at: "2025-05-25T12:16:24Z"
+domain: "cli"

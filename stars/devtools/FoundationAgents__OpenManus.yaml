@@ -1,0 +1,21 @@
+full_name: "FoundationAgents/OpenManus"
+owner: "FoundationAgents"
+name: "OpenManus"
+url: "https://github.com/FoundationAgents/OpenManus"
+description: "No fortress, purely open ground.  OpenManus is Coming."
+homepage: "https://openmanus.github.io/"
+language: "Python"
+topics: []
+license: "MIT"
+stars: 59124
+forks: 10232
+watchers: 59124
+open_issues: 452
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-03-06T14:08:14Z"
+updated_at: "2027-01-01T03:30:14Z"
+pushed_at: "2026-11-02T08:38:21Z"
+starred_at: "2025-03-21T02:25:25Z"
+domain: "devtools"

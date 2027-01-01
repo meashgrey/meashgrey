@@ -1,0 +1,21 @@
+full_name: "emilk/egui"
+owner: "emilk"
+name: "egui"
+url: "https://github.com/emilk/egui"
+description: "egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native"
+homepage: "https://www.egui.rs/"
+language: "Rust"
+topics: ["egui", "game-development", "gamedev", "gui", "imgui", "rust", "wasm"]
+license: "Apache-2.0"
+stars: 33181
+forks: 2596
+watchers: 33181
+open_issues: 1374
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-01-13T15:39:15Z"
+updated_at: "2027-01-01T05:27:23Z"
+pushed_at: "2026-12-18T16:24:33Z"
+starred_at: "2025-01-04T15:30:50Z"
+domain: "desktop"

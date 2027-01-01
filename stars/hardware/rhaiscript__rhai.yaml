@@ -1,0 +1,21 @@
+full_name: "rhaiscript/rhai"
+owner: "rhaiscript"
+name: "rhai"
+url: "https://github.com/rhaiscript/rhai"
+description: "Rhai - An embedded scripting language for Rust."
+homepage: "https://crates.io/crates/rhai"
+language: "Rust"
+topics: ["embedded", "embedded-scripting-language", "no-std", "rhai", "scripting-engine", "scripting-language", "wasm", "webassembly"]
+license: "Apache-2.0"
+stars: 5935
+forks: 312
+watchers: 5935
+open_issues: 20
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2016-02-29T21:22:58Z"
+updated_at: "2027-01-01T04:56:42Z"
+pushed_at: "2027-01-01T04:16:53Z"
+starred_at: "2026-11-10T17:00:00Z"
+domain: "hardware"

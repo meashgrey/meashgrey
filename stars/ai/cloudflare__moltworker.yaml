@@ -1,0 +1,21 @@
+full_name: "cloudflare/moltworker"
+owner: "cloudflare"
+name: "moltworker"
+url: "https://github.com/cloudflare/moltworker"
+description: "Run OpenClaw, (formerly Moltbot, formerly Clawdbot) on Cloudflare Workers"
+homepage: "https://blog.cloudflare.com/moltworker-self-hosted-ai-agent/"
+language: "TypeScript"
+topics: ["ai-agents", "cloudflare-workers"]
+license: "Apache-2.0"
+stars: 9931
+forks: 1680
+watchers: 9931
+open_issues: 95
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-01-27T11:09:39Z"
+updated_at: "2027-01-01T05:50:51Z"
+pushed_at: "2026-05-09T02:37:13Z"
+starred_at: "2026-02-02T13:03:08Z"
+domain: "ai"

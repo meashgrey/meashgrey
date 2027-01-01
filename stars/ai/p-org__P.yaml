@@ -1,0 +1,21 @@
+full_name: "p-org/P"
+owner: "p-org"
+name: "P"
+url: "https://github.com/p-org/P"
+description: "The P programming language."
+homepage: "https://p-org.github.io/P/"
+language: "C#"
+topics: ["asynchronous", "distributed-systems", "event-driven", "formal-methods", "formal-verification", "model-checking", "p", "programming-language", "state-machine", "systematic-testing"]
+license: "MIT"
+stars: 3792
+forks: 229
+watchers: 3792
+open_issues: 80
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-06-21T06:26:36Z"
+updated_at: "2026-12-30T17:03:11Z"
+pushed_at: "2027-01-01T02:25:08Z"
+starred_at: "2025-05-15T10:29:58Z"
+domain: "ai"

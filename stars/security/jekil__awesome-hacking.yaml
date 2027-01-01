@@ -1,0 +1,21 @@
+full_name: "jekil/awesome-hacking"
+owner: "jekil"
+name: "awesome-hacking"
+url: "https://github.com/jekil/awesome-hacking"
+description: "Awesome hacking is an awesome collection of hacking tools."
+homepage: "https://awesomehacking.org"
+language: null
+topics: ["curated-list", "forensics", "hacking", "hacking-tools", "malware", "penetration-testing", "security", "security-tools"]
+license: null
+stars: 4124
+forks: 649
+watchers: 4124
+open_issues: 4
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2016-11-03T21:51:08Z"
+updated_at: "2027-01-01T05:23:39Z"
+pushed_at: "2026-12-16T11:02:34Z"
+starred_at: "2025-11-06T11:06:17Z"
+domain: "security"

@@ -1,0 +1,21 @@
+full_name: "tobymao/18xx"
+owner: "tobymao"
+name: "18xx"
+url: "https://github.com/tobymao/18xx"
+description: "A platform for playing 18xx games online!"
+homepage: "https://18xx.games"
+language: "Ruby"
+topics: ["18xx", "board-game", "boardgame", "game"]
+license: "NOASSERTION"
+stars: 380
+forks: 255
+watchers: 380
+open_issues: 184
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-05-23T05:11:15Z"
+updated_at: "2026-12-23T02:02:20Z"
+pushed_at: "2026-12-31T23:53:31Z"
+starred_at: "2026-05-15T06:41:16Z"
+domain: "games"

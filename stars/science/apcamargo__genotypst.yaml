@@ -1,0 +1,21 @@
+full_name: "apcamargo/genotypst"
+owner: "apcamargo"
+name: "genotypst"
+url: "https://github.com/apcamargo/genotypst"
+description: "genotypst: A bioinformatics Typst package for bioinformatics data analysis and visualization"
+homepage: ""
+language: "Rust"
+topics: []
+license: "MIT"
+stars: 21
+forks: 1
+watchers: 21
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-12-31T14:40:06Z"
+updated_at: "2026-12-15T08:53:59Z"
+pushed_at: "2026-12-30T19:07:46Z"
+starred_at: "2026-06-30T03:27:01Z"
+domain: "science"

@@ -1,0 +1,21 @@
+full_name: "microsoft/pyright"
+owner: "microsoft"
+name: "pyright"
+url: "https://github.com/microsoft/pyright"
+description: "Static Type Checker for Python"
+homepage: ""
+language: "Python"
+topics: []
+license: "NOASSERTION"
+stars: 15797
+forks: 1876
+watchers: 15797
+open_issues: 526
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-03-12T03:38:46Z"
+updated_at: "2027-01-01T02:44:04Z"
+pushed_at: "2026-12-31T04:04:55Z"
+starred_at: "2026-07-21T14:15:02Z"
+domain: "programming-languages"

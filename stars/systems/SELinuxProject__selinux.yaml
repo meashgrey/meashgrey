@@ -1,0 +1,21 @@
+full_name: "SELinuxProject/selinux"
+owner: "SELinuxProject"
+name: "selinux"
+url: "https://github.com/SELinuxProject/selinux"
+description: "This is the upstream repository for the Security Enhanced Linux (SELinux) userland libraries and tools. The software provided by this project complements the SELinux features integrated into the Linux kernel and is used by Linux distributions. All bugs and patches should be submitted to selinux@vger.kernel.org"
+homepage: ""
+language: "C"
+topics: []
+license: "NOASSERTION"
+stars: 1707
+forks: 428
+watchers: 1707
+open_issues: 10
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2014-06-09T14:09:57Z"
+updated_at: "2026-12-29T03:05:23Z"
+pushed_at: "2027-01-01T02:59:19Z"
+starred_at: "2025-05-13T14:47:34Z"
+domain: "systems"

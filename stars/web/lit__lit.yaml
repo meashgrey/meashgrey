@@ -1,0 +1,21 @@
+full_name: "lit/lit"
+owner: "lit"
+name: "lit"
+url: "https://github.com/lit/lit"
+description: "Lit is a simple library for building fast, lightweight web components."
+homepage: "https://lit.dev"
+language: "TypeScript"
+topics: ["html-templates", "lit", "lit-element", "lit-html"]
+license: "BSD-3-Clause"
+stars: 21954
+forks: 1152
+watchers: 21954
+open_issues: 789
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2017-06-29T16:27:16Z"
+updated_at: "2027-01-01T00:27:18Z"
+pushed_at: "2026-12-17T20:18:22Z"
+starred_at: "2025-07-12T01:50:06Z"
+domain: "web"

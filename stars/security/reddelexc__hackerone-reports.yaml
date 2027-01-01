@@ -1,0 +1,21 @@
+full_name: "reddelexc/hackerone-reports"
+owner: "reddelexc"
+name: "hackerone-reports"
+url: "https://github.com/reddelexc/hackerone-reports"
+description: "Top disclosed reports from HackerOne"
+homepage: ""
+language: "Python"
+topics: ["bugbounty", "csrf", "hackerone", "idor", "rce", "reports", "security", "sql-injection", "ssrf", "writeups", "xss", "xxe"]
+license: null
+stars: 6859
+forks: 1181
+watchers: 6859
+open_issues: 1
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-04-19T06:11:04Z"
+updated_at: "2026-12-31T19:48:17Z"
+pushed_at: "2026-12-06T08:34:32Z"
+starred_at: "2026-11-10T11:33:14Z"
+domain: "security"

@@ -1,0 +1,21 @@
+full_name: "friction2d/friction"
+owner: "friction2d"
+name: "friction"
+url: "https://github.com/friction2d/friction"
+description: "Friction Graphics"
+homepage: "https://friction.graphics"
+language: "C++"
+topics: ["2d", "animation", "ffmpeg", "linux", "macos", "mograph", "motion-design", "motion-graphics", "qt", "raster-graphics", "skia", "svg", "svg-animation", "vector-graphics", "web-animation", "windows"]
+license: "GPL-3.0"
+stars: 2220
+forks: 122
+watchers: 2220
+open_issues: 179
+fork: true
+archived: false
+default_branch: "main"
+created_at: "2023-03-02T13:39:54Z"
+updated_at: "2026-12-31T22:05:11Z"
+pushed_at: "2026-12-05T23:37:21Z"
+starred_at: "2026-01-11T11:51:07Z"
+domain: "graphics"

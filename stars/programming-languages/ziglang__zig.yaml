@@ -1,0 +1,21 @@
+full_name: "ziglang/zig"
+owner: "ziglang"
+name: "zig"
+url: "https://github.com/ziglang/zig"
+description: "Moved to Codeberg"
+homepage: "https://ziglang.org/news/migrating-from-github-to-codeberg/"
+language: "Zig"
+topics: ["compiler", "language", "zig"]
+license: "MIT"
+stars: 43403
+forks: 3047
+watchers: 43403
+open_issues: 2506
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-08-06T00:51:28Z"
+updated_at: "2027-01-01T02:22:12Z"
+pushed_at: "2026-12-09T17:44:11Z"
+starred_at: "2025-04-17T06:21:02Z"
+domain: "programming-languages"

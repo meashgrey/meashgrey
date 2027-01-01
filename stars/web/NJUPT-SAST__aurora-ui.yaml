@@ -1,0 +1,21 @@
+full_name: "NJUPT-SAST/aurora-ui"
+owner: "NJUPT-SAST"
+name: "aurora-ui"
+url: "https://github.com/NJUPT-SAST/aurora-ui"
+description: "🌏 UI component library for the future, based on WebComponent."
+homepage: "https://ui.sast.fun"
+language: "TypeScript"
+topics: []
+license: "Apache-2.0"
+stars: 23
+forks: 5
+watchers: 23
+open_issues: 7
+fork: false
+archived: true
+default_branch: "main"
+created_at: "2024-03-18T10:19:16Z"
+updated_at: "2026-03-16T05:39:25Z"
+pushed_at: "2024-11-12T06:02:25Z"
+starred_at: "2025-06-03T15:31:24Z"
+domain: "web"

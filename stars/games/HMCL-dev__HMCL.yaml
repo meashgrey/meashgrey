@@ -1,0 +1,21 @@
+full_name: "HMCL-dev/HMCL"
+owner: "HMCL-dev"
+name: "HMCL"
+url: "https://github.com/HMCL-dev/HMCL"
+description: "A Minecraft Launcher which is multi-functional, cross-platform and popular"
+homepage: "https://hmcl.huangyuhui.net"
+language: "Java"
+topics: ["javafx", "minecraft", "minecraft-launcher"]
+license: "GPL-3.0"
+stars: 11362
+forks: 1321
+watchers: 11362
+open_issues: 550
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2015-06-22T08:06:03Z"
+updated_at: "2027-01-01T06:09:05Z"
+pushed_at: "2026-12-31T13:56:02Z"
+starred_at: "2026-07-03T14:04:47Z"
+domain: "games"

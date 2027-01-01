@@ -1,0 +1,21 @@
+full_name: "capricorn86/happy-dom"
+owner: "capricorn86"
+name: "happy-dom"
+url: "https://github.com/capricorn86/happy-dom"
+description: "A JavaScript implementation of a web browser without its graphical user interface"
+homepage: ""
+language: "TypeScript"
+topics: ["angular", "browser", "bun", "dom", "hacktoberfest", "hacktoberfest2025", "html", "javascript", "jest", "lit-element", "lit-html", "nodejs", "react", "svelte", "testing-library", "typescript", "vitest", "vue", "web-components", "whatwg"]
+license: "MIT"
+stars: 4821
+forks: 425
+watchers: 4821
+open_issues: 679
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-09-09T19:53:08Z"
+updated_at: "2026-12-31T20:25:45Z"
+pushed_at: "2026-12-31T18:41:01Z"
+starred_at: "2025-03-29T14:36:54Z"
+domain: "web"

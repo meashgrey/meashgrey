@@ -1,0 +1,21 @@
+full_name: "tailwindlabs/tailwindcss"
+owner: "tailwindlabs"
+name: "tailwindcss"
+url: "https://github.com/tailwindlabs/tailwindcss"
+description: "A utility-first CSS framework for rapid UI development."
+homepage: "https://tailwindcss.com/"
+language: "TypeScript"
+topics: ["css", "css-framework", "functional-css", "postcss", "responsive", "tailwindcss", "utility-classes"]
+license: "MIT"
+stars: 99437
+forks: 5780
+watchers: 99437
+open_issues: 204
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2017-10-06T14:59:14Z"
+updated_at: "2027-01-01T05:33:58Z"
+pushed_at: "2026-12-09T17:44:28Z"
+starred_at: "2024-12-07T07:34:04Z"
+domain: "web"

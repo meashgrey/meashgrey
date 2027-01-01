@@ -1,0 +1,21 @@
+full_name: "laurent22/joplin"
+owner: "laurent22"
+name: "joplin"
+url: "https://github.com/laurent22/joplin"
+description: "Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS."
+homepage: "https://joplinapp.org"
+language: "TypeScript"
+topics: ["android", "dropbox", "electron", "enex-files", "evernote", "javascript", "joplin", "nextcloud", "nodejs", "note-taking", "notesnook", "obsidian", "onedrive", "react-native", "standardnotes", "synchronisation", "web-clipper", "webdav"]
+license: "NOASSERTION"
+stars: 57905
+forks: 6628
+watchers: 57905
+open_issues: 688
+fork: false
+archived: false
+default_branch: "dev"
+created_at: "2017-01-16T21:49:41Z"
+updated_at: "2027-01-01T03:38:45Z"
+pushed_at: "2027-01-01T05:35:19Z"
+starred_at: "2025-08-09T04:39:37Z"
+domain: "mobile"

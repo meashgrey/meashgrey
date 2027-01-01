@@ -1,0 +1,21 @@
+full_name: "pallets/flask"
+owner: "pallets"
+name: "flask"
+url: "https://github.com/pallets/flask"
+description: "The Python micro framework for building web applications."
+homepage: "https://flask.palletsprojects.com"
+language: "Python"
+topics: ["flask", "jinja", "pallets", "python", "web-framework", "werkzeug", "wsgi"]
+license: "BSD-3-Clause"
+stars: 73920
+forks: 17391
+watchers: 73920
+open_issues: 5
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2010-04-06T11:11:59Z"
+updated_at: "2027-01-01T05:18:27Z"
+pushed_at: "2026-10-30T15:05:22Z"
+starred_at: "2024-12-03T09:45:09Z"
+domain: "web"

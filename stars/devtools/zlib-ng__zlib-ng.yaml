@@ -1,0 +1,21 @@
+full_name: "zlib-ng/zlib-ng"
+owner: "zlib-ng"
+name: "zlib-ng"
+url: "https://github.com/zlib-ng/zlib-ng"
+description: "zlib replacement with optimizations for \"next generation\" systems."
+homepage: ""
+language: "C"
+topics: ["c", "compression", "deflate", "inflate", "library", "optimized", "zlib", "zlib-license", "zlib-ng", "zlib-replacement"]
+license: "Zlib"
+stars: 2148
+forks: 386
+watchers: 2148
+open_issues: 87
+fork: false
+archived: false
+default_branch: "develop"
+created_at: "2014-10-13T15:47:27Z"
+updated_at: "2027-01-01T03:33:36Z"
+pushed_at: "2026-12-31T12:55:26Z"
+starred_at: "2025-04-17T01:26:22Z"
+domain: "devtools"

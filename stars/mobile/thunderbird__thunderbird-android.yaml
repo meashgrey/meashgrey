@@ -1,0 +1,21 @@
+full_name: "thunderbird/thunderbird-android"
+owner: "thunderbird"
+name: "thunderbird-android"
+url: "https://github.com/thunderbird/thunderbird-android"
+description: "Thunderbird for Android – Open Source Email App for Android (fka K-9 Mail)"
+homepage: "https://thunderbird.net/mobile"
+language: "Kotlin"
+topics: ["android", "communication", "email", "mozilla"]
+license: "Apache-2.0"
+stars: 14494
+forks: 2970
+watchers: 14494
+open_issues: 1200
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2011-02-04T02:40:00Z"
+updated_at: "2027-01-01T05:58:57Z"
+pushed_at: "2026-12-30T00:10:47Z"
+starred_at: "2027-01-01T05:58:57Z"
+domain: "mobile"

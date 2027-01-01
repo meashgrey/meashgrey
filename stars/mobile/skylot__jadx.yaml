@@ -1,0 +1,21 @@
+full_name: "skylot/jadx"
+owner: "skylot"
+name: "jadx"
+url: "https://github.com/skylot/jadx"
+description: "Dex to Java decompiler"
+homepage: ""
+language: "Java"
+topics: ["android", "decompiler", "dex", "java"]
+license: "Apache-2.0"
+stars: 52565
+forks: 6068
+watchers: 52565
+open_issues: 580
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2013-03-18T17:08:21Z"
+updated_at: "2027-01-01T04:43:26Z"
+pushed_at: "2026-12-28T22:47:11Z"
+starred_at: "2026-11-07T07:39:48Z"
+domain: "mobile"

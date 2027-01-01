@@ -1,0 +1,21 @@
+full_name: "SaltyAom/niku"
+owner: "SaltyAom"
+name: "niku"
+url: "https://github.com/SaltyAom/niku"
+description: "Compose Flutter UI from utilities Widget and extensions with dot cascade. Fluently developing without headache and Nested Hell."
+homepage: "https://niku.saltyaom.com"
+language: "Dart"
+topics: ["flutter", "niku", "widget"]
+license: "NOASSERTION"
+stars: 511
+forks: 14
+watchers: 511
+open_issues: 5
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-02-20T16:48:07Z"
+updated_at: "2026-12-13T13:24:54Z"
+pushed_at: "2026-12-04T09:15:56Z"
+starred_at: "2026-01-09T16:33:48Z"
+domain: "mobile"

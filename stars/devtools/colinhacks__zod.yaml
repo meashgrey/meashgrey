@@ -1,0 +1,21 @@
+full_name: "colinhacks/zod"
+owner: "colinhacks"
+name: "zod"
+url: "https://github.com/colinhacks/zod"
+description: "TypeScript-first schema validation with static type inference"
+homepage: "https://zod.dev"
+language: "TypeScript"
+topics: ["runtime-validation", "schema-validation", "static-types", "type-inference", "typescript"]
+license: "MIT"
+stars: 44794
+forks: 2546
+watchers: 44794
+open_issues: 188
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-03-07T20:59:08Z"
+updated_at: "2027-01-01T04:36:35Z"
+pushed_at: "2026-12-31T05:42:02Z"
+starred_at: "2025-03-18T06:28:09Z"
+domain: "devtools"

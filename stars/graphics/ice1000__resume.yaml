@@ -1,0 +1,21 @@
+full_name: "ice1000/resume"
+owner: "ice1000"
+name: "resume"
+url: "https://github.com/ice1000/resume"
+description: ":space_invader: My resume / 我的简历"
+homepage: ""
+language: "Typst"
+topics: ["cv", "ice1000", "latex", "pdf", "resume"]
+license: "AGPL-3.0"
+stars: 831
+forks: 178
+watchers: 831
+open_issues: 0
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-03-26T14:33:48Z"
+updated_at: "2026-12-24T02:30:07Z"
+pushed_at: "2025-02-21T02:08:12Z"
+starred_at: "2025-04-08T02:32:02Z"
+domain: "graphics"

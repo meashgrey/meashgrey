@@ -1,0 +1,21 @@
+full_name: "lucifer1004/claude-skill-typst"
+owner: "lucifer1004"
+name: "claude-skill-typst"
+url: "https://github.com/lucifer1004/claude-skill-typst"
+description: "Typst skill for agents."
+homepage: ""
+language: "Python"
+topics: []
+license: "MIT"
+stars: 150
+forks: 6
+watchers: 150
+open_issues: 2
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-01-24T02:07:13Z"
+updated_at: "2026-12-22T06:55:56Z"
+pushed_at: "2026-12-28T15:44:10Z"
+starred_at: "2026-05-15T12:33:53Z"
+domain: "ai"

@@ -1,0 +1,21 @@
+full_name: "scopeclient/scope"
+owner: "scopeclient"
+name: "scope"
+url: "https://github.com/scopeclient/scope"
+description: "discord client for power users"
+homepage: "https://scopeclient.com"
+language: "Rust"
+topics: ["desktop", "discord"]
+license: "AGPL-3.0"
+stars: 192
+forks: 16
+watchers: 192
+open_issues: 36
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-11-14T20:48:39Z"
+updated_at: "2026-12-29T12:08:15Z"
+pushed_at: "2026-08-25T05:22:18Z"
+starred_at: "2026-11-05T05:06:35Z"
+domain: "writing"

@@ -1,0 +1,21 @@
+full_name: "prometheus/prometheus"
+owner: "prometheus"
+name: "prometheus"
+url: "https://github.com/prometheus/prometheus"
+description: "The Prometheus monitoring system and time series database."
+homepage: "https://prometheus.io/"
+language: "Go"
+topics: ["alerting", "graphing", "hacktoberfest", "metrics", "monitoring", "prometheus", "time-series"]
+license: "Apache-2.0"
+stars: 68621
+forks: 11254
+watchers: 68621
+open_issues: 1355
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2012-11-24T11:14:12Z"
+updated_at: "2027-01-01T05:49:21Z"
+pushed_at: "2026-12-31T21:52:07Z"
+starred_at: "2026-11-05T12:11:15Z"
+domain: "devops"

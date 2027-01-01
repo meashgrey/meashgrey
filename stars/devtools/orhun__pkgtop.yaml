@@ -1,0 +1,21 @@
+full_name: "orhun/pkgtop"
+owner: "orhun"
+name: "pkgtop"
+url: "https://github.com/orhun/pkgtop"
+description: "Interactive package manager and resource monitor designed for the GNU/Linux."
+homepage: ""
+language: "Go"
+topics: ["gnu-linux", "linux-packages", "package-management", "package-manager", "resource-monitor"]
+license: "GPL-3.0"
+stars: 352
+forks: 12
+watchers: 352
+open_issues: 0
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-07-19T19:30:11Z"
+updated_at: "2026-12-30T09:57:04Z"
+pushed_at: "2025-04-20T06:53:34Z"
+starred_at: "2026-03-11T15:07:56Z"
+domain: "devtools"

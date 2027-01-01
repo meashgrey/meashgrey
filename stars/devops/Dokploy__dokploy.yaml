@@ -1,0 +1,21 @@
+full_name: "Dokploy/dokploy"
+owner: "Dokploy"
+name: "dokploy"
+url: "https://github.com/Dokploy/dokploy"
+description: "Open Source Alternative to Vercel, Netlify and Heroku."
+homepage: "https://dokploy.com/"
+language: "TypeScript"
+topics: ["agents", "ai", "backend", "backups", "databases", "deployment", "deployments", "devops", "docker", "frontend", "mariadb", "mongodb", "mysql", "nextjs", "postgresql", "railway", "self-hosted", "vps"]
+license: "NOASSERTION"
+stars: 39363
+forks: 3325
+watchers: 39363
+open_issues: 649
+fork: false
+archived: false
+default_branch: "canary"
+created_at: "2024-04-19T07:49:30Z"
+updated_at: "2027-01-01T03:53:48Z"
+pushed_at: "2027-01-01T06:09:03Z"
+starred_at: "2026-06-11T23:06:24Z"
+domain: "devops"

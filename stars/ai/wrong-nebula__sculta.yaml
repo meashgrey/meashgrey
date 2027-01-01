@@ -1,0 +1,21 @@
+full_name: "wrong-nebula/sculta"
+owner: "wrong-nebula"
+name: "sculta"
+url: "https://github.com/wrong-nebula/sculta"
+description: "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
+homepage: ""
+language: "Rust"
+topics: ["3d", "3mf", "ai-agents", "cad", "gltf", "mcp", "rust", "step"]
+license: "MIT"
+stars: 43204
+forks: 3321
+watchers: 43204
+open_issues: 292
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-12-02T18:09:07Z"
+updated_at: "2027-01-01T06:08:29Z"
+pushed_at: "2026-12-29T09:22:53Z"
+starred_at: "2026-12-28T12:27:50Z"
+domain: "ai"

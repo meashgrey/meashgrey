@@ -1,0 +1,21 @@
+full_name: "PostHog/posthog.com"
+owner: "PostHog"
+name: "posthog.com"
+url: "https://github.com/PostHog/posthog.com"
+description: "Official docs, website, and handbook for PostHog."
+homepage: "https://posthog.com"
+language: "TypeScript"
+topics: ["design", "docs", "gatsby", "handbook", "posthog", "tailwindcss"]
+license: "NOASSERTION"
+stars: 1214
+forks: 991
+watchers: 1214
+open_issues: 258
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-05-01T20:17:52Z"
+updated_at: "2026-12-30T03:55:24Z"
+pushed_at: "2027-01-01T05:34:36Z"
+starred_at: "2026-02-11T05:20:26Z"
+domain: "writing"

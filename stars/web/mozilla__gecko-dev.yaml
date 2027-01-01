@@ -1,0 +1,21 @@
+full_name: "mozilla/gecko-dev"
+owner: "mozilla"
+name: "gecko-dev"
+url: "https://github.com/mozilla/gecko-dev"
+description: "SUPERSEDED by https://github.com/mozilla-firefox/firefox.  Read-only Git mirror of the Mercurial gecko repositories at https://hg.mozilla.org"
+homepage: "https://firefox-source-docs.mozilla.org/setup/index.html"
+language: "JavaScript"
+topics: []
+license: "NOASSERTION"
+stars: 3679
+forks: 2147
+watchers: 3679
+open_issues: 0
+fork: false
+archived: true
+default_branch: "master"
+created_at: "2013-10-11T20:35:42Z"
+updated_at: "2026-12-27T23:06:51Z"
+pushed_at: "2025-07-09T03:21:12Z"
+starred_at: "2025-01-01T05:37:33Z"
+domain: "web"

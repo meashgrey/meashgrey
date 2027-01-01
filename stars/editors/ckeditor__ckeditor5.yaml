@@ -1,0 +1,21 @@
+full_name: "ckeditor/ckeditor5"
+owner: "ckeditor"
+name: "ckeditor5"
+url: "https://github.com/ckeditor/ckeditor5"
+description: "Powerful rich text editor framework with a modular architecture, modern integrations, and features like collaborative editing."
+homepage: "https://ckeditor.com"
+language: "JavaScript"
+topics: ["ckeditor", "ckeditor5", "contenteditable", "javascript", "rich-text-editor", "rte", "wysiwyg", "wysiwyg-editor"]
+license: "NOASSERTION"
+stars: 10518
+forks: 3661
+watchers: 10518
+open_issues: 664
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-01-08T12:13:59Z"
+updated_at: "2027-01-01T05:28:14Z"
+pushed_at: "2026-12-31T11:52:44Z"
+starred_at: "2026-02-27T11:23:59Z"
+domain: "editors"

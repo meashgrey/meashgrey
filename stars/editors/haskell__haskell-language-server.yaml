@@ -1,0 +1,21 @@
+full_name: "haskell/haskell-language-server"
+owner: "haskell"
+name: "haskell-language-server"
+url: "https://github.com/haskell/haskell-language-server"
+description: "Official Haskell IDE support via the language server protocol (LSP)"
+homepage: ""
+language: "Haskell"
+topics: ["cabal", "ghc", "hacktoberfest", "haskell", "haskell-language-server", "ide", "lsp-server", "stack"]
+license: "Apache-2.0"
+stars: 2971
+forks: 484
+watchers: 2971
+open_issues: 572
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-01-25T14:19:39Z"
+updated_at: "2026-12-31T14:50:26Z"
+pushed_at: "2026-12-31T17:50:10Z"
+starred_at: "2025-04-17T04:30:25Z"
+domain: "editors"

@@ -1,0 +1,21 @@
+full_name: "seesee/tuillem"
+owner: "seesee"
+name: "tuillem"
+url: "https://github.com/seesee/tuillem"
+description: "A 3-pane terminal AI chat client with easy connectivity to local and remote LLM endpoints. Switch between providers and models mid-conversation. Full markdown rendering with tables and syntax highlighting. SQLite-backed conversation history with full-text search. Configurable themes, adaptive scroll, and a plugin framework for extensibility."
+homepage: ""
+language: "Rust"
+topics: []
+license: "MIT"
+stars: 9
+forks: 2
+watchers: 9
+open_issues: 2
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-04-11T16:13:36Z"
+updated_at: "2026-12-06T14:29:43Z"
+pushed_at: "2026-05-05T19:46:22Z"
+starred_at: "2026-12-06T14:29:42Z"
+domain: "ai"

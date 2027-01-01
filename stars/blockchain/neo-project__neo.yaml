@@ -1,0 +1,21 @@
+full_name: "neo-project/neo"
+owner: "neo-project"
+name: "neo"
+url: "https://github.com/neo-project/neo"
+description: "NEO Smart Economy"
+homepage: ""
+language: "C#"
+topics: ["blockchain", "neo"]
+license: "MIT"
+stars: 3537
+forks: 1046
+watchers: 3537
+open_issues: 203
+fork: false
+archived: false
+default_branch: "master-n3"
+created_at: "2015-05-31T17:02:33Z"
+updated_at: "2026-12-30T09:33:43Z"
+pushed_at: "2026-12-30T16:06:48Z"
+starred_at: "2025-01-08T08:34:08Z"
+domain: "blockchain"

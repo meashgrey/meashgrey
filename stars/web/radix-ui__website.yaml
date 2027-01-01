@@ -1,0 +1,21 @@
+full_name: "radix-ui/website"
+owner: "radix-ui"
+name: "website"
+url: "https://github.com/radix-ui/website"
+description: "Website and documentation for Radix."
+homepage: "https://radix-ui.com"
+language: "TypeScript"
+topics: ["accessibility", "component-library", "design-system", "documentation", "radix-ui", "react", "ui", "ui-components"]
+license: "MIT"
+stars: 1054
+forks: 579
+watchers: 1054
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-11-25T17:42:55Z"
+updated_at: "2026-12-29T18:32:03Z"
+pushed_at: "2026-12-27T05:47:25Z"
+starred_at: "2025-05-06T02:31:57Z"
+domain: "web"

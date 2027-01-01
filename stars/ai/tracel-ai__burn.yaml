@@ -1,0 +1,21 @@
+full_name: "tracel-ai/burn"
+owner: "tracel-ai"
+name: "burn"
+url: "https://github.com/tracel-ai/burn"
+description: "Burn is a next generation tensor library and Deep Learning Framework that doesn't compromise on flexibility, efficiency and portability."
+homepage: "https://burn.dev"
+language: "Rust"
+topics: ["autodiff", "cross-platform", "cuda", "deep-learning", "kernel-fusion", "machine-learning", "metal", "ndarray", "neural-network", "onnx", "pytorch", "rocm", "rust", "scientific-computing", "tensor", "vulkan", "wasm", "webgpu"]
+license: "Apache-2.0"
+stars: 16537
+forks: 1198
+watchers: 16537
+open_issues: 304
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-07-18T23:11:45Z"
+updated_at: "2026-12-31T22:20:17Z"
+pushed_at: "2027-01-01T00:01:06Z"
+starred_at: "2026-08-05T08:20:55Z"
+domain: "ai"

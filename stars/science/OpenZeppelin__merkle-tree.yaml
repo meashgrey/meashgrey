@@ -1,0 +1,21 @@
+full_name: "OpenZeppelin/merkle-tree"
+owner: "OpenZeppelin"
+name: "merkle-tree"
+url: "https://github.com/OpenZeppelin/merkle-tree"
+description: "A JavaScript library to generate merkle trees and merkle proofs."
+homepage: ""
+language: "TypeScript"
+topics: []
+license: "MIT"
+stars: 540
+forks: 86
+watchers: 540
+open_issues: 7
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2022-10-24T17:08:31Z"
+updated_at: "2026-11-19T22:43:43Z"
+pushed_at: "2025-02-25T02:12:50Z"
+starred_at: "2025-03-02T12:50:00Z"
+domain: "science"

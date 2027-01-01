@@ -1,0 +1,21 @@
+full_name: "onu-ui/onu-ui"
+owner: "onu-ui"
+name: "onu-ui"
+url: "https://github.com/onu-ui/onu-ui"
+description: "Opinionated and lightweight UnoCSS ui library."
+homepage: "https://onu.zyyv.dev"
+language: "TypeScript"
+topics: ["components", "preset", "typescript", "ui", "unocss", "vue"]
+license: "MIT"
+stars: 669
+forks: 50
+watchers: 669
+open_issues: 1
+fork: false
+archived: true
+default_branch: "main"
+created_at: "2022-07-21T14:43:39Z"
+updated_at: "2026-12-16T06:49:40Z"
+pushed_at: "2026-08-21T10:08:06Z"
+starred_at: "2025-04-02T08:07:50Z"
+domain: "web"

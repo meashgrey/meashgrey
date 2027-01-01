@@ -1,0 +1,21 @@
+full_name: "SagerNet/sing-box"
+owner: "SagerNet"
+name: "sing-box"
+url: "https://github.com/SagerNet/sing-box"
+description: "The universal proxy platform"
+homepage: "https://sing-box.sagernet.org/"
+language: "Go"
+topics: []
+license: "NOASSERTION"
+stars: 41532
+forks: 5168
+watchers: 41532
+open_issues: 409
+fork: false
+archived: false
+default_branch: "testing"
+created_at: "2022-06-30T13:27:22Z"
+updated_at: "2027-01-01T05:11:48Z"
+pushed_at: "2026-12-31T11:15:58Z"
+starred_at: "2026-05-12T02:17:21Z"
+domain: "networking"

@@ -1,0 +1,21 @@
+full_name: "tokio-rs/mini-redis"
+owner: "tokio-rs"
+name: "mini-redis"
+url: "https://github.com/tokio-rs/mini-redis"
+description: "Incomplete Redis client and server implementation using Tokio - for learning purposes only"
+homepage: ""
+language: "Rust"
+topics: []
+license: "MIT"
+stars: 4835
+forks: 589
+watchers: 4835
+open_issues: 25
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-12-04T05:48:38Z"
+updated_at: "2026-12-31T13:54:26Z"
+pushed_at: "2026-04-15T09:28:33Z"
+starred_at: "2025-05-16T04:13:30Z"
+domain: "databases"

@@ -1,0 +1,21 @@
+full_name: "crytic/slither"
+owner: "crytic"
+name: "slither"
+url: "https://github.com/crytic/slither"
+description: "Static Analyzer for Solidity and Vyper"
+homepage: "https://blog.trailofbits.com/2018/10/19/slither-a-solidity-static-analysis-framework/"
+language: "Python"
+topics: ["ethereum", "solidity", "static-analysis", "vyper"]
+license: "AGPL-3.0"
+stars: 6434
+forks: 1200
+watchers: 6434
+open_issues: 549
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-09-05T21:56:35Z"
+updated_at: "2027-01-01T05:05:17Z"
+pushed_at: "2026-12-30T23:52:15Z"
+starred_at: "2025-02-24T07:27:58Z"
+domain: "devtools"

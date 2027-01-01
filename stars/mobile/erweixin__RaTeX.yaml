@@ -1,0 +1,21 @@
+full_name: "erweixin/RaTeX"
+owner: "erweixin"
+name: "RaTeX"
+url: "https://github.com/erweixin/RaTeX"
+description: ">99.5% KaTeX syntax coverage. LaTeX math renderer in pure Rust. No JavaScript, no WebView, no DOM. One Rust core → iOS, Android, Flutter, Web, PNG. C ABI · WASM · Server-side PNG/SVG. "
+homepage: "https://ratex.lites.dev/"
+language: "Rust"
+topics: ["android", "androidmath", "ffi", "flutter", "flutter-latex", "ios", "iosmath", "katex", "latex", "math", "math-rendering", "rust", "swiftmath", "wasm", "web-components"]
+license: "NOASSERTION"
+stars: 1642
+forks: 106
+watchers: 1642
+open_issues: 31
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-03-10T03:00:09Z"
+updated_at: "2027-01-01T02:32:17Z"
+pushed_at: "2026-12-29T14:53:05Z"
+starred_at: "2026-07-04T16:53:07Z"
+domain: "mobile"

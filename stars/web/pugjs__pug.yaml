@@ -1,0 +1,21 @@
+full_name: "pugjs/pug"
+owner: "pugjs"
+name: "pug"
+url: "https://github.com/pugjs/pug"
+description: "Pug – robust, elegant, feature rich template engine for Node.js"
+homepage: "https://pugjs.org"
+language: "JavaScript"
+topics: []
+license: null
+stars: 21811
+forks: 1932
+watchers: 21811
+open_issues: 347
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2010-06-23T01:05:42Z"
+updated_at: "2026-12-31T20:23:05Z"
+pushed_at: "2026-03-13T15:12:43Z"
+starred_at: "2025-01-24T12:20:02Z"
+domain: "web"

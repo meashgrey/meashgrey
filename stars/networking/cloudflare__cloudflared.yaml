@@ -1,0 +1,21 @@
+full_name: "cloudflare/cloudflared"
+owner: "cloudflare"
+name: "cloudflared"
+url: "https://github.com/cloudflare/cloudflared"
+description: "Cloudflare Tunnel client"
+homepage: "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/"
+language: "Go"
+topics: ["cloudflare", "cloudflare-tunnel", "reverse-proxy", "zero-trust-network-access"]
+license: "Apache-2.0"
+stars: 17170
+forks: 1620
+watchers: 17170
+open_issues: 376
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-10-13T19:54:47Z"
+updated_at: "2027-01-01T04:22:32Z"
+pushed_at: "2026-12-28T15:48:55Z"
+starred_at: "2026-03-21T09:38:01Z"
+domain: "networking"

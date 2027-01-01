@@ -1,0 +1,21 @@
+full_name: "tauri-apps/tauri"
+owner: "tauri-apps"
+name: "tauri"
+url: "https://github.com/tauri-apps/tauri"
+description: "Build smaller, faster, and more secure desktop and mobile applications with a web frontend."
+homepage: "https://tauri.app"
+language: "Rust"
+topics: ["app-framework", "cross-platform", "desktop", "gui", "high-performance", "mobile", "rust", "web-frontend", "webview"]
+license: "Apache-2.0"
+stars: 114442
+forks: 4360
+watchers: 114442
+open_issues: 1540
+fork: false
+archived: false
+default_branch: "dev"
+created_at: "2019-07-13T09:09:37Z"
+updated_at: "2027-01-01T06:09:36Z"
+pushed_at: "2027-01-01T04:44:10Z"
+starred_at: "2024-12-17T01:58:36Z"
+domain: "desktop"

@@ -1,0 +1,21 @@
+full_name: "NixOS/nixfmt"
+owner: "NixOS"
+name: "nixfmt"
+url: "https://github.com/NixOS/nixfmt"
+description: "The official formatter for Nix code"
+homepage: ""
+language: "Haskell"
+topics: ["formatter", "haskell", "nix"]
+license: "MPL-2.0"
+stars: 1656
+forks: 79
+watchers: 1656
+open_issues: 31
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-08-02T12:33:51Z"
+updated_at: "2026-12-29T11:08:06Z"
+pushed_at: "2026-12-29T17:23:23Z"
+starred_at: "2026-04-11T12:24:32Z"
+domain: "nix"

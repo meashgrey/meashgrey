@@ -1,0 +1,21 @@
+full_name: "sphinx-doc/sphinx"
+owner: "sphinx-doc"
+name: "sphinx"
+url: "https://github.com/sphinx-doc/sphinx"
+description: "The Sphinx documentation generator"
+homepage: "https://www.sphinx-doc.org/"
+language: "Python"
+topics: ["docs", "documentation", "documentation-tool", "markdown", "python", "restructuredtext", "sphinx"]
+license: "NOASSERTION"
+stars: 8137
+forks: 2766
+watchers: 8137
+open_issues: 1480
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-01-02T10:53:28Z"
+updated_at: "2027-01-01T01:08:27Z"
+pushed_at: "2026-12-21T01:30:57Z"
+starred_at: "2025-05-16T09:17:42Z"
+domain: "writing"

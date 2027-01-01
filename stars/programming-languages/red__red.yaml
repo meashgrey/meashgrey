@@ -1,0 +1,21 @@
+full_name: "red/red"
+owner: "red"
+name: "red"
+url: "https://github.com/red/red"
+description: "Red is a next-generation programming language strongly inspired by Rebol, but with a broader field of usage thanks to its native-code compiler, from system programming to high-level scripting and cross-platform reactive GUI, while providing modern support for concurrency, all in a zero-install, zero-config, single ~1MB file! "
+homepage: "http://red-lang.org"
+language: "Red"
+topics: ["compiler", "cross-platform", "gui", "interpreter", "language", "native", "programming-language", "reactive-programming", "rebol", "red", "repl", "scripting-language", "toolchain"]
+license: "BSL-1.0"
+stars: 6091
+forks: 420
+watchers: 6091
+open_issues: 499
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2011-03-07T11:38:19Z"
+updated_at: "2026-12-31T05:28:20Z"
+pushed_at: "2026-12-29T21:15:46Z"
+starred_at: "2025-05-13T15:29:48Z"
+domain: "programming-languages"

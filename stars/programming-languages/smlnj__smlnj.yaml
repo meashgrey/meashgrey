@@ -1,0 +1,21 @@
+full_name: "smlnj/smlnj"
+owner: "smlnj"
+name: "smlnj"
+url: "https://github.com/smlnj/smlnj"
+description: "Standard ML of New Jersey"
+homepage: "https://smlnj.org"
+language: "Standard ML"
+topics: ["functional-programming", "sml", "standard-ml"]
+license: "BSD-3-Clause"
+stars: 257
+forks: 27
+watchers: 257
+open_issues: 50
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-07-04T14:05:44Z"
+updated_at: "2026-12-23T19:51:18Z"
+pushed_at: "2026-12-30T15:57:20Z"
+starred_at: "2024-12-06T06:46:30Z"
+domain: "programming-languages"

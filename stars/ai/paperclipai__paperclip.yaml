@@ -1,0 +1,21 @@
+full_name: "paperclipai/paperclip"
+owner: "paperclipai"
+name: "paperclip"
+url: "https://github.com/paperclipai/paperclip"
+description: "The open-source app everyone uses to manage agents at work"
+homepage: "https://paperclip.ing"
+language: "TypeScript"
+topics: ["acpx", "agent-orchestration", "agent-skills", "agentic-ai", "ai-agents", "ai-engineering", "ai-governance", "ai-tools", "autonomous-agents", "claude", "claude-code", "claude-skills", "codex", "hermes", "llm", "mcp", "multi-agent", "openclaw", "project-management", "workflow-automation"]
+license: "MIT"
+stars: 125995
+forks: 20953
+watchers: 125995
+open_issues: 6861
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2026-03-02T15:01:51Z"
+updated_at: "2027-01-01T05:50:52Z"
+pushed_at: "2027-01-01T06:01:49Z"
+starred_at: "2026-03-08T02:54:32Z"
+domain: "ai"

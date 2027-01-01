@@ -1,0 +1,21 @@
+full_name: "rybbit-io/rybbit"
+owner: "rybbit-io"
+name: "rybbit"
+url: "https://github.com/rybbit-io/rybbit"
+description: "🐸 Rybbit - open-source and privacy-friendly alternative to Google Analytics that is 10x more intuitive."
+homepage: "https://rybbit.com"
+language: "TypeScript"
+topics: ["analytics", "google-analytics", "product-analytics", "web-analytics"]
+license: "AGPL-3.0"
+stars: 13537
+forks: 824
+watchers: 13537
+open_issues: 232
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2025-01-14T17:31:13Z"
+updated_at: "2026-12-31T14:27:31Z"
+pushed_at: "2026-12-29T01:59:36Z"
+starred_at: "2026-02-11T08:35:09Z"
+domain: "business"

@@ -1,0 +1,21 @@
+full_name: "hahwul/dalfox"
+owner: "hahwul"
+name: "dalfox"
+url: "https://github.com/hahwul/dalfox"
+description: "🌙🦊 Dalfox is a powerful open-source XSS scanner and utility focused on automation."
+homepage: "https://dalfox.hahwul.com"
+language: "Rust"
+topics: ["bugbounty", "bugbounty-tool", "devsecops", "hacktoberfest", "rust", "security", "xss", "xss-scanner"]
+license: "MIT"
+stars: 5511
+forks: 611
+watchers: 5511
+open_issues: 2
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-04-12T07:04:10Z"
+updated_at: "2027-01-01T04:39:10Z"
+pushed_at: "2027-01-01T04:32:45Z"
+starred_at: "2026-05-24T18:09:50Z"
+domain: "security"

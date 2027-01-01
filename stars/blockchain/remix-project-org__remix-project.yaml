@@ -1,0 +1,21 @@
+full_name: "remix-project-org/remix-project"
+owner: "remix-project-org"
+name: "remix-project"
+url: "https://github.com/remix-project-org/remix-project"
+description: "Remix Web3 is a browser-based platform that enables users to build Ethereum contracts with Web3 languages (Solidity, Noir, Circom) and to debug transactions."
+homepage: "https://remix.live"
+language: "TypeScript"
+topics: ["blockchain", "circom", "erc20", "erc721", "ethereum", "evm", "frontend", "noir-lang", "remix", "remix-ide", "smart-contracts", "solidity", "stablecoin", "vyper"]
+license: "Apache-2.0"
+stars: 3143
+forks: 1466
+watchers: 3143
+open_issues: 919
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-03-20T07:49:48Z"
+updated_at: "2026-12-30T23:51:38Z"
+pushed_at: "2026-12-29T10:09:47Z"
+starred_at: "2025-02-17T03:45:34Z"
+domain: "blockchain"

@@ -1,0 +1,21 @@
+full_name: "oxpig/ANARCI"
+owner: "oxpig"
+name: "ANARCI"
+url: "https://github.com/oxpig/ANARCI"
+description: "Antibody Numbering and Antigen Receptor ClassIfication"
+homepage: ""
+language: "Python"
+topics: []
+license: "BSD-3-Clause"
+stars: 299
+forks: 130
+watchers: 299
+open_issues: 65
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-04-23T19:17:22Z"
+updated_at: "2026-12-15T00:00:16Z"
+pushed_at: "2024-05-21T13:52:28Z"
+starred_at: "2026-07-23T08:40:29Z"
+domain: "science"

@@ -1,0 +1,21 @@
+full_name: "pharo-project/pharo"
+owner: "pharo-project"
+name: "pharo"
+url: "https://github.com/pharo-project/pharo"
+description: "Pharo is a dynamic reflective pure object-oriented language supporting live programming inspired by Smalltalk."
+homepage: "http://pharo.org"
+language: "Smalltalk"
+topics: ["bootstrap", "language", "live-programming", "mit", "object-oriented-programming", "pharo", "reflective", "tools"]
+license: "NOASSERTION"
+stars: 1528
+forks: 447
+watchers: 1528
+open_issues: 1460
+fork: false
+archived: false
+default_branch: "Pharo15"
+created_at: "2016-07-25T09:55:28Z"
+updated_at: "2027-01-01T01:34:07Z"
+pushed_at: "2026-12-31T20:48:35Z"
+starred_at: "2025-05-13T15:26:34Z"
+domain: "programming-languages"

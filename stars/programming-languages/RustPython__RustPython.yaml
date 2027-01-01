@@ -1,0 +1,21 @@
+full_name: "RustPython/RustPython"
+owner: "RustPython"
+name: "RustPython"
+url: "https://github.com/RustPython/RustPython"
+description: "A Python Interpreter written in Rust"
+homepage: "https://rustpython.github.io"
+language: "Rust"
+topics: ["compiler", "hacktoberfest", "interpreter", "jit", "language", "python-language", "python3", "rust", "wasm"]
+license: "MIT"
+stars: 22610
+forks: 1525
+watchers: 22610
+open_issues: 193
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2018-05-28T19:27:01Z"
+updated_at: "2027-01-01T02:10:31Z"
+pushed_at: "2027-01-01T05:15:41Z"
+starred_at: "2025-02-23T07:48:04Z"
+domain: "programming-languages"

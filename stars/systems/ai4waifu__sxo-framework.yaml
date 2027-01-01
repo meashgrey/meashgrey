@@ -1,0 +1,21 @@
+full_name: "ai4waifu/sxo-framework"
+owner: "ai4waifu"
+name: "sxo-framework"
+url: "https://github.com/ai4waifu/sxo-framework"
+description: "TypeScript-first symbolic computation with multi-dialect frontends, Rust-native CAS semantics, and N-API/WASM adapters."
+homepage: ""
+language: "Rust"
+topics: ["cas", "compiler", "computer-algebra", "mathematica", "matlab", "symbolic-computation", "wasm"]
+license: "Apache-2.0"
+stars: 19
+forks: 0
+watchers: 19
+open_issues: 0
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2025-03-29T20:26:37Z"
+updated_at: "2026-11-08T03:32:11Z"
+pushed_at: "2026-11-19T10:29:54Z"
+starred_at: "2026-09-19T04:58:50Z"
+domain: "systems"

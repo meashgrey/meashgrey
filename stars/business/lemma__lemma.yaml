@@ -1,0 +1,21 @@
+full_name: "lemma/lemma"
+owner: "lemma"
+name: "lemma"
+url: "https://github.com/lemma/lemma"
+description: "A pure, declarative language for business rules."
+homepage: "https://lemma.run"
+language: "Rust"
+topics: ["business-rules", "business-rules-engine", "compliance", "logic", "rules-as-code"]
+license: "Apache-2.0"
+stars: 64
+forks: 2
+watchers: 64
+open_issues: 5
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-10-17T18:48:36Z"
+updated_at: "2026-12-07T08:56:35Z"
+pushed_at: "2026-12-31T00:23:47Z"
+starred_at: "2026-08-13T01:30:43Z"
+domain: "business"

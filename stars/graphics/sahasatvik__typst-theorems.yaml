@@ -1,0 +1,21 @@
+full_name: "sahasatvik/typst-theorems"
+owner: "sahasatvik"
+name: "typst-theorems"
+url: "https://github.com/sahasatvik/typst-theorems"
+description: "An implementation of numbered theorem environments in typst"
+homepage: "https://typst.app/universe/package/ctheorems"
+language: "Typst"
+topics: ["typst", "typst-package"]
+license: "MIT"
+stars: 300
+forks: 24
+watchers: 300
+open_issues: 14
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-03-28T13:41:53Z"
+updated_at: "2026-12-29T09:33:18Z"
+pushed_at: "2026-10-21T16:00:25Z"
+starred_at: "2024-12-29T14:33:43Z"
+domain: "graphics"

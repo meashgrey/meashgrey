@@ -1,0 +1,21 @@
+full_name: "SmythOS/sre"
+owner: "SmythOS"
+name: "sre"
+url: "https://github.com/SmythOS/sre"
+description: "The SmythOS Runtime Environment (SRE) is an open-source, cloud-native runtime for agentic AI. Secure, modular, and production-ready, it lets developers build, run, and manage intelligent agents across local, cloud, and edge environments."
+homepage: "https://smythos.com"
+language: "TypeScript"
+topics: ["agent-framework", "agents", "agi", "ai", "ai-agents", "artificial-intelligence", "autogpt", "autonomous-agents", "chatgpt", "langchain", "llm", "llmops", "mcp", "multi-agent", "multi-agent-systems", "n8n", "openai", "orchestration", "rag", "retrieval-augmented-generation"]
+license: "MIT"
+stars: 1313
+forks: 201
+watchers: 1313
+open_issues: 36
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-06-07T23:53:06Z"
+updated_at: "2026-12-29T18:59:01Z"
+pushed_at: "2026-04-03T05:31:50Z"
+starred_at: "2025-07-03T02:11:15Z"
+domain: "ai"

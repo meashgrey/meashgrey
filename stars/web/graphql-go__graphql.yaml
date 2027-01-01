@@ -1,0 +1,21 @@
+full_name: "graphql-go/graphql"
+owner: "graphql-go"
+name: "graphql"
+url: "https://github.com/graphql-go/graphql"
+description: "An implementation of GraphQL for Go / Golang"
+homepage: ""
+language: "Go"
+topics: ["graphql", "graphql-go", "subscriptions"]
+license: "MIT"
+stars: 10130
+forks: 848
+watchers: 10130
+open_issues: 247
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-07-19T12:25:43Z"
+updated_at: "2026-12-31T19:47:04Z"
+pushed_at: "2026-06-23T01:29:39Z"
+starred_at: "2025-04-26T17:10:29Z"
+domain: "web"

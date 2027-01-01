@@ -1,0 +1,21 @@
+full_name: "2swap/swaptube"
+owner: "2swap"
+name: "swaptube"
+url: "https://github.com/2swap/swaptube"
+description: "youtube video renderer"
+homepage: ""
+language: "C++"
+topics: []
+license: "Unlicense"
+stars: 1873
+forks: 82
+watchers: 1873
+open_issues: 7
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2023-06-01T07:01:24Z"
+updated_at: "2026-12-31T07:27:44Z"
+pushed_at: "2026-12-31T02:00:24Z"
+starred_at: "2026-01-11T06:10:32Z"
+domain: "media"

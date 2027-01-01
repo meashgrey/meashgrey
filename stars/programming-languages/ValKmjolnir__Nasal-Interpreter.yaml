@@ -1,0 +1,21 @@
+full_name: "ValKmjolnir/Nasal-Interpreter"
+owner: "ValKmjolnir"
+name: "Nasal-Interpreter"
+url: "https://github.com/ValKmjolnir/Nasal-Interpreter"
+description: "Modern efficient runtime for Nasal: using stack-based direct-threading virtual machine."
+homepage: "https://www.fgprc.org.cn/nasal_interpreter.html"
+language: "C++"
+topics: ["bytecode-interpreter", "compiler-principles", "flightgear", "interpreter", "language", "linux", "macos", "nasal", "programming-language", "script-language", "scripting-language", "windows"]
+license: "GPL-2.0"
+stars: 75
+forks: 8
+watchers: 75
+open_issues: 1
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-07-24T18:11:58Z"
+updated_at: "2026-11-12T07:38:55Z"
+pushed_at: "2026-12-20T18:12:49Z"
+starred_at: "2025-03-27T14:56:38Z"
+domain: "programming-languages"

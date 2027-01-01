@@ -1,0 +1,21 @@
+full_name: "mistlog/typetype"
+owner: "mistlog"
+name: "typetype"
+url: "https://github.com/mistlog/typetype"
+description: "A programming language designed for typescript type generation"
+homepage: "https://mistlog.github.io/typetype-playground/"
+language: "TypeScript"
+topics: ["type", "type-system", "types", "typescript"]
+license: "MIT"
+stars: 422
+forks: 5
+watchers: 422
+open_issues: 2
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-02-14T06:55:46Z"
+updated_at: "2026-12-16T22:10:52Z"
+pushed_at: "2022-06-04T11:22:44Z"
+starred_at: "2026-02-26T10:08:08Z"
+domain: "programming-languages"

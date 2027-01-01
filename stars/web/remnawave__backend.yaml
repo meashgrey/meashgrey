@@ -1,0 +1,21 @@
+full_name: "remnawave/backend"
+owner: "remnawave"
+name: "backend"
+url: "https://github.com/remnawave/backend"
+description: "Backend component for Remnawave. Learn more at https://docs.rw"
+homepage: "https://docs.rw"
+language: "TypeScript"
+topics: ["remnawave"]
+license: "AGPL-3.0"
+stars: 248
+forks: 181
+watchers: 248
+open_issues: 42
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-11-16T00:03:09Z"
+updated_at: "2026-12-27T08:22:02Z"
+pushed_at: "2026-11-28T01:16:39Z"
+starred_at: "2026-11-07T07:33:19Z"
+domain: "web"

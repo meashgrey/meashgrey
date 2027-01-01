@@ -1,0 +1,21 @@
+full_name: "nuxt/nuxt"
+owner: "nuxt"
+name: "nuxt"
+url: "https://github.com/nuxt/nuxt"
+description: "The full-stack Vue framework."
+homepage: "https://nuxt.com"
+language: "TypeScript"
+topics: ["csr", "framework", "full-stack", "hacktoberfest", "hybrid", "node", "nuxt", "server-rendering", "ssg", "ssr", "static-site-generator", "universal", "vue"]
+license: "MIT"
+stars: 61193
+forks: 5884
+watchers: 61193
+open_issues: 483
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2016-10-26T11:18:47Z"
+updated_at: "2026-12-31T20:07:23Z"
+pushed_at: "2027-01-01T04:39:21Z"
+starred_at: "2025-04-16T07:21:32Z"
+domain: "web"

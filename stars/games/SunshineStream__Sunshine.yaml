@@ -1,0 +1,21 @@
+full_name: "SunshineStream/Sunshine"
+owner: "SunshineStream"
+name: "Sunshine"
+url: "https://github.com/SunshineStream/Sunshine"
+description: "Self-hosted game stream host for Moonlight."
+homepage: "https://sunshine.lizardbyte.dev"
+language: "C++"
+topics: ["game-stream", "game-streaming", "game-streaming-server", "geforce-experience", "moonlight", "remote-desktop"]
+license: "GPL-3.0"
+stars: 45756
+forks: 2663
+watchers: 45756
+open_issues: 192
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2021-12-15T23:38:57Z"
+updated_at: "2027-01-01T06:09:40Z"
+pushed_at: "2026-12-31T21:16:02Z"
+starred_at: "2026-05-12T11:24:37Z"
+domain: "games"

@@ -1,0 +1,21 @@
+full_name: "highlightjs/highlight.js"
+owner: "highlightjs"
+name: "highlight.js"
+url: "https://github.com/highlightjs/highlight.js"
+description: "JavaScript syntax highlighter with zero dependencies."
+homepage: "https://highlightjs.org/"
+language: "JavaScript"
+topics: ["highlighting", "javascript", "language-grammars", "syntax-highlighter", "syntax-highlighting"]
+license: "BSD-3-Clause"
+stars: 25043
+forks: 3806
+watchers: 25043
+open_issues: 82
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2011-01-01T23:47:21Z"
+updated_at: "2027-01-01T04:21:10Z"
+pushed_at: "2027-01-01T06:09:38Z"
+starred_at: "2025-05-28T07:00:14Z"
+domain: "programming-languages"

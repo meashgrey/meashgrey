@@ -1,0 +1,21 @@
+full_name: "micronaut-projects/micronaut-core"
+owner: "micronaut-projects"
+name: "micronaut-core"
+url: "https://github.com/micronaut-projects/micronaut-core"
+description: "Micronaut Application Framework"
+homepage: "http://micronaut.io"
+language: "Java"
+topics: ["cloudnative", "groovy", "java", "kotlin", "microservices", "python", "python3", "serverless"]
+license: "Apache-2.0"
+stars: 6443
+forks: 1260
+watchers: 6443
+open_issues: 698
+fork: false
+archived: false
+default_branch: "5.3.x"
+created_at: "2018-03-07T12:05:08Z"
+updated_at: "2026-12-29T17:31:52Z"
+pushed_at: "2027-01-01T01:46:57Z"
+starred_at: "2025-05-11T11:20:42Z"
+domain: "web"

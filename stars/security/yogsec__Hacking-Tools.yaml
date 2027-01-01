@@ -1,0 +1,21 @@
+full_name: "yogsec/Hacking-Tools"
+owner: "yogsec"
+name: "Hacking-Tools"
+url: "https://github.com/yogsec/Hacking-Tools"
+description: "A curated list of 900+ penetration testing and ethical hacking tools."
+homepage: "https://yogsec.net"
+language: null
+topics: ["awesome", "awesome-list", "awesome-lists", "blue-team", "ctf", "cybersecurity", "ethical-hacking", "hacking-tools", "infosec", "kali-linux", "malware-analysis", "penetration-testing", "reverse-enginnering", "security-tools", "threat-intelligence"]
+license: "MIT"
+stars: 3038
+forks: 476
+watchers: 3038
+open_issues: 19
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-02-13T08:09:05Z"
+updated_at: "2026-12-31T17:49:51Z"
+pushed_at: "2026-12-31T21:58:19Z"
+starred_at: "2026-02-12T08:25:01Z"
+domain: "security"

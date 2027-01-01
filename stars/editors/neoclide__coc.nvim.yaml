@@ -1,0 +1,21 @@
+full_name: "neoclide/coc.nvim"
+owner: "neoclide"
+name: "coc.nvim"
+url: "https://github.com/neoclide/coc.nvim"
+description: "Nodejs extension host for vim & neovim, load extensions like VSCode and host language servers."
+homepage: "https://cocnvim.com/"
+language: "TypeScript"
+topics: ["autocompletion", "language-client", "lsp", "neovim-plugin", "nvim", "vim", "vim-plugin"]
+license: "MIT"
+stars: 25118
+forks: 951
+watchers: 25118
+open_issues: 17
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-05-01T22:39:02Z"
+updated_at: "2026-12-31T14:38:12Z"
+pushed_at: "2026-12-31T16:04:27Z"
+starred_at: "2025-09-27T06:00:29Z"
+domain: "editors"

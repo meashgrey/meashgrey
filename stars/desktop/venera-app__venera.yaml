@@ -1,0 +1,21 @@
+full_name: "venera-app/venera"
+owner: "venera-app"
+name: "venera"
+url: "https://github.com/venera-app/venera"
+description: "A comic app"
+homepage: ""
+language: "Dart"
+topics: ["android-app", "comic", "flutter", "ios-app", "linux", "macos-app", "windows-app"]
+license: "GPL-3.0"
+stars: 11759
+forks: 733
+watchers: 11759
+open_issues: 142
+fork: false
+archived: true
+default_branch: "master"
+created_at: "2024-09-29T08:15:57Z"
+updated_at: "2027-01-01T02:52:19Z"
+pushed_at: "2026-04-05T04:33:33Z"
+starred_at: "2025-04-14T06:29:40Z"
+domain: "desktop"

@@ -1,0 +1,21 @@
+full_name: "Sanofi-Public/SNAC-DB"
+owner: "Sanofi-Public"
+name: "SNAC-DB"
+url: "https://github.com/Sanofi-Public/SNAC-DB"
+description: "Repository containing pipelines developed for the SNAC-DB (Structural NANOBODY® VHH and Antibody Complex Database). SNAC-DB is ML-ready curation of the Protein Data Bank (PDB) for NANOBODY® VHH and antibody complex structures."
+homepage: ""
+language: "Python"
+topics: ["ai", "antibody", "antibody-antigen-interaction", "ml", "nanobody", "nanobody-antigen-interaction", "protein-structure", "structure-prediction"]
+license: "NOASSERTION"
+stars: 38
+forks: 3
+watchers: 38
+open_issues: 4
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-07-11T08:21:07Z"
+updated_at: "2026-09-11T17:30:16Z"
+pushed_at: "2026-06-08T19:14:33Z"
+starred_at: "2026-07-23T08:13:41Z"
+domain: "science"

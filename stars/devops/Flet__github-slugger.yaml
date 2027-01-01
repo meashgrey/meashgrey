@@ -1,0 +1,21 @@
+full_name: "Flet/github-slugger"
+owner: "Flet"
+name: "github-slugger"
+url: "https://github.com/Flet/github-slugger"
+description: ":octocat: Generate a slug just like GitHub does for markdown headings."
+homepage: ""
+language: "JavaScript"
+topics: []
+license: "ISC"
+stars: 415
+forks: 36
+watchers: 415
+open_issues: 4
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-09-22T20:18:01Z"
+updated_at: "2026-12-18T15:40:56Z"
+pushed_at: "2023-09-30T07:31:44Z"
+starred_at: "2026-02-11T15:44:23Z"
+domain: "devops"

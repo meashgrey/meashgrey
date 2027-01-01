@@ -1,0 +1,21 @@
+full_name: "koala73/worldmonitor"
+owner: "koala73"
+name: "worldmonitor"
+url: "https://github.com/koala73/worldmonitor"
+description: "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+homepage: "https://www.worldmonitor.app"
+language: "TypeScript"
+topics: ["agent", "ai", "dashboard", "gemini-cli-extension", "geopolitics", "mcp", "mcp-server", "monitoring", "news", "opensource", "osint", "palantir", "situation"]
+license: "AGPL-3.0"
+stars: 96682
+forks: 14819
+watchers: 96682
+open_issues: 431
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-01-08T17:26:06Z"
+updated_at: "2027-01-01T05:57:52Z"
+pushed_at: "2027-01-01T05:53:41Z"
+starred_at: "2026-02-15T13:40:39Z"
+domain: "ai"

@@ -1,0 +1,21 @@
+full_name: "mfem/mfem"
+owner: "mfem"
+name: "mfem"
+url: "https://github.com/mfem/mfem"
+description: "Lightweight, general, scalable C++ library for finite element methods"
+homepage: "http://mfem.org"
+language: "C++"
+topics: ["amr", "computational-science", "fem", "finite-elements", "high-order", "high-performance-computing", "hpc", "math-physics", "parallel-computing", "radiuss", "scientific-computing"]
+license: "BSD-3-Clause"
+stars: 2332
+forks: 689
+watchers: 2332
+open_issues: 328
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-06-11T21:42:21Z"
+updated_at: "2026-12-30T17:26:55Z"
+pushed_at: "2026-12-31T18:11:05Z"
+starred_at: "2026-09-21T02:01:30Z"
+domain: "science"

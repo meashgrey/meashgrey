@@ -1,0 +1,21 @@
+full_name: "ultraembedded/biriscv"
+owner: "ultraembedded"
+name: "biriscv"
+url: "https://github.com/ultraembedded/biriscv"
+description: "32-bit Superscalar RISC-V CPU"
+homepage: ""
+language: "Verilog"
+topics: ["artix-7", "asic", "branch-prediction", "coremark", "cpu", "fpga", "in-order", "linux", "pipelined-processors", "risc-v", "riscv-linux", "rv32i", "rv32im", "superscalar", "verilator", "verilog", "xilinx"]
+license: "Apache-2.0"
+stars: 1346
+forks: 207
+watchers: 1346
+open_issues: 37
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-02-10T22:38:34Z"
+updated_at: "2026-12-31T02:14:16Z"
+pushed_at: "2021-09-18T17:41:41Z"
+starred_at: "2026-03-04T08:44:21Z"
+domain: "hardware"

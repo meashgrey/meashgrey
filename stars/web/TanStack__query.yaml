@@ -1,0 +1,21 @@
+full_name: "TanStack/query"
+owner: "TanStack"
+name: "query"
+url: "https://github.com/TanStack/query"
+description: "🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query."
+homepage: "https://tanstack.com/query"
+language: "TypeScript"
+topics: ["async", "cache", "data", "fetch", "graphql", "hooks", "query", "react", "rest", "solid", "stale", "stale-while-revalidate", "svelte", "typescript", "update", "vue"]
+license: "MIT"
+stars: 50946
+forks: 4239
+watchers: 50946
+open_issues: 171
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-09-10T19:23:58Z"
+updated_at: "2027-01-01T02:28:30Z"
+pushed_at: "2027-01-01T05:54:08Z"
+starred_at: "2025-04-21T02:25:24Z"
+domain: "web"

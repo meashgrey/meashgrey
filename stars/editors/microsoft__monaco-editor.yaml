@@ -1,0 +1,21 @@
+full_name: "microsoft/monaco-editor"
+owner: "microsoft"
+name: "monaco-editor"
+url: "https://github.com/microsoft/monaco-editor"
+description: "A browser based code editor"
+homepage: "https://microsoft.github.io/monaco-editor/"
+language: "JavaScript"
+topics: ["browser", "editor", "monaco-editor", "typescript", "vscode"]
+license: "MIT"
+stars: 47106
+forks: 4193
+watchers: 47106
+open_issues: 968
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2016-06-07T16:56:31Z"
+updated_at: "2027-01-01T01:45:20Z"
+pushed_at: "2026-12-31T07:52:25Z"
+starred_at: "2025-01-06T15:06:39Z"
+domain: "editors"

@@ -1,0 +1,21 @@
+full_name: "VSCodeVim/Vim"
+owner: "VSCodeVim"
+name: "Vim"
+url: "https://github.com/VSCodeVim/Vim"
+description: ":star: Vim for Visual Studio Code"
+homepage: "http://aka.ms/vscodevim"
+language: "TypeScript"
+topics: ["keybindings", "typescript", "vim", "vscode", "vscode-extension"]
+license: "MIT"
+stars: 15226
+forks: 1479
+watchers: 15226
+open_issues: 1930
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-11-12T09:02:23Z"
+updated_at: "2026-12-31T09:42:36Z"
+pushed_at: "2026-12-31T18:23:36Z"
+starred_at: "2025-03-11T09:38:30Z"
+domain: "editors"

@@ -1,0 +1,21 @@
+full_name: "carp-lang/Carp"
+owner: "carp-lang"
+name: "Carp"
+url: "https://github.com/carp-lang/Carp"
+description: "A statically typed lisp, without a GC, for real-time applications."
+homepage: ""
+language: "Haskell"
+topics: ["functional", "functional-programming", "game-development", "gamedev", "games", "language", "lisp", "repl", "static", "typed"]
+license: "Apache-2.0"
+stars: 6143
+forks: 194
+watchers: 6143
+open_issues: 171
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2016-01-11T12:54:09Z"
+updated_at: "2026-12-31T11:24:24Z"
+pushed_at: "2026-12-21T11:47:15Z"
+starred_at: "2026-01-11T11:56:59Z"
+domain: "programming-languages"

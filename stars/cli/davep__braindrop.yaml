@@ -1,0 +1,21 @@
+full_name: "davep/braindrop"
+owner: "davep"
+name: "braindrop"
+url: "https://github.com/davep/braindrop"
+description: "A terminal-based client for raindrop.io"
+homepage: "https://pypi.org/project/braindrop/"
+language: "Python"
+topics: ["bookmarking", "bookmarking-app", "bookmarks", "bookmarks-manager", "chui", "python", "python3", "raindrop", "raindrop-api", "raindrop-io", "terminal", "terminal-based", "textual", "tui"]
+license: "GPL-3.0"
+stars: 176
+forks: 6
+watchers: 176
+open_issues: 5
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-11-28T09:17:39Z"
+updated_at: "2026-12-08T02:57:55Z"
+pushed_at: "2026-12-03T10:35:31Z"
+starred_at: "2025-05-15T04:02:55Z"
+domain: "cli"

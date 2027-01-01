@@ -1,0 +1,21 @@
+full_name: "stevearc/conform.nvim"
+owner: "stevearc"
+name: "conform.nvim"
+url: "https://github.com/stevearc/conform.nvim"
+description: "Lightweight yet powerful formatter plugin for Neovim"
+homepage: ""
+language: "Lua"
+topics: ["neovim", "neovim-plugin", "nvim", "nvim-plugin"]
+license: "MIT"
+stars: 5519
+forks: 343
+watchers: 5519
+open_issues: 109
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2023-08-25T03:31:42Z"
+updated_at: "2026-12-29T21:51:27Z"
+pushed_at: "2026-12-13T15:30:27Z"
+starred_at: "2025-09-27T01:46:31Z"
+domain: "editors"

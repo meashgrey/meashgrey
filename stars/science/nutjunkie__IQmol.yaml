@@ -1,0 +1,21 @@
+full_name: "nutjunkie/IQmol"
+owner: "nutjunkie"
+name: "IQmol"
+url: "https://github.com/nutjunkie/IQmol"
+description: "IQmol is an open source molecular editor and visualization package"
+homepage: ""
+language: "C++"
+topics: []
+license: "GPL-3.0"
+stars: 109
+forks: 47
+watchers: 109
+open_issues: 45
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2012-10-23T23:35:23Z"
+updated_at: "2026-09-22T19:57:23Z"
+pushed_at: "2022-12-15T10:25:22Z"
+starred_at: "2026-06-16T23:31:37Z"
+domain: "science"

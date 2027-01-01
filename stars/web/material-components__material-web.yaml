@@ -1,0 +1,21 @@
+full_name: "material-components/material-web"
+owner: "material-components"
+name: "material-web"
+url: "https://github.com/material-components/material-web"
+description: "Material Design Web Components"
+homepage: "https://material-web.dev"
+language: "SCSS"
+topics: ["component-", "design-system", "lit", "lit-element", "lit-html", "material", "material-design", "material-you", "material3", "web", "web-components"]
+license: "Apache-2.0"
+stars: 11584
+forks: 1187
+watchers: 11584
+open_issues: 208
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2018-03-27T21:46:51Z"
+updated_at: "2026-12-31T20:02:08Z"
+pushed_at: "2026-12-30T01:23:00Z"
+starred_at: "2025-03-06T12:15:25Z"
+domain: "web"

@@ -1,0 +1,21 @@
+full_name: "SerenityOS/serenity"
+owner: "SerenityOS"
+name: "serenity"
+url: "https://github.com/SerenityOS/serenity"
+description: "The Serenity Operating System 🐞"
+homepage: "https://serenityos.org"
+language: "C++"
+topics: ["browser", "c-plus-plus", "desktop-environment", "kernel", "operating-system", "os", "unix"]
+license: "BSD-2-Clause"
+stars: 34136
+forks: 3420
+watchers: 34136
+open_issues: 768
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-12-02T19:28:41Z"
+updated_at: "2026-12-31T22:55:18Z"
+pushed_at: "2026-12-31T21:54:13Z"
+starred_at: "2025-05-21T15:40:07Z"
+domain: "systems"

@@ -1,0 +1,21 @@
+full_name: "rattle-foundation/rattle"
+owner: "rattle-foundation"
+name: "rattle"
+url: "https://github.com/rattle-foundation/rattle"
+description: "The Rattle programming language (rattle-lang), continued by the Rattle Foundation: Rust-like, with a compiler and a proof assistant (AnTT) that check that your code keeps its promises. Formal verification, with downloads for Linux and Windows. Independent community project, not affiliated with Anthropic."
+homepage: "https://rattlefoundation.org"
+language: "Rust"
+topics: ["ai-coding", "antt", "compiler", "dependent-types", "formal-methods", "formal-verification", "good-first-issue", "memory-safety", "open-source", "programming-language", "proof-assistant", "rattle", "rattle-lang", "rattle-language", "rust", "systems-programming", "theorem-proving", "type-theory", "verification", "verified-compiler"]
+license: "Apache-2.0"
+stars: 157
+forks: 58
+watchers: 157
+open_issues: 120
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-12-22T11:49:49Z"
+updated_at: "2027-01-01T04:45:05Z"
+pushed_at: "2027-01-01T05:52:35Z"
+starred_at: "2026-12-25T04:41:04Z"
+domain: "programming-languages"

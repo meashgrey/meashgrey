@@ -1,0 +1,21 @@
+full_name: "dirkschumacher/llr"
+owner: "dirkschumacher"
+name: "llr"
+url: "https://github.com/dirkschumacher/llr"
+description: "Lisp-like-R: A clojure inspired lisp that compiles to R in R"
+homepage: ""
+language: "R"
+topics: ["language", "lisp", "lisp-dialect", "r"]
+license: "NOASSERTION"
+stars: 206
+forks: 15
+watchers: 206
+open_issues: 17
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-07-09T05:59:17Z"
+updated_at: "2026-12-06T05:59:20Z"
+pushed_at: "2021-12-03T13:42:07Z"
+starred_at: "2026-01-11T11:59:12Z"
+domain: "programming-languages"

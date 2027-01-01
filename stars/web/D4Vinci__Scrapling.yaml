@@ -1,0 +1,21 @@
+full_name: "D4Vinci/Scrapling"
+owner: "D4Vinci"
+name: "Scrapling"
+url: "https://github.com/D4Vinci/Scrapling"
+description: "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev"
+homepage: "https://scrapling.readthedocs.io/en/latest/"
+language: "Python"
+topics: ["ai", "ai-scraping", "automation", "crawler", "crawling", "crawling-python", "data", "data-extraction", "mcp", "mcp-server", "playwright", "python", "scraping", "selectors", "stealth", "web-scraper", "web-scraping", "web-scraping-python", "webscraping", "xpath"]
+license: "BSD-3-Clause"
+stars: 111239
+forks: 11747
+watchers: 111239
+open_issues: 24
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-10-13T20:29:53Z"
+updated_at: "2027-01-01T05:50:46Z"
+pushed_at: "2026-12-31T22:11:19Z"
+starred_at: "2026-02-26T01:48:56Z"
+domain: "web"

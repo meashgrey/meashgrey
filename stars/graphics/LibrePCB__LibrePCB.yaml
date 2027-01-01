@@ -1,0 +1,21 @@
+full_name: "LibrePCB/LibrePCB"
+owner: "LibrePCB"
+name: "LibrePCB"
+url: "https://github.com/LibrePCB/LibrePCB"
+description: "A powerful, innovative and intuitive EDA suite for everyone!"
+homepage: "https://librepcb.org"
+language: "C++"
+topics: ["cad", "eda", "electronics", "hacktoberfest", "linux", "macos", "pcb", "qt", "schematic", "unix", "windows"]
+license: "GPL-3.0"
+stars: 3125
+forks: 359
+watchers: 3125
+open_issues: 230
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-06-19T17:21:08Z"
+updated_at: "2027-01-01T03:34:47Z"
+pushed_at: "2026-12-31T12:15:26Z"
+starred_at: "2026-06-20T00:25:01Z"
+domain: "graphics"

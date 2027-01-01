@@ -1,0 +1,21 @@
+full_name: "xai-org/grok-build"
+owner: "xai-org"
+name: "grok-build"
+url: "https://github.com/xai-org/grok-build"
+description: "SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible."
+homepage: ""
+language: "Rust"
+topics: []
+license: "Apache-2.0"
+stars: 28498
+forks: 5335
+watchers: 28498
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-07-14T20:04:23Z"
+updated_at: "2027-01-01T05:46:00Z"
+pushed_at: "2026-09-29T16:57:13Z"
+starred_at: "2026-07-17T06:39:18Z"
+domain: "ai"

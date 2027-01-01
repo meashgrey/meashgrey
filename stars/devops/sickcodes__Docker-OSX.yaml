@@ -1,0 +1,21 @@
+full_name: "sickcodes/Docker-OSX"
+owner: "sickcodes"
+name: "Docker-OSX"
+url: "https://github.com/sickcodes/Docker-OSX"
+description: "Run macOS VM in a Docker! Run near native OSX-KVM in Docker! X11 Forwarding! CI/CD for OS X Security Research! Docker mac Containers."
+homepage: "https://hub.docker.com/r/sickcodes/docker-osx"
+language: "Shell"
+topics: ["container", "docker", "docker-osx", "kvm", "macos", "os", "osx", "osx-kvm", "x", "x11"]
+license: "GPL-3.0"
+stars: 53047
+forks: 2870
+watchers: 53047
+open_issues: 420
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-06-04T11:01:37Z"
+updated_at: "2026-12-31T20:39:02Z"
+pushed_at: "2025-11-11T05:23:57Z"
+starred_at: "2024-08-28T05:56:42Z"
+domain: "devops"

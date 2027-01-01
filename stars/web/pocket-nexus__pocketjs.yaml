@@ -1,0 +1,21 @@
+full_name: "pocket-nexus/pocketjs"
+owner: "pocket-nexus"
+name: "pocketjs"
+url: "https://github.com/pocket-nexus/pocketjs"
+description: "Bringing modern JavaScript UI everywhere: an open-source native UI runtime with SolidJS built in by default and an open Adapter SDK for bringing modern JavaScript frameworks to devices of all shapes, sizes, and capabilities."
+homepage: "https://pocketjs.dev"
+language: "TypeScript"
+topics: ["embedded-ui", "flexbox", "frontend", "homebrew", "javascript", "jsx", "microts", "native-ui", "nintendo-3ds", "pocket3d", "ps-vita", "psp", "quickjs", "rust", "solidjs", "tailwindcss", "typescript", "vue", "vue-vapor", "webassembly"]
+license: "MIT"
+stars: 2238
+forks: 124
+watchers: 2238
+open_issues: 99
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-07-03T07:28:28Z"
+updated_at: "2026-12-31T01:26:01Z"
+pushed_at: "2026-12-28T08:42:14Z"
+starred_at: "2026-10-12T18:02:13Z"
+domain: "web"

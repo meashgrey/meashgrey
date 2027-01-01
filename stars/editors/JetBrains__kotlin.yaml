@@ -1,0 +1,21 @@
+full_name: "JetBrains/kotlin"
+owner: "JetBrains"
+name: "kotlin"
+url: "https://github.com/JetBrains/kotlin"
+description: "The Kotlin Programming Language. "
+homepage: "https://kotlinlang.org"
+language: "Kotlin"
+topics: ["compiler", "gradle-plugin", "intellij-plugin", "kotlin", "kotlin-library", "maven-plugin", "programming-language", "wasm", "webassembly"]
+license: null
+stars: 53757
+forks: 6538
+watchers: 53757
+open_issues: 605
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2012-02-13T17:29:58Z"
+updated_at: "2027-01-01T05:22:15Z"
+pushed_at: "2027-01-01T04:10:59Z"
+starred_at: "2025-10-24T03:14:42Z"
+domain: "editors"

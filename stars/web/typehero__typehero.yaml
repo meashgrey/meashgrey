@@ -1,0 +1,21 @@
+full_name: "typehero/typehero"
+owner: "typehero"
+name: "typehero"
+url: "https://github.com/typehero/typehero"
+description: "Connect, collaborate, and grow with a community of TypeScript developers"
+homepage: "https://typehero.dev"
+language: "TypeScript"
+topics: ["hacktoberfest", "nextjs", "prisma", "react", "typescript"]
+license: "AGPL-3.0"
+stars: 6636
+forks: 471
+watchers: 6636
+open_issues: 47
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-05-27T20:46:30Z"
+updated_at: "2026-12-29T17:55:43Z"
+pushed_at: "2026-11-21T20:20:14Z"
+starred_at: "2025-03-31T02:08:16Z"
+domain: "web"

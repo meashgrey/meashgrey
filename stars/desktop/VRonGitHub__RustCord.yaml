@@ -1,0 +1,21 @@
+full_name: "VRonGitHub/RustCord"
+owner: "VRonGitHub"
+name: "RustCord"
+url: "https://github.com/VRonGitHub/RustCord"
+description: "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine."
+homepage: "https://rustcord.app/"
+language: "Rust"
+topics: ["desktop-app", "discord", "discord-client", "egui", "electron-alternative", "lightweight", "linux", "macos", "native-app", "rust", "windows"]
+license: "NOASSERTION"
+stars: 1595
+forks: 201
+watchers: 1595
+open_issues: 78
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-12-02T18:00:25Z"
+updated_at: "2027-01-01T05:31:37Z"
+pushed_at: "2027-01-01T06:08:19Z"
+starred_at: "2026-12-06T14:02:58Z"
+domain: "desktop"

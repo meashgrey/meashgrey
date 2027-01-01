@@ -1,0 +1,21 @@
+full_name: "picrin-scheme/picrin"
+owner: "picrin-scheme"
+name: "picrin"
+url: "https://github.com/picrin-scheme/picrin"
+description: "lightweight scheme interpreter"
+homepage: ""
+language: "Scheme"
+topics: ["c", "interpreter", "scheme", "scheme-interpreter"]
+license: "MIT"
+stars: 422
+forks: 35
+watchers: 422
+open_issues: 0
+fork: false
+archived: true
+default_branch: "master"
+created_at: "2013-10-19T18:16:47Z"
+updated_at: "2026-08-20T20:52:33Z"
+pushed_at: "2024-03-26T01:20:50Z"
+starred_at: "2025-02-17T01:25:22Z"
+domain: "programming-languages"

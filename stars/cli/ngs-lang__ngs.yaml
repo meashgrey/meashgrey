@@ -1,0 +1,21 @@
+full_name: "ngs-lang/ngs"
+owner: "ngs-lang"
+name: "ngs"
+url: "https://github.com/ngs-lang/ngs"
+description: "Next Generation Shell (NGS)"
+homepage: "https://ngs-lang.org/"
+language: "C"
+topics: ["programming-language", "shell"]
+license: "GPL-3.0"
+stars: 1523
+forks: 50
+watchers: 1523
+open_issues: 291
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2013-09-27T06:33:02Z"
+updated_at: "2026-12-23T05:50:25Z"
+pushed_at: "2026-12-13T15:28:35Z"
+starred_at: "2026-04-08T15:29:23Z"
+domain: "cli"

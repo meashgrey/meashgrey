@@ -1,0 +1,21 @@
+full_name: "steshaw/plt"
+owner: "steshaw"
+name: "plt"
+url: "https://github.com/steshaw/plt"
+description: "Programming Language Theory λΠ"
+homepage: "https://steshaw.org/plt/"
+language: "CSS"
+topics: ["category-theory", "functional-programming", "logic", "programming-languages", "proof-theory", "type-theory"]
+license: null
+stars: 5376
+forks: 343
+watchers: 5376
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2013-07-30T23:48:44Z"
+updated_at: "2026-12-25T11:34:42Z"
+pushed_at: "2024-12-02T01:47:27Z"
+starred_at: "2024-12-30T02:35:24Z"
+domain: "programming-languages"

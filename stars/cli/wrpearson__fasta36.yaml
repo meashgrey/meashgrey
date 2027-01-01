@@ -1,0 +1,21 @@
+full_name: "wrpearson/fasta36"
+owner: "wrpearson"
+name: "fasta36"
+url: "https://github.com/wrpearson/fasta36"
+description: "Git repository for FASTA36 sequence comparison software"
+homepage: ""
+language: "C"
+topics: []
+license: "Apache-2.0"
+stars: 136
+forks: 19
+watchers: 136
+open_issues: 7
+fork: false
+archived: false
+default_branch: "v36.3.8"
+created_at: "2014-09-23T14:30:42Z"
+updated_at: "2026-11-02T18:53:25Z"
+pushed_at: "2026-11-02T18:53:21Z"
+starred_at: "2026-07-16T05:36:50Z"
+domain: "cli"

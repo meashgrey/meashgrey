@@ -1,0 +1,21 @@
+full_name: "edrlab/thorium-reader"
+owner: "edrlab"
+name: "thorium-reader"
+url: "https://github.com/edrlab/thorium-reader"
+description: "A cross platform desktop reading app, based on the Readium Desktop toolkit"
+homepage: "https://www.edrlab.org/software/thorium-reader/"
+language: "TypeScript"
+topics: ["electron", "epub", "epub-reader", "epub3", "lcp", "opds", "opds-feed", "react", "reader", "redux", "typescript"]
+license: "BSD-3-Clause"
+stars: 3011
+forks: 271
+watchers: 3011
+open_issues: 200
+fork: false
+archived: false
+default_branch: "develop"
+created_at: "2017-03-20T10:57:56Z"
+updated_at: "2027-01-01T01:14:41Z"
+pushed_at: "2026-12-31T23:30:43Z"
+starred_at: "2026-04-21T08:25:41Z"
+domain: "writing"

@@ -1,0 +1,21 @@
+full_name: "marko-js/marko"
+owner: "marko-js"
+name: "marko"
+url: "https://github.com/marko-js/marko"
+description: "A declarative, HTML-based language that makes building web apps fun"
+homepage: "https://markojs.com"
+language: "JavaScript"
+topics: ["client-side-rendering", "dom", "frontend", "isomorphic", "javascript", "nodejs", "server-side-rendering", "ui-components", "vdom"]
+license: "MIT"
+stars: 14497
+forks: 665
+watchers: 14497
+open_issues: 20
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2014-01-07T23:58:21Z"
+updated_at: "2026-12-31T11:18:14Z"
+pushed_at: "2027-01-01T05:48:37Z"
+starred_at: "2025-07-04T16:35:54Z"
+domain: "web"

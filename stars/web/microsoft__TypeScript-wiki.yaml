@@ -1,0 +1,21 @@
+full_name: "microsoft/TypeScript-wiki"
+owner: "microsoft"
+name: "TypeScript-wiki"
+url: "https://github.com/microsoft/TypeScript-wiki"
+description: "A repository to make changes to the TypeScript Wiki on GitHub"
+homepage: "https://github.com/Microsoft/TypeScript/wiki"
+language: "JavaScript"
+topics: []
+license: "CC-BY-4.0"
+stars: 759
+forks: 314
+watchers: 759
+open_issues: 20
+fork: false
+archived: true
+default_branch: "main"
+created_at: "2015-01-22T23:52:38Z"
+updated_at: "2026-12-12T04:59:38Z"
+pushed_at: "2026-12-10T20:51:27Z"
+starred_at: "2025-06-08T11:35:14Z"
+domain: "web"

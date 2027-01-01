@@ -1,0 +1,21 @@
+full_name: "yarnpkg/yarn"
+owner: "yarnpkg"
+name: "yarn"
+url: "https://github.com/yarnpkg/yarn"
+description: "The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/zpm"
+homepage: "https://classic.yarnpkg.com"
+language: "JavaScript"
+topics: ["javascript", "npm", "package-manager", "yarn"]
+license: "NOASSERTION"
+stars: 41442
+forks: 2688
+watchers: 41442
+open_issues: 2057
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2016-01-19T17:39:16Z"
+updated_at: "2026-12-31T20:18:14Z"
+pushed_at: "2026-05-12T11:09:42Z"
+starred_at: "2025-04-21T06:03:34Z"
+domain: "devtools"

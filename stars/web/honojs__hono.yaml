@@ -1,0 +1,21 @@
+full_name: "honojs/hono"
+owner: "honojs"
+name: "hono"
+url: "https://github.com/honojs/hono"
+description: "Web framework built on Web Standards"
+homepage: "https://hono.dev"
+language: "TypeScript"
+topics: ["aws-lambda", "bun", "cloudflare", "cloudflare-workers", "deno", "npm", "router", "typescript", "web-framework"]
+license: "MIT"
+stars: 33775
+forks: 1673
+watchers: 33775
+open_issues: 419
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-12-14T20:05:30Z"
+updated_at: "2027-01-01T05:32:17Z"
+pushed_at: "2027-01-01T04:55:38Z"
+starred_at: "2025-04-05T07:09:58Z"
+domain: "web"

@@ -1,0 +1,21 @@
+full_name: "JessicaTegner/pypandoc"
+owner: "JessicaTegner"
+name: "pypandoc"
+url: "https://github.com/JessicaTegner/pypandoc"
+description: "Thin wrapper for \"pandoc\" (MIT)"
+homepage: "http://pypi.python.org/pypi/pypandoc/"
+language: "Python"
+topics: ["formatting", "hacktoberfest", "hacktoberfest2022", "html", "markdown", "pandoc", "pdf", "pdf-generation", "pypandoc", "python"]
+license: "MIT"
+stars: 1160
+forks: 124
+watchers: 1160
+open_issues: 39
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2011-11-16T09:21:06Z"
+updated_at: "2026-12-31T10:49:15Z"
+pushed_at: "2026-10-22T04:57:12Z"
+starred_at: "2025-06-12T15:09:19Z"
+domain: "data-science"

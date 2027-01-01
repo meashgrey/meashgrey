@@ -1,0 +1,21 @@
+full_name: "zeronsh/zeron"
+owner: "zeronsh"
+name: "zeron"
+url: "https://github.com/zeronsh/zeron"
+description: "A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents."
+homepage: "https://zeron.sh"
+language: "Rust"
+topics: ["ai", "claude-code", "codex", "coding-agent", "cursor", "developer-tools", "gpui", "local-first", "open-source", "rust"]
+license: "MIT"
+stars: 4034
+forks: 431
+watchers: 4034
+open_issues: 398
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-07-20T15:04:04Z"
+updated_at: "2027-01-01T05:01:33Z"
+pushed_at: "2026-12-31T20:17:16Z"
+starred_at: "2026-09-29T08:31:08Z"
+domain: "ai"

@@ -1,0 +1,21 @@
+full_name: "openssl/openssl"
+owner: "openssl"
+name: "openssl"
+url: "https://github.com/openssl/openssl"
+description: "General purpose TLS and crypto library"
+homepage: "https://openssl-library.org/"
+language: "C"
+topics: ["cryptography", "decryption", "encryption", "openssl", "ssl", "tls"]
+license: "Apache-2.0"
+stars: 31837
+forks: 11800
+watchers: 31837
+open_issues: 1963
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2013-01-15T22:34:48Z"
+updated_at: "2026-12-31T22:38:37Z"
+pushed_at: "2026-12-31T23:01:31Z"
+starred_at: "2025-01-06T10:29:45Z"
+domain: "security"

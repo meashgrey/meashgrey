@@ -1,0 +1,21 @@
+full_name: "golang/go"
+owner: "golang"
+name: "go"
+url: "https://github.com/golang/go"
+description: "The Go programming language"
+homepage: "https://go.dev"
+language: "Go"
+topics: ["go", "golang", "language", "programming-language"]
+license: "BSD-3-Clause"
+stars: 138805
+forks: 19627
+watchers: 138805
+open_issues: 10430
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-08-19T04:33:40Z"
+updated_at: "2027-01-01T05:49:49Z"
+pushed_at: "2026-12-31T02:25:52Z"
+starred_at: "2024-11-21T11:35:35Z"
+domain: "programming-languages"

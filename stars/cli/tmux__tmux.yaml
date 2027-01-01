@@ -1,0 +1,21 @@
+full_name: "tmux/tmux"
+owner: "tmux"
+name: "tmux"
+url: "https://github.com/tmux/tmux"
+description: "tmux source code"
+homepage: ""
+language: "C"
+topics: []
+license: "ISC"
+stars: 51163
+forks: 3143
+watchers: 51163
+open_issues: 32
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-06-03T23:32:55Z"
+updated_at: "2027-01-01T06:02:06Z"
+pushed_at: "2026-12-31T16:01:17Z"
+starred_at: "2025-10-19T14:26:57Z"
+domain: "cli"

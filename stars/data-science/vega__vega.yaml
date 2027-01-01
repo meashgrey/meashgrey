@@ -1,0 +1,21 @@
+full_name: "vega/vega"
+owner: "vega"
+name: "vega"
+url: "https://github.com/vega/vega"
+description: "A visualization grammar."
+homepage: "https://vega.github.io/vega"
+language: "JavaScript"
+topics: ["canvas", "d3", "svg", "vega", "visualization", "visualization-grammar"]
+license: "BSD-3-Clause"
+stars: 12088
+forks: 1671
+watchers: 12088
+open_issues: 599
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2013-02-03T18:36:30Z"
+updated_at: "2027-01-01T02:54:13Z"
+pushed_at: "2026-12-31T23:13:33Z"
+starred_at: "2025-11-24T11:31:58Z"
+domain: "data-science"

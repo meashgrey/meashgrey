@@ -1,0 +1,21 @@
+full_name: "mattfbacon/typst-bot"
+owner: "mattfbacon"
+name: "typst-bot"
+url: "https://github.com/mattfbacon/typst-bot"
+description: "A discord bot to render Typst code"
+homepage: ""
+language: "Rust"
+topics: []
+license: "AGPL-3.0"
+stars: 111
+forks: 24
+watchers: 111
+open_issues: 4
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-03-22T08:24:36Z"
+updated_at: "2026-12-30T09:31:54Z"
+pushed_at: "2026-09-18T16:53:16Z"
+starred_at: "2026-12-25T17:57:35Z"
+domain: "graphics"

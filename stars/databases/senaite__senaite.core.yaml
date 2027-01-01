@@ -1,0 +1,21 @@
+full_name: "senaite/senaite.core"
+owner: "senaite"
+name: "senaite.core"
+url: "https://github.com/senaite/senaite.core"
+description: "Enterprise Open Source Laboratory System (LIMS)"
+homepage: "https://senaite.com"
+language: "JavaScript"
+topics: ["lims", "plone", "senaite", "zodb", "zope"]
+license: "GPL-2.0"
+stars: 424
+forks: 229
+watchers: 424
+open_issues: 81
+fork: false
+archived: false
+default_branch: "2.x"
+created_at: "2016-02-16T13:57:26Z"
+updated_at: "2026-12-30T16:35:30Z"
+pushed_at: "2026-12-31T08:22:47Z"
+starred_at: "2026-06-20T08:16:24Z"
+domain: "databases"

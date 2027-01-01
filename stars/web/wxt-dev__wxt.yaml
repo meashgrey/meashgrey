@@ -1,0 +1,21 @@
+full_name: "wxt-dev/wxt"
+owner: "wxt-dev"
+name: "wxt"
+url: "https://github.com/wxt-dev/wxt"
+description: "⚡ Next-gen Web Extension Framework"
+homepage: "https://wxt.dev"
+language: "TypeScript"
+topics: ["build-tool", "chrome-extensions", "dev-server", "hmr", "wxt"]
+license: "MIT"
+stars: 10893
+forks: 633
+watchers: 10893
+open_issues: 170
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-06-25T15:48:11Z"
+updated_at: "2026-12-31T17:56:31Z"
+pushed_at: "2026-12-31T12:20:17Z"
+starred_at: "2025-07-09T09:09:32Z"
+domain: "web"

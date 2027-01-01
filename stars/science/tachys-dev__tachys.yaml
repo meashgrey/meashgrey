@@ -1,0 +1,21 @@
+full_name: "tachys-dev/tachys"
+owner: "tachys-dev"
+name: "tachys"
+url: "https://github.com/tachys-dev/tachys"
+description: "Variational Monte Carlo for quantum many-body systems"
+homepage: "https://tachys.org/"
+language: "Python"
+topics: ["neural-networks-quantum-states", "quantum-mechanics", "strongly-correlated-systems", "variational-monte-carlo"]
+license: "Apache-2.0"
+stars: 24
+forks: 2
+watchers: 24
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-06-29T15:54:59Z"
+updated_at: "2026-12-30T07:10:30Z"
+pushed_at: "2026-12-17T17:59:14Z"
+starred_at: "2026-12-30T07:10:30Z"
+domain: "science"

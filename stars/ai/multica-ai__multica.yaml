@@ -1,0 +1,21 @@
+full_name: "multica-ai/multica"
+owner: "multica-ai"
+name: "multica"
+url: "https://github.com/multica-ai/multica"
+description: "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable."
+homepage: "https://multica.ai"
+language: "Go"
+topics: []
+license: "NOASSERTION"
+stars: 62624
+forks: 8213
+watchers: 62624
+open_issues: 2491
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-01-13T17:59:46Z"
+updated_at: "2027-01-01T05:54:34Z"
+pushed_at: "2027-01-01T05:08:05Z"
+starred_at: "2026-09-28T10:33:30Z"
+domain: "ai"

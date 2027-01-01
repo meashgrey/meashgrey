@@ -1,0 +1,21 @@
+full_name: "dsherret/ts-ast-viewer"
+owner: "dsherret"
+name: "ts-ast-viewer"
+url: "https://github.com/dsherret/ts-ast-viewer"
+description: "TypeScript AST viewer"
+homepage: "https://ts-ast-viewer.com"
+language: "TypeScript"
+topics: []
+license: "MIT"
+stars: 1364
+forks: 103
+watchers: 1364
+open_issues: 19
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2017-10-27T02:49:20Z"
+updated_at: "2026-12-21T12:57:30Z"
+pushed_at: "2026-12-29T19:14:51Z"
+starred_at: "2026-03-05T02:10:58Z"
+domain: "programming-languages"

@@ -1,0 +1,21 @@
+full_name: "juliansteenbakker/flutter_secure_storage"
+owner: "juliansteenbakker"
+name: "flutter_secure_storage"
+url: "https://github.com/juliansteenbakker/flutter_secure_storage"
+description: "A Flutter plugin for securely storing sensitive data using encrypted storage."
+homepage: "https://pub.dev/packages/flutter_secure_storage"
+language: "C++"
+topics: ["dart", "dartlang", "flutter", "flutter-plugin"]
+license: "BSD-3-Clause"
+stars: 1294
+forks: 561
+watchers: 1294
+open_issues: 40
+fork: false
+archived: false
+default_branch: "develop"
+created_at: "2017-08-26T05:08:27Z"
+updated_at: "2026-12-25T11:38:04Z"
+pushed_at: "2026-12-23T09:22:02Z"
+starred_at: "2026-12-11T15:03:49Z"
+domain: "mobile"

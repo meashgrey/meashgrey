@@ -1,0 +1,21 @@
+full_name: "rachartier/tiny-inline-diagnostic.nvim"
+owner: "rachartier"
+name: "tiny-inline-diagnostic.nvim"
+url: "https://github.com/rachartier/tiny-inline-diagnostic.nvim"
+description: "A Neovim plugin for displaying inline diagnostic messages with customizable styles and icons."
+homepage: ""
+language: "Lua"
+topics: ["lua", "neovim", "neovim-plugin", "nvim", "nvim-lua", "nvim-plugin"]
+license: "MIT"
+stars: 1760
+forks: 37
+watchers: 1760
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-06-29T14:13:21Z"
+updated_at: "2026-12-31T14:39:20Z"
+pushed_at: "2026-12-10T10:58:47Z"
+starred_at: "2025-09-27T15:19:23Z"
+domain: "editors"

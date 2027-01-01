@@ -1,0 +1,21 @@
+full_name: "cetz-package/cetz-plot"
+owner: "cetz-package"
+name: "cetz-plot"
+url: "https://github.com/cetz-package/cetz-plot"
+description: "Create Plots and Charts with CeTZ"
+homepage: ""
+language: "Typst"
+topics: ["cetz", "charts", "plotting", "typst"]
+license: "LGPL-3.0"
+stars: 297
+forks: 12
+watchers: 297
+open_issues: 62
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2024-05-23T21:03:26Z"
+updated_at: "2026-12-28T11:22:27Z"
+pushed_at: "2026-05-25T17:28:15Z"
+starred_at: "2026-06-11T07:30:05Z"
+domain: "data-science"

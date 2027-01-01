@@ -1,0 +1,21 @@
+full_name: "nestjs/nest"
+owner: "nestjs"
+name: "nest"
+url: "https://github.com/nestjs/nest"
+description: "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀"
+homepage: "https://nestjs.com"
+language: "TypeScript"
+topics: ["framework", "hacktoberfest", "javascript", "javascript-framework", "microservices", "nest", "nestjs", "node", "nodejs", "nodejs-framework", "typescript", "typescript-framework", "websockets"]
+license: "MIT"
+stars: 77552
+forks: 8633
+watchers: 77552
+open_issues: 77
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-02-04T20:12:52Z"
+updated_at: "2027-01-01T05:51:47Z"
+pushed_at: "2027-01-01T00:58:01Z"
+starred_at: "2024-12-30T10:31:05Z"
+domain: "web"

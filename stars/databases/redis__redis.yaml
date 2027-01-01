@@ -1,0 +1,21 @@
+full_name: "redis/redis"
+owner: "redis"
+name: "redis"
+url: "https://github.com/redis/redis"
+description: "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine."
+homepage: "http://redis.io"
+language: "C"
+topics: ["cache", "caching", "database", "distributed-systems", "in-memory", "in-memory-database", "json", "key-value", "key-value-store", "message-broker", "message-queue", "no-sql", "nosql", "open-source", "real-time", "realtime", "redis", "time-series", "vector-databases", "vector-search"]
+license: "NOASSERTION"
+stars: 78247
+forks: 25013
+watchers: 78247
+open_issues: 3272
+fork: false
+archived: false
+default_branch: "unstable"
+created_at: "2009-03-21T22:32:25Z"
+updated_at: "2027-01-01T06:06:20Z"
+pushed_at: "2026-12-30T11:47:26Z"
+starred_at: "2025-05-25T03:06:10Z"
+domain: "databases"

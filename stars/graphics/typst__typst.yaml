@@ -1,0 +1,21 @@
+full_name: "typst/typst"
+owner: "typst"
+name: "typst"
+url: "https://github.com/typst/typst"
+description: "A markup-based typesetting system that is powerful and easy to learn."
+homepage: "https://typst.app"
+language: "Rust"
+topics: ["compiler", "markup", "typesetting", "typst"]
+license: "Apache-2.0"
+stars: 58211
+forks: 1873
+watchers: 58211
+open_issues: 1385
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-09-24T21:41:56Z"
+updated_at: "2027-01-01T05:16:27Z"
+pushed_at: "2027-01-01T05:06:15Z"
+starred_at: "2024-11-28T15:23:16Z"
+domain: "graphics"

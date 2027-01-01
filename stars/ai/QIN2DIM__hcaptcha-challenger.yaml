@@ -1,0 +1,21 @@
+full_name: "QIN2DIM/hcaptcha-challenger"
+owner: "QIN2DIM"
+name: "hcaptcha-challenger"
+url: "https://github.com/QIN2DIM/hcaptcha-challenger"
+description: "🥂 Gracefully face hCaptcha challenge with multimodal large language model."
+homepage: ""
+language: "Python"
+topics: ["agent", "ai-agents", "captcha", "captcha-solver", "captcha-solving", "chatgpt", "clip", "gemini", "hcaptcha", "hcaptcha-solver", "llm", "openai", "playwright", "yolo"]
+license: "GPL-3.0"
+stars: 2631
+forks: 457
+watchers: 2631
+open_issues: 43
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-02-15T07:08:12Z"
+updated_at: "2026-12-31T23:14:30Z"
+pushed_at: "2026-11-17T06:51:20Z"
+starred_at: "2026-04-30T03:43:21Z"
+domain: "ai"

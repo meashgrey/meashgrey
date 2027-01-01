@@ -1,0 +1,21 @@
+full_name: "assertj/assertj"
+owner: "assertj"
+name: "assertj"
+url: "https://github.com/assertj/assertj"
+description: "Fluent testing assertions for Java and the JVM"
+homepage: "https://assertj.github.io/doc/"
+language: "Java"
+topics: ["assertions", "assertj", "groovy", "hacktoberfest", "java", "kotlin", "testing", "typed-assertions"]
+license: "Apache-2.0"
+stars: 2851
+forks: 818
+watchers: 2851
+open_issues: 269
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2013-03-14T16:18:49Z"
+updated_at: "2026-12-29T17:41:35Z"
+pushed_at: "2026-12-31T16:38:25Z"
+starred_at: "2025-04-16T14:00:11Z"
+domain: "devtools"

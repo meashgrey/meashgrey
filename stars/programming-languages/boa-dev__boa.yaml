@@ -1,0 +1,21 @@
+full_name: "boa-dev/boa"
+owner: "boa-dev"
+name: "boa"
+url: "https://github.com/boa-dev/boa"
+description: "Boa is an embeddable Javascript engine written in Rust."
+homepage: ""
+language: "Rust"
+topics: ["ecmascript", "hacktoberfest", "interpreter", "javascript", "javascript-engine", "javascript-interpreter", "parser", "runtime", "rust", "rust-crate", "wasm", "webassembly"]
+license: "MIT"
+stars: 7794
+forks: 791
+watchers: 7794
+open_issues: 273
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2018-08-08T22:20:05Z"
+updated_at: "2027-01-01T04:10:56Z"
+pushed_at: "2027-01-01T06:09:55Z"
+starred_at: "2025-03-07T01:29:40Z"
+domain: "programming-languages"

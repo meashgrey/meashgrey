@@ -1,0 +1,21 @@
+full_name: "aregtech/areg-sdk"
+owner: "aregtech"
+name: "areg-sdk"
+url: "https://github.com/aregtech/areg-sdk"
+description: "Fast, embedded-friendly C++ framework for multithreading and IPC: services that don't care where they run"
+homepage: "https://www.areg.tech"
+language: "C++"
+topics: ["edge-computing", "embedded-linux", "embedded-systems", "fault-tolerance", "finite-state-machine", "inter-process-communication", "interprocess-communication", "iot-framework", "ipc", "low-latency", "message-passing", "middleware", "multithreading", "publish-subscribe", "pubsub", "real-time-systems", "rpc-framework", "service-discovery", "service-oriented-architecture", "thread-safe"]
+license: "Apache-2.0"
+stars: 372
+forks: 144
+watchers: 372
+open_issues: 9
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2021-08-03T14:42:35Z"
+updated_at: "2026-12-27T19:32:59Z"
+pushed_at: "2027-01-01T04:31:38Z"
+starred_at: "2024-12-05T03:43:24Z"
+domain: "hardware"

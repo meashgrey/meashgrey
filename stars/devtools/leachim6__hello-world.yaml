@@ -1,0 +1,21 @@
+full_name: "leachim6/hello-world"
+owner: "leachim6"
+name: "hello-world"
+url: "https://github.com/leachim6/hello-world"
+description: "Hello world in every computer language.  Thanks to everyone who contributes to this, make sure to see contributing.md for contribution instructions!"
+homepage: "http://github.com/leachim6/hello-world/wikis"
+language: "Assembly"
+topics: ["esolangs", "example-code", "hacktoberfest", "hello-world"]
+license: "MIT"
+stars: 12087
+forks: 2129
+watchers: 12087
+open_issues: 125
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2008-07-15T00:15:08Z"
+updated_at: "2026-12-31T20:15:46Z"
+pushed_at: "2026-01-19T23:10:03Z"
+starred_at: "2025-04-12T14:34:16Z"
+domain: "devtools"

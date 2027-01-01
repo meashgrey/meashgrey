@@ -1,0 +1,21 @@
+full_name: "gitkraken/vscode-gitlens"
+owner: "gitkraken"
+name: "vscode-gitlens"
+url: "https://github.com/gitkraken/vscode-gitlens"
+description: "Supercharge Git inside VS Code and unlock untapped knowledge within each repository — Visualize code authorship at a glance via Git blame annotations and CodeLens, seamlessly navigate and explore Git repositories, gain valuable insights via rich visualizations and powerful comparison commands, and so much more"
+homepage: "http://gitkraken.com/gitlens"
+language: "TypeScript"
+topics: ["git", "github", "vscode", "vscode-extension"]
+license: "NOASSERTION"
+stars: 10003
+forks: 1855
+watchers: 10003
+open_issues: 1006
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2016-08-08T14:50:30Z"
+updated_at: "2027-01-01T04:41:07Z"
+pushed_at: "2027-01-01T05:48:08Z"
+starred_at: "2025-05-23T15:10:23Z"
+domain: "devtools"

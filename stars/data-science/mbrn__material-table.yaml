@@ -1,0 +1,21 @@
+full_name: "mbrn/material-table"
+owner: "mbrn"
+name: "material-table"
+url: "https://github.com/mbrn/material-table"
+description: "Datatable for React based on material-ui's table with additional features"
+homepage: "https://material-table.com"
+language: "JavaScript"
+topics: ["datagrid", "datatable", "material", "material-ui", "react", "table"]
+license: "MIT"
+stars: 3476
+forks: 983
+watchers: 3476
+open_issues: 4
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-08-06T13:15:08Z"
+updated_at: "2026-12-27T20:26:03Z"
+pushed_at: "2026-05-04T17:46:41Z"
+starred_at: "2025-03-27T10:30:12Z"
+domain: "data-science"

@@ -1,0 +1,21 @@
+full_name: "atesgoral/hrm-solutions"
+owner: "atesgoral"
+name: "hrm-solutions"
+url: "https://github.com/atesgoral/hrm-solutions"
+description: "Human Resource Machine solutions and size/speed hacks "
+homepage: "http://atesgoral.github.io/hrm-solutions/"
+language: "Assembly"
+topics: ["assembly", "benchmarking", "game", "human-resource-machine"]
+license: null
+stars: 464
+forks: 177
+watchers: 464
+open_issues: 13
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2015-10-18T17:47:31Z"
+updated_at: "2026-12-28T12:19:54Z"
+pushed_at: "2026-10-01T12:59:45Z"
+starred_at: "2024-12-17T13:20:19Z"
+domain: "devtools"

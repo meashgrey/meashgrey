@@ -1,0 +1,21 @@
+full_name: "chakra-ui/chakra-ui"
+owner: "chakra-ui"
+name: "chakra-ui"
+url: "https://github.com/chakra-ui/chakra-ui"
+description: "Chakra UI is a component system for building SaaS products with speed ⚡️"
+homepage: "https://chakra-ui.com"
+language: "TypeScript"
+topics: ["a11y", "accessible", "ark-ui", "chakra-ui", "component", "css-in-js", "dark-mode", "design-system", "react", "react-components", "reactjs", "styled", "ui-components", "ui-library", "uikit", "wai-aria"]
+license: "MIT"
+stars: 40840
+forks: 3678
+watchers: 40840
+open_issues: 22
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-08-17T14:27:54Z"
+updated_at: "2027-01-01T00:00:19Z"
+pushed_at: "2026-12-31T16:47:05Z"
+starred_at: "2025-02-21T04:08:48Z"
+domain: "web"

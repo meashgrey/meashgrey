@@ -1,0 +1,21 @@
+full_name: "wgsl-analyzer/wgsl-analyzer"
+owner: "wgsl-analyzer"
+name: "wgsl-analyzer"
+url: "https://github.com/wgsl-analyzer/wgsl-analyzer"
+description: "A language server implementation for WGSL and WESL"
+homepage: "https://wgsl-analyzer.github.io"
+language: "Rust"
+topics: []
+license: "NOASSERTION"
+stars: 747
+forks: 117
+watchers: 747
+open_issues: 211
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-11-19T20:26:13Z"
+updated_at: "2026-12-31T04:37:12Z"
+pushed_at: "2026-12-31T18:57:13Z"
+starred_at: "2026-07-29T13:37:10Z"
+domain: "graphics"

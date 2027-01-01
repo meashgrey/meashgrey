@@ -1,0 +1,21 @@
+full_name: "pydantic/pydantic"
+owner: "pydantic"
+name: "pydantic"
+url: "https://github.com/pydantic/pydantic"
+description: "Data validation using Python type hints"
+homepage: "https://pydantic.dev/docs/validation"
+language: "Python"
+topics: ["hints", "json-schema", "parsing", "pydantic", "python", "python310", "python311", "python312", "python313", "python314", "validation"]
+license: "MIT"
+stars: 30589
+forks: 3452
+watchers: 30589
+open_issues: 664
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2017-05-03T21:23:58Z"
+updated_at: "2027-01-01T02:18:25Z"
+pushed_at: "2026-12-31T17:24:39Z"
+starred_at: "2025-06-01T09:26:51Z"
+domain: "devtools"

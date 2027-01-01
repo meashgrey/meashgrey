@@ -1,0 +1,21 @@
+full_name: "unixpickle/kahoot-hack"
+owner: "unixpickle"
+name: "kahoot-hack"
+url: "https://github.com/unixpickle/kahoot-hack"
+description: "Reverse engineering kahoot.it"
+homepage: ""
+language: "Go"
+topics: []
+license: "BSD-2-Clause"
+stars: 630
+forks: 383
+watchers: 630
+open_issues: 57
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-12-17T23:00:21Z"
+updated_at: "2026-12-22T21:05:44Z"
+pushed_at: "2021-01-15T15:15:35Z"
+starred_at: "2026-09-23T11:27:09Z"
+domain: "security"

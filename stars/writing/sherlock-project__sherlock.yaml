@@ -1,0 +1,21 @@
+full_name: "sherlock-project/sherlock"
+owner: "sherlock-project"
+name: "sherlock"
+url: "https://github.com/sherlock-project/sherlock"
+description: "Hunt down social media accounts by username across social networks"
+homepage: "https://sherlockproject.org"
+language: "Python"
+topics: ["cli", "cti", "cybersecurity", "forensics", "hacktoberfest", "information-gathering", "infosec", "linux", "osint", "pentesting", "python", "python3", "reconnaissance", "redteam", "sherlock", "tools"]
+license: "MIT"
+stars: 124887
+forks: 14090
+watchers: 124887
+open_issues: 169
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-12-24T14:30:48Z"
+updated_at: "2027-01-01T06:03:14Z"
+pushed_at: "2027-01-01T05:13:24Z"
+starred_at: "2026-06-08T14:42:58Z"
+domain: "writing"

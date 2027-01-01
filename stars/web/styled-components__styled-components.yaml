@@ -1,0 +1,21 @@
+full_name: "styled-components/styled-components"
+owner: "styled-components"
+name: "styled-components"
+url: "https://github.com/styled-components/styled-components"
+description: "Fast, expressive styling for React. Server components, client components, streaming SSR, React Native—one API."
+homepage: "https://styled-components.com"
+language: "TypeScript"
+topics: ["css", "css-in-js", "react", "reactnative", "rsc", "styled-components"]
+license: "MIT"
+stars: 40996
+forks: 2545
+watchers: 40996
+open_issues: 8
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2016-08-16T06:41:32Z"
+updated_at: "2026-12-31T12:50:25Z"
+pushed_at: "2026-12-31T04:54:10Z"
+starred_at: "2025-03-24T08:19:26Z"
+domain: "web"

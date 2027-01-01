@@ -1,0 +1,21 @@
+full_name: "coze-dev/coze-studio"
+owner: "coze-dev"
+name: "coze-studio"
+url: "https://github.com/coze-dev/coze-studio"
+description: "An AI agent development platform with all-in-one visual tools, simplifying agent creation, debugging, and deployment like never before. Coze your way to AI Agent creation."
+homepage: ""
+language: "TypeScript"
+topics: ["agent", "agent-platform", "ai-plugins", "chatbot", "chatbot-framework", "coze", "coze-platform", "generative-ai", "go", "kouzi", "low-code-ai", "multimodel-ai", "no-code", "rag", "studio", "typescript", "workflow"]
+license: "Apache-2.0"
+stars: 21879
+forks: 3142
+watchers: 21879
+open_issues: 609
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-06-26T02:19:21Z"
+updated_at: "2027-01-01T05:50:49Z"
+pushed_at: "2026-07-29T03:18:43Z"
+starred_at: "2026-01-05T07:39:06Z"
+domain: "ai"

@@ -1,0 +1,21 @@
+full_name: "DepthFirstDisclosures/Nginx-Rift"
+owner: "DepthFirstDisclosures"
+name: "Nginx-Rift"
+url: "https://github.com/DepthFirstDisclosures/Nginx-Rift"
+description: "NGINX RCE exploits"
+homepage: ""
+language: "Python"
+topics: []
+license: null
+stars: 938
+forks: 178
+watchers: 938
+open_issues: 9
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-05-12T23:05:32Z"
+updated_at: "2026-12-26T05:30:21Z"
+pushed_at: "2026-07-25T01:20:56Z"
+starred_at: "2026-06-07T13:44:41Z"
+domain: "networking"

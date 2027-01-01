@@ -1,0 +1,21 @@
+full_name: "tessera-ui/tessera"
+owner: "tessera-ui"
+name: "tessera"
+url: "https://github.com/tessera-ui/tessera"
+description: "A fast, GPU-first Rust UI framework that is declarative and reactive."
+homepage: "https://tessera-ui.github.io"
+language: "Rust"
+topics: ["gui", "rust", "ui-framework", "uikit", "wgpu"]
+license: "Apache-2.0"
+stars: 307
+forks: 14
+watchers: 307
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-05-24T14:06:58Z"
+updated_at: "2026-12-24T06:14:52Z"
+pushed_at: "2027-01-01T05:40:54Z"
+starred_at: "2026-12-15T16:44:56Z"
+domain: "devtools"

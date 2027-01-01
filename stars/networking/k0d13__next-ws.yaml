@@ -1,0 +1,21 @@
+full_name: "k0d13/next-ws"
+owner: "k0d13"
+name: "next-ws"
+url: "https://github.com/k0d13/next-ws"
+description: "WebSockets inside Next.js app routes"
+homepage: "https://npmjs.com/next-ws"
+language: "TypeScript"
+topics: ["module", "node"]
+license: "MIT"
+stars: 328
+forks: 26
+watchers: 328
+open_issues: 4
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-06-04T19:31:11Z"
+updated_at: "2026-12-23T14:41:22Z"
+pushed_at: "2026-12-27T04:51:31Z"
+starred_at: "2025-07-10T03:56:33Z"
+domain: "networking"

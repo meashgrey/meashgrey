@@ -1,0 +1,21 @@
+full_name: "oven-sh/bun"
+owner: "oven-sh"
+name: "bun"
+url: "https://github.com/oven-sh/bun"
+description: "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one"
+homepage: "https://bun.com"
+language: "Rust"
+topics: ["bun", "bundler", "javascript", "javascriptcore", "jsx", "nodejs", "npm", "react", "rust", "rust-lang", "transpiler", "typescript"]
+license: "NOASSERTION"
+stars: 97756
+forks: 5311
+watchers: 97756
+open_issues: 4542
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-04-14T00:48:17Z"
+updated_at: "2027-01-01T05:10:59Z"
+pushed_at: "2027-01-01T05:41:43Z"
+starred_at: "2025-04-21T06:01:11Z"
+domain: "devtools"

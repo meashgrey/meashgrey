@@ -1,0 +1,21 @@
+full_name: "microsoft/fluentui"
+owner: "microsoft"
+name: "fluentui"
+url: "https://github.com/microsoft/fluentui"
+description: "Fluent UI web represents a collection of utilities, React components, and web components for building web applications."
+homepage: "https://react.fluentui.dev"
+language: "TypeScript"
+topics: ["components", "fluent", "microsoft", "office-ui-fabric", "react", "react-components"]
+license: "NOASSERTION"
+stars: 20498
+forks: 2998
+watchers: 20498
+open_issues: 953
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2016-06-06T15:03:44Z"
+updated_at: "2026-12-31T23:37:03Z"
+pushed_at: "2026-12-31T18:05:29Z"
+starred_at: "2025-04-17T02:45:50Z"
+domain: "web"

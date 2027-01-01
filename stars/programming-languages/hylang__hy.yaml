@@ -1,0 +1,21 @@
+full_name: "hylang/hy"
+owner: "hylang"
+name: "hy"
+url: "https://github.com/hylang/hy"
+description: "A dialect of Lisp that's embedded in Python"
+homepage: "http://hylang.org"
+language: "Python"
+topics: ["compiler", "hy", "lisps", "macros", "metaprogramming", "python"]
+license: "NOASSERTION"
+stars: 5451
+forks: 386
+watchers: 5451
+open_issues: 10
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2012-12-15T21:20:51Z"
+updated_at: "2026-12-27T21:17:25Z"
+pushed_at: "2026-11-27T18:03:22Z"
+starred_at: "2025-04-17T01:34:57Z"
+domain: "programming-languages"

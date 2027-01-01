@@ -1,0 +1,21 @@
+full_name: "aave-dao/aave-address-book"
+owner: "aave-dao"
+name: "aave-address-book"
+url: "https://github.com/aave-dao/aave-address-book"
+description: "Solidity registry for all smart contracts' addresses of the Aave ecosystem"
+homepage: "https://aave-dao.github.io/aave-address-book/"
+language: "TypeScript"
+topics: []
+license: "MIT"
+stars: 186
+forks: 95
+watchers: 186
+open_issues: 33
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-05-11T06:55:03Z"
+updated_at: "2026-12-02T17:51:46Z"
+pushed_at: "2027-01-01T00:13:52Z"
+starred_at: "2025-04-14T12:37:33Z"
+domain: "blockchain"

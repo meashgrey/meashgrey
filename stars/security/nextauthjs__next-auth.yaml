@@ -1,0 +1,21 @@
+full_name: "nextauthjs/next-auth"
+owner: "nextauthjs"
+name: "next-auth"
+url: "https://github.com/nextauthjs/next-auth"
+description: "Authentication for the Web."
+homepage: "https://authjs.dev"
+language: "TypeScript"
+topics: ["auth", "authentication", "csrf", "jwt", "nextauth", "nextjs", "nodejs", "nuxt", "nuxt-auth", "oauth", "oauth2", "oidc", "react", "remix-auth", "solid-auth", "solidjs", "sveltekit", "web"]
+license: "ISC"
+stars: 28389
+forks: 4021
+watchers: 28389
+open_issues: 615
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2018-01-27T12:28:16Z"
+updated_at: "2026-12-31T10:22:42Z"
+pushed_at: "2026-07-22T19:42:19Z"
+starred_at: "2025-04-21T02:32:25Z"
+domain: "security"

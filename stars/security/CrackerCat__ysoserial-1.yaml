@@ -1,0 +1,21 @@
+full_name: "CrackerCat/ysoserial-1"
+owner: "CrackerCat"
+name: "ysoserial-1"
+url: "https://github.com/CrackerCat/ysoserial-1"
+description: "ysoserial for su18"
+homepage: ""
+language: "Java"
+topics: []
+license: "MIT"
+stars: 7
+forks: 209
+watchers: 7
+open_issues: 0
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2021-09-21T14:18:06Z"
+updated_at: "2026-06-24T08:17:46Z"
+pushed_at: "2022-08-08T05:50:59Z"
+starred_at: "2026-06-24T08:17:45Z"
+domain: "security"

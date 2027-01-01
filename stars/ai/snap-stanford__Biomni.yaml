@@ -1,0 +1,21 @@
+full_name: "snap-stanford/Biomni"
+owner: "snap-stanford"
+name: "Biomni"
+url: "https://github.com/snap-stanford/Biomni"
+description: "Biomni: a general-purpose biomedical AI agent"
+homepage: "https://biomni.stanford.edu"
+language: "Python"
+topics: ["agent", "ai", "biomedicine"]
+license: "Apache-2.0"
+stars: 4173
+forks: 769
+watchers: 4173
+open_issues: 163
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-03-19T21:06:53Z"
+updated_at: "2026-12-31T15:36:36Z"
+pushed_at: "2026-12-28T18:39:16Z"
+starred_at: "2026-07-20T08:17:55Z"
+domain: "ai"

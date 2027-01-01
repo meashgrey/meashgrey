@@ -1,0 +1,21 @@
+full_name: "pyscf/pyscf"
+owner: "pyscf"
+name: "pyscf"
+url: "https://github.com/pyscf/pyscf"
+description: "Python module for quantum chemistry"
+homepage: ""
+language: "Python"
+topics: []
+license: "Apache-2.0"
+stars: 1760
+forks: 820
+watchers: 1760
+open_issues: 252
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-05-02T18:42:25Z"
+updated_at: "2026-12-31T18:05:48Z"
+pushed_at: "2026-12-30T15:31:27Z"
+starred_at: "2026-10-13T16:46:16Z"
+domain: "science"

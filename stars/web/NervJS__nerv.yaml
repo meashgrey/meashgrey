@@ -1,0 +1,21 @@
+full_name: "NervJS/nerv"
+owner: "NervJS"
+name: "nerv"
+url: "https://github.com/NervJS/nerv"
+description: "A blazing fast React alternative, compatible with IE8 and React 16."
+homepage: "https://nerv.aotu.io"
+language: "JavaScript"
+topics: ["framework", "frontend", "inferno", "javascript", "jsx", "nerv", "nervjs", "preact", "react", "reactjs", "typescript", "vdom", "virutal-dom"]
+license: "MIT"
+stars: 5399
+forks: 261
+watchers: 5399
+open_issues: 83
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-05-07T17:20:01Z"
+updated_at: "2026-12-31T23:43:06Z"
+pushed_at: "2021-03-29T17:17:19Z"
+starred_at: "2025-04-12T15:41:27Z"
+domain: "web"

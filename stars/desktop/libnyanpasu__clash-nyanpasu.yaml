@@ -1,0 +1,21 @@
+full_name: "libnyanpasu/clash-nyanpasu"
+owner: "libnyanpasu"
+name: "clash-nyanpasu"
+url: "https://github.com/libnyanpasu/clash-nyanpasu"
+description: "Clash Nyanpasu～(∠・ω< )⌒☆​"
+homepage: "https://nyanpasu.org"
+language: "Rust"
+topics: ["clash", "clash-meta", "clash-nyanpasu", "clash-rs", "material-expressive", "material-you", "meow-rs", "mihomo", "react", "rust", "tauri-app"]
+license: "GPL-3.0"
+stars: 13426
+forks: 817
+watchers: 13426
+open_issues: 108
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-11-10T01:25:55Z"
+updated_at: "2027-01-01T05:28:50Z"
+pushed_at: "2027-01-01T06:04:25Z"
+starred_at: "2025-02-02T14:16:59Z"
+domain: "desktop"

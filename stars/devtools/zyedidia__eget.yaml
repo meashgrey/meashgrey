@@ -1,0 +1,21 @@
+full_name: "zyedidia/eget"
+owner: "zyedidia"
+name: "eget"
+url: "https://github.com/zyedidia/eget"
+description: "Easily install prebuilt binaries from GitHub."
+homepage: ""
+language: "Go"
+topics: ["command-line-tool", "go", "golang", "installer", "prebuilt-binaries"]
+license: "MIT"
+stars: 2120
+forks: 80
+watchers: 2120
+open_issues: 57
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2021-08-17T04:09:38Z"
+updated_at: "2026-12-31T10:09:14Z"
+pushed_at: "2024-07-09T06:03:04Z"
+starred_at: "2026-02-07T15:16:34Z"
+domain: "devtools"

@@ -1,0 +1,21 @@
+full_name: "toeverything/AFFiNE"
+owner: "toeverything"
+name: "AFFiNE"
+url: "https://github.com/toeverything/AFFiNE"
+description: "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. "
+homepage: "https://affine.pro"
+language: "TypeScript"
+topics: ["app", "crdt", "editor", "electron", "knowledge-base", "markdown", "miro", "notes", "notion", "notion-alternative", "rust", "rust-lang", "rust-language", "table", "tableview", "whiteboard", "wiki", "workspace"]
+license: "NOASSERTION"
+stars: 83517
+forks: 6052
+watchers: 83517
+open_issues: 674
+fork: false
+archived: false
+default_branch: "canary"
+created_at: "2022-07-31T18:45:21Z"
+updated_at: "2027-01-01T05:56:30Z"
+pushed_at: "2026-12-31T23:12:12Z"
+starred_at: "2025-05-22T03:11:39Z"
+domain: "writing"

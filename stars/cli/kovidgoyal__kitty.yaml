@@ -1,0 +1,21 @@
+full_name: "kovidgoyal/kitty"
+owner: "kovidgoyal"
+name: "kitty"
+url: "https://github.com/kovidgoyal/kitty"
+description: "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based."
+homepage: "https://sw.kovidgoyal.net/kitty/"
+language: "Go"
+topics: ["c", "go", "golang", "golang-application", "kitty", "kitty-terminal", "opengl", "python", "terminal", "terminal-emulators", "terminfo", "vt100"]
+license: "GPL-3.0"
+stars: 36282
+forks: 1724
+watchers: 36282
+open_issues: 9
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2016-10-16T14:48:28Z"
+updated_at: "2027-01-01T02:35:59Z"
+pushed_at: "2027-01-01T06:09:16Z"
+starred_at: "2025-07-05T03:21:31Z"
+domain: "cli"

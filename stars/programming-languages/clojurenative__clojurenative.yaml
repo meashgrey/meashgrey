@@ -1,0 +1,21 @@
+full_name: "clojurenative/clojurenative"
+owner: "clojurenative"
+name: "clojurenative"
+url: "https://github.com/clojurenative/clojurenative"
+description: "ClojureNative is the native Clojure dialect on LLVM with seamless C++ interop."
+homepage: "https://jank-lang.org"
+language: "C++"
+topics: ["clojure", "compiler", "cpp", "functional-programming", "jit", "language", "lisp", "llvm", "native", "programming-language"]
+license: "MPL-2.0"
+stars: 3497
+forks: 147
+watchers: 3497
+open_issues: 100
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2014-07-02T14:48:41Z"
+updated_at: "2026-12-31T13:20:20Z"
+pushed_at: "2026-12-31T18:34:45Z"
+starred_at: "2026-12-25T18:26:29Z"
+domain: "programming-languages"

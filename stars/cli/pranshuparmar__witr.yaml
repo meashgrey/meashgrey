@@ -1,0 +1,21 @@
+full_name: "pranshuparmar/witr"
+owner: "pranshuparmar"
+name: "witr"
+url: "https://github.com/pranshuparmar/witr"
+description: "Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI. "
+homepage: "https://pranshuparmar.github.io/witr/"
+language: "Go"
+topics: ["cli", "containers", "devops", "docker", "freebsd", "go", "golang", "incident-response", "kubernetes", "linux", "macos", "monitoring", "observability", "process-management", "sysadmin", "systemd", "terminal", "troubleshooting", "tui", "windows"]
+license: "Apache-2.0"
+stars: 23786
+forks: 841
+watchers: 23786
+open_issues: 10
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-12-20T17:26:59Z"
+updated_at: "2027-01-01T00:38:48Z"
+pushed_at: "2026-12-31T13:21:10Z"
+starred_at: "2025-12-31T04:38:52Z"
+domain: "cli"

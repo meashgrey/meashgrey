@@ -1,0 +1,21 @@
+full_name: "PgBiel/typst-oxifmt"
+owner: "PgBiel"
+name: "typst-oxifmt"
+url: "https://github.com/PgBiel/typst-oxifmt"
+description: "Convenient Rust-like string formatting in Typst (previously \"typst-strfmt\")"
+homepage: ""
+language: "Typst"
+topics: ["string-formatting", "string-manipulation", "typst"]
+license: "NOASSERTION"
+stars: 82
+forks: 0
+watchers: 82
+open_issues: 4
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-06-01T22:17:54Z"
+updated_at: "2026-12-07T22:31:51Z"
+pushed_at: "2025-06-04T16:00:23Z"
+starred_at: "2025-10-28T15:36:22Z"
+domain: "devtools"

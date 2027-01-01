@@ -1,0 +1,21 @@
+full_name: "openbabel/openbabel"
+owner: "openbabel"
+name: "openbabel"
+url: "https://github.com/openbabel/openbabel"
+description: "Open Babel is a chemical toolbox designed to speak the many languages of chemical data."
+homepage: "http://openbabel.org/"
+language: "C++"
+topics: ["c-plus-plus", "chemical-data", "chemical-toolbox", "cheminformatics", "chemistry"]
+license: "GPL-2.0"
+stars: 1427
+forks: 502
+watchers: 1427
+open_issues: 625
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2008-12-26T04:52:22Z"
+updated_at: "2026-12-31T21:17:32Z"
+pushed_at: "2026-09-14T13:06:15Z"
+starred_at: "2025-10-27T08:24:17Z"
+domain: "science"

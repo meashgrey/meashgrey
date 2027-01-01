@@ -1,0 +1,21 @@
+full_name: "resend/react-email"
+owner: "resend"
+name: "react-email"
+url: "https://github.com/resend/react-email"
+description: "💌 Build and send emails using React"
+homepage: "https://react.email"
+language: "TypeScript"
+topics: ["email", "hacktoberfest"]
+license: "MIT"
+stars: 20118
+forks: 1167
+watchers: 20118
+open_issues: 89
+fork: false
+archived: false
+default_branch: "canary"
+created_at: "2022-09-19T19:24:54Z"
+updated_at: "2027-01-01T03:24:35Z"
+pushed_at: "2026-12-30T23:43:30Z"
+starred_at: "2025-04-21T02:17:41Z"
+domain: "writing"

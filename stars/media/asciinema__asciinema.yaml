@@ -1,0 +1,21 @@
+full_name: "asciinema/asciinema"
+owner: "asciinema"
+name: "asciinema"
+url: "https://github.com/asciinema/asciinema"
+description: "Terminal session recorder, streamer and player 📹"
+homepage: "https://asciinema.org"
+language: "Rust"
+topics: ["asciicast", "asciinema", "cli", "recording", "rustlang", "streaming", "terminal"]
+license: "GPL-3.0"
+stars: 18062
+forks: 1052
+watchers: 18062
+open_issues: 14
+fork: false
+archived: false
+default_branch: "develop"
+created_at: "2011-11-21T21:45:44Z"
+updated_at: "2027-01-01T03:12:51Z"
+pushed_at: "2026-12-04T21:34:55Z"
+starred_at: "2025-04-15T08:46:19Z"
+domain: "media"

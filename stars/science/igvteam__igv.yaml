@@ -1,0 +1,21 @@
+full_name: "igvteam/igv"
+owner: "igvteam"
+name: "igv"
+url: "https://github.com/igvteam/igv"
+description: "Integrative Genomics Viewer. Fast, efficient, scalable visualization tool for genomics data and annotations "
+homepage: "https://igv.org"
+language: "Java"
+topics: []
+license: "MIT"
+stars: 780
+forks: 418
+watchers: 780
+open_issues: 113
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2012-02-11T17:30:30Z"
+updated_at: "2026-12-26T20:29:55Z"
+pushed_at: "2026-12-31T20:07:02Z"
+starred_at: "2026-07-16T06:20:34Z"
+domain: "science"

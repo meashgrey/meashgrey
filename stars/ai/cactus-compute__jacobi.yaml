@@ -1,0 +1,21 @@
+full_name: "cactus-compute/jacobi"
+owner: "cactus-compute"
+name: "jacobi"
+url: "https://github.com/cactus-compute/jacobi"
+description: "ML framework for Rust via XLA/PJRT for all backends."
+homepage: "https://cactus-compute.github.io/jacobi/"
+language: "Rust"
+topics: ["ai", "android", "arm", "edge", "edge-ai", "framework", "ios", "llamacpp", "llm", "llm-inference", "llms", "mobile", "mobile-inference", "on-device-ai", "quantiz", "rag", "smartphone", "speech", "transformer", "whisper"]
+license: "Apache-2.0"
+stars: 6218
+forks: 517
+watchers: 6218
+open_issues: 112
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-04-23T14:33:43Z"
+updated_at: "2026-12-30T13:02:39Z"
+pushed_at: "2026-12-26T22:52:18Z"
+starred_at: "2025-07-18T14:11:42Z"
+domain: "ai"

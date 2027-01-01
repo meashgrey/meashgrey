@@ -1,0 +1,21 @@
+full_name: "vuejs/vitepress"
+owner: "vuejs"
+name: "vitepress"
+url: "https://github.com/vuejs/vitepress"
+description: "Vite & Vue powered static site generator."
+homepage: "https://vitepress.dev"
+language: "TypeScript"
+topics: ["docs-generator", "markdown", "ssg", "vite", "vue"]
+license: "MIT"
+stars: 18652
+forks: 2799
+watchers: 18652
+open_issues: 407
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-04-30T23:16:17Z"
+updated_at: "2026-12-31T21:38:17Z"
+pushed_at: "2026-12-31T17:22:36Z"
+starred_at: "2025-04-02T08:34:38Z"
+domain: "web"

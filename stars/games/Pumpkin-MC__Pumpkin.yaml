@@ -1,0 +1,21 @@
+full_name: "Pumpkin-MC/Pumpkin"
+owner: "Pumpkin-MC"
+name: "Pumpkin"
+url: "https://github.com/Pumpkin-MC/Pumpkin"
+description: "Empowering everyone to host fast and efficient Minecraft servers"
+homepage: "https://pumpkinmc.org/"
+language: "Rust"
+topics: ["docker", "game-server", "gamedev", "minecraft", "minecraft-bedrock-edition", "minecraft-protocol", "minecraft-server", "networking", "rust", "server"]
+license: "GPL-3.0"
+stars: 13471
+forks: 1149
+watchers: 13471
+open_issues: 616
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2024-07-28T21:07:38Z"
+updated_at: "2027-01-01T04:25:10Z"
+pushed_at: "2026-12-31T04:06:14Z"
+starred_at: "2026-03-05T06:33:37Z"
+domain: "games"

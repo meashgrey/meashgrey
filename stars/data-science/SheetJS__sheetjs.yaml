@@ -1,0 +1,21 @@
+full_name: "SheetJS/sheetjs"
+owner: "SheetJS"
+name: "sheetjs"
+url: "https://github.com/SheetJS/sheetjs"
+description: "📗 SheetJS Spreadsheet Data Toolkit -- New home https://git.sheetjs.com/SheetJS/sheetjs"
+homepage: "https://sheetjs.com/"
+language: null
+topics: ["angular", "bun", "csv", "data", "database", "deno", "excel", "grid", "html", "html5", "ios", "javascript", "json", "nodejs", "react", "spreadsheet", "table", "vue", "xlsx", "xml"]
+license: "Apache-2.0"
+stars: 36336
+forks: 7868
+watchers: 36336
+open_issues: 133
+fork: false
+archived: false
+default_branch: "github"
+created_at: "2012-12-03T19:25:52Z"
+updated_at: "2026-12-31T15:30:37Z"
+pushed_at: "2024-04-18T08:06:46Z"
+starred_at: "2026-06-07T12:35:30Z"
+domain: "data-science"

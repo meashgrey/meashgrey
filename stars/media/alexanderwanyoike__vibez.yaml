@@ -1,0 +1,21 @@
+full_name: "alexanderwanyoike/vibez"
+owner: "alexanderwanyoike"
+name: "vibez"
+url: "https://github.com/alexanderwanyoike/vibez"
+description: "An open-source DAW for electronic music, written in pure Rust"
+homepage: "https://alexanderwanyoike.github.io/vibez/"
+language: "Rust"
+topics: ["audio", "clap", "daw", "music-production", "rust", "vst3"]
+license: "GPL-3.0"
+stars: 71
+forks: 3
+watchers: 71
+open_issues: 4
+fork: false
+archived: false
+default_branch: "dev"
+created_at: "2026-02-23T05:18:51Z"
+updated_at: "2026-12-19T16:28:32Z"
+pushed_at: "2026-11-21T00:40:20Z"
+starred_at: "2026-08-13T01:36:44Z"
+domain: "media"

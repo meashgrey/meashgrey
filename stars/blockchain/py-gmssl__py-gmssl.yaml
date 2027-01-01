@@ -1,0 +1,21 @@
+full_name: "py-gmssl/py-gmssl"
+owner: "py-gmssl"
+name: "py-gmssl"
+url: "https://github.com/py-gmssl/py-gmssl"
+description: "a python crypto for sm2/sm3/sm4"
+homepage: ""
+language: "Python"
+topics: []
+license: "MIT"
+stars: 562
+forks: 148
+watchers: 562
+open_issues: 48
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-07-21T10:02:01Z"
+updated_at: "2026-12-24T02:55:46Z"
+pushed_at: "2024-12-08T12:26:00Z"
+starred_at: "2026-06-09T07:57:19Z"
+domain: "blockchain"

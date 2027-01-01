@@ -1,0 +1,21 @@
+full_name: "linyacool/WebServer"
+owner: "linyacool"
+name: "WebServer"
+url: "https://github.com/linyacool/WebServer"
+description: "A C++ High Performance Web Server"
+homepage: ""
+language: "C++"
+topics: ["cpp11", "epoll", "http", "http-server", "raii", "reactor", "thread-pool", "webserver"]
+license: "MIT"
+stars: 8212
+forks: 2102
+watchers: 8212
+open_issues: 109
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-02-02T09:29:37Z"
+updated_at: "2026-12-28T08:19:47Z"
+pushed_at: "2023-09-27T14:35:07Z"
+starred_at: "2023-12-31T16:24:08Z"
+domain: "web"

@@ -1,0 +1,21 @@
+full_name: "moby/moby"
+owner: "moby"
+name: "moby"
+url: "https://github.com/moby/moby"
+description: "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
+homepage: "https://mobyproject.org/"
+language: "Go"
+topics: ["containers", "docker", "go", "golang"]
+license: "Apache-2.0"
+stars: 72570
+forks: 19192
+watchers: 72570
+open_issues: 4066
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2013-01-18T18:10:57Z"
+updated_at: "2027-01-01T05:53:33Z"
+pushed_at: "2026-12-28T09:45:09Z"
+starred_at: "2024-12-31T12:27:37Z"
+domain: "devops"

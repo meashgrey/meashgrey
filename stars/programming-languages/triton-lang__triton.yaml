@@ -1,0 +1,21 @@
+full_name: "triton-lang/triton"
+owner: "triton-lang"
+name: "triton"
+url: "https://github.com/triton-lang/triton"
+description: "Development repository for the Triton language and compiler"
+homepage: "https://triton-lang.org/"
+language: "MLIR"
+topics: []
+license: "MIT"
+stars: 20850
+forks: 3586
+watchers: 20850
+open_issues: 1598
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2014-08-30T17:07:16Z"
+updated_at: "2026-12-31T23:17:51Z"
+pushed_at: "2027-01-01T01:53:42Z"
+starred_at: "2025-05-10T14:46:01Z"
+domain: "programming-languages"

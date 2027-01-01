@@ -1,0 +1,21 @@
+full_name: "parcel-bundler/watcher"
+owner: "parcel-bundler"
+name: "watcher"
+url: "https://github.com/parcel-bundler/watcher"
+description: "👀 A native C++ Node module for querying and subscribing to filesystem events"
+homepage: ""
+language: "C++"
+topics: []
+license: "MIT"
+stars: 849
+forks: 84
+watchers: 849
+open_issues: 113
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-03-12T06:11:04Z"
+updated_at: "2026-12-10T08:59:27Z"
+pushed_at: "2026-08-04T06:58:12Z"
+starred_at: "2025-04-07T03:31:20Z"
+domain: "systems"

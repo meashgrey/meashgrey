@@ -1,0 +1,21 @@
+full_name: "DefinitelyTyped/DefinitelyTyped"
+owner: "DefinitelyTyped"
+name: "DefinitelyTyped"
+url: "https://github.com/DefinitelyTyped/DefinitelyTyped"
+description: "The repository for high quality TypeScript type definitions."
+homepage: ""
+language: "TypeScript"
+topics: ["definition", "dts", "hacktoberfest", "types", "typescript", "typescript-definitions", "typings"]
+license: "NOASSERTION"
+stars: 51551
+forks: 30244
+watchers: 51551
+open_issues: 709
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2012-10-05T16:39:45Z"
+updated_at: "2027-01-01T05:55:37Z"
+pushed_at: "2026-12-29T04:41:44Z"
+starred_at: "2025-02-23T07:56:20Z"
+domain: "web"

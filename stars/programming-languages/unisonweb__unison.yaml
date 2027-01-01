@@ -1,0 +1,21 @@
+full_name: "unisonweb/unison"
+owner: "unisonweb"
+name: "unison"
+url: "https://github.com/unisonweb/unison"
+description: "A friendly programming language from the future"
+homepage: "https://unison-lang.org"
+language: "Haskell"
+topics: ["hacktoberfest", "haskell", "programming-language", "unison", "unison-language"]
+license: "NOASSERTION"
+stars: 6857
+forks: 315
+watchers: 6857
+open_issues: 128
+fork: false
+archived: false
+default_branch: "trunk"
+created_at: "2015-05-06T14:53:49Z"
+updated_at: "2026-12-31T02:44:34Z"
+pushed_at: "2026-12-29T18:00:39Z"
+starred_at: "2025-05-09T13:27:16Z"
+domain: "programming-languages"

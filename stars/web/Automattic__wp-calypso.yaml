@@ -1,0 +1,21 @@
+full_name: "Automattic/wp-calypso"
+owner: "Automattic"
+name: "wp-calypso"
+url: "https://github.com/Automattic/wp-calypso"
+description: "The JavaScript and API powered WordPress.com"
+homepage: "https://developer.wordpress.com"
+language: "TypeScript"
+topics: ["es2015", "es6", "es6-javascript", "javascript", "nodejs", "react", "redux", "wordpress"]
+license: "GPL-2.0"
+stars: 12669
+forks: 2047
+watchers: 12669
+open_issues: 2849
+fork: false
+archived: false
+default_branch: "trunk"
+created_at: "2015-11-10T20:00:16Z"
+updated_at: "2026-12-31T20:20:55Z"
+pushed_at: "2027-01-01T05:18:01Z"
+starred_at: "2025-03-17T12:43:23Z"
+domain: "web"

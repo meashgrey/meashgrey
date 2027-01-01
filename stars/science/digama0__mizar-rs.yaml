@@ -1,0 +1,21 @@
+full_name: "digama0/mizar-rs"
+owner: "digama0"
+name: "mizar-rs"
+url: "https://github.com/digama0/mizar-rs"
+description: "Alternative Mizar proof checker (http://mizar.org/) written in Rust"
+homepage: ""
+language: "Rust"
+topics: []
+license: "GPL-3.0"
+stars: 70
+forks: 10
+watchers: 70
+open_issues: 9
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-02-22T10:31:16Z"
+updated_at: "2026-11-28T06:02:34Z"
+pushed_at: "2026-08-29T15:40:41Z"
+starred_at: "2025-05-17T13:51:54Z"
+domain: "science"

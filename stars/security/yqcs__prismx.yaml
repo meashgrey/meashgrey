@@ -1,0 +1,21 @@
+full_name: "yqcs/prismx"
+owner: "yqcs"
+name: "prismx"
+url: "https://github.com/yqcs/prismx"
+description: ":: Prism X · Automated Enterprise Network Security Risk Detection and Vulnerability Scanning Tool  / 棱镜 X · 自动化企业网络安全风险检测、漏洞扫描工具"
+homepage: ""
+language: "Go"
+topics: ["appscan", "awvs", "exp", "fscan", "goby", "nessus", "nuclei", "poc", "prismx", "vulnerability", "webscanner"]
+license: "Apache-2.0"
+stars: 878
+forks: 100
+watchers: 878
+open_issues: 4
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-12-25T06:08:41Z"
+updated_at: "2026-12-31T13:03:28Z"
+pushed_at: "2026-10-26T05:33:43Z"
+starred_at: "2026-05-07T05:48:24Z"
+domain: "security"

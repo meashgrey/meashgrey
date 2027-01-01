@@ -1,0 +1,21 @@
+full_name: "typescript-eslint/typescript-eslint"
+owner: "typescript-eslint"
+name: "typescript-eslint"
+url: "https://github.com/typescript-eslint/typescript-eslint"
+description: ":sparkles: Powerful static analysis for JavaScript and TypeScript."
+homepage: "https://typescript-eslint.io"
+language: "TypeScript"
+topics: ["eslint", "eslint-plugin", "eslintplugin", "plugin", "tslint", "typescript"]
+license: "MIT"
+stars: 16529
+forks: 3154
+watchers: 16529
+open_issues: 169
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-01-13T17:52:15Z"
+updated_at: "2027-01-01T05:21:17Z"
+pushed_at: "2027-01-01T04:39:18Z"
+starred_at: "2025-03-20T12:38:25Z"
+domain: "web"

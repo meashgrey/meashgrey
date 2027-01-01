@@ -1,0 +1,21 @@
+full_name: "langchain-ai/langchain"
+owner: "langchain-ai"
+name: "langchain"
+url: "https://github.com/langchain-ai/langchain"
+description: "The agent engineering platform."
+homepage: "https://docs.langchain.com/langchain/"
+language: "Python"
+topics: ["agents", "ai", "ai-agents", "anthropic", "chatgpt", "deepagents", "enterprise", "framework", "gemini", "generative-ai", "langchain", "langgraph", "llm", "multiagent", "open-source", "openai", "pydantic", "python", "rag", "typescript"]
+license: "MIT"
+stars: 151417
+forks: 25429
+watchers: 151417
+open_issues: 905
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2022-10-17T02:58:36Z"
+updated_at: "2027-01-01T05:59:16Z"
+pushed_at: "2026-12-31T08:10:10Z"
+starred_at: "2025-04-28T01:05:10Z"
+domain: "ai"

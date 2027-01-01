@@ -1,0 +1,21 @@
+full_name: "webpro-nl/knip"
+owner: "webpro-nl"
+name: "knip"
+url: "https://github.com/webpro-nl/knip"
+description: "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!"
+homepage: "https://knip.dev"
+language: "TypeScript"
+topics: ["deadcode", "dependency-analysis", "dependency-management", "javascript", "lint", "linter", "maintenance", "typescript", "unused-code", "unused-exports"]
+license: "ISC"
+stars: 12936
+forks: 661
+watchers: 12936
+open_issues: 31
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-10-04T13:49:30Z"
+updated_at: "2026-12-31T17:42:30Z"
+pushed_at: "2026-12-31T20:07:51Z"
+starred_at: "2026-01-05T10:59:34Z"
+domain: "web"

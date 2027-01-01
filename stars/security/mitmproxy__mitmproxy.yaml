@@ -1,0 +1,21 @@
+full_name: "mitmproxy/mitmproxy"
+owner: "mitmproxy"
+name: "mitmproxy"
+url: "https://github.com/mitmproxy/mitmproxy"
+description: "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers."
+homepage: "https://mitmproxy.org"
+language: "Python"
+topics: ["debugging", "http", "http2", "man-in-the-middle", "mitmproxy", "proxy", "python", "security", "ssl", "tls", "websocket"]
+license: "MIT"
+stars: 48247
+forks: 5259
+watchers: 48247
+open_issues: 667
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2010-02-16T04:10:13Z"
+updated_at: "2027-01-01T05:59:45Z"
+pushed_at: "2026-12-31T09:33:52Z"
+starred_at: "2026-05-10T15:47:37Z"
+domain: "security"

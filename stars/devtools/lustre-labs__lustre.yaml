@@ -1,0 +1,21 @@
+full_name: "lustre-labs/lustre"
+owner: "lustre-labs"
+name: "lustre"
+url: "https://github.com/lustre-labs/lustre"
+description: "A Gleam web framework for building HTML templates, single page applications, and real-time server components."
+homepage: "https://hexdocs.pm/lustre"
+language: "Gleam"
+topics: []
+license: "MIT"
+stars: 2540
+forks: 158
+watchers: 2540
+open_issues: 16
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-02-11T01:02:40Z"
+updated_at: "2026-12-31T20:25:58Z"
+pushed_at: "2026-12-07T16:16:15Z"
+starred_at: "2025-12-31T17:19:10Z"
+domain: "devtools"

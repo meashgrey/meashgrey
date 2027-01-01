@@ -1,0 +1,21 @@
+full_name: "anuraghazra/github-readme-stats"
+owner: "anuraghazra"
+name: "github-readme-stats"
+url: "https://github.com/anuraghazra/github-readme-stats"
+description: ":zap: Dynamically generated stats for your github readmes"
+homepage: "https://github-readme-stats.vercel.app"
+language: "JavaScript"
+topics: ["dynamic", "profile-readme", "readme-generator", "readme-stats", "serverless"]
+license: "MIT"
+stars: 79838
+forks: 38320
+watchers: 79838
+open_issues: 304
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-07-09T10:34:22Z"
+updated_at: "2026-12-31T18:11:50Z"
+pushed_at: "2026-12-31T00:26:52Z"
+starred_at: "2025-05-29T13:44:05Z"
+domain: "devops"

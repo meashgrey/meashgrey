@@ -1,0 +1,21 @@
+full_name: "excalidraw/excalidraw"
+owner: "excalidraw"
+name: "excalidraw"
+url: "https://github.com/excalidraw/excalidraw"
+description: "Virtual whiteboard for sketching hand-drawn like diagrams"
+homepage: "https://excalidraw.com"
+language: "TypeScript"
+topics: ["canvas", "collaboration", "diagrams", "drawing", "hacktoberfest", "productivity", "whiteboard"]
+license: "MIT"
+stars: 138412
+forks: 16829
+watchers: 138412
+open_issues: 3986
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-01-02T01:04:43Z"
+updated_at: "2027-01-01T06:05:56Z"
+pushed_at: "2026-12-28T10:51:00Z"
+starred_at: "2025-01-16T13:17:12Z"
+domain: "graphics"

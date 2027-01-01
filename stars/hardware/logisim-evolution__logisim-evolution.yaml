@@ -1,0 +1,21 @@
+full_name: "logisim-evolution/logisim-evolution"
+owner: "logisim-evolution"
+name: "logisim-evolution"
+url: "https://github.com/logisim-evolution/logisim-evolution"
+description: "Digital logic design tool and simulator"
+homepage: ""
+language: "Java"
+topics: ["circuit", "circuits", "digital-circuit", "digital-circuits", "digital-logic", "digital-logic-design", "education", "fpga", "logic", "logisim", "logisim-evolution", "simulator", "timing-diagram", "verilog", "vhdl"]
+license: "GPL-3.0"
+stars: 8099
+forks: 1117
+watchers: 8099
+open_issues: 158
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2014-09-19T05:23:24Z"
+updated_at: "2026-12-31T13:12:57Z"
+pushed_at: "2026-12-29T13:48:51Z"
+starred_at: "2025-12-13T01:05:28Z"
+domain: "hardware"

@@ -1,0 +1,21 @@
+full_name: "made-in-common/node-modules-inspector"
+owner: "made-in-common"
+name: "node-modules-inspector"
+url: "https://github.com/made-in-common/node-modules-inspector"
+description: "Interactive UI for local node modules inspection"
+homepage: "https://node-modules.dev"
+language: "TypeScript"
+topics: ["devframe", "devtools", "inspector", "node-modules", "npm"]
+license: "MIT"
+stars: 2984
+forks: 96
+watchers: 2984
+open_issues: 17
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-01-16T07:40:07Z"
+updated_at: "2026-12-27T22:13:33Z"
+pushed_at: "2026-12-22T11:33:39Z"
+starred_at: "2025-05-19T14:47:52Z"
+domain: "devtools"

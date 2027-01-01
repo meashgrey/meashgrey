@@ -1,0 +1,21 @@
+full_name: "matplotlib/matplotlib"
+owner: "matplotlib"
+name: "matplotlib"
+url: "https://github.com/matplotlib/matplotlib"
+description: "matplotlib: plotting with Python"
+homepage: "https://matplotlib.org/stable/"
+language: "Python"
+topics: ["data-science", "data-visualization", "gtk", "matplotlib", "plotting", "python", "qt", "tk", "wx"]
+license: null
+stars: 23610
+forks: 8691
+watchers: 23610
+open_issues: 1523
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2011-02-19T03:17:12Z"
+updated_at: "2026-12-31T17:40:56Z"
+pushed_at: "2026-12-31T19:02:32Z"
+starred_at: "2025-05-21T16:33:44Z"
+domain: "data-science"

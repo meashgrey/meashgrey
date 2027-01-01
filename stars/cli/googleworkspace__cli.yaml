@@ -1,0 +1,21 @@
+full_name: "googleworkspace/cli"
+owner: "googleworkspace"
+name: "cli"
+url: "https://github.com/googleworkspace/cli"
+description: " Community CLI for Google Workspace APIs."
+homepage: "https://developers.google.com/workspace/guides/workspace-cli"
+language: "Rust"
+topics: ["agent-skills", "ai-agent", "automation", "cli", "discovery-api", "gemini-cli-extension", "google-admin", "google-api", "google-calendar", "google-chat", "google-docs", "google-drive", "google-sheets", "google-workspace", "oauth2", "rust"]
+license: "Apache-2.0"
+stars: 32987
+forks: 2076
+watchers: 32987
+open_issues: 138
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-03-02T19:46:06Z"
+updated_at: "2027-01-01T06:00:12Z"
+pushed_at: "2026-12-15T16:08:39Z"
+starred_at: "2026-05-15T11:29:51Z"
+domain: "cli"

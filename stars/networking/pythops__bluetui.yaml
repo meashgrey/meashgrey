@@ -1,0 +1,21 @@
+full_name: "pythops/bluetui"
+owner: "pythops"
+name: "bluetui"
+url: "https://github.com/pythops/bluetui"
+description: "🛜 TUI for managing bluetooth on Linux"
+homepage: ""
+language: "Rust"
+topics: ["bluetooth", "bluez", "linux", "ratatui", "rust", "tui"]
+license: "GPL-3.0"
+stars: 3107
+forks: 90
+watchers: 3107
+open_issues: 14
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2024-02-21T23:02:07Z"
+updated_at: "2026-12-31T18:15:31Z"
+pushed_at: "2026-11-23T19:24:40Z"
+starred_at: "2026-03-24T13:02:09Z"
+domain: "networking"

@@ -1,0 +1,21 @@
+full_name: "openai/openai-agents-python"
+owner: "openai"
+name: "openai-agents-python"
+url: "https://github.com/openai/openai-agents-python"
+description: "A lightweight, powerful framework for multi-agent workflows"
+homepage: "https://openai.github.io/openai-agents-python/"
+language: "Python"
+topics: ["agents", "ai", "framework", "harness", "llm", "openai", "python"]
+license: "MIT"
+stars: 31723
+forks: 5350
+watchers: 31723
+open_issues: 7
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-03-11T03:42:36Z"
+updated_at: "2027-01-01T05:45:10Z"
+pushed_at: "2027-01-01T05:57:13Z"
+starred_at: "2026-03-04T07:34:38Z"
+domain: "ai"

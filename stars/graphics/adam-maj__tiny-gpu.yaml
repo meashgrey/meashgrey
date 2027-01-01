@@ -1,0 +1,21 @@
+full_name: "adam-maj/tiny-gpu"
+owner: "adam-maj"
+name: "tiny-gpu"
+url: "https://github.com/adam-maj/tiny-gpu"
+description: "A minimal GPU design in Verilog to learn how GPUs work from the ground up"
+homepage: ""
+language: "SystemVerilog"
+topics: []
+license: null
+stars: 14025
+forks: 1375
+watchers: 14025
+open_issues: 43
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2024-04-09T20:33:50Z"
+updated_at: "2027-01-01T01:47:51Z"
+pushed_at: "2024-08-18T06:06:13Z"
+starred_at: "2026-01-05T11:20:55Z"
+domain: "graphics"

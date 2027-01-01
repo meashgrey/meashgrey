@@ -1,0 +1,21 @@
+full_name: "lowRISC/opentitan"
+owner: "lowRISC"
+name: "opentitan"
+url: "https://github.com/lowRISC/opentitan"
+description: "OpenTitan: Open source silicon root of trust"
+homepage: "https://www.opentitan.org"
+language: "SystemVerilog"
+topics: []
+license: "Apache-2.0"
+stars: 3890
+forks: 1204
+watchers: 3890
+open_issues: 2707
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-08-26T16:30:16Z"
+updated_at: "2026-12-31T22:37:16Z"
+pushed_at: "2026-12-31T14:21:49Z"
+starred_at: "2026-03-09T14:42:34Z"
+domain: "hardware"

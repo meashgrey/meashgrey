@@ -1,0 +1,21 @@
+full_name: "rust-lang/backtrace-rs"
+owner: "rust-lang"
+name: "backtrace-rs"
+url: "https://github.com/rust-lang/backtrace-rs"
+description: "Backtraces in Rust"
+homepage: "https://docs.rs/backtrace"
+language: "Rust"
+topics: []
+license: "Apache-2.0"
+stars: 640
+forks: 319
+watchers: 640
+open_issues: 61
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2015-06-10T02:49:08Z"
+updated_at: "2026-12-28T03:30:56Z"
+pushed_at: "2026-11-17T04:30:11Z"
+starred_at: "2025-05-09T06:17:25Z"
+domain: "writing"

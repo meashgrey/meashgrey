@@ -1,0 +1,21 @@
+full_name: "mdx-js/mdx"
+owner: "mdx-js"
+name: "mdx"
+url: "https://github.com/mdx-js/mdx"
+description: "Markdown for the component era"
+homepage: "https://mdxjs.com"
+language: "JavaScript"
+topics: ["jsx", "markdown", "mdx", "react", "remark", "unified", "vue"]
+license: "MIT"
+stars: 19919
+forks: 1188
+watchers: 19919
+open_issues: 7
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2017-12-24T00:01:48Z"
+updated_at: "2027-01-01T02:22:35Z"
+pushed_at: "2026-12-30T12:08:39Z"
+starred_at: "2025-04-12T14:45:26Z"
+domain: "web"

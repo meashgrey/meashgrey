@@ -1,0 +1,21 @@
+full_name: "coleam00/Archon"
+owner: "coleam00"
+name: "Archon"
+url: "https://github.com/coleam00/Archon"
+description: "The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable."
+homepage: "https://archon.diy"
+language: "TypeScript"
+topics: ["ai", "automation", "bun", "claude", "cli", "coding-assistant", "developer-tools", "typescript", "workflow-engine", "yaml"]
+license: "MIT"
+stars: 24252
+forks: 3553
+watchers: 24252
+open_issues: 248
+fork: false
+archived: false
+default_branch: "dev"
+created_at: "2025-02-07T21:04:12Z"
+updated_at: "2027-01-01T03:03:36Z"
+pushed_at: "2027-01-01T06:04:21Z"
+starred_at: "2026-05-09T06:04:09Z"
+domain: "devtools"

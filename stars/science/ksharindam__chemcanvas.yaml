@@ -1,0 +1,21 @@
+full_name: "ksharindam/chemcanvas"
+owner: "ksharindam"
+name: "chemcanvas"
+url: "https://github.com/ksharindam/chemcanvas"
+description: "User-friendly 2D chemical structure drawing tool"
+homepage: "https://ksharindam.github.io/chemcanvas/"
+language: "Python"
+topics: ["chemical-drawing", "chemical-reactions", "cheminformatics", "chemistry", "drawing", "new", "pyqt"]
+license: "GPL-3.0"
+stars: 61
+forks: 8
+watchers: 61
+open_issues: 2
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-07-21T16:14:26Z"
+updated_at: "2026-12-03T02:10:20Z"
+pushed_at: "2026-12-30T04:03:34Z"
+starred_at: "2026-10-16T15:43:51Z"
+domain: "science"

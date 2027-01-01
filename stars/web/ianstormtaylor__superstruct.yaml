@@ -1,0 +1,21 @@
+full_name: "ianstormtaylor/superstruct"
+owner: "ianstormtaylor"
+name: "superstruct"
+url: "https://github.com/ianstormtaylor/superstruct"
+description: "A simple and composable way to validate data in JavaScript (and TypeScript)."
+homepage: "https://docs.superstructjs.org"
+language: "TypeScript"
+topics: ["interface", "javascript", "schema", "structs", "types", "typescript", "validation"]
+license: "MIT"
+stars: 7116
+forks: 229
+watchers: 7116
+open_issues: 127
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2017-11-23T03:03:25Z"
+updated_at: "2026-12-31T23:43:22Z"
+pushed_at: "2024-10-01T02:42:53Z"
+starred_at: "2025-05-10T17:02:03Z"
+domain: "web"

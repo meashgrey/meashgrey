@@ -1,0 +1,21 @@
+full_name: "pwndbg/pwndbg"
+owner: "pwndbg"
+name: "pwndbg"
+url: "https://github.com/pwndbg/pwndbg"
+description: "Exploit Development and Reverse Engineering with GDB & LLDB Made Easy"
+homepage: "https://pwndbg.re/"
+language: "Python"
+topics: ["binary-ninja", "capture-the-flag", "ctf", "debugging", "disassembler", "exploit-development", "gdb", "gef", "hacking-tool", "ida-pro", "linux", "lldb", "low-level", "malware-analysis", "pwnable", "pwndbg", "python", "reverse-engineering"]
+license: "MIT"
+stars: 11339
+forks: 1366
+watchers: 11339
+open_issues: 217
+fork: false
+archived: false
+default_branch: "dev"
+created_at: "2015-02-22T21:35:19Z"
+updated_at: "2027-01-01T01:13:54Z"
+pushed_at: "2027-01-01T04:27:59Z"
+starred_at: "2026-08-30T16:36:48Z"
+domain: "security"

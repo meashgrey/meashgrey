@@ -1,0 +1,21 @@
+full_name: "concord-net/FlClash"
+owner: "concord-net"
+name: "FlClash"
+url: "https://github.com/concord-net/FlClash"
+description: "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free."
+homepage: "https://concord-net.github.io/FlClash/"
+language: "Dart"
+topics: ["clash", "clash-meta", "flutter", "hysteria", "multi-platform", "proxy", "v2ray", "vless", "vpn"]
+license: "GPL-3.0"
+stars: 75043
+forks: 5006
+watchers: 75043
+open_issues: 153
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-08-15T07:47:22Z"
+updated_at: "2027-01-01T06:07:25Z"
+pushed_at: "2026-12-31T15:02:19Z"
+starred_at: "2025-04-12T08:32:35Z"
+domain: "networking"

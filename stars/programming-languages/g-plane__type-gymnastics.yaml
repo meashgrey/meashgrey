@@ -1,0 +1,21 @@
+full_name: "g-plane/type-gymnastics"
+owner: "g-plane"
+name: "type-gymnastics"
+url: "https://github.com/g-plane/type-gymnastics"
+description: "Collection of wonderful TypeScript type gymnastics code snippets."
+homepage: ""
+language: "TypeScript"
+topics: []
+license: "MIT"
+stars: 386
+forks: 9
+watchers: 386
+open_issues: 0
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-09-04T15:58:11Z"
+updated_at: "2026-11-19T21:58:12Z"
+pushed_at: "2024-11-29T03:02:08Z"
+starred_at: "2025-03-25T12:30:58Z"
+domain: "programming-languages"

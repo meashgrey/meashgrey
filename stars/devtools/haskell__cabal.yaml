@@ -1,0 +1,21 @@
+full_name: "haskell/cabal"
+owner: "haskell"
+name: "cabal"
+url: "https://github.com/haskell/cabal"
+description: "Official upstream development repository for Cabal and cabal-install"
+homepage: "https://haskell.org/cabal"
+language: "Haskell"
+topics: ["cabal", "hackage", "haskell"]
+license: "NOASSERTION"
+stars: 1760
+forks: 781
+watchers: 1760
+open_issues: 2033
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2012-03-15T12:53:38Z"
+updated_at: "2026-12-29T15:09:43Z"
+pushed_at: "2027-01-01T04:36:46Z"
+starred_at: "2025-05-09T13:30:19Z"
+domain: "devtools"

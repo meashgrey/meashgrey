@@ -1,0 +1,21 @@
+full_name: "robertying/learnX"
+owner: "robertying"
+name: "learnX"
+url: "https://github.com/robertying/learnX"
+description: "清华大学网络学堂 App，以 React Native 构建。App for Tsinghua University Web Learning, developed with React Native. ⚛️"
+homepage: "https://tsinghua.app/learnX"
+language: "TypeScript"
+topics: ["android", "app", "electron", "ios", "ipados", "linux", "mac-catalyst", "macos", "react-native", "tsinghua-university", "typescript", "windows"]
+license: "NOASSERTION"
+stars: 334
+forks: 26
+watchers: 334
+open_issues: 2
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-04-07T00:20:34Z"
+updated_at: "2026-12-21T10:49:13Z"
+pushed_at: "2026-12-29T05:35:56Z"
+starred_at: "2026-02-26T01:17:58Z"
+domain: "mobile"

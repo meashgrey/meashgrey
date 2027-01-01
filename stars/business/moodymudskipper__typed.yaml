@@ -1,0 +1,21 @@
+full_name: "moodymudskipper/typed"
+owner: "moodymudskipper"
+name: "typed"
+url: "https://github.com/moodymudskipper/typed"
+description: "Support Types for Variables, Arguments, and Return Values"
+homepage: "https://moodymudskipper.github.io/typed/"
+language: "R"
+topics: []
+license: null
+stars: 185
+forks: 6
+watchers: 185
+open_issues: 5
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-10-16T01:25:14Z"
+updated_at: "2026-10-12T20:40:24Z"
+pushed_at: "2026-12-02T22:41:31Z"
+starred_at: "2026-06-27T06:20:56Z"
+domain: "business"

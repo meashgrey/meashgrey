@@ -1,0 +1,21 @@
+full_name: "winglang/wing"
+owner: "winglang"
+name: "wing"
+url: "https://github.com/winglang/wing"
+description: "A programming language for the cloud ☁️ A unified programming model, combining infrastructure and runtime code into one language ⚡"
+homepage: "https://winglang.io"
+language: "TypeScript"
+topics: ["cloud", "compiler", "language", "programming-language", "rust", "sdk", "serverless", "typescript", "winglang"]
+license: "NOASSERTION"
+stars: 5403
+forks: 219
+watchers: 5403
+open_issues: 880
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-06-29T18:19:16Z"
+updated_at: "2026-12-29T08:51:16Z"
+pushed_at: "2026-10-07T11:56:21Z"
+starred_at: "2026-12-25T18:19:42Z"
+domain: "programming-languages"

@@ -1,0 +1,21 @@
+full_name: "cloudreve/cloudreve"
+owner: "cloudreve"
+name: "cloudreve"
+url: "https://github.com/cloudreve/cloudreve"
+description: "🌩 Self-hosted file management and sharing system, supports multiple storage providers"
+homepage: "https://cloudreve.org"
+language: "Go"
+topics: ["cloud", "cloud-storage", "cloudreve", "file", "file-manager", "file-sharing", "golang"]
+license: "GPL-3.0"
+stars: 29143
+forks: 3949
+watchers: 29143
+open_issues: 158
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-02-04T04:56:38Z"
+updated_at: "2027-01-01T04:34:58Z"
+pushed_at: "2026-12-11T02:49:41Z"
+starred_at: "2026-08-11T07:57:03Z"
+domain: "devops"

@@ -1,0 +1,21 @@
+full_name: "hughperkins/VeriGPU"
+owner: "hughperkins"
+name: "VeriGPU"
+url: "https://github.com/hughperkins/VeriGPU"
+description: "OpenSource GPU, in Verilog, loosely based on RISC-V ISA"
+homepage: ""
+language: "SystemVerilog"
+topics: ["asic-design", "gpu", "gpu-acceleration", "hardware-designs", "machine-learning", "risc-v", "risc-v-assembly", "verification", "verilog"]
+license: "MIT"
+stars: 1493
+forks: 154
+watchers: 1493
+open_issues: 11
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-03-01T10:49:57Z"
+updated_at: "2026-12-31T02:24:48Z"
+pushed_at: "2024-11-22T04:42:11Z"
+starred_at: "2026-01-05T11:21:17Z"
+domain: "hardware"

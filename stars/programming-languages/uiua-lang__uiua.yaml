@@ -1,0 +1,21 @@
+full_name: "uiua-lang/uiua"
+owner: "uiua-lang"
+name: "uiua"
+url: "https://github.com/uiua-lang/uiua"
+description: "A tacit array programming language"
+homepage: "https://www.uiua.org"
+language: "Rust"
+topics: ["apl", "array-programming", "rust", "tacit", "uiua"]
+license: "MIT"
+stars: 2239
+forks: 186
+watchers: 2239
+open_issues: 33
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-02-27T11:02:15Z"
+updated_at: "2026-12-30T19:58:45Z"
+pushed_at: "2027-01-01T00:04:56Z"
+starred_at: "2025-05-13T15:31:01Z"
+domain: "programming-languages"

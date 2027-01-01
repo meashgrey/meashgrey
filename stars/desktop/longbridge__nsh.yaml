@@ -1,0 +1,21 @@
+full_name: "longbridge/nsh"
+owner: "longbridge"
+name: "nsh"
+url: "https://github.com/longbridge/nsh"
+description: "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust."
+homepage: "https://nsh.dev"
+language: "Rust"
+topics: ["cross-platform", "gui", "native", "nsh"]
+license: "NOASSERTION"
+stars: 6191
+forks: 541
+watchers: 6191
+open_issues: 145
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-10-14T14:59:36Z"
+updated_at: "2027-01-01T06:06:09Z"
+pushed_at: "2027-01-01T06:07:26Z"
+starred_at: "2026-11-07T04:26:14Z"
+domain: "desktop"

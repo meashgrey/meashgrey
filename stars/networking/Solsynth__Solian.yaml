@@ -1,0 +1,21 @@
+full_name: "Solsynth/Solian"
+owner: "Solsynth"
+name: "Solian"
+url: "https://github.com/Solsynth/Solian"
+description: "A peaceful social network designed for anyone."
+homepage: "https://solsynth.dev/products/solar-network"
+language: "Dart"
+topics: ["fediverse", "flutter", "social-media", "social-network", "solar-network"]
+license: "AGPL-3.0"
+stars: 301
+forks: 34
+watchers: 301
+open_issues: 1
+fork: false
+archived: false
+default_branch: "v3"
+created_at: "2024-11-10T09:23:37Z"
+updated_at: "2026-12-17T00:06:56Z"
+pushed_at: "2026-12-31T10:36:58Z"
+starred_at: "2025-02-20T15:02:32Z"
+domain: "networking"

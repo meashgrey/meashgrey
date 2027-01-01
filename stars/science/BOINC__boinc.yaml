@@ -1,0 +1,21 @@
+full_name: "BOINC/boinc"
+owner: "BOINC"
+name: "boinc"
+url: "https://github.com/BOINC/boinc"
+description: "Open-source software for volunteer computing and grid computing."
+homepage: "https://boinc.berkeley.edu"
+language: "C++"
+topics: ["android", "boinc", "c-plus-plus", "citizen-science", "distributed-computing", "grid-computing", "hacktoberfest", "high-performance-computing", "high-throughput-computing", "java", "kotlin", "php", "science", "scientific-computing", "volunteer-computing"]
+license: "LGPL-3.0"
+stars: 2559
+forks: 535
+watchers: 2559
+open_issues: 462
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-02-03T19:28:28Z"
+updated_at: "2027-01-01T02:00:16Z"
+pushed_at: "2027-01-01T02:21:59Z"
+starred_at: "2026-06-19T10:55:58Z"
+domain: "science"

@@ -1,0 +1,21 @@
+full_name: "lance-format/lance"
+owner: "lance-format"
+name: "lance"
+url: "https://github.com/lance-format/lance"
+description: "Open Lakehouse Format for Multimodal AI. Convert from Parquet in 2 lines of code for 100x faster random access, vector index, and data versioning. Compatible with Pandas, DuckDB, Polars, Pyarrow, and PyTorch with more integrations coming.."
+homepage: "https://lance.org"
+language: "Rust"
+topics: ["apache-arrow", "computer-vision", "data-analysis", "data-analytics", "data-centric", "data-format", "data-science", "dataops", "deep-learning", "duckdb", "embeddings", "llms", "machine-learning", "mlops", "python", "rust"]
+license: "Apache-2.0"
+stars: 7505
+forks: 1062
+watchers: 7505
+open_issues: 1279
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-07-07T22:29:29Z"
+updated_at: "2027-01-01T00:03:14Z"
+pushed_at: "2027-01-01T06:09:11Z"
+starred_at: "2025-07-10T01:47:06Z"
+domain: "data-science"

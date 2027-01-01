@@ -1,0 +1,21 @@
+full_name: "QuantConnect/Lean"
+owner: "QuantConnect"
+name: "Lean"
+url: "https://github.com/QuantConnect/Lean"
+description: "Lean Algorithmic Trading Engine by QuantConnect (Python, C#)"
+homepage: "https://lean.io"
+language: "C#"
+topics: ["algorithm", "algorithmic-trading-engine", "c-sharp", "finance", "forex", "lean-engine", "options", "python", "quantconnect", "stock-indicators", "trading", "trading-algorithms", "trading-bot", "trading-platform", "trading-strategies"]
+license: "Apache-2.0"
+stars: 23254
+forks: 5599
+watchers: 23254
+open_issues: 399
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-11-28T04:20:19Z"
+updated_at: "2027-01-01T02:06:56Z"
+pushed_at: "2026-12-31T15:30:29Z"
+starred_at: "2026-01-10T14:46:53Z"
+domain: "data-science"

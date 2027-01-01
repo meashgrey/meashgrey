@@ -1,0 +1,21 @@
+full_name: "trivialmips/nontrivial-mips"
+owner: "trivialmips"
+name: "nontrivial-mips"
+url: "https://github.com/trivialmips/nontrivial-mips"
+description: "NonTrivial-MIPS is a synthesizable superscalar MIPS processor with branch prediction and FPU support, and it is capable of booting linux."
+homepage: ""
+language: "SystemVerilog"
+topics: ["cpu", "fpga", "fpga-soc", "fpga-soc-linux", "mips", "systemverilog", "xilinx"]
+license: "NOASSERTION"
+stars: 609
+forks: 101
+watchers: 609
+open_issues: 0
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-02-20T12:02:17Z"
+updated_at: "2026-11-26T02:27:36Z"
+pushed_at: "2020-07-07T04:44:00Z"
+starred_at: "2026-01-07T13:33:29Z"
+domain: "hardware"

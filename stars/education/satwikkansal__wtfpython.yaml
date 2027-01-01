@@ -1,0 +1,21 @@
+full_name: "satwikkansal/wtfpython"
+owner: "satwikkansal"
+name: "wtfpython"
+url: "https://github.com/satwikkansal/wtfpython"
+description: "What the f*ck Python? 😱"
+homepage: ""
+language: "Python"
+topics: ["documentation", "gotchas", "interview-questions", "pitfalls", "python", "python-interview-questions", "snippets", "wats", "wtf"]
+license: "WTFPL"
+stars: 37175
+forks: 2645
+watchers: 37175
+open_issues: 74
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-08-28T20:22:19Z"
+updated_at: "2027-01-01T04:17:19Z"
+pushed_at: "2026-01-13T19:49:12Z"
+starred_at: "2025-01-16T13:27:01Z"
+domain: "education"

@@ -1,0 +1,21 @@
+full_name: "AssemblyScript/assemblyscript"
+owner: "AssemblyScript"
+name: "assemblyscript"
+url: "https://github.com/AssemblyScript/assemblyscript"
+description: "A TypeScript-like language for WebAssembly."
+homepage: "https://www.assemblyscript.org"
+language: "WebAssembly"
+topics: ["assemblyscript", "compiler", "typescript", "wasm", "webassembly"]
+license: "Apache-2.0"
+stars: 18068
+forks: 700
+watchers: 18068
+open_issues: 224
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2017-09-28T11:06:50Z"
+updated_at: "2026-12-31T09:41:29Z"
+pushed_at: "2026-12-12T19:01:09Z"
+starred_at: "2025-02-26T15:06:19Z"
+domain: "systems"

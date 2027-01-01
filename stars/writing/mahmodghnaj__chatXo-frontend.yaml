@@ -1,0 +1,21 @@
+full_name: "mahmodghnaj/chatXo-frontend"
+owner: "mahmodghnaj"
+name: "chatXo-frontend"
+url: "https://github.com/mahmodghnaj/chatXo-frontend"
+description: "The ChatXo is a Next.js application that allows two users to communicate with each other through real-time chat. It provides features such as friend management, allowing users to add, delete, and search for friends. The application supports authentication through social media platforms"
+homepage: "https://chat-xo.vercel.app"
+language: "TypeScript"
+topics: ["chat-app", "chat-application", "chat-website", "next-13", "nextjs", "nextjs13", "posscss", "react", "redux-toolkit", "socket-client", "tailwindcss", "typescript"]
+license: null
+stars: 7
+forks: 2
+watchers: 7
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-05-05T08:46:33Z"
+updated_at: "2025-05-21T21:51:39Z"
+pushed_at: "2023-06-12T11:25:36Z"
+starred_at: "2025-03-17T12:35:21Z"
+domain: "writing"

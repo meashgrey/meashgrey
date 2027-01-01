@@ -1,0 +1,21 @@
+full_name: "rust-lang/flate2-rs"
+owner: "rust-lang"
+name: "flate2-rs"
+url: "https://github.com/rust-lang/flate2-rs"
+description: "DEFLATE, gzip, and zlib bindings for Rust"
+homepage: "https://docs.rs/flate2"
+language: "Rust"
+topics: ["deflate", "gzip", "zlib", "zlib-ng"]
+license: "Apache-2.0"
+stars: 1143
+forks: 228
+watchers: 1143
+open_issues: 43
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2014-07-17T19:03:20Z"
+updated_at: "2026-12-31T17:23:34Z"
+pushed_at: "2026-12-27T18:49:07Z"
+starred_at: "2025-04-17T01:27:14Z"
+domain: "programming-languages"

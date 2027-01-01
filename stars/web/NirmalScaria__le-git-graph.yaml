@@ -1,0 +1,21 @@
+full_name: "NirmalScaria/le-git-graph"
+owner: "NirmalScaria"
+name: "le-git-graph"
+url: "https://github.com/NirmalScaria/le-git-graph"
+description: "Browser extension to add git graph to GitHub website."
+homepage: "https://chrome.google.com/webstore/detail/le-git-graph-commits-grap/joggkdfebigddmaagckekihhfncdobff"
+language: "JavaScript"
+topics: ["chrome-extension", "collaborate", "git-graph", "github", "hacktoberfest"]
+license: "MIT"
+stars: 5848
+forks: 57
+watchers: 5848
+open_issues: 29
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-07-27T14:13:07Z"
+updated_at: "2026-12-30T05:59:51Z"
+pushed_at: "2026-07-25T08:58:07Z"
+starred_at: "2025-06-28T06:50:31Z"
+domain: "web"

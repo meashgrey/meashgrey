@@ -1,0 +1,21 @@
+full_name: "sharkdp/bat"
+owner: "sharkdp"
+name: "bat"
+url: "https://github.com/sharkdp/bat"
+description: "A cat(1) clone with wings."
+homepage: ""
+language: "Rust"
+topics: ["cli", "command-line", "git", "hacktoberfest", "rust", "syntax-highlighting", "terminal", "tool"]
+license: "Apache-2.0"
+stars: 62051
+forks: 2034
+watchers: 62051
+open_issues: 713
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-04-21T10:52:23Z"
+updated_at: "2027-01-01T05:36:41Z"
+pushed_at: "2027-01-01T03:42:39Z"
+starred_at: "2025-05-27T01:38:01Z"
+domain: "cli"

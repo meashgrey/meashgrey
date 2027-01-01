@@ -1,0 +1,21 @@
+full_name: "zhuzichu520/FluentUI"
+owner: "zhuzichu520"
+name: "FluentUI"
+url: "https://github.com/zhuzichu520/FluentUI"
+description: "FluentUI for QML"
+homepage: ""
+language: "C++"
+topics: ["fluent", "qml", "qt", "qtquick", "ui"]
+license: "MIT"
+stars: 4607
+forks: 599
+watchers: 4607
+open_issues: 201
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-02-24T10:43:48Z"
+updated_at: "2026-12-31T01:41:04Z"
+pushed_at: "2026-04-07T08:58:19Z"
+starred_at: "2024-05-09T05:00:40Z"
+domain: "desktop"

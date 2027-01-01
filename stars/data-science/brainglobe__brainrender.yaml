@@ -1,0 +1,21 @@
+full_name: "brainglobe/brainrender"
+owner: "brainglobe"
+name: "brainrender"
+url: "https://github.com/brainglobe/brainrender"
+description: "A Python package to visualise neuroanatomical data in atlas space"
+homepage: "https://brainglobe.info/documentation/brainrender/index.html"
+language: "Python"
+topics: ["anatomy", "neuroscience", "python", "visualization"]
+license: "BSD-3-Clause"
+stars: 691
+forks: 106
+watchers: 691
+open_issues: 9
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-09-19T09:27:09Z"
+updated_at: "2026-12-27T06:45:00Z"
+pushed_at: "2026-12-23T10:40:09Z"
+starred_at: "2026-08-10T08:59:10Z"
+domain: "data-science"

@@ -1,0 +1,21 @@
+full_name: "raphamorim/rio"
+owner: "raphamorim"
+name: "rio"
+url: "https://github.com/raphamorim/rio"
+description: "A hardware-accelerated GPU terminal emulator focusing to run in desktops and browsers."
+homepage: "https://rioterm.com"
+language: "Rust"
+topics: ["gpu-acceleration", "metal", "rio", "rio-terminal", "rust", "rust-lang", "terminal", "terminal-emulator", "terminal-emulators", "terminal-ui", "vte", "vulkan", "wgpu"]
+license: "MIT"
+stars: 7881
+forks: 415
+watchers: 7881
+open_issues: 386
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-10-05T15:18:41Z"
+updated_at: "2027-01-01T01:43:40Z"
+pushed_at: "2026-12-30T17:58:06Z"
+starred_at: "2025-10-18T13:27:00Z"
+domain: "graphics"

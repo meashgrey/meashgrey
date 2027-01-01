@@ -1,0 +1,21 @@
+full_name: "urbanadventurer/WhatWeb"
+owner: "urbanadventurer"
+name: "WhatWeb"
+url: "https://github.com/urbanadventurer/WhatWeb"
+description: "Next generation web scanner"
+homepage: "https://www.morningstarsecurity.com/research/whatweb"
+language: "Ruby"
+topics: ["application-security", "appsec", "hacking", "hacking-tools", "kali-linux", "network-security", "owasp", "penetration-test", "penetration-testing", "penetration-testing-tools", "pentest", "pentesting", "pentesting-tools", "recon", "ruby", "scanner", "security", "security-tools", "web", "web-hacking"]
+license: "GPL-2.0"
+stars: 7111
+forks: 1033
+watchers: 7111
+open_issues: 60
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2010-09-30T10:00:30Z"
+updated_at: "2026-12-31T19:29:39Z"
+pushed_at: "2026-12-16T03:09:57Z"
+starred_at: "2026-05-09T08:30:06Z"
+domain: "security"

@@ -1,0 +1,21 @@
+full_name: "nix-darwin/nix-darwin"
+owner: "nix-darwin"
+name: "nix-darwin"
+url: "https://github.com/nix-darwin/nix-darwin"
+description: "Manage your macOS using Nix"
+homepage: "https://nix-darwin.org"
+language: "Nix"
+topics: ["darwin", "dotfiles", "launchd", "nix"]
+license: "MIT"
+stars: 6188
+forks: 691
+watchers: 6188
+open_issues: 508
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2016-10-16T14:26:46Z"
+updated_at: "2026-12-31T23:18:02Z"
+pushed_at: "2026-12-28T05:18:01Z"
+starred_at: "2026-11-23T06:41:02Z"
+domain: "nix"

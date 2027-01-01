@@ -1,0 +1,21 @@
+full_name: "kaltwrk/motion-core"
+owner: "kaltwrk"
+name: "motion-core"
+url: "https://github.com/kaltwrk/motion-core"
+description: "Curated Motion Core Svelte components"
+homepage: "https://motion-core.dev/"
+language: "Svelte"
+topics: ["animation", "gsap", "rust", "svelte", "sveltekit", "threejs", "webgl"]
+license: "MIT"
+stars: 590
+forks: 18
+watchers: 590
+open_issues: 1
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2025-12-26T12:11:02Z"
+updated_at: "2026-12-23T11:47:26Z"
+pushed_at: "2026-08-01T07:01:19Z"
+starred_at: "2026-03-14T00:37:42Z"
+domain: "graphics"

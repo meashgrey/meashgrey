@@ -1,0 +1,21 @@
+full_name: "epam/Indigo"
+owner: "epam"
+name: "Indigo"
+url: "https://github.com/epam/Indigo"
+description: "Universal cheminformatics toolkit, utilities and database search tools"
+homepage: "http://lifescience.opensource.epam.com"
+language: "C++"
+topics: ["bingo", "cheminformatics", "chemistry", "dotnet", "drug-discovery", "inchi", "indigo", "java", "molecule-visualization", "molfile", "postgresql", "python", "smarts", "smiles", "webassembly"]
+license: "Apache-2.0"
+stars: 415
+forks: 139
+watchers: 415
+open_issues: 730
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-06-16T14:45:56Z"
+updated_at: "2026-11-19T19:37:05Z"
+pushed_at: "2026-12-31T17:46:49Z"
+starred_at: "2026-10-22T00:12:24Z"
+domain: "science"

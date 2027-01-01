@@ -1,0 +1,21 @@
+full_name: "misskacie/plotsy-3d"
+owner: "misskacie"
+name: "plotsy-3d"
+url: "https://github.com/misskacie/plotsy-3d"
+description: "3D Plotting Package for Typst using CeTZ. Similar functionality to pgfplots for LaTeX."
+homepage: ""
+language: "Typst"
+topics: []
+license: "LGPL-3.0"
+stars: 112
+forks: 10
+watchers: 112
+open_issues: 5
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-12-26T15:39:00Z"
+updated_at: "2026-12-08T17:29:22Z"
+pushed_at: "2025-09-11T12:48:01Z"
+starred_at: "2026-06-14T12:08:19Z"
+domain: "graphics"

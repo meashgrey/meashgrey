@@ -1,0 +1,21 @@
+full_name: "trickest/cve"
+owner: "trickest"
+name: "cve"
+url: "https://github.com/trickest/cve"
+description: "Gather and update all available and newest CVEs with their PoC."
+homepage: "https://trickest.com"
+language: "HTML"
+topics: ["cve", "cve-poc", "exploit", "hacking", "infosec", "latest-cve", "penetration-testing", "pentesting", "poc", "red-team", "security", "security-tools", "software-security", "software-vulnerabilities", "software-vulnerability", "vulnerabilities", "vulnerability"]
+license: "MIT"
+stars: 8354
+forks: 1001
+watchers: 8354
+open_issues: 22
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-01-31T13:23:51Z"
+updated_at: "2027-01-01T06:00:52Z"
+pushed_at: "2026-12-31T15:57:55Z"
+starred_at: "2025-12-15T09:23:56Z"
+domain: "security"

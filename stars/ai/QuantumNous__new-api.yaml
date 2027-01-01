@@ -1,0 +1,21 @@
+full_name: "QuantumNous/new-api"
+owner: "QuantumNous"
+name: "new-api"
+url: "https://github.com/QuantumNous/new-api"
+description: "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting."
+homepage: "https://www.newapi.ai"
+language: "Go"
+topics: ["ai-gateway", "api-management", "claude", "deepseek", "gemini", "llm-gateway", "model-routing", "newapi", "openai", "rerank", "self-hosted"]
+license: "AGPL-3.0"
+stars: 54502
+forks: 13344
+watchers: 54502
+open_issues: 1330
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-11-10T19:33:36Z"
+updated_at: "2027-01-01T05:44:26Z"
+pushed_at: "2026-12-31T19:23:44Z"
+starred_at: "2026-06-07T08:51:13Z"
+domain: "ai"

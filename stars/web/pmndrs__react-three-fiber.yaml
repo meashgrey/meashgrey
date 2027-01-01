@@ -1,0 +1,21 @@
+full_name: "pmndrs/react-three-fiber"
+owner: "pmndrs"
+name: "react-three-fiber"
+url: "https://github.com/pmndrs/react-three-fiber"
+description: "🇨🇭 A React renderer for Three.js"
+homepage: "https://docs.pmnd.rs/react-three-fiber"
+language: "TypeScript"
+topics: ["3d", "animation", "fiber", "react", "renderer", "threejs"]
+license: "MIT"
+stars: 34831
+forks: 2273
+watchers: 34831
+open_issues: 36
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-02-25T14:31:51Z"
+updated_at: "2027-01-01T03:13:58Z"
+pushed_at: "2026-12-08T15:33:10Z"
+starred_at: "2025-03-28T08:25:42Z"
+domain: "web"

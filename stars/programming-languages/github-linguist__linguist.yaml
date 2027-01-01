@@ -1,0 +1,21 @@
+full_name: "github-linguist/linguist"
+owner: "github-linguist"
+name: "linguist"
+url: "https://github.com/github-linguist/linguist"
+description: "Language Savant. If your repository's language is being reported incorrectly, send us a pull request!"
+homepage: ""
+language: "Ruby"
+topics: ["language-grammars", "language-statistics", "linguistic", "syntax-highlighting"]
+license: "MIT"
+stars: 13934
+forks: 5616
+watchers: 13934
+open_issues: 243
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2011-05-09T22:53:13Z"
+updated_at: "2027-01-01T02:56:33Z"
+pushed_at: "2026-12-09T12:19:22Z"
+starred_at: "2026-01-09T10:13:26Z"
+domain: "programming-languages"

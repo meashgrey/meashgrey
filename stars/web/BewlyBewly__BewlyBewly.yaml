@@ -1,0 +1,21 @@
+full_name: "BewlyBewly/BewlyBewly"
+owner: "BewlyBewly"
+name: "BewlyBewly"
+url: "https://github.com/BewlyBewly/BewlyBewly"
+description: "Just make a few small changes to your Bilibili homepage. (English | 简体中文 | 正體中文 | 廣東話)"
+homepage: "https://chromewebstore.google.com/detail/bewlybewly/bbbiejemhfihiooipfcjmjmbfdmobobp"
+language: "Vue"
+topics: ["bilibili", "browser-extension", "chrome-extension", "dark-mode", "dark-theme"]
+license: "MIT"
+stars: 8706
+forks: 427
+watchers: 8706
+open_issues: 39
+fork: false
+archived: true
+default_branch: "main"
+created_at: "2022-03-24T14:06:52Z"
+updated_at: "2027-01-01T03:49:21Z"
+pushed_at: "2025-02-26T04:17:04Z"
+starred_at: "2026-01-05T10:58:48Z"
+domain: "web"

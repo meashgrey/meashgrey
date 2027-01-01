@@ -1,0 +1,21 @@
+full_name: "Fechin/reference"
+owner: "Fechin"
+name: "reference"
+url: "https://github.com/Fechin/reference"
+description: "⭕ Share quick reference cheat sheet for developers."
+homepage: "https://cheatsheets.zip"
+language: "EJS"
+topics: ["awk", "bash", "chatgpt", "cheatsheet", "cheatsheets", "css", "golang", "grep", "markdown", "python", "reference", "sed", "snippets", "vim"]
+license: "GPL-3.0"
+stars: 11053
+forks: 1347
+watchers: 11053
+open_issues: 276
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-12-19T13:34:07Z"
+updated_at: "2027-01-01T04:50:00Z"
+pushed_at: "2026-11-24T07:17:43Z"
+starred_at: "2025-05-07T03:14:37Z"
+domain: "education"

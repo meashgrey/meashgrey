@@ -1,0 +1,21 @@
+full_name: "pallets/jinja"
+owner: "pallets"
+name: "jinja"
+url: "https://github.com/pallets/jinja"
+description: "A very fast and expressive template engine."
+homepage: "https://jinja.palletsprojects.com"
+language: "Python"
+topics: ["jinja", "jinja2", "pallets", "python", "template-engine", "templates"]
+license: "BSD-3-Clause"
+stars: 11863
+forks: 1992
+watchers: 11863
+open_issues: 104
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2010-10-17T13:41:17Z"
+updated_at: "2026-12-31T19:52:44Z"
+pushed_at: "2026-12-20T15:20:16Z"
+starred_at: "2025-03-18T08:37:40Z"
+domain: "devtools"

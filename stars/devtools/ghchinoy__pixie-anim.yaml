@@ -1,0 +1,21 @@
+full_name: "ghchinoy/pixie-anim"
+owner: "ghchinoy"
+name: "pixie-anim"
+url: "https://github.com/ghchinoy/pixie-anim"
+description: "High-performance animation compression library written in Rust."
+homepage: "https://ghchinoy.github.io/pixie-anim/"
+language: "Rust"
+topics: []
+license: "MIT"
+stars: 7
+forks: 1
+watchers: 7
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-12-31T00:33:50Z"
+updated_at: "2026-12-05T08:19:24Z"
+pushed_at: "2026-10-23T02:02:34Z"
+starred_at: "2026-09-16T10:24:09Z"
+domain: "devtools"

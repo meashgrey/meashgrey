@@ -1,0 +1,21 @@
+full_name: "gcanti/io-ts"
+owner: "gcanti"
+name: "io-ts"
+url: "https://github.com/gcanti/io-ts"
+description: "Runtime type system for IO decoding/encoding"
+homepage: "https://gcanti.github.io/io-ts/"
+language: "TypeScript"
+topics: ["inference", "runtime", "types", "typescript", "validation"]
+license: "MIT"
+stars: 6810
+forks: 319
+watchers: 6810
+open_issues: 161
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-01-28T16:23:37Z"
+updated_at: "2026-12-30T09:55:10Z"
+pushed_at: "2024-12-10T11:53:31Z"
+starred_at: "2025-03-10T15:13:58Z"
+domain: "programming-languages"

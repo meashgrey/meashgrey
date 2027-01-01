@@ -1,0 +1,21 @@
+full_name: "elabftw/elabftw"
+owner: "elabftw"
+name: "elabftw"
+url: "https://github.com/elabftw/elabftw"
+description: ":notebook: eLabFTW is the most popular open source electronic lab notebook for research labs."
+homepage: "https://www.elabftw.net"
+language: "PHP"
+topics: ["docker", "laboratory", "lims", "mysql", "notebook", "php"]
+license: "AGPL-3.0"
+stars: 1527
+forks: 383
+watchers: 1527
+open_issues: 251
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2012-12-14T15:41:21Z"
+updated_at: "2026-12-30T03:45:53Z"
+pushed_at: "2027-01-01T03:36:09Z"
+starred_at: "2026-06-20T08:15:42Z"
+domain: "science"

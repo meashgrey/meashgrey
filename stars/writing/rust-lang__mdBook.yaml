@@ -1,0 +1,21 @@
+full_name: "rust-lang/mdBook"
+owner: "rust-lang"
+name: "mdBook"
+url: "https://github.com/rust-lang/mdBook"
+description: "Create book from markdown files. Like Gitbook but implemented in Rust"
+homepage: "https://rust-lang.github.io/mdBook/"
+language: "Rust"
+topics: []
+license: "MPL-2.0"
+stars: 22456
+forks: 1927
+watchers: 22456
+open_issues: 629
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2015-07-07T00:57:25Z"
+updated_at: "2027-01-01T00:22:17Z"
+pushed_at: "2027-01-01T04:40:29Z"
+starred_at: "2025-01-05T08:40:26Z"
+domain: "writing"

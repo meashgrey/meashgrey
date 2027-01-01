@@ -1,0 +1,21 @@
+full_name: "duobaseio/forui"
+owner: "duobaseio"
+name: "forui"
+url: "https://github.com/duobaseio/forui"
+description: "Duobase's Flutter UI library"
+homepage: "https://forui.dev"
+language: "Dart"
+topics: ["flutter", "flutter-package", "flutter-ui", "shadcn", "shadcn-ui", "shadcnui"]
+license: "NOASSERTION"
+stars: 2504
+forks: 147
+watchers: 2504
+open_issues: 51
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-02-25T08:51:32Z"
+updated_at: "2026-12-31T13:39:38Z"
+pushed_at: "2027-01-01T04:57:03Z"
+starred_at: "2026-09-17T06:31:17Z"
+domain: "mobile"

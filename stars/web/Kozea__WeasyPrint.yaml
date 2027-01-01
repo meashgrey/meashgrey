@@ -1,0 +1,21 @@
+full_name: "Kozea/WeasyPrint"
+owner: "Kozea"
+name: "WeasyPrint"
+url: "https://github.com/Kozea/WeasyPrint"
+description: "The awesome document factory"
+homepage: "https://weasyprint.org"
+language: "Python"
+topics: ["converter", "css", "html", "pdf", "python", "weasyprint"]
+license: "BSD-3-Clause"
+stars: 9876
+forks: 947
+watchers: 9876
+open_issues: 153
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2011-08-09T14:14:24Z"
+updated_at: "2026-12-31T15:10:17Z"
+pushed_at: "2026-12-31T16:15:10Z"
+starred_at: "2025-06-08T15:27:34Z"
+domain: "web"

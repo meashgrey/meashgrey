@@ -1,0 +1,21 @@
+full_name: "marp-team/marp"
+owner: "marp-team"
+name: "marp"
+url: "https://github.com/marp-team/marp"
+description: "The entrance repository of Markdown presentation ecosystem"
+homepage: "https://marp.app/"
+language: "TypeScript"
+topics: ["deck", "markdown", "marp", "presentation", "slides"]
+license: "MIT"
+stars: 12866
+forks: 310
+watchers: 12866
+open_issues: 1
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2018-03-25T12:47:38Z"
+updated_at: "2026-12-31T05:09:47Z"
+pushed_at: "2026-11-07T09:29:51Z"
+starred_at: "2025-07-31T14:24:59Z"
+domain: "web"

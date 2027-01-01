@@ -1,0 +1,21 @@
+full_name: "haiku/haiku"
+owner: "haiku"
+name: "haiku"
+url: "https://github.com/haiku/haiku"
+description: "The Haiku operating system. (Pull requests will be ignored; patches may be sent to https://review.haiku-os.org)."
+homepage: ""
+language: "C++"
+topics: ["beos", "haiku", "operating-system"]
+license: "NOASSERTION"
+stars: 2413
+forks: 466
+watchers: 2413
+open_issues: 0
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2011-06-16T05:35:19Z"
+updated_at: "2026-12-30T17:40:11Z"
+pushed_at: "2027-01-01T03:00:10Z"
+starred_at: "2026-01-03T16:16:45Z"
+domain: "systems"

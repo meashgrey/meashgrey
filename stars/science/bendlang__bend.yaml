@@ -1,0 +1,21 @@
+full_name: "bendlang/bend"
+owner: "bendlang"
+name: "bend"
+url: "https://github.com/bendlang/bend"
+description: "Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh"
+homepage: "https://bend-lang.com"
+language: "TypeScript"
+topics: ["bend", "cuda", "dependent-types", "gpu", "metal", "parallel", "programming-language", "proof", "theorem-proving"]
+license: "Apache-2.0"
+stars: 26573
+forks: 878
+watchers: 26573
+open_issues: 308
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-08-29T20:44:32Z"
+updated_at: "2027-01-01T05:52:21Z"
+pushed_at: "2026-12-18T11:40:41Z"
+starred_at: "2025-06-15T13:37:12Z"
+domain: "science"

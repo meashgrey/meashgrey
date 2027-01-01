@@ -1,0 +1,21 @@
+full_name: "nolly-studio/cult-ui"
+owner: "nolly-studio"
+name: "cult-ui"
+url: "https://github.com/nolly-studio/cult-ui"
+description: "Animated components for design engineers. 150+ free shadcn/ui components, built with Tailwind CSS and Motion. MIT licensed."
+homepage: "https://www.cult-ui.com"
+language: "TypeScript"
+topics: ["components", "design-engineering", "framer-motion", "nextjs", "react", "shadcn-ui", "tailwindcss", "typescript"]
+license: "MIT"
+stars: 8311
+forks: 457
+watchers: 8311
+open_issues: 20
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-05-28T04:57:48Z"
+updated_at: "2027-01-01T05:26:30Z"
+pushed_at: "2026-10-29T03:57:51Z"
+starred_at: "2025-04-15T14:39:10Z"
+domain: "web"

@@ -1,0 +1,21 @@
+full_name: "rhysd/cargo-husky"
+owner: "rhysd"
+name: "cargo-husky"
+url: "https://github.com/rhysd/cargo-husky"
+description: "Setup Git hooks automatically for cargo projects with :dog:"
+homepage: "https://crates.io/crates/cargo-husky"
+language: "Rust"
+topics: ["cargo", "development-tools", "git", "hook", "rust"]
+license: "MIT"
+stars: 375
+forks: 23
+watchers: 375
+open_issues: 29
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-10-01T10:00:44Z"
+updated_at: "2026-11-19T21:07:05Z"
+pushed_at: "2024-07-23T08:04:32Z"
+starred_at: "2025-04-15T09:05:23Z"
+domain: "devtools"

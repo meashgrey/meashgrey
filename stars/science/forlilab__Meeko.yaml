@@ -1,0 +1,21 @@
+full_name: "forlilab/Meeko"
+owner: "forlilab"
+name: "Meeko"
+url: "https://github.com/forlilab/Meeko"
+description: "Interface for AutoDock, molecule parameterization"
+homepage: "https://meeko.readthedocs.io/"
+language: "Python"
+topics: ["chemistry", "drug-design", "drug-discovery", "drug-target-interactions", "molecular-modeling"]
+license: "LGPL-2.1"
+stars: 396
+forks: 92
+watchers: 396
+open_issues: 65
+fork: false
+archived: false
+default_branch: "develop"
+created_at: "2020-11-07T12:05:36Z"
+updated_at: "2026-12-25T03:55:20Z"
+pushed_at: "2026-12-30T17:47:43Z"
+starred_at: "2026-07-09T08:35:17Z"
+domain: "science"

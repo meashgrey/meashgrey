@@ -1,0 +1,21 @@
+full_name: "jesec/flood"
+owner: "jesec"
+name: "flood"
+url: "https://github.com/jesec/flood"
+description: "A modern web UI for various torrent clients with a Node.js backend and React frontend."
+homepage: "https://flood.js.org"
+language: "TypeScript"
+topics: ["collaborate", "nodejs", "qbittorrent", "react", "rtorrent", "transmission", "webui"]
+license: "GPL-3.0"
+stars: 2880
+forks: 194
+watchers: 2880
+open_issues: 52
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-08-03T13:48:43Z"
+updated_at: "2026-12-31T03:47:14Z"
+pushed_at: "2026-12-31T21:33:24Z"
+starred_at: "2026-12-05T03:27:09Z"
+domain: "web"

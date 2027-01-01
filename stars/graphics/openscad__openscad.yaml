@@ -1,0 +1,21 @@
+full_name: "openscad/openscad"
+owner: "openscad"
+name: "openscad"
+url: "https://github.com/openscad/openscad"
+description: "OpenSCAD - The Programmers Solid 3D CAD Modeller  "
+homepage: "https://www.openscad.org"
+language: "C++"
+topics: ["3d", "3d-graphics", "3d-models", "3d-printing", "c-plus-plus", "c-plus-plus-17", "cad", "dxf-files", "linux", "macos", "opengl", "openscad", "qt5", "qt6", "windows"]
+license: "NOASSERTION"
+stars: 11092
+forks: 1827
+watchers: 11092
+open_issues: 848
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2010-11-03T20:25:33Z"
+updated_at: "2027-01-01T05:16:57Z"
+pushed_at: "2027-01-01T03:16:35Z"
+starred_at: "2026-03-06T11:49:31Z"
+domain: "graphics"

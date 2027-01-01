@@ -1,0 +1,21 @@
+full_name: "brownplt/pyret-lang"
+owner: "brownplt"
+name: "pyret-lang"
+url: "https://github.com/brownplt/pyret-lang"
+description: "The Pyret language."
+homepage: ""
+language: "JavaScript"
+topics: ["compiler", "education", "language", "pyret"]
+license: null
+stars: 1135
+forks: 132
+watchers: 1135
+open_issues: 471
+fork: false
+archived: false
+default_branch: "drydock"
+created_at: "2012-11-15T02:28:16Z"
+updated_at: "2026-12-28T05:10:48Z"
+pushed_at: "2026-12-31T23:37:20Z"
+starred_at: "2025-05-13T15:28:12Z"
+domain: "programming-languages"

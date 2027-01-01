@@ -1,0 +1,21 @@
+full_name: "langchain-ai/openwiki"
+owner: "langchain-ai"
+name: "openwiki"
+url: "https://github.com/langchain-ai/openwiki"
+description: "OpenWiki is a CLI that writes and maintains agent documentation for your codebase."
+homepage: ""
+language: "TypeScript"
+topics: []
+license: "MIT"
+stars: 18518
+forks: 1377
+watchers: 18518
+open_issues: 292
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-06-22T23:48:26Z"
+updated_at: "2027-01-01T06:04:22Z"
+pushed_at: "2026-12-31T14:02:50Z"
+starred_at: "2026-07-04T16:45:48Z"
+domain: "ai"

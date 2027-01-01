@@ -1,0 +1,21 @@
+full_name: "ai4s-research/open-science"
+owner: "ai4s-research"
+name: "open-science"
+url: "https://github.com/ai4s-research/open-science"
+description: "Open Science Desktop — local-first, model-agnostic AI research workbench for macOS, Windows & Linux. Open-source Claude Science desktop alternative built on Tauri + MCP + agent skills."
+homepage: "https://openedscience.com/"
+language: "TypeScript"
+topics: ["ai-agent", "ai-for-science", "ai-scientist", "ai4s", "claude-science", "claude-science-alternative", "claude-science-desktop-alternative", "desktop-app", "linux", "local-first", "macos", "mcp", "open-science", "open-science-desktop", "reproducible-research", "research-tools", "research-workbench", "scientific-research", "tauri", "windows"]
+license: "NOASSERTION"
+stars: 2173
+forks: 242
+watchers: 2173
+open_issues: 33
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2026-07-03T09:22:31Z"
+updated_at: "2026-12-30T02:07:41Z"
+pushed_at: "2026-12-31T09:28:48Z"
+starred_at: "2026-09-24T01:12:28Z"
+domain: "ai"

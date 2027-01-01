@@ -1,0 +1,21 @@
+full_name: "go-gitea/gitea"
+owner: "go-gitea"
+name: "gitea"
+url: "https://github.com/go-gitea/gitea"
+description: "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD"
+homepage: "https://gitea.com"
+language: "Go"
+topics: ["bitbucket", "cicd", "devops", "docker-registry-v2", "git", "git-gui", "git-lfs", "git-server", "gitea", "github", "github-actions", "gitlab", "go", "golang", "hacktoberfest", "maven-server", "npm-registry", "self-hosted", "typescript", "vue"]
+license: "MIT"
+stars: 59969
+forks: 7618
+watchers: 59969
+open_issues: 2172
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2016-11-01T02:13:26Z"
+updated_at: "2027-01-01T03:06:27Z"
+pushed_at: "2027-01-01T00:34:07Z"
+starred_at: "2025-04-12T08:17:12Z"
+domain: "devops"

@@ -1,0 +1,21 @@
+full_name: "fleabitdev/glsp"
+owner: "fleabitdev"
+name: "glsp"
+url: "https://github.com/fleabitdev/glsp"
+description: "The GameLisp scripting language"
+homepage: "https://gamelisp.rs/"
+language: "Rust"
+topics: []
+license: "Apache-2.0"
+stars: 404
+forks: 13
+watchers: 404
+open_issues: 16
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-06-11T13:43:34Z"
+updated_at: "2026-11-22T19:27:42Z"
+pushed_at: "2022-03-08T22:30:49Z"
+starred_at: "2026-01-11T12:04:54Z"
+domain: "programming-languages"

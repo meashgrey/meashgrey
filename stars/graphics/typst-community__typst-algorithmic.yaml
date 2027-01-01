@@ -1,0 +1,21 @@
+full_name: "typst-community/typst-algorithmic"
+owner: "typst-community"
+name: "typst-algorithmic"
+url: "https://github.com/typst-community/typst-algorithmic"
+description: "Algorithm pseudocode typesetting library for Typst"
+homepage: ""
+language: "Typst"
+topics: []
+license: "MIT"
+stars: 62
+forks: 12
+watchers: 62
+open_issues: 3
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-07-27T05:58:29Z"
+updated_at: "2026-09-12T21:24:00Z"
+pushed_at: "2025-11-23T08:58:36Z"
+starred_at: "2025-07-13T02:16:21Z"
+domain: "graphics"

@@ -1,0 +1,21 @@
+full_name: "handlebars-lang/handlebars.js"
+owner: "handlebars-lang"
+name: "handlebars.js"
+url: "https://github.com/handlebars-lang/handlebars.js"
+description: "Minimal templating on steroids."
+homepage: "http://handlebarsjs.com"
+language: "JavaScript"
+topics: ["handlebars", "mustache", "templates"]
+license: "MIT"
+stars: 18693
+forks: 2109
+watchers: 18693
+open_issues: 131
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2010-07-31T18:54:46Z"
+updated_at: "2026-12-31T22:37:52Z"
+pushed_at: "2026-10-06T20:39:21Z"
+starred_at: "2025-01-24T13:23:47Z"
+domain: "devtools"

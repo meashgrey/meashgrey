@@ -1,0 +1,21 @@
+full_name: "treeform/fidget"
+owner: "treeform"
+name: "fidget"
+url: "https://github.com/treeform/fidget"
+description: "Figma based UI library for nim, with HTML and OpenGL backends."
+homepage: ""
+language: "Nim"
+topics: []
+license: "MIT"
+stars: 805
+forks: 35
+watchers: 805
+open_issues: 49
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-01-14T16:47:59Z"
+updated_at: "2026-12-21T20:24:54Z"
+pushed_at: "2026-11-15T17:00:52Z"
+starred_at: "2026-10-12T17:36:15Z"
+domain: "web"

@@ -1,0 +1,21 @@
+full_name: "onecodex/needletail"
+owner: "onecodex"
+name: "needletail"
+url: "https://github.com/onecodex/needletail"
+description: "Fast FASTX parsing and k-mer methods in Rust "
+homepage: ""
+language: "Rust"
+topics: []
+license: "MIT"
+stars: 216
+forks: 35
+watchers: 216
+open_issues: 15
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-02-17T19:43:41Z"
+updated_at: "2026-11-24T17:35:21Z"
+pushed_at: "2026-11-07T00:18:32Z"
+starred_at: "2026-08-07T08:47:59Z"
+domain: "programming-languages"

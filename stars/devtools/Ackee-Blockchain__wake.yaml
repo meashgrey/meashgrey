@@ -1,0 +1,21 @@
+full_name: "Ackee-Blockchain/wake"
+owner: "Ackee-Blockchain"
+name: "wake"
+url: "https://github.com/Ackee-Blockchain/wake"
+description: "Wake is a Python-based Solidity development and fuzz testing framework with built-in vulnerability detectors for building secure Ethereum dApps."
+homepage: "https://ackee.xyz/wake/docs/latest/"
+language: "Python"
+topics: ["deployment", "lsp-server", "python", "solidity", "static-analysis", "testing", "testing-framework"]
+license: "ISC"
+stars: 377
+forks: 64
+watchers: 377
+open_issues: 40
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-01-12T17:03:42Z"
+updated_at: "2026-11-25T12:04:48Z"
+pushed_at: "2026-11-05T13:38:03Z"
+starred_at: "2025-02-28T15:37:13Z"
+domain: "devtools"

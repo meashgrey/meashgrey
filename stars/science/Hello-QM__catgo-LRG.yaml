@@ -1,0 +1,21 @@
+full_name: "Hello-QM/catgo-LRG"
+owner: "Hello-QM"
+name: "catgo-LRG"
+url: "https://github.com/Hello-QM/catgo-LRG"
+description: "AI-driven workbench for computational materials science — interactive 3D structure viewer, natural-language CatBot assistant, visual DAG workflow engine, HPC job submission. Tauri desktop app with SvelteKit frontend and FastAPI Python backend. Drives VASP, ORCA, CP2K, QE, GPAW, DFTB+, SIESTA, LAMMPS."
+homepage: ""
+language: "TypeScript"
+topics: ["ase", "catalysis", "computational-chemistry", "cp2k", "dft", "hpc", "llm-agent", "materials-science", "orca", "pymatgen", "structure-viewer", "sveltekit", "tauri", "threejs", "vasp"]
+license: "AGPL-3.0"
+stars: 212
+forks: 27
+watchers: 212
+open_issues: 6
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-04-29T09:20:22Z"
+updated_at: "2026-12-25T06:27:18Z"
+pushed_at: "2026-11-29T17:38:22Z"
+starred_at: "2026-07-26T15:43:25Z"
+domain: "science"

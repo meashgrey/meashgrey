@@ -1,0 +1,21 @@
+full_name: "jekyll/jekyll"
+owner: "jekyll"
+name: "jekyll"
+url: "https://github.com/jekyll/jekyll"
+description: ":globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby"
+homepage: "https://jekyllrb.com"
+language: "Ruby"
+topics: ["blog-engine", "jekyll", "liquid", "markdown", "ruby", "static-site-generator"]
+license: "MIT"
+stars: 51854
+forks: 10322
+watchers: 51854
+open_issues: 333
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2008-10-20T06:29:03Z"
+updated_at: "2027-01-01T05:07:56Z"
+pushed_at: "2026-10-13T18:44:40Z"
+starred_at: "2024-01-20T04:59:21Z"
+domain: "web"

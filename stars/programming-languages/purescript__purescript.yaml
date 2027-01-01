@@ -1,0 +1,21 @@
+full_name: "purescript/purescript"
+owner: "purescript"
+name: "purescript"
+url: "https://github.com/purescript/purescript"
+description: "A strongly-typed language that compiles to JavaScript"
+homepage: "https://www.purescript.org"
+language: "Haskell"
+topics: ["alt-js", "haskell", "javascript", "purescript", "typed-language"]
+license: "NOASSERTION"
+stars: 8944
+forks: 578
+watchers: 8944
+open_issues: 313
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2013-09-30T05:29:23Z"
+updated_at: "2026-12-30T09:53:11Z"
+pushed_at: "2026-12-29T02:25:31Z"
+starred_at: "2025-03-25T03:53:05Z"
+domain: "programming-languages"

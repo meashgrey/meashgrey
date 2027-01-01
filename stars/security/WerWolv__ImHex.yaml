@@ -1,0 +1,21 @@
+full_name: "WerWolv/ImHex"
+owner: "WerWolv"
+name: "ImHex"
+url: "https://github.com/WerWolv/ImHex"
+description: "🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM."
+homepage: "https://imhex.werwolv.net/"
+language: "C++"
+topics: ["analyzer", "binary-analysis", "c-plus-plus", "cpp", "cybersecurity", "dark-mode", "dear-imgui", "disassembler", "forensics", "hacking", "hacktoberfest", "hex-editor", "ips", "linux", "macos", "multi-platform", "pattern-language", "reverse-engineering", "static-analysis", "windows"]
+license: "GPL-2.0"
+stars: 56521
+forks: 2686
+watchers: 56521
+open_issues: 411
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-11-10T14:27:00Z"
+updated_at: "2027-01-01T03:01:49Z"
+pushed_at: "2026-12-31T00:26:40Z"
+starred_at: "2026-12-01T01:01:29Z"
+domain: "security"

@@ -1,0 +1,21 @@
+full_name: "hlsxx/tukai"
+owner: "hlsxx"
+name: "tukai"
+url: "https://github.com/hlsxx/tukai"
+description: "The app provides an interactive typing experience with switchable templates, designed to help users improve their typing speed and accuracy"
+homepage: ""
+language: "Rust"
+topics: ["ratatui", "ratatui-rs", "rust", "rust-lang", "terminal", "terminal-based", "terminal-gui", "touchtyping", "typing", "typing-practice", "typing-trainer", "typingspeedtest"]
+license: "MIT"
+stars: 146
+forks: 11
+watchers: 146
+open_issues: 3
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2024-10-23T18:28:18Z"
+updated_at: "2026-12-31T10:49:23Z"
+pushed_at: "2026-10-22T18:48:54Z"
+starred_at: "2025-05-15T04:24:41Z"
+domain: "cli"

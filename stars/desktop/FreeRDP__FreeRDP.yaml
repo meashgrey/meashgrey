@@ -1,0 +1,21 @@
+full_name: "FreeRDP/FreeRDP"
+owner: "FreeRDP"
+name: "FreeRDP"
+url: "https://github.com/FreeRDP/FreeRDP"
+description: "FreeRDP is a free remote desktop protocol library and clients"
+homepage: "http://www.freerdp.com/"
+language: "C"
+topics: ["android", "c", "freerdp", "library", "rdp", "rdp-client", "rdp-connection", "remote-desktop", "sdl", "wayland-client", "x11"]
+license: "Apache-2.0"
+stars: 14234
+forks: 15667
+watchers: 14234
+open_issues: 231
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2011-06-30T19:14:15Z"
+updated_at: "2027-01-01T04:43:18Z"
+pushed_at: "2026-12-31T07:58:17Z"
+starred_at: "2026-05-27T07:30:03Z"
+domain: "desktop"

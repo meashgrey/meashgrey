@@ -1,0 +1,21 @@
+full_name: "kermanx/jsshaker"
+owner: "kermanx"
+name: "jsshaker"
+url: "https://github.com/kermanx/jsshaker"
+description: "🪚 A JavaScript code size optimizer based on abstract interpretation"
+homepage: "http://kermanx.com/jsshaker/"
+language: "Rust"
+topics: []
+license: "MIT"
+stars: 437
+forks: 3
+watchers: 437
+open_issues: 9
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-08-19T08:36:34Z"
+updated_at: "2026-11-20T18:02:31Z"
+pushed_at: "2026-12-31T05:12:37Z"
+starred_at: "2025-05-16T16:27:31Z"
+domain: "web"

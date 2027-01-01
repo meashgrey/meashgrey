@@ -1,0 +1,21 @@
+full_name: "cloudflare/workers-sdk"
+owner: "cloudflare"
+name: "workers-sdk"
+url: "https://github.com/cloudflare/workers-sdk"
+description: "⛅️ Home to Wrangler, the CLI for Cloudflare Workers®"
+homepage: "https://developers.cloudflare.com/workers/"
+language: "TypeScript"
+topics: ["cli", "cloudflare", "cloudflare-workers", "javascript", "serverless", "wasm"]
+license: "Apache-2.0"
+stars: 4875
+forks: 1727
+watchers: 4875
+open_issues: 422
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-11-10T14:45:40Z"
+updated_at: "2026-12-31T21:08:13Z"
+pushed_at: "2027-01-01T06:05:50Z"
+starred_at: "2026-06-18T08:52:34Z"
+domain: "cli"

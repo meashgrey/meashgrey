@@ -1,0 +1,21 @@
+full_name: "withastro/starlight"
+owner: "withastro"
+name: "starlight"
+url: "https://github.com/withastro/starlight"
+description: "🌟 Build beautiful, accessible, high-performance documentation websites with Astro"
+homepage: "https://starlight.astro.build"
+language: "TypeScript"
+topics: ["astro", "docs-generator", "documentation", "starlight", "static-site-generator"]
+license: "MIT"
+stars: 9822
+forks: 1154
+watchers: 9822
+open_issues: 32
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-03-16T15:55:33Z"
+updated_at: "2027-01-01T05:53:46Z"
+pushed_at: "2027-01-01T04:37:26Z"
+starred_at: "2025-05-14T15:45:51Z"
+domain: "web"

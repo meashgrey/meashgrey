@@ -1,0 +1,21 @@
+full_name: "ubugeeei-prod/vize"
+owner: "ubugeeei-prod"
+name: "vize"
+url: "https://github.com/ubugeeei-prod/vize"
+description: "blazing fast Vue.js toolchain. compiler, linter, type checker, formatter, lsp, story system, editors.  already 50k+ tests."
+homepage: "https://vizejs.dev"
+language: "Rust"
+topics: ["compiler", "editor-extension", "jsx", "linter", "lsp", "parser", "performance", "semantic-analysis", "sfc", "storybook", "toolchain", "tsx", "typechecker", "vapor", "vue", "vuejs"]
+license: "MIT"
+stars: 980
+forks: 60
+watchers: 980
+open_issues: 131
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-12-27T08:32:00Z"
+updated_at: "2026-12-30T06:21:42Z"
+pushed_at: "2027-01-01T03:05:56Z"
+starred_at: "2026-02-14T12:16:43Z"
+domain: "programming-languages"

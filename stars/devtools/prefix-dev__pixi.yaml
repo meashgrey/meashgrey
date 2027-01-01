@@ -1,0 +1,21 @@
+full_name: "prefix-dev/pixi"
+owner: "prefix-dev"
+name: "pixi"
+url: "https://github.com/prefix-dev/pixi"
+description: "Powerful system-level package manager for Linux, macOS and Windows written in Rust – building on top of the Conda ecosystem."
+homepage: "https://pixi.sh"
+language: "Rust"
+topics: ["conda", "conda-environment", "conda-packages", "package-management", "package-manager", "package-manager-tool", "python-virtual-environment", "rust", "rust-lang"]
+license: "BSD-3-Clause"
+stars: 8107
+forks: 619
+watchers: 8107
+open_issues: 609
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-04-28T10:51:16Z"
+updated_at: "2027-01-01T01:12:33Z"
+pushed_at: "2026-12-30T01:56:39Z"
+starred_at: "2026-05-15T12:34:22Z"
+domain: "devtools"

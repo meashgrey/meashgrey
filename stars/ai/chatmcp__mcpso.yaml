@@ -1,0 +1,21 @@
+full_name: "chatmcp/mcpso"
+owner: "chatmcp"
+name: "mcpso"
+url: "https://github.com/chatmcp/mcpso"
+description: "directory for Awesome MCP Servers"
+homepage: "https://mcp.so"
+language: "TypeScript"
+topics: ["awesome-mcp-servers", "mcp", "mcp-server-store", "mcp-servers", "mcp-servers-directory"]
+license: "Apache-2.0"
+stars: 2132
+forks: 294
+watchers: 2132
+open_issues: 7743
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-12-06T02:22:42Z"
+updated_at: "2026-12-29T09:04:45Z"
+pushed_at: "2026-10-25T03:19:27Z"
+starred_at: "2025-04-12T13:06:11Z"
+domain: "ai"

@@ -1,0 +1,21 @@
+full_name: "xonsh/xonsh"
+owner: "xonsh"
+name: "xonsh"
+url: "https://github.com/xonsh/xonsh"
+description: "🐚 Python-powered shell. Full-featured, cross-platform and AI-friendly."
+homepage: "http://xon.sh"
+language: "Python"
+topics: ["anthropic", "claude", "claude-code", "cmux", "data-engineering", "data-scientists", "devops", "devsecops", "hyper", "iterm2", "kitty", "nix", "nixos", "python-automation", "raspberry-pi", "security-automation", "vscode-extension", "wezterm", "xonsh"]
+license: "NOASSERTION"
+stars: 9728
+forks: 781
+watchers: 9728
+open_issues: 148
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2015-01-21T22:05:27Z"
+updated_at: "2026-12-31T22:12:57Z"
+pushed_at: "2027-01-01T06:04:13Z"
+starred_at: "2026-04-08T15:28:56Z"
+domain: "ai"

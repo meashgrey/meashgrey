@@ -1,0 +1,21 @@
+full_name: "gaogaotiantian/dowhen"
+owner: "gaogaotiantian"
+name: "dowhen"
+url: "https://github.com/gaogaotiantian/dowhen"
+description: "An intuitive and low-overhead instrumentation tool for Python"
+homepage: "https://dowhen.readthedocs.io/"
+language: "Python"
+topics: []
+license: "Apache-2.0"
+stars: 1207
+forks: 42
+watchers: 1207
+open_issues: 18
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2025-06-08T03:28:19Z"
+updated_at: "2026-12-31T10:53:06Z"
+pushed_at: "2025-07-08T22:01:50Z"
+starred_at: "2025-06-27T13:34:26Z"
+domain: "devtools"

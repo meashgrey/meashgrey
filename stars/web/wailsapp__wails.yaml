@@ -1,0 +1,21 @@
+full_name: "wailsapp/wails"
+owner: "wailsapp"
+name: "wails"
+url: "https://github.com/wailsapp/wails"
+description: "Create beautiful applications using Go"
+homepage: "https://wails.io"
+language: "Go"
+topics: ["angular", "desktop-application", "go", "golang", "javascript", "linux", "macos", "react", "svelte", "vuejs", "windows"]
+license: "MIT"
+stars: 37476
+forks: 2009
+watchers: 37476
+open_issues: 483
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-12-15T23:14:06Z"
+updated_at: "2027-01-01T06:06:18Z"
+pushed_at: "2027-01-01T04:54:14Z"
+starred_at: "2026-10-24T16:17:40Z"
+domain: "web"

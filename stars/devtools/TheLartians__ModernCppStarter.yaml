@@ -1,0 +1,21 @@
+full_name: "TheLartians/ModernCppStarter"
+owner: "TheLartians"
+name: "ModernCppStarter"
+url: "https://github.com/TheLartians/ModernCppStarter"
+description: "🚀 Kick-start your C++! A template for modern C++ projects using CMake, CI, code coverage, clang-format, reproducible dependency management and much more."
+homepage: "https://thelartians.github.io/ModernCppStarter"
+language: "CMake"
+topics: ["bootstrap", "c", "ccache", "ci", "clang-format", "cmake", "cmakelists", "codecov", "continuous-integration", "coverage", "cpp", "dependency-manager", "free", "github-workflows", "modern-cmake", "modern-cmake-template", "open-source", "sanitizers", "starter", "template"]
+license: "Unlicense"
+stars: 5419
+forks: 487
+watchers: 5419
+open_issues: 26
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-04-11T10:22:12Z"
+updated_at: "2026-12-30T09:57:36Z"
+pushed_at: "2026-05-30T18:52:20Z"
+starred_at: "2025-04-11T04:48:29Z"
+domain: "devtools"

@@ -1,0 +1,21 @@
+full_name: "vanyapoker/steam-tui"
+owner: "vanyapoker"
+name: "steam-tui"
+url: "https://github.com/vanyapoker/steam-tui"
+description: "Lightweight, fast TUI Steam client for Linux (Omarchy). Browse, install, update and launch games without the Steam client."
+homepage: ""
+language: "Rust"
+topics: ["arch-linux", "linux", "omarchy", "proton", "ratatui", "rust", "steam", "steam-client", "terminal", "tui"]
+license: "MIT"
+stars: 6
+forks: 0
+watchers: 6
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-10-16T15:54:41Z"
+updated_at: "2026-12-16T21:26:08Z"
+pushed_at: "2026-12-13T09:50:39Z"
+starred_at: "2026-11-05T08:19:16Z"
+domain: "games"

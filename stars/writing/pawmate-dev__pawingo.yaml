@@ -1,0 +1,21 @@
+full_name: "pawmate-dev/pawingo"
+owner: "pawmate-dev"
+name: "pawingo"
+url: "https://github.com/pawmate-dev/pawingo"
+description: "🇦🇶 pawingo: high-performance language learning tui app written in modern C++"
+homepage: ""
+language: "C++"
+topics: ["english", "fsrs", "ftxui", "japanese", "modern-cpp", "space-repetition", "tui", "zen-mode"]
+license: "MIT"
+stars: 1
+forks: 0
+watchers: 1
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-10-27T06:49:00Z"
+updated_at: "2026-10-30T13:43:34Z"
+pushed_at: "2026-10-30T13:43:30Z"
+starred_at: "2026-10-28T09:13:12Z"
+domain: "writing"

@@ -1,0 +1,21 @@
+full_name: "denisidoro/navi"
+owner: "denisidoro"
+name: "navi"
+url: "https://github.com/denisidoro/navi"
+description: "An interactive cheatsheet tool for the command-line"
+homepage: ""
+language: "Rust"
+topics: ["bash", "cheatsheets", "cli", "command-line", "rust", "shell", "snippet", "snippets", "terminal"]
+license: "Apache-2.0"
+stars: 17954
+forks: 589
+watchers: 17954
+open_issues: 138
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-09-20T13:38:20Z"
+updated_at: "2026-12-31T16:02:18Z"
+pushed_at: "2026-10-16T11:52:42Z"
+starred_at: "2026-02-27T02:40:42Z"
+domain: "cli"

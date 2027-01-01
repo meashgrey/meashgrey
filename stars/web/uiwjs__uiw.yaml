@@ -1,0 +1,21 @@
+full_name: "uiwjs/uiw"
+owner: "uiwjs"
+name: "uiw"
+url: "https://github.com/uiwjs/uiw"
+description: "⚛️ @uiwjs A high quality UI Toolkit, A Component Library for React 16+."
+homepage: "https://uiwjs.github.io"
+language: "TypeScript"
+topics: ["compoment", "css", "frontend", "javascript", "react", "react-component", "react16", "typescript", "ui", "ui-components", "ui-kit", "uiw", "uiw-react"]
+license: "MIT"
+stars: 742
+forks: 121
+watchers: 742
+open_issues: 38
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-10-26T11:39:32Z"
+updated_at: "2026-12-30T09:24:12Z"
+pushed_at: "2027-01-01T02:00:13Z"
+starred_at: "2025-07-03T11:16:34Z"
+domain: "web"

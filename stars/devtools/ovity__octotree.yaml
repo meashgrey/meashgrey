@@ -1,0 +1,21 @@
+full_name: "ovity/octotree"
+owner: "ovity"
+name: "octotree"
+url: "https://github.com/ovity/octotree"
+description: "GitHub on steroids"
+homepage: "https://www.octotree.io/"
+language: "JavaScript"
+topics: ["browser-extension", "chrome", "code-files", "code-review", "edge", "firefox", "github", "opera", "pull-request-review", "safari"]
+license: "AGPL-3.0"
+stars: 23359
+forks: 1781
+watchers: 23359
+open_issues: 1
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-05-09T18:15:20Z"
+updated_at: "2026-12-31T10:55:26Z"
+pushed_at: "2024-06-06T17:52:26Z"
+starred_at: "2025-06-28T06:42:42Z"
+domain: "devtools"

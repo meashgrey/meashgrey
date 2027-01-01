@@ -1,0 +1,21 @@
+full_name: "jlangch/venice"
+owner: "jlangch"
+name: "venice"
+url: "https://github.com/jlangch/venice"
+description: " Venice, a Clojure inspired sandboxed Lisp dialect with Java interoperability serving as a safe scripting language."
+homepage: ""
+language: "Java"
+topics: ["clojure", "devops", "functional", "functional-programming", "java-interoperability", "language", "lisp", "programming-language", "repl", "sandbox", "scripting"]
+license: "Apache-2.0"
+stars: 47
+forks: 4
+watchers: 47
+open_issues: 0
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-07-10T17:36:48Z"
+updated_at: "2026-11-06T10:07:33Z"
+pushed_at: "2026-12-15T16:55:58Z"
+starred_at: "2026-01-11T12:06:34Z"
+domain: "programming-languages"

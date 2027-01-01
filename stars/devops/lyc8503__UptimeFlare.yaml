@@ -1,0 +1,21 @@
+full_name: "lyc8503/UptimeFlare"
+owner: "lyc8503"
+name: "UptimeFlare"
+url: "https://github.com/lyc8503/UptimeFlare"
+description: "✔ Free and serverless uptime monitoring / status page on Cloudflare Workers, with Geo-specific checks"
+homepage: ""
+language: "TypeScript"
+topics: []
+license: "Apache-2.0"
+stars: 4005
+forks: 629
+watchers: 4005
+open_issues: 26
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-10-14T06:49:16Z"
+updated_at: "2027-01-01T03:50:27Z"
+pushed_at: "2026-12-20T16:59:12Z"
+starred_at: "2026-06-08T12:18:13Z"
+domain: "devops"

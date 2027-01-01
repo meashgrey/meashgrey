@@ -1,0 +1,21 @@
+full_name: "clerk/javascript"
+owner: "clerk"
+name: "javascript"
+url: "https://github.com/clerk/javascript"
+description: "Official JavaScript repository for Clerk authentication"
+homepage: "https://clerk.com"
+language: "TypeScript"
+topics: ["astro", "auth", "authentication", "expo", "express", "fastify", "javascript", "jwt", "jwt-authentication", "next", "nextjs", "nodejs", "nuxt", "react", "react-router", "tanstack", "vue"]
+license: "MIT"
+stars: 1795
+forks: 506
+watchers: 1795
+open_issues: 229
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-12-14T16:53:48Z"
+updated_at: "2026-12-31T07:04:14Z"
+pushed_at: "2026-12-30T12:58:34Z"
+starred_at: "2026-09-28T01:05:03Z"
+domain: "web"

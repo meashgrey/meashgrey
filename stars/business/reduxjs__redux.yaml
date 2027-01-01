@@ -1,0 +1,21 @@
+full_name: "reduxjs/redux"
+owner: "reduxjs"
+name: "redux"
+url: "https://github.com/reduxjs/redux"
+description: "A JS library for predictable global state management"
+homepage: "https://redux.js.org"
+language: "TypeScript"
+topics: ["redux"]
+license: "MIT"
+stars: 61409
+forks: 14963
+watchers: 61409
+open_issues: 22
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-05-29T23:53:15Z"
+updated_at: "2027-01-01T00:49:13Z"
+pushed_at: "2026-12-31T19:59:25Z"
+starred_at: "2024-12-31T10:44:54Z"
+domain: "business"

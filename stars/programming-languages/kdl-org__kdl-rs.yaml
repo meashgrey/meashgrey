@@ -1,0 +1,21 @@
+full_name: "kdl-org/kdl-rs"
+owner: "kdl-org"
+name: "kdl-rs"
+url: "https://github.com/kdl-org/kdl-rs"
+description: "Rust parser for KDL"
+homepage: "https://docs.rs/kdl"
+language: "Rust"
+topics: ["kdl", "rust"]
+license: "Apache-2.0"
+stars: 538
+forks: 78
+watchers: 538
+open_issues: 53
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-12-15T02:21:27Z"
+updated_at: "2026-12-25T18:09:11Z"
+pushed_at: "2026-10-15T16:01:42Z"
+starred_at: "2025-10-08T17:56:57Z"
+domain: "programming-languages"

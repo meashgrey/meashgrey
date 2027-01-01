@@ -1,0 +1,21 @@
+full_name: "pemsley/coot"
+owner: "pemsley"
+name: "coot"
+url: "https://github.com/pemsley/coot"
+description: "Software for macromolecular model-building"
+homepage: "http://www2.mrc-lmb.cam.ac.uk/personal/pemsley/coot/"
+language: "C++"
+topics: ["cryo-em", "cryoem", "crystallography", "molecular-biology", "molecular-docking", "molecular-modeling", "molecular-visualization"]
+license: "GPL-3.0"
+stars: 177
+forks: 64
+watchers: 177
+open_issues: 201
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2015-08-24T13:03:24Z"
+updated_at: "2026-12-25T04:21:10Z"
+pushed_at: "2026-12-30T16:59:38Z"
+starred_at: "2026-02-26T02:47:19Z"
+domain: "science"

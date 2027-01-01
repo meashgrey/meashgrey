@@ -1,0 +1,21 @@
+full_name: "mhutchie/vscode-git-graph"
+owner: "mhutchie"
+name: "vscode-git-graph"
+url: "https://github.com/mhutchie/vscode-git-graph"
+description: "View a Git Graph of your repository in Visual Studio Code, and easily perform Git actions from the graph."
+homepage: "https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph"
+language: "TypeScript"
+topics: ["git", "visual-studio-code", "visual-studio-code-extension", "vscode", "vscode-extension"]
+license: "NOASSERTION"
+stars: 2575
+forks: 491
+watchers: 2575
+open_issues: 360
+fork: false
+archived: false
+default_branch: "develop"
+created_at: "2019-02-09T12:26:42Z"
+updated_at: "2026-12-31T06:22:19Z"
+pushed_at: "2023-07-08T13:15:51Z"
+starred_at: "2025-01-22T10:10:14Z"
+domain: "devtools"

@@ -1,0 +1,21 @@
+full_name: "google/starlark-go"
+owner: "google"
+name: "starlark-go"
+url: "https://github.com/google/starlark-go"
+description: "Starlark in Go: the Starlark configuration language, implemented in Go"
+homepage: ""
+language: "Go"
+topics: []
+license: "BSD-3-Clause"
+stars: 2822
+forks: 273
+watchers: 2822
+open_issues: 88
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-10-23T14:35:50Z"
+updated_at: "2026-12-31T11:43:59Z"
+pushed_at: "2026-12-21T18:02:56Z"
+starred_at: "2025-04-17T01:31:02Z"
+domain: "programming-languages"

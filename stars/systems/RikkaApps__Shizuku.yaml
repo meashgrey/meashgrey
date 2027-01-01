@@ -1,0 +1,21 @@
+full_name: "RikkaApps/Shizuku"
+owner: "RikkaApps"
+name: "Shizuku"
+url: "https://github.com/RikkaApps/Shizuku"
+description: "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process."
+homepage: ""
+language: "Kotlin"
+topics: []
+license: "Apache-2.0"
+stars: 38504
+forks: 4249
+watchers: 38504
+open_issues: 636
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-05-24T13:53:49Z"
+updated_at: "2027-01-01T06:07:43Z"
+pushed_at: "2025-06-18T04:21:02Z"
+starred_at: "2026-07-31T04:59:16Z"
+domain: "systems"

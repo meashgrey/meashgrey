@@ -1,0 +1,21 @@
+full_name: "octalmage/robotjs"
+owner: "octalmage"
+name: "robotjs"
+url: "https://github.com/octalmage/robotjs"
+description: "Node.js Desktop Automation. "
+homepage: "http://robotjs.dev"
+language: "C"
+topics: []
+license: "MIT"
+stars: 12780
+forks: 1004
+watchers: 12780
+open_issues: 12
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-08-31T14:13:47Z"
+updated_at: "2026-12-30T13:32:56Z"
+pushed_at: "2026-12-23T20:25:09Z"
+starred_at: "2025-02-24T02:14:11Z"
+domain: "web"

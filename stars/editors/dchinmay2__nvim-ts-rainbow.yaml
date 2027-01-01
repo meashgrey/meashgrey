@@ -1,0 +1,21 @@
+full_name: "dchinmay2/nvim-ts-rainbow"
+owner: "dchinmay2"
+name: "nvim-ts-rainbow"
+url: "https://github.com/dchinmay2/nvim-ts-rainbow"
+description: "Rainbow parentheses for neovim using tree-sitter. Use https://sr.ht/~p00f/nvim-ts-rainbow instead"
+homepage: ""
+language: "Lua"
+topics: ["lua", "neovim", "rainbow-brackets", "rainbow-parentheses", "tree-sitter"]
+license: "Apache-2.0"
+stars: 847
+forks: 63
+watchers: 847
+open_issues: 10
+fork: false
+archived: true
+default_branch: "master"
+created_at: "2020-11-02T12:14:27Z"
+updated_at: "2026-12-30T13:48:44Z"
+pushed_at: "2023-01-02T16:10:06Z"
+starred_at: "2025-09-27T03:11:17Z"
+domain: "editors"

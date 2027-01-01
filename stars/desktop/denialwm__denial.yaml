@@ -1,0 +1,21 @@
+full_name: "denialwm/denial"
+owner: "denialwm"
+name: "denial"
+url: "https://github.com/denialwm/denial"
+description: " A smooth, customizable Wayland compositor with glass effects, three window layouts, and settings you can actually click. We got a little carried away."
+homepage: "https://denialwm.org"
+language: "Rust"
+topics: ["arch-linux", "compositor", "dart", "debian", "desktop-environment", "drm", "fedora", "flutter", "impeller", "kms", "nixos", "passion-project", "rust", "smithay", "void-linux", "wayland", "wayland-compositor", "window-manager", "xwayland"]
+license: "NOASSERTION"
+stars: 1928
+forks: 90
+watchers: 1928
+open_issues: 49
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-07-17T15:38:48Z"
+updated_at: "2027-01-01T05:43:37Z"
+pushed_at: "2026-12-31T01:47:01Z"
+starred_at: "2026-08-12T07:38:33Z"
+domain: "desktop"

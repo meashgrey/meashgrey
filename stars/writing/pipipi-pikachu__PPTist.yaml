@@ -1,0 +1,21 @@
+full_name: "pipipi-pikachu/PPTist"
+owner: "pipipi-pikachu"
+name: "PPTist"
+url: "https://github.com/pipipi-pikachu/PPTist"
+description: "PowerPoint-ist（/'pauəpɔintist/）, An online presentation application that replicates most of the commonly used features of MS PowerPoint, allowing for the editing and presentation of PPT online. It also supports AIPPT and local PPTX file preview."
+homepage: "https://pipipi-pikachu.github.io/PPTist/"
+language: "Vue"
+topics: ["ai", "aippt", "office", "office-powerpoint", "online-powerpoint", "online-ppt", "powerpoint", "ppt", "pptx", "pptx-preview", "presentation", "slide"]
+license: "AGPL-3.0"
+stars: 9571
+forks: 1777
+watchers: 9571
+open_issues: 18
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-12-10T14:39:32Z"
+updated_at: "2027-01-01T02:34:57Z"
+pushed_at: "2026-12-27T15:10:24Z"
+starred_at: "2026-02-26T03:30:57Z"
+domain: "writing"

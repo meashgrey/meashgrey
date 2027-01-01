@@ -1,0 +1,21 @@
+full_name: "HPuntu/DynaMode"
+owner: "HPuntu"
+name: "DynaMode"
+url: "https://github.com/HPuntu/DynaMode"
+description: "Discrete Cosine Spectral Diffusion for Protein Dynamics"
+homepage: ""
+language: "Python"
+topics: []
+license: null
+stars: 16
+forks: 4
+watchers: 16
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-05-05T14:30:07Z"
+updated_at: "2026-11-13T21:09:49Z"
+pushed_at: "2026-08-31T17:46:45Z"
+starred_at: "2026-07-21T01:05:12Z"
+domain: "science"

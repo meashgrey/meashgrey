@@ -1,0 +1,21 @@
+full_name: "vavr-io/vavr"
+owner: "vavr-io"
+name: "vavr"
+url: "https://github.com/vavr-io/vavr"
+description: "vʌvr (formerly called Javaslang) is a non-commercial, non-profit object-functional library that runs with Java 8+. It aims to reduce the lines of code and increase code quality."
+homepage: "https://vavr.io"
+language: "Java"
+topics: ["functional-programming", "hacktoberfest", "immutable-collections", "java", "javaslang", "object-functional", "persistent-collections"]
+license: "Apache-2.0"
+stars: 6184
+forks: 692
+watchers: 6184
+open_issues: 108
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2014-01-30T14:07:25Z"
+updated_at: "2026-12-31T11:22:27Z"
+pushed_at: "2026-12-30T07:37:39Z"
+starred_at: "2025-05-11T11:15:27Z"
+domain: "devtools"

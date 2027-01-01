@@ -1,0 +1,21 @@
+full_name: "selkies-project/selkies"
+owner: "selkies-project"
+name: "selkies"
+url: "https://github.com/selkies-project/selkies"
+description: "Low-Latency Accelerated Web Remote Desktop Streaming Platform for Self-Hosting, Containers, Kubernetes, or Cloud/HPC"
+homepage: "https://docs.selkies.io/"
+language: "Rust"
+topics: ["cloud-gaming", "docker", "game-streaming", "gpu", "hacktoberfest", "html5", "jupyter", "kubernetes", "linux-gaming", "nvidia", "opengl", "rdp", "remote-access", "remote-control", "remote-desktop", "vnc", "vulkan", "webrtc", "x11"]
+license: "MPL-2.0"
+stars: 2901
+forks: 281
+watchers: 2901
+open_issues: 48
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-09-20T02:40:04Z"
+updated_at: "2027-01-01T05:37:45Z"
+pushed_at: "2027-01-01T03:02:39Z"
+starred_at: "2026-11-01T10:25:00Z"
+domain: "devops"

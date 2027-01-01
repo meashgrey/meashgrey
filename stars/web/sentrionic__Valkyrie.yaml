@@ -1,0 +1,21 @@
+full_name: "sentrionic/Valkyrie"
+owner: "sentrionic"
+name: "Valkyrie"
+url: "https://github.com/sentrionic/Valkyrie"
+description: "A Fullstack Discord Clone using React and Go."
+homepage: ""
+language: "Go"
+topics: ["chakra-ui", "discord", "gin-gonic", "go", "gorilla-websocket", "nestjs", "react", "realtime", "socket-io", "typescript", "websockets"]
+license: "MIT"
+stars: 333
+forks: 72
+watchers: 333
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-02-26T14:54:04Z"
+updated_at: "2026-12-14T02:32:51Z"
+pushed_at: "2023-06-26T11:40:55Z"
+starred_at: "2026-02-09T16:10:35Z"
+domain: "web"

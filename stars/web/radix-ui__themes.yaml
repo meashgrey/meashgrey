@@ -1,0 +1,21 @@
+full_name: "radix-ui/themes"
+owner: "radix-ui"
+name: "themes"
+url: "https://github.com/radix-ui/themes"
+description: "Radix Themes is an open-source component library optimized for fast development, easy maintenance, and accessibility. Maintained by @workos."
+homepage: "https://radix-ui.com/themes"
+language: "TypeScript"
+topics: ["accessibility", "colors", "component-library", "design-systems", "radix-ui", "react", "theme-development", "themes", "ui", "ui-components", "ui-kit"]
+license: "MIT"
+stars: 8953
+forks: 353
+watchers: 8953
+open_issues: 81
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-06-15T12:21:08Z"
+updated_at: "2026-12-31T11:31:11Z"
+pushed_at: "2026-04-11T18:39:15Z"
+starred_at: "2025-04-11T01:44:15Z"
+domain: "web"

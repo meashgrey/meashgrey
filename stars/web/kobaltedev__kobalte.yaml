@@ -1,0 +1,21 @@
+full_name: "kobaltedev/kobalte"
+owner: "kobaltedev"
+name: "kobalte"
+url: "https://github.com/kobaltedev/kobalte"
+description: "A UI toolkit for building accessible web apps and design systems with SolidJS."
+homepage: "https://kobalte.dev/"
+language: "TypeScript"
+topics: ["component-library", "design-system", "solidjs", "ui"]
+license: "MIT"
+stars: 1943
+forks: 162
+watchers: 1943
+open_issues: 46
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-10-28T07:51:33Z"
+updated_at: "2026-12-31T13:36:13Z"
+pushed_at: "2026-12-31T19:09:56Z"
+starred_at: "2026-10-20T17:41:05Z"
+domain: "web"

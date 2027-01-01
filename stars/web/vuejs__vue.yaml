@@ -1,0 +1,21 @@
+full_name: "vuejs/vue"
+owner: "vuejs"
+name: "vue"
+url: "https://github.com/vuejs/vue"
+description: "This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core"
+homepage: "http://v2.vuejs.org"
+language: "TypeScript"
+topics: ["framework", "frontend", "javascript", "vue"]
+license: "MIT"
+stars: 210502
+forks: 33503
+watchers: 210502
+open_issues: 639
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2013-07-29T03:24:51Z"
+updated_at: "2027-01-01T05:31:33Z"
+pushed_at: "2024-10-10T07:24:15Z"
+starred_at: "2024-01-20T04:59:34Z"
+domain: "web"

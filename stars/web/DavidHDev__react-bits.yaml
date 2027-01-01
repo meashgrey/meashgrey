@@ -1,0 +1,21 @@
+full_name: "DavidHDev/react-bits"
+owner: "DavidHDev"
+name: "react-bits"
+url: "https://github.com/DavidHDev/react-bits"
+description: "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents."
+homepage: "https://reactbits.dev"
+language: "JavaScript"
+topics: ["3d", "animations", "component-library", "components", "components-library", "components-react", "css-animations", "javascript", "react", "react-components", "reactjs", "tailwind", "tailwindcss", "ui-components", "ui-library", "web"]
+license: "NOASSERTION"
+stars: 56033
+forks: 2928
+watchers: 56033
+open_issues: 10
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-08-06T06:54:54Z"
+updated_at: "2027-01-01T06:04:19Z"
+pushed_at: "2026-12-29T13:15:50Z"
+starred_at: "2025-05-16T08:23:49Z"
+domain: "web"

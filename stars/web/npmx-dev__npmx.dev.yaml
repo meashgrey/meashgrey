@@ -1,0 +1,21 @@
+full_name: "npmx-dev/npmx.dev"
+owner: "npmx-dev"
+name: "npmx.dev"
+url: "https://github.com/npmx-dev/npmx.dev"
+description: "a fast, modern browser for the npm registry"
+homepage: "https://npmx.dev"
+language: "TypeScript"
+topics: ["npm", "npmjs", "nuxt"]
+license: "MIT"
+stars: 3707
+forks: 565
+watchers: 3707
+open_issues: 255
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-01-22T16:00:54Z"
+updated_at: "2026-12-30T17:54:59Z"
+pushed_at: "2026-12-31T10:27:56Z"
+starred_at: "2026-06-15T16:26:27Z"
+domain: "web"

@@ -1,0 +1,21 @@
+full_name: "amber-lang/amber"
+owner: "amber-lang"
+name: "amber"
+url: "https://github.com/amber-lang/amber"
+description: "💎 Amber the programming language compiled to Bash/Ksh/Zsh"
+homepage: "https://amber-lang.com"
+language: "Rust"
+topics: ["bash", "bash-scripting", "compilers", "hacktoberfest", "ksh", "zsh"]
+license: "LGPL-3.0"
+stars: 5248
+forks: 164
+watchers: 5248
+open_issues: 102
+fork: false
+archived: false
+default_branch: "staging"
+created_at: "2022-07-20T19:15:54Z"
+updated_at: "2026-12-31T11:45:38Z"
+pushed_at: "2026-12-31T23:54:04Z"
+starred_at: "2025-07-18T15:03:39Z"
+domain: "cli"

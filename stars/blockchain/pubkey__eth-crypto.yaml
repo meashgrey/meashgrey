@@ -1,0 +1,21 @@
+full_name: "pubkey/eth-crypto"
+owner: "pubkey"
+name: "eth-crypto"
+url: "https://github.com/pubkey/eth-crypto"
+description: "Cryptographic javascript-functions for ethereum and tutorials to use them with web3js and solidity"
+homepage: ""
+language: "JavaScript"
+topics: ["blockchain", "cipher", "dapp", "encryption", "eth", "ethereum", "ethereum-identity", "privatekey", "publickey", "sign", "sign-data", "signature", "signtransaction", "smart-contracts", "solidity", "transaction", "truffle", "tutorial", "web3", "web3js"]
+license: "MIT"
+stars: 921
+forks: 164
+watchers: 921
+open_issues: 4
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-01-21T20:02:28Z"
+updated_at: "2026-12-16T22:06:47Z"
+pushed_at: "2026-12-25T08:33:09Z"
+starred_at: "2025-03-26T05:15:10Z"
+domain: "blockchain"

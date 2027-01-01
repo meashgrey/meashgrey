@@ -1,0 +1,21 @@
+full_name: "boostorg/hana"
+owner: "boostorg"
+name: "hana"
+url: "https://github.com/boostorg/hana"
+description: "Your standard library for metaprogramming"
+homepage: "http://boostorg.github.io/hana"
+language: "C++"
+topics: ["boost", "cpp", "cpp11", "cpp14", "hana", "header-only", "metaprogramming"]
+license: "BSL-1.0"
+stars: 1851
+forks: 225
+watchers: 1851
+open_issues: 103
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-05-17T14:06:06Z"
+updated_at: "2026-12-30T09:15:59Z"
+pushed_at: "2026-12-11T17:24:43Z"
+starred_at: "2025-04-17T04:10:31Z"
+domain: "devtools"

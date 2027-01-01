@@ -1,0 +1,21 @@
+full_name: "dylan-lang/opendylan"
+owner: "dylan-lang"
+name: "opendylan"
+url: "https://github.com/dylan-lang/opendylan"
+description: "Open Dylan compiler and IDE"
+homepage: "http://opendylan.org"
+language: "Dylan"
+topics: ["compiler", "dylan", "ide"]
+license: "NOASSERTION"
+stars: 507
+forks: 75
+watchers: 507
+open_issues: 289
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2011-03-05T00:17:05Z"
+updated_at: "2026-12-08T17:54:33Z"
+pushed_at: "2026-12-22T17:10:54Z"
+starred_at: "2025-10-27T12:25:08Z"
+domain: "programming-languages"

@@ -1,0 +1,21 @@
+full_name: "dependabot/dependabot-core"
+owner: "dependabot"
+name: "dependabot-core"
+url: "https://github.com/dependabot/dependabot-core"
+description: "🤖 Dependabot's core logic for creating update PRs."
+homepage: "https://docs.github.com/en/code-security/dependabot"
+language: "Ruby"
+topics: ["dependencies", "docker", "dotnet", "elixir", "elm", "go", "java", "javascript", "php", "pnpm", "python", "ruby", "rubygems", "rust", "terraform"]
+license: "MIT"
+stars: 5939
+forks: 1661
+watchers: 5939
+open_issues: 1864
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2017-06-02T12:23:31Z"
+updated_at: "2027-01-01T01:42:01Z"
+pushed_at: "2026-12-31T13:10:36Z"
+starred_at: "2026-01-19T15:13:59Z"
+domain: "devops"

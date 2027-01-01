@@ -1,0 +1,21 @@
+full_name: "MateriiApps/Gloom"
+owner: "MateriiApps"
+name: "Gloom"
+url: "https://github.com/MateriiApps/Gloom"
+description: "GitHub reimagined with Material You"
+homepage: ""
+language: "Kotlin"
+topics: ["android", "android-app", "github", "github-mobile", "hacktoberfest", "jetpack-compose", "kotlin", "kotlin-android"]
+license: "GPL-3.0"
+stars: 791
+forks: 38
+watchers: 791
+open_issues: 9
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-04-29T12:39:50Z"
+updated_at: "2026-12-31T22:57:02Z"
+pushed_at: "2026-06-13T00:07:40Z"
+starred_at: "2025-04-23T05:23:52Z"
+domain: "mobile"

@@ -1,0 +1,21 @@
+full_name: "ericchiang/pup"
+owner: "ericchiang"
+name: "pup"
+url: "https://github.com/ericchiang/pup"
+description: "Parsing HTML at the command line"
+homepage: ""
+language: "HTML"
+topics: []
+license: "MIT"
+stars: 8422
+forks: 259
+watchers: 8422
+open_issues: 106
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-09-01T01:31:29Z"
+updated_at: "2026-12-28T14:24:25Z"
+pushed_at: "2024-05-02T13:43:38Z"
+starred_at: "2026-06-15T16:03:39Z"
+domain: "programming-languages"

@@ -1,0 +1,21 @@
+full_name: "N283T/ztraj"
+owner: "N283T"
+name: "ztraj"
+url: "https://github.com/N283T/ztraj"
+description: "High-performance molecular dynamics trajectory analysis library in Zig"
+homepage: ""
+language: "Zig"
+topics: ["bioinformatics", "computational-chemistry", "molecular-dynamics", "python", "simd", "structural-biology", "trajectory-analysis", "zig"]
+license: "MIT"
+stars: 2
+forks: 0
+watchers: 2
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-03-17T09:14:06Z"
+updated_at: "2026-12-10T06:19:59Z"
+pushed_at: "2026-12-25T03:15:08Z"
+starred_at: "2026-07-15T07:07:33Z"
+domain: "science"

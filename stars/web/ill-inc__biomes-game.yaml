@@ -1,0 +1,21 @@
+full_name: "ill-inc/biomes-game"
+owner: "ill-inc"
+name: "biomes-game"
+url: "https://github.com/ill-inc/biomes-game"
+description: "Biomes is an open source sandbox MMORPG built for the web using web technologies such as Next.js, Typescript, React and WebAssembly."
+homepage: "https://www.biomes.gg"
+language: "TypeScript"
+topics: ["browser", "browser-game", "engine", "games", "mmo", "mmorpg-game", "mmorpg-server", "nextjs", "nodejs", "react", "reactjs"]
+license: "MIT"
+stars: 2691
+forks: 347
+watchers: 2691
+open_issues: 14
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-08-11T16:37:44Z"
+updated_at: "2026-12-29T23:33:54Z"
+pushed_at: "2026-05-16T17:45:44Z"
+starred_at: "2026-02-06T17:34:59Z"
+domain: "web"

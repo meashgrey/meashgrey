@@ -1,0 +1,21 @@
+full_name: "pnpm/pnpm"
+owner: "pnpm"
+name: "pnpm"
+url: "https://github.com/pnpm/pnpm"
+description: "Fast, disk space efficient package manager"
+homepage: "https://pnpm.io"
+language: "Rust"
+topics: ["dependency-manager", "install", "javascript", "modules", "node", "nodejs", "npm", "package-manager"]
+license: "MIT"
+stars: 37403
+forks: 2077
+watchers: 37403
+open_issues: 25
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2016-01-28T07:40:43Z"
+updated_at: "2027-01-01T01:02:46Z"
+pushed_at: "2027-01-01T02:25:31Z"
+starred_at: "2025-02-22T06:19:19Z"
+domain: "devtools"

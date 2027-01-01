@@ -1,0 +1,21 @@
+full_name: "pear-devs/pear-desktop"
+owner: "pear-devs"
+name: "pear-desktop"
+url: "https://github.com/pear-devs/pear-desktop"
+description: "Pear 🍐 is extension for music player"
+homepage: ""
+language: "TypeScript"
+topics: ["desktop-app", "electron", "linux", "mac", "macosx", "music", "music-player", "music-player-application", "music-player-extension", "node", "windows"]
+license: "MIT"
+stars: 34318
+forks: 2109
+watchers: 34318
+open_issues: 844
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-04-19T18:14:40Z"
+updated_at: "2027-01-01T04:46:28Z"
+pushed_at: "2026-12-31T16:43:55Z"
+starred_at: "2026-06-28T08:57:14Z"
+domain: "media"

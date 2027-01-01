@@ -1,0 +1,21 @@
+full_name: "nuta/nsh"
+owner: "nuta"
+name: "nsh"
+url: "https://github.com/nuta/nsh"
+description: "A command-line shell like fish, but POSIX compatible."
+homepage: ""
+language: "Rust"
+topics: ["cli", "rust", "shell"]
+license: null
+stars: 978
+forks: 38
+watchers: 978
+open_issues: 24
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2018-10-05T11:11:19Z"
+updated_at: "2026-12-28T02:06:45Z"
+pushed_at: "2026-12-25T06:39:41Z"
+starred_at: "2026-11-07T04:26:36Z"
+domain: "cli"

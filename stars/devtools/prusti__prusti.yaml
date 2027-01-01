@@ -1,0 +1,21 @@
+full_name: "prusti/prusti"
+owner: "prusti"
+name: "prusti"
+url: "https://github.com/prusti/prusti"
+description: "A static verifier for Rust, based on the Viper verification infrastructure."
+homepage: "https://prusti.github.io/prusti/"
+language: "Rust"
+topics: ["formal-verification", "rust", "verification", "viper"]
+license: "NOASSERTION"
+stars: 1869
+forks: 135
+watchers: 1869
+open_issues: 290
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-05-22T14:46:23Z"
+updated_at: "2026-12-30T11:56:10Z"
+pushed_at: "2026-12-21T15:38:08Z"
+starred_at: "2026-06-06T14:53:24Z"
+domain: "devtools"

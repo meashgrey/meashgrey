@@ -1,0 +1,21 @@
+full_name: "Aabyss-Team/ARL"
+owner: "Aabyss-Team"
+name: "ARL"
+url: "https://github.com/Aabyss-Team/ARL"
+description: "ARL官方仓库备份项目：ARL(Asset Reconnaissance Lighthouse)资产侦察灯塔系统旨在快速侦察与目标关联的互联网资产，构建基础资产信息库。 协助甲方安全团队或者渗透测试人员有效侦察和检索资产，发现存在的薄弱点和攻击面。"
+homepage: ""
+language: "Python"
+topics: ["arl", "cyber-security", "security", "security-tools"]
+license: "MIT"
+stars: 2134
+forks: 754
+watchers: 2134
+open_issues: 46
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2024-05-13T09:43:52Z"
+updated_at: "2026-12-31T06:57:51Z"
+pushed_at: "2025-07-16T02:31:17Z"
+starred_at: "2026-01-04T13:53:51Z"
+domain: "security"

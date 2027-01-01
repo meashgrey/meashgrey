@@ -1,0 +1,21 @@
+full_name: "cisco/ChezScheme"
+owner: "cisco"
+name: "ChezScheme"
+url: "https://github.com/cisco/ChezScheme"
+description: "Chez Scheme "
+homepage: ""
+language: "Scheme"
+topics: []
+license: "Apache-2.0"
+stars: 7410
+forks: 1048
+watchers: 7410
+open_issues: 172
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2016-04-14T19:10:25Z"
+updated_at: "2027-01-01T00:23:37Z"
+pushed_at: "2026-12-24T21:10:35Z"
+starred_at: "2025-03-19T16:00:40Z"
+domain: "programming-languages"

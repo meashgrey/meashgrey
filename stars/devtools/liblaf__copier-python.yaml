@@ -1,0 +1,21 @@
+full_name: "liblaf/copier-python"
+owner: "liblaf"
+name: "copier-python"
+url: "https://github.com/liblaf/copier-python"
+description: "🐍 Copier template for Python packages with uv, nox, MkDocs, typed src layout, and PyPI release automation"
+homepage: ""
+language: "Jinja"
+topics: ["automation", "code-quality", "continuous-integration", "copier", "copier-template", "github-actions", "jinja", "mkdocs-material", "nox", "project-template", "pypi", "python", "python-packaging", "python-template", "release-automation", "typed-python", "uv"]
+license: "MIT"
+stars: 5
+forks: 0
+watchers: 5
+open_issues: 4
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-10-16T08:43:26Z"
+updated_at: "2026-12-14T11:37:06Z"
+pushed_at: "2026-12-28T18:09:38Z"
+starred_at: "2026-06-08T14:28:44Z"
+domain: "devtools"

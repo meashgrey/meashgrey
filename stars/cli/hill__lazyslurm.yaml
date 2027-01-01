@@ -1,0 +1,21 @@
+full_name: "hill/lazyslurm"
+owner: "hill"
+name: "lazyslurm"
+url: "https://github.com/hill/lazyslurm"
+description: "like lazygit/lazydocker but for slurm"
+homepage: ""
+language: "Rust"
+topics: ["cli", "hpc", "lazydocker", "lazygit", "slurm", "terminal"]
+license: "MIT"
+stars: 92
+forks: 9
+watchers: 92
+open_issues: 1
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2025-09-04T06:28:30Z"
+updated_at: "2026-12-29T16:36:07Z"
+pushed_at: "2026-12-30T22:31:31Z"
+starred_at: "2026-10-25T17:09:27Z"
+domain: "cli"

@@ -1,0 +1,21 @@
+full_name: "bitcoinbook/bitcoinbook"
+owner: "bitcoinbook"
+name: "bitcoinbook"
+url: "https://github.com/bitcoinbook/bitcoinbook"
+description: "Mastering Bitcoin 3rd Edition - Programming the Open Blockchain"
+homepage: "https://aantonop.com/books"
+language: "HTML"
+topics: ["bitcoin", "bitcoin-api", "blockchain", "oreilly", "oreilly-books"]
+license: "NOASSERTION"
+stars: 25388
+forks: 6140
+watchers: 25388
+open_issues: 196
+fork: false
+archived: false
+default_branch: "develop"
+created_at: "2013-08-11T23:18:28Z"
+updated_at: "2027-01-01T02:21:22Z"
+pushed_at: "2024-12-26T18:18:32Z"
+starred_at: "2025-03-01T12:40:23Z"
+domain: "blockchain"

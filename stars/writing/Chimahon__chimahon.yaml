@@ -1,0 +1,21 @@
+full_name: "Chimahon/chimahon"
+owner: "Chimahon"
+name: "chimahon"
+url: "https://github.com/Chimahon/chimahon"
+description: "Mihon immersion fork with native dictionary lookup (Yomitan), Mokuro manga and anime support, Novel EPUB reader, and instant Anki card mining."
+homepage: ""
+language: "Kotlin"
+topics: ["android", "anime", "anki", "chinese", "japanese", "korean", "kotlin", "language-learning", "local-ocr", "manga", "mihon", "mokuro", "novel", "ocr", "sentence-mining", "yomitan"]
+license: "GPL-3.0"
+stars: 299
+forks: 48
+watchers: 299
+open_issues: 43
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-03-27T13:58:01Z"
+updated_at: "2027-01-01T00:47:26Z"
+pushed_at: "2026-12-30T17:15:02Z"
+starred_at: "2026-12-08T12:42:00Z"
+domain: "writing"

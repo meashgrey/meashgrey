@@ -1,0 +1,21 @@
+full_name: "jestjs/jest"
+owner: "jestjs"
+name: "jest"
+url: "https://github.com/jestjs/jest"
+description: "Delightful JavaScript Testing."
+homepage: "https://jestjs.io"
+language: "TypeScript"
+topics: ["easy", "expectation", "facebook", "immersive", "javascript", "painless", "painless-javascript-testing", "snapshot", "testing"]
+license: "MIT"
+stars: 45463
+forks: 6741
+watchers: 45463
+open_issues: 245
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2013-12-10T00:18:04Z"
+updated_at: "2026-12-31T23:04:45Z"
+pushed_at: "2027-01-01T05:27:04Z"
+starred_at: "2025-03-17T15:15:04Z"
+domain: "web"

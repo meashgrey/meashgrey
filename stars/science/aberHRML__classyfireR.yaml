@@ -1,0 +1,21 @@
+full_name: "aberHRML/classyfireR"
+owner: "aberHRML"
+name: "classyfireR"
+url: "https://github.com/aberHRML/classyfireR"
+description: "R Interface to the ClassyFire REST API"
+homepage: "https://aberhrml.github.io/classyfireR"
+language: "R"
+topics: ["chemont", "classifiation", "cran", "database", "inchi-key", "metabolomics", "ontology"]
+license: null
+stars: 15
+forks: 11
+watchers: 15
+open_issues: 6
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-01-19T18:31:30Z"
+updated_at: "2026-06-21T13:36:47Z"
+pushed_at: "2026-11-27T15:39:54Z"
+starred_at: "2026-06-21T13:36:46Z"
+domain: "science"

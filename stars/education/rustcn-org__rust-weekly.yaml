@@ -1,0 +1,21 @@
+full_name: "rustcn-org/rust-weekly"
+owner: "rustcn-org"
+name: "rust-weekly"
+url: "https://github.com/rustcn-org/rust-weekly"
+description: "Rust语言周刊，每周五发布，精选过去一周的技术文章、业界新闻、开源项目和 Rust 语言动态"
+homepage: "https://weekly.rs"
+language: null
+topics: ["rust"]
+license: null
+stars: 807
+forks: 21
+watchers: 807
+open_issues: 1
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-02-28T01:21:46Z"
+updated_at: "2026-12-19T01:59:44Z"
+pushed_at: "2022-07-15T08:22:55Z"
+starred_at: "2025-06-01T14:01:26Z"
+domain: "education"

@@ -1,0 +1,21 @@
+full_name: "unovue/reka-ui"
+owner: "unovue"
+name: "reka-ui"
+url: "https://github.com/unovue/reka-ui"
+description: "An open-source UI component library for building high-quality, accessible design systems and web apps for Vue. Previously Radix Vue"
+homepage: "https://reka-ui.com"
+language: "TypeScript"
+topics: ["accessibility", "accessible", "component-library", "design-system", "headless", "nuxt", "primitives", "radix-ui", "reka-ui", "ui", "ui-components", "ui-kit", "vue", "vue-component-library", "vue-components", "vue-radix"]
+license: "MIT"
+stars: 7029
+forks: 643
+watchers: 7029
+open_issues: 187
+fork: false
+archived: false
+default_branch: "v2"
+created_at: "2023-06-22T11:08:02Z"
+updated_at: "2026-12-31T15:07:36Z"
+pushed_at: "2027-01-01T04:03:05Z"
+starred_at: "2025-06-04T14:42:16Z"
+domain: "web"

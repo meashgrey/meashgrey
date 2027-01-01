@@ -1,0 +1,21 @@
+full_name: "monicahq/monica"
+owner: "monicahq"
+name: "monica"
+url: "https://github.com/monicahq/monica"
+description: "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships."
+homepage: "https://www.monicahq.com"
+language: "PHP"
+topics: ["crm", "family", "friends", "laravel", "php", "prm", "social"]
+license: "AGPL-3.0"
+stars: 26184
+forks: 2696
+watchers: 26184
+open_issues: 476
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2017-02-17T00:02:58Z"
+updated_at: "2027-01-01T03:56:05Z"
+pushed_at: "2026-12-31T13:41:40Z"
+starred_at: "2026-10-29T00:30:33Z"
+domain: "business"

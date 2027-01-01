@@ -1,0 +1,21 @@
+full_name: "frohoff/ysoserial"
+owner: "frohoff"
+name: "ysoserial"
+url: "https://github.com/frohoff/ysoserial"
+description: "A proof-of-concept tool for generating payloads that exploit unsafe Java object deserialization."
+homepage: "http://frohoff.github.io/appseccali-marshalling-pickles/"
+language: "Java"
+topics: ["deserialization", "exploit", "gadget", "java", "javadeser", "jvm", "poc", "serialization", "vulnerability"]
+license: "MIT"
+stars: 9137
+forks: 1850
+watchers: 9137
+open_issues: 47
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-01-28T07:13:55Z"
+updated_at: "2026-12-31T05:45:04Z"
+pushed_at: "2025-12-04T04:07:31Z"
+starred_at: "2026-06-24T08:14:35Z"
+domain: "devtools"

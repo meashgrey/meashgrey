@@ -1,0 +1,21 @@
+full_name: "ToruNiina/toml11"
+owner: "ToruNiina"
+name: "toml11"
+url: "https://github.com/ToruNiina/toml11"
+description: "TOML for Modern C++"
+homepage: "https://toruniina.github.io/toml11/"
+language: "C++"
+topics: ["c-plus-plus", "c-plus-plus-11", "c-plus-plus-14", "c-plus-plus-17", "c-plus-plus-20", "header-only", "parser", "serializer", "toml", "toml-parser"]
+license: "MIT"
+stars: 1319
+forks: 196
+watchers: 1319
+open_issues: 52
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2017-04-19T11:16:11Z"
+updated_at: "2026-12-30T09:55:21Z"
+pushed_at: "2025-12-03T15:01:10Z"
+starred_at: "2025-04-17T02:39:27Z"
+domain: "programming-languages"

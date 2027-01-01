@@ -1,0 +1,21 @@
+full_name: "alda-lang/alda"
+owner: "alda-lang"
+name: "alda"
+url: "https://github.com/alda-lang/alda"
+description: "A music programming language for musicians. :notes:"
+homepage: "https://alda.io"
+language: "Go"
+topics: ["alda", "hacktoberfest", "music", "music-composition", "music-programming", "music-programming-language", "programming-language"]
+license: "EPL-2.0"
+stars: 5977
+forks: 314
+watchers: 5977
+open_issues: 6
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-08-26T04:07:53Z"
+updated_at: "2026-12-28T23:53:29Z"
+pushed_at: "2026-10-23T20:11:30Z"
+starred_at: "2026-12-25T18:19:12Z"
+domain: "programming-languages"

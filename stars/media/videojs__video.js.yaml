@@ -1,0 +1,21 @@
+full_name: "videojs/video.js"
+owner: "videojs"
+name: "video.js"
+url: "https://github.com/videojs/video.js"
+description: "Video.js v10 - open source media player framework for HTML and React."
+homepage: "https://videojs.org"
+language: "TypeScript"
+topics: ["dash", "hls", "html", "html5", "html5-audio", "html5-video", "javascript", "player", "react", "svelte", "video", "video-player", "videojs", "vue"]
+license: "NOASSERTION"
+stars: 40369
+forks: 7512
+watchers: 40369
+open_issues: 245
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2010-05-14T18:45:10Z"
+updated_at: "2026-12-31T13:59:18Z"
+pushed_at: "2026-12-31T09:25:00Z"
+starred_at: "2026-01-11T08:03:25Z"
+domain: "media"

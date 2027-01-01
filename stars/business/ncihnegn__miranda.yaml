@@ -1,0 +1,21 @@
+full_name: "ncihnegn/miranda"
+owner: "ncihnegn"
+name: "miranda"
+url: "https://github.com/ncihnegn/miranda"
+description: "Miranda is a pure, non-strict, polymorphic, higher order functional programming language designed by David Turner in 1983-6. https://codesync.global/media/open-sourcing-miranda-david-turner-code-mesh-v-2020-codemeshv2020/"
+homepage: "http://miranda.org.uk"
+language: "C"
+topics: ["miranda"]
+license: "NOASSERTION"
+stars: 73
+forks: 12
+watchers: 73
+open_issues: 2
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-02-29T08:57:28Z"
+updated_at: "2026-09-14T11:13:55Z"
+pushed_at: "2025-05-25T16:10:55Z"
+starred_at: "2025-08-07T17:58:26Z"
+domain: "business"

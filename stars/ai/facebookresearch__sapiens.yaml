@@ -1,0 +1,21 @@
+full_name: "facebookresearch/sapiens"
+owner: "facebookresearch"
+name: "sapiens"
+url: "https://github.com/facebookresearch/sapiens"
+description: "High-resolution models for human tasks."
+homepage: "https://about.meta.com/realitylabs/codecavatars/sapiens/"
+language: "Python"
+topics: []
+license: "NOASSERTION"
+stars: 5448
+forks: 327
+watchers: 5448
+open_issues: 22
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-08-13T17:50:46Z"
+updated_at: "2026-12-31T05:02:53Z"
+pushed_at: "2026-12-22T02:47:28Z"
+starred_at: "2026-05-27T15:05:12Z"
+domain: "ai"

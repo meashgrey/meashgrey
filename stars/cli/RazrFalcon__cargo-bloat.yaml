@@ -1,0 +1,21 @@
+full_name: "RazrFalcon/cargo-bloat"
+owner: "RazrFalcon"
+name: "cargo-bloat"
+url: "https://github.com/RazrFalcon/cargo-bloat"
+description: "Find out what takes most of the space in your executable."
+homepage: ""
+language: "Rust"
+topics: []
+license: "MIT"
+stars: 2786
+forks: 60
+watchers: 2786
+open_issues: 21
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-01-07T18:50:37Z"
+updated_at: "2026-12-30T13:38:20Z"
+pushed_at: "2024-05-10T06:22:24Z"
+starred_at: "2026-09-29T06:41:44Z"
+domain: "cli"

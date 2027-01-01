@@ -1,0 +1,21 @@
+full_name: "cosscom/ui"
+owner: "cosscom"
+name: "ui"
+url: "https://github.com/cosscom/ui"
+description: "coss.com/ui is the official design system of Cal.com"
+homepage: "https://coss.com"
+language: "TypeScript"
+topics: ["base-ui", "nextjs", "radix-ui", "react", "shadcn", "shadcn-ui", "tailwindcss", "tanstack-table"]
+license: "MIT"
+stars: 11427
+forks: 600
+watchers: 11427
+open_issues: 11
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-10-15T10:05:35Z"
+updated_at: "2027-01-01T05:03:20Z"
+pushed_at: "2026-12-30T10:40:18Z"
+starred_at: "2025-05-09T07:11:32Z"
+domain: "web"

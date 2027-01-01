@@ -1,0 +1,21 @@
+full_name: "gromacs/gromacs"
+owner: "gromacs"
+name: "gromacs"
+url: "https://github.com/gromacs/gromacs"
+description: "Public/backup repository of the GROMACS molecular simulation toolkit. Please do not mine the metadata blindly; we use https://gitlab.com/gromacs/gromacs for code review and issue tracking."
+homepage: "http://www.gromacs.org"
+language: "C++"
+topics: []
+license: "LGPL-2.1"
+stars: 994
+forks: 432
+watchers: 994
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2009-06-06T10:38:00Z"
+updated_at: "2026-12-30T09:15:52Z"
+pushed_at: "2026-12-31T00:12:44Z"
+starred_at: "2026-07-03T04:23:51Z"
+domain: "science"

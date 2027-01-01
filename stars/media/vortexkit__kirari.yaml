@@ -1,0 +1,21 @@
+full_name: "vortexkit/kirari"
+owner: "vortexkit"
+name: "kirari"
+url: "https://github.com/vortexkit/kirari"
+description: "A lightweight, fast, and minimal code syntax highlighter."
+homepage: "https://kirari.sh"
+language: "TypeScript"
+topics: ["code", "codeblock", "highlight", "highlighter", "javascript", "lightweight", "markdown", "mdx", "minimal", "react", "remark-plugin", "streaming", "streaming-api", "streaming-tools", "syntax", "syntax-highlighter", "syntax-highlighting", "typescript"]
+license: "MIT"
+stars: 86
+forks: 2
+watchers: 86
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-10-18T03:57:23Z"
+updated_at: "2026-12-01T20:40:48Z"
+pushed_at: "2026-11-07T23:25:57Z"
+starred_at: "2026-10-20T14:59:55Z"
+domain: "media"

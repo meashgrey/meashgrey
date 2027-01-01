@@ -1,0 +1,21 @@
+full_name: "VHDL-LS/rust_hdl"
+owner: "VHDL-LS"
+name: "rust_hdl"
+url: "https://github.com/VHDL-LS/rust_hdl"
+description: "A fast VHDL language server and analysis library written in Rust"
+homepage: ""
+language: "Rust"
+topics: ["language-server", "parser", "rust-programming-language", "vhdl", "vhdl-language-server", "vhdl-parser"]
+license: "NOASSERTION"
+stars: 519
+forks: 95
+watchers: 519
+open_issues: 92
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-11-08T04:43:05Z"
+updated_at: "2027-01-01T00:07:57Z"
+pushed_at: "2026-12-24T09:28:04Z"
+starred_at: "2026-01-02T15:55:16Z"
+domain: "hardware"

@@ -1,0 +1,21 @@
+full_name: "dcloudio/uni-app"
+owner: "dcloudio"
+name: "uni-app"
+url: "https://github.com/dcloudio/uni-app"
+description: "A cross-platform framework using Vue.js"
+homepage: "https://uniapp.dcloud.io"
+language: "JavaScript"
+topics: ["android", "cross-platform", "crossplatform", "hbuilderx", "ios", "javascript", "miniprogram", "uni", "uni-app", "uniapp", "vue", "vue3"]
+license: "Apache-2.0"
+stars: 41715
+forks: 3712
+watchers: 41715
+open_issues: 734
+fork: false
+archived: false
+default_branch: "uni-app-x"
+created_at: "2018-07-12T08:52:39Z"
+updated_at: "2026-12-31T21:32:47Z"
+pushed_at: "2026-12-31T21:01:10Z"
+starred_at: "2025-03-29T11:57:03Z"
+domain: "desktop"

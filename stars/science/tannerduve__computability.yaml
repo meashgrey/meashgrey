@@ -1,0 +1,21 @@
+full_name: "tannerduve/computability"
+owner: "tannerduve"
+name: "computability"
+url: "https://github.com/tannerduve/computability"
+description: "A Lean formalization of the theory of oracle computability and Turing degrees via partial recursive functions"
+homepage: ""
+language: "Lean"
+topics: []
+license: "NOASSERTION"
+stars: 15
+forks: 1
+watchers: 15
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-10-01T18:41:41Z"
+updated_at: "2026-12-24T18:14:31Z"
+pushed_at: "2026-05-28T17:56:27Z"
+starred_at: "2025-05-11T17:17:20Z"
+domain: "science"

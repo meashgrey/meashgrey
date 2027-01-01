@@ -1,0 +1,21 @@
+full_name: "lua/lua"
+owner: "lua"
+name: "lua"
+url: "https://github.com/lua/lua"
+description: "A copy of the Lua development repository, as seen by the Lua team. Mirrored irregularly. All communication should be through the Lua mailing list https://www.lua.org/lua-l.html"
+homepage: "https://lua.org"
+language: "C"
+topics: []
+license: null
+stars: 10560
+forks: 2044
+watchers: 10560
+open_issues: 0
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2012-09-14T05:55:07Z"
+updated_at: "2027-01-01T00:11:01Z"
+pushed_at: "2026-12-31T15:19:58Z"
+starred_at: "2025-04-17T01:31:13Z"
+domain: "web"

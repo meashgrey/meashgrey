@@ -1,0 +1,21 @@
+full_name: "bernsteining/maquette"
+owner: "bernsteining"
+name: "maquette"
+url: "https://github.com/bernsteining/maquette"
+description: "Render 3D models in Typst"
+homepage: "https://bernsteining.github.io/maquette/"
+language: "Rust"
+topics: ["3d", "3d-printing", "blinn-phong", "gouraud", "mesh", "model", "obj", "perspective", "plugin", "ply", "shading", "specular", "stl", "typst", "visualization", "wasm", "webassembly", "wireframe"]
+license: "MIT"
+stars: 33
+forks: 1
+watchers: 33
+open_issues: 5
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2026-03-19T03:59:18Z"
+updated_at: "2026-12-23T09:40:40Z"
+pushed_at: "2026-12-30T04:45:50Z"
+starred_at: "2026-06-14T12:16:05Z"
+domain: "graphics"

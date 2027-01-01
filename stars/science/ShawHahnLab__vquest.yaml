@@ -1,0 +1,21 @@
+full_name: "ShawHahnLab/vquest"
+owner: "ShawHahnLab"
+name: "vquest"
+url: "https://github.com/ShawHahnLab/vquest"
+description: "Automate IMGT V-QUEST usage on imgt.org"
+homepage: ""
+language: "Python"
+topics: ["bioinformatics", "imgt", "immunology"]
+license: "AGPL-3.0"
+stars: 17
+forks: 6
+watchers: 17
+open_issues: 3
+fork: false
+archived: false
+default_branch: "dev"
+created_at: "2020-11-30T22:09:16Z"
+updated_at: "2026-08-07T01:50:20Z"
+pushed_at: "2026-06-13T21:01:28Z"
+starred_at: "2026-08-05T06:52:32Z"
+domain: "science"

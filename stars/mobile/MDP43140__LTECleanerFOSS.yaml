@@ -1,0 +1,21 @@
+full_name: "MDP43140/LTECleanerFOSS"
+owner: "MDP43140"
+name: "LTECleanerFOSS"
+url: "https://github.com/MDP43140/LTECleanerFOSS"
+description: "The last Android cleaner you'll ever need!"
+homepage: "https://mdp43140.github.io/LTECleanerFOSS"
+language: "Kotlin"
+topics: ["android", "android-app", "android-application", "cleaner", "cleaner-android", "cleaner-app", "cleanup", "cleanup-tool"]
+license: "GPL-3.0"
+stars: 381
+forks: 17
+watchers: 381
+open_issues: 7
+fork: true
+archived: false
+default_branch: "main"
+created_at: "2023-08-14T13:29:22Z"
+updated_at: "2026-12-31T17:17:09Z"
+pushed_at: "2026-12-29T05:49:27Z"
+starred_at: "2026-07-05T16:11:09Z"
+domain: "mobile"

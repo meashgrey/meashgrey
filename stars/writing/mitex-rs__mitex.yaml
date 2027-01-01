@@ -1,0 +1,21 @@
+full_name: "mitex-rs/mitex"
+owner: "mitex-rs"
+name: "mitex"
+url: "https://github.com/mitex-rs/mitex"
+description: "LaTeX support for Typst, powered by Rust and WASM. https://mitex-rs.github.io/mitex/"
+homepage: "https://mitex-rs.github.io/mitex/tools/underleaf.html"
+language: "Rust"
+topics: ["latex", "math", "rust", "tex", "typst", "typst-package", "wasm"]
+license: "Apache-2.0"
+stars: 656
+forks: 41
+watchers: 656
+open_issues: 40
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-12-15T12:40:54Z"
+updated_at: "2026-12-23T23:04:42Z"
+pushed_at: "2026-12-27T14:47:26Z"
+starred_at: "2026-06-19T00:28:34Z"
+domain: "writing"

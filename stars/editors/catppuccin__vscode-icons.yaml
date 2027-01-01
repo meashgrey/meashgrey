@@ -1,0 +1,21 @@
+full_name: "catppuccin/vscode-icons"
+owner: "catppuccin"
+name: "vscode-icons"
+url: "https://github.com/catppuccin/vscode-icons"
+description: "🦊 Soothing pastel icons for VSCode/VSCodium"
+homepage: "https://marketplace.visualstudio.com/items?itemName=Catppuccin.catppuccin-vsc-icons"
+language: "TypeScript"
+topics: ["catppuccin", "extension", "hacktoberfest", "icons", "theme", "vscode"]
+license: "MIT"
+stars: 1052
+forks: 92
+watchers: 1052
+open_issues: 149
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-02-22T17:08:09Z"
+updated_at: "2026-12-21T16:10:33Z"
+pushed_at: "2026-12-31T05:05:48Z"
+starred_at: "2025-05-22T04:26:32Z"
+domain: "editors"

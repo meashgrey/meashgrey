@@ -1,0 +1,21 @@
+full_name: "AAswordman/Operit"
+owner: "AAswordman"
+name: "Operit"
+url: "https://github.com/AAswordman/Operit"
+description: "The most powerful AI agent and AI chat software on Android/Operit是一款Android上能力最为强大、发展最久的AI Agent"
+homepage: "https://operit.app"
+language: "Kotlin"
+topics: ["agent", "ai", "android", "compose", "kotlin", "llama", "llm", "mnn", "terminal"]
+license: "NOASSERTION"
+stars: 10504
+forks: 941
+watchers: 10504
+open_issues: 240
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-03-15T04:24:12Z"
+updated_at: "2027-01-01T04:38:48Z"
+pushed_at: "2026-12-20T15:50:56Z"
+starred_at: "2026-01-26T12:00:39Z"
+domain: "ai"

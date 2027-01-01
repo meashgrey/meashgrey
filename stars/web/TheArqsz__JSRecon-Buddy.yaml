@@ -1,0 +1,21 @@
+full_name: "TheArqsz/JSRecon-Buddy"
+owner: "TheArqsz"
+name: "JSRecon-Buddy"
+url: "https://github.com/TheArqsz/JSRecon-Buddy"
+description: "A simple browser extension to quickly find interesting security-related information on a webpage."
+homepage: ""
+language: "JavaScript"
+topics: ["bugbounty", "javascript", "recon", "security"]
+license: "MIT"
+stars: 205
+forks: 15
+watchers: 205
+open_issues: 6
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-08-28T21:52:34Z"
+updated_at: "2026-12-18T23:45:30Z"
+pushed_at: "2027-01-01T01:24:06Z"
+starred_at: "2026-11-17T10:58:17Z"
+domain: "web"

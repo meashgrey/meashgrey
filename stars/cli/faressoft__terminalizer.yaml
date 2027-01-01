@@ -1,0 +1,21 @@
+full_name: "faressoft/terminalizer"
+owner: "faressoft"
+name: "terminalizer"
+url: "https://github.com/faressoft/terminalizer"
+description: "🦄 Record your terminal and generate animated gif images or share a web player"
+homepage: "https://terminalizer.com"
+language: "JavaScript"
+topics: ["animated", "bash", "bash-profile", "capture", "colors", "command-line", "font", "generate", "gif", "powershell", "pty", "record", "render", "repeat", "shell", "shot", "terminal", "theme", "tty", "zsh"]
+license: "MIT"
+stars: 16171
+forks: 521
+watchers: 16171
+open_issues: 107
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-07-22T16:00:15Z"
+updated_at: "2026-12-30T09:56:17Z"
+pushed_at: "2024-08-29T00:40:13Z"
+starred_at: "2025-04-15T10:56:03Z"
+domain: "cli"

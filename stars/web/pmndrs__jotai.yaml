@@ -1,0 +1,21 @@
+full_name: "pmndrs/jotai"
+owner: "pmndrs"
+name: "jotai"
+url: "https://github.com/pmndrs/jotai"
+description: "👻 Primitive and flexible state management for React"
+homepage: "https://jotai.org"
+language: "TypeScript"
+topics: ["atomic", "hacktoberfest", "management", "react", "state"]
+license: "MIT"
+stars: 21403
+forks: 745
+watchers: 21403
+open_issues: 2
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-08-11T23:15:36Z"
+updated_at: "2026-12-31T23:36:35Z"
+pushed_at: "2027-01-01T04:08:37Z"
+starred_at: "2025-04-05T15:29:16Z"
+domain: "web"

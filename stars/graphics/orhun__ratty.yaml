@@ -1,0 +1,21 @@
+full_name: "orhun/ratty"
+owner: "orhun"
+name: "ratty"
+url: "https://github.com/orhun/ratty"
+description: "A GPU-rendered terminal emulator with inline 3D graphics 🐀🧀 "
+homepage: "https://ratty-term.org/"
+language: "Rust"
+topics: ["3d", "3d-graphics", "command", "gpu", "gpu-rendering", "graphics", "ratatui", "ratty", "rust", "templeos", "terminal", "terminal-emulator", "terminal-emulators", "terminal-graphics"]
+license: "MIT"
+stars: 3369
+forks: 93
+watchers: 3369
+open_issues: 42
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-04-20T21:22:09Z"
+updated_at: "2026-12-31T21:55:14Z"
+pushed_at: "2026-10-31T15:22:41Z"
+starred_at: "2026-11-05T06:02:04Z"
+domain: "graphics"

@@ -1,0 +1,21 @@
+full_name: "taikoxyz/taiko-mono"
+owner: "taikoxyz"
+name: "taiko-mono"
+url: "https://github.com/taikoxyz/taiko-mono"
+description: "A based rollup protocol for Ethereum🥁 "
+homepage: "https://taiko.xyz"
+language: "Rust"
+topics: ["based", "ethereum", "layer2", "rollup", "taiko", "zk"]
+license: "NOASSERTION"
+stars: 4545
+forks: 2294
+watchers: 4545
+open_issues: 21
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-07-28T04:22:58Z"
+updated_at: "2026-12-29T07:01:56Z"
+pushed_at: "2027-01-01T03:34:04Z"
+starred_at: "2025-05-30T06:37:46Z"
+domain: "blockchain"

@@ -1,0 +1,21 @@
+full_name: "MichiganTypeScript/typescript-types-only-wasm-runtime"
+owner: "MichiganTypeScript"
+name: "typescript-types-only-wasm-runtime"
+url: "https://github.com/MichiganTypeScript/typescript-types-only-wasm-runtime"
+description: "A WebAssembly runtime implemented in TypeScript types"
+homepage: ""
+language: "TypeScript"
+topics: []
+license: null
+stars: 2418
+forks: 37
+watchers: 2418
+open_issues: 7
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2023-10-02T21:26:29Z"
+updated_at: "2026-12-29T17:42:07Z"
+pushed_at: "2026-12-08T01:57:08Z"
+starred_at: "2025-07-04T17:15:22Z"
+domain: "systems"

@@ -1,0 +1,21 @@
+full_name: "htop-dev/htop"
+owner: "htop-dev"
+name: "htop"
+url: "https://github.com/htop-dev/htop"
+description: "htop - an interactive process viewer"
+homepage: "https://htop.dev/"
+language: "C"
+topics: ["bsd", "c", "console", "hacktoberfest", "linux", "macos", "process", "terminal", "viewer"]
+license: "GPL-2.0"
+stars: 8543
+forks: 688
+watchers: 8543
+open_issues: 385
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-08-17T04:26:40Z"
+updated_at: "2027-01-01T00:20:28Z"
+pushed_at: "2026-12-30T12:59:09Z"
+starred_at: "2026-03-09T15:11:33Z"
+domain: "systems"

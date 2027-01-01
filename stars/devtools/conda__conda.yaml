@@ -1,0 +1,21 @@
+full_name: "conda/conda"
+owner: "conda"
+name: "conda"
+url: "https://github.com/conda/conda"
+description: "A system-level, binary package and environment manager running on all major operating systems and platforms."
+homepage: "https://docs.conda.io/projects/conda/"
+language: "Python"
+topics: ["conda", "package-management", "python"]
+license: "NOASSERTION"
+stars: 7570
+forks: 2282
+watchers: 7570
+open_issues: 630
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2012-10-15T22:08:03Z"
+updated_at: "2027-01-01T02:09:47Z"
+pushed_at: "2026-12-30T09:28:21Z"
+starred_at: "2025-05-10T14:49:58Z"
+domain: "devtools"

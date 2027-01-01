@@ -1,0 +1,21 @@
+full_name: "fmtlib/fmt"
+owner: "fmtlib"
+name: "fmt"
+url: "https://github.com/fmtlib/fmt"
+description: "A modern formatting library"
+homepage: "https://fmt.dev"
+language: "C++"
+topics: ["c-plus-plus", "chrono", "cpp", "cross-platform", "floating-point", "formatting", "multiplatform", "output", "performance", "printf", "ranges", "unicode"]
+license: "MIT"
+stars: 26043
+forks: 3157
+watchers: 26043
+open_issues: 14
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2012-12-07T16:26:46Z"
+updated_at: "2026-12-30T16:03:05Z"
+pushed_at: "2027-01-01T02:36:08Z"
+starred_at: "2024-12-30T23:42:46Z"
+domain: "devtools"

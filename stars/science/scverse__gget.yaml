@@ -1,0 +1,21 @@
+full_name: "scverse/gget"
+owner: "scverse"
+name: "gget"
+url: "https://github.com/scverse/gget"
+description: "🧬 gget enables efficient querying of genomic reference databases"
+homepage: "https://scverse.org/gget"
+language: "Python"
+topics: ["alphafold", "alphafold2", "archs4", "blast", "cellxgene", "databases", "enrichment-analysis", "enrichr", "ensembl", "genomics", "gget", "ncbi", "proteomics", "reference", "rna-seq", "transcriptomics", "uniprot"]
+license: "BSD-2-Clause"
+stars: 1218
+forks: 104
+watchers: 1218
+open_issues: 26
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-05-04T17:31:31Z"
+updated_at: "2026-12-28T05:37:47Z"
+pushed_at: "2027-01-01T05:55:02Z"
+starred_at: "2026-07-10T04:21:35Z"
+domain: "science"

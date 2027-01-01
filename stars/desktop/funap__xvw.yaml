@@ -1,0 +1,21 @@
+full_name: "funap/xvw"
+owner: "funap"
+name: "xvw"
+url: "https://github.com/funap/xvw"
+description: "A cross-platform hex editor powered by Zed's GPUI."
+homepage: ""
+language: "Rust"
+topics: ["analyzer", "base64", "encoding", "gpui", "gpui-component", "gpui-kit", "hex", "hex-editor", "hex-viewer", "kaitai-struct", "motorola-srecord", "protobuf", "protocol-buffers", "yara"]
+license: "MIT"
+stars: 32
+forks: 2
+watchers: 32
+open_issues: 2
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-12-13T06:28:23Z"
+updated_at: "2026-12-31T12:43:18Z"
+pushed_at: "2027-01-01T00:21:11Z"
+starred_at: "2026-09-30T11:47:21Z"
+domain: "desktop"

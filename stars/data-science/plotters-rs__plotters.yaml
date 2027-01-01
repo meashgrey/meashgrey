@@ -1,0 +1,21 @@
+full_name: "plotters-rs/plotters"
+owner: "plotters-rs"
+name: "plotters"
+url: "https://github.com/plotters-rs/plotters"
+description: "A rust drawing library for high quality data plotting for both WASM and native, statically and realtimely 🦀 📈🚀"
+homepage: "https://plotters-rs.github.io/home/"
+language: "Rust"
+topics: ["data-plotting", "graphing", "plot", "plotting", "rust", "rust-crate", "science", "visualization", "webassembly"]
+license: "MIT"
+stars: 4665
+forks: 328
+watchers: 4665
+open_issues: 203
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-04-24T17:23:56Z"
+updated_at: "2026-12-30T18:13:55Z"
+pushed_at: "2026-04-13T12:44:14Z"
+starred_at: "2025-05-21T16:32:14Z"
+domain: "data-science"

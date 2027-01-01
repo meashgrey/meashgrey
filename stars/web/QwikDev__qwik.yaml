@@ -1,0 +1,21 @@
+full_name: "QwikDev/qwik"
+owner: "QwikDev"
+name: "qwik"
+url: "https://github.com/QwikDev/qwik"
+description: "Instant-loading web apps, without effort"
+homepage: "https://qwik.dev"
+language: "TypeScript"
+topics: ["framework", "hacktoberfest", "javascript", "web"]
+license: "MIT"
+stars: 22086
+forks: 1459
+watchers: 22086
+open_issues: 263
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-05-19T15:33:32Z"
+updated_at: "2026-12-31T10:14:47Z"
+pushed_at: "2026-12-30T22:39:50Z"
+starred_at: "2025-07-03T05:17:14Z"
+domain: "web"

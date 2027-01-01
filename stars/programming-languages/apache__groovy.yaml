@@ -1,0 +1,21 @@
+full_name: "apache/groovy"
+owner: "apache"
+name: "groovy"
+url: "https://github.com/apache/groovy"
+description: "Apache Groovy: A powerful multi-faceted programming language for the JVM platform"
+homepage: "https://groovy-lang.org"
+language: "Groovy"
+topics: ["apache", "compiler", "dynamic-typing", "functional-programming", "groovy", "jvm-languages", "metaprogramming", "programming-language", "static-typing"]
+license: "Apache-2.0"
+stars: 5507
+forks: 1921
+watchers: 5507
+open_issues: 29
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-04-16T07:00:05Z"
+updated_at: "2026-12-31T06:24:40Z"
+pushed_at: "2026-12-31T12:09:34Z"
+starred_at: "2025-05-07T09:41:58Z"
+domain: "programming-languages"

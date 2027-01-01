@@ -1,0 +1,21 @@
+full_name: "recharts/recharts"
+owner: "recharts"
+name: "recharts"
+url: "https://github.com/recharts/recharts"
+description: "Redefined chart library built with React and D3"
+homepage: "https://recharts.github.io"
+language: "TypeScript"
+topics: ["chart", "charting-library", "components", "d3", "data-visualisation", "javascript", "react", "recharts", "typescript", "ui"]
+license: "MIT"
+stars: 28002
+forks: 2282
+watchers: 28002
+open_issues: 723
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2015-08-07T06:50:27Z"
+updated_at: "2027-01-01T04:14:29Z"
+pushed_at: "2027-01-01T00:05:44Z"
+starred_at: "2026-03-04T05:14:02Z"
+domain: "web"

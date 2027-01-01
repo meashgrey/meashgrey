@@ -1,0 +1,21 @@
+full_name: "casey/just"
+owner: "casey"
+name: "just"
+url: "https://github.com/casey/just"
+description: "🤖 Just a command runner"
+homepage: "https://just.systems"
+language: "Rust"
+topics: []
+license: "CC0-1.0"
+stars: 37269
+forks: 911
+watchers: 37269
+open_issues: 167
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2016-06-17T06:08:08Z"
+updated_at: "2027-01-01T06:01:02Z"
+pushed_at: "2026-12-30T04:32:43Z"
+starred_at: "2025-05-21T08:11:06Z"
+domain: "cli"

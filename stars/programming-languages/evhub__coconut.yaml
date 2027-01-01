@@ -1,0 +1,21 @@
+full_name: "evhub/coconut"
+owner: "evhub"
+name: "coconut"
+url: "https://github.com/evhub/coconut"
+description: "Simple, elegant, Pythonic functional programming."
+homepage: "http://coconut-lang.org"
+language: "Python"
+topics: ["coconut", "compiler", "functional", "functional-language", "functional-programming", "language", "programming-language", "python", "xonsh", "xontrib"]
+license: "Apache-2.0"
+stars: 4359
+forks: 141
+watchers: 4359
+open_issues: 13
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-10-04T23:43:11Z"
+updated_at: "2026-12-30T10:43:05Z"
+pushed_at: "2027-01-01T05:53:40Z"
+starred_at: "2026-12-25T18:24:48Z"
+domain: "programming-languages"

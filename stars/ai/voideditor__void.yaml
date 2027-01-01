@@ -1,0 +1,21 @@
+full_name: "voideditor/void"
+owner: "voideditor"
+name: "void"
+url: "https://github.com/voideditor/void"
+description: null
+homepage: "https://voideditor.com"
+language: "JavaScript"
+topics: ["chatgpt", "claude", "copilot", "cursor", "developer-tools", "editor", "llm", "open-source", "openai", "visual-studio-code", "vscode", "vscode-extension"]
+license: "MIT"
+stars: 28676
+forks: 2668
+watchers: 28676
+open_issues: 12
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-09-11T02:37:00Z"
+updated_at: "2026-12-31T23:39:41Z"
+pushed_at: "2027-01-01T04:30:28Z"
+starred_at: "2025-05-09T06:04:30Z"
+domain: "ai"

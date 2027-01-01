@@ -1,0 +1,21 @@
+full_name: "Relm4/Relm4"
+owner: "Relm4"
+name: "Relm4"
+url: "https://github.com/Relm4/Relm4"
+description: " Build truly native applications with ease!"
+homepage: "https://relm4.org"
+language: "Rust"
+topics: ["elm", "gtk", "gtk4", "gui", "hacktoberfest", "native", "relm", "rust"]
+license: "Apache-2.0"
+stars: 2018
+forks: 111
+watchers: 2018
+open_issues: 73
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-06-06T13:26:26Z"
+updated_at: "2026-12-31T08:16:45Z"
+pushed_at: "2026-12-29T15:42:07Z"
+starred_at: "2025-05-21T16:34:35Z"
+domain: "desktop"

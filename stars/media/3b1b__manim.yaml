@@ -1,0 +1,21 @@
+full_name: "3b1b/manim"
+owner: "3b1b"
+name: "manim"
+url: "https://github.com/3b1b/manim"
+description: "Animation engine for explanatory math videos"
+homepage: ""
+language: "Python"
+topics: ["3b1b-videos", "animation", "explanatory-math-videos", "python"]
+license: "MIT"
+stars: 98431
+forks: 8095
+watchers: 98431
+open_issues: 526
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-03-22T18:50:58Z"
+updated_at: "2027-01-01T04:38:41Z"
+pushed_at: "2026-09-09T16:23:48Z"
+starred_at: "2024-12-02T07:09:58Z"
+domain: "media"

@@ -1,0 +1,21 @@
+full_name: "google-deepmind/mujoco"
+owner: "google-deepmind"
+name: "mujoco"
+url: "https://github.com/google-deepmind/mujoco"
+description: "Multi-Joint dynamics with Contact. A general purpose physics simulator."
+homepage: "https://mujoco.org"
+language: "C++"
+topics: ["mujoco", "physics", "robotics"]
+license: "Apache-2.0"
+stars: 19492
+forks: 2333
+watchers: 19492
+open_issues: 509
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-08-27T12:25:48Z"
+updated_at: "2027-01-01T03:55:40Z"
+pushed_at: "2026-12-31T11:57:23Z"
+starred_at: "2026-05-27T15:00:15Z"
+domain: "science"

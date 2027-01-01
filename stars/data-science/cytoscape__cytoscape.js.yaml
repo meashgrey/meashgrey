@@ -1,0 +1,21 @@
+full_name: "cytoscape/cytoscape.js"
+owner: "cytoscape"
+name: "cytoscape.js"
+url: "https://github.com/cytoscape/cytoscape.js"
+description: "Graph theory (network) library for visualisation and analysis"
+homepage: "https://js.cytoscape.org"
+language: "JavaScript"
+topics: ["analysis", "cytoscapejs", "graph-theory", "javascript", "network", "visualisation", "visualization"]
+license: "MIT"
+stars: 11352
+forks: 1733
+watchers: 11352
+open_issues: 99
+fork: false
+archived: false
+default_branch: "unstable"
+created_at: "2011-08-23T15:28:32Z"
+updated_at: "2027-01-01T06:04:10Z"
+pushed_at: "2026-12-09T16:46:35Z"
+starred_at: "2025-10-26T13:15:06Z"
+domain: "data-science"

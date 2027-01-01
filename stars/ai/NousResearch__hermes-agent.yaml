@@ -1,0 +1,21 @@
+full_name: "NousResearch/hermes-agent"
+owner: "NousResearch"
+name: "hermes-agent"
+url: "https://github.com/NousResearch/hermes-agent"
+description: "The agent that grows with you"
+homepage: "https://hermesagent.com"
+language: "Python"
+topics: ["ai", "ai-agent", "ai-agents", "anthropic", "chatgpt", "claude", "claude-code", "codex", "hermes", "hermes-agent", "llm", "nous-research", "openai"]
+license: "NOASSERTION"
+stars: 278620
+forks: 64060
+watchers: 278620
+open_issues: 56276
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-07-22T22:22:28Z"
+updated_at: "2027-01-01T06:08:49Z"
+pushed_at: "2027-01-01T06:07:35Z"
+starred_at: "2026-04-13T03:17:50Z"
+domain: "ai"

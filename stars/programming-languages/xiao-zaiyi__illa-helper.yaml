@@ -1,0 +1,21 @@
+full_name: "xiao-zaiyi/illa-helper"
+owner: "xiao-zaiyi"
+name: "illa-helper"
+url: "https://github.com/xiao-zaiyi/illa-helper"
+description: "浸入式学语言助手 (Immersive Language Learning Assistant)"
+homepage: ""
+language: "TypeScript"
+topics: []
+license: "MIT"
+stars: 2919
+forks: 166
+watchers: 2919
+open_issues: 28
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2025-06-15T09:08:41Z"
+updated_at: "2026-12-31T19:59:30Z"
+pushed_at: "2026-12-29T13:55:57Z"
+starred_at: "2025-07-09T08:57:51Z"
+domain: "programming-languages"

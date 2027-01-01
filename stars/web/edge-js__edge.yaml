@@ -1,0 +1,21 @@
+full_name: "edge-js/edge"
+owner: "edge-js"
+name: "edge"
+url: "https://github.com/edge-js/edge"
+description: "Node.js template engine with a breath of fresh air"
+homepage: "https://edgejs.dev"
+language: "TypeScript"
+topics: ["nodejs", "templating"]
+license: "MIT"
+stars: 804
+forks: 37
+watchers: 804
+open_issues: 4
+fork: false
+archived: false
+default_branch: "6.x"
+created_at: "2017-03-05T12:09:21Z"
+updated_at: "2026-12-25T16:42:20Z"
+pushed_at: "2026-12-13T14:24:48Z"
+starred_at: "2025-08-12T05:12:53Z"
+domain: "web"

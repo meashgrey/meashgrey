@@ -1,0 +1,21 @@
+full_name: "inoutcode/bitcoin_book_2nd"
+owner: "inoutcode"
+name: "bitcoin_book_2nd"
+url: "https://github.com/inoutcode/bitcoin_book_2nd"
+description: "Mastering Bitcoin 2nd Edition  精通比特币（第二版）-- 区块链编程"
+homepage: ""
+language: "Python"
+topics: ["bitcoin", "bitcoinbook", "blockchain"]
+license: null
+stars: 799
+forks: 287
+watchers: 799
+open_issues: 5
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-05-29T04:46:55Z"
+updated_at: "2026-12-28T15:49:15Z"
+pushed_at: "2022-05-26T03:15:13Z"
+starred_at: "2025-03-01T12:40:00Z"
+domain: "blockchain"

@@ -1,0 +1,21 @@
+full_name: "HiDeoo/toggler-vscode"
+owner: "HiDeoo"
+name: "toggler-vscode"
+url: "https://github.com/HiDeoo/toggler-vscode"
+description: "Visual Studio Code extension - Toggle words and symbols "
+homepage: "https://marketplace.visualstudio.com/items?itemName=hideoo.toggler"
+language: "TypeScript"
+topics: ["cursor", "extension", "selection", "symbols", "toggle", "toggler", "vscode", "words"]
+license: "MIT"
+stars: 29
+forks: 7
+watchers: 29
+open_issues: 2
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2017-12-07T07:34:33Z"
+updated_at: "2026-08-11T21:48:02Z"
+pushed_at: "2024-04-22T17:19:05Z"
+starred_at: "2025-05-26T11:29:51Z"
+domain: "editors"

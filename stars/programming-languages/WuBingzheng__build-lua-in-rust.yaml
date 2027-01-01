@@ -1,0 +1,21 @@
+full_name: "WuBingzheng/build-lua-in-rust"
+owner: "WuBingzheng"
+name: "build-lua-in-rust"
+url: "https://github.com/WuBingzheng/build-lua-in-rust"
+description: "《用Rust实现Lua解释器》 / _Build a Lua Interpreter in Rust_"
+homepage: ""
+language: "Rust"
+topics: ["build-your-own-x", "lua", "rust", "script-interpreter", "tutorial"]
+license: "MIT"
+stars: 773
+forks: 53
+watchers: 773
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-07-24T08:00:04Z"
+updated_at: "2026-12-25T05:42:01Z"
+pushed_at: "2025-06-18T06:52:58Z"
+starred_at: "2025-05-23T14:22:06Z"
+domain: "programming-languages"

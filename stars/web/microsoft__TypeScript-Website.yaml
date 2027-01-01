@@ -1,0 +1,21 @@
+full_name: "microsoft/TypeScript-Website"
+owner: "microsoft"
+name: "TypeScript-Website"
+url: "https://github.com/microsoft/TypeScript-Website"
+description: "The Website and web infrastructure for learning TypeScript"
+homepage: "https://www.typescriptlang.org"
+language: "TypeScript"
+topics: []
+license: "CC-BY-4.0"
+stars: 2575
+forks: 1542
+watchers: 2575
+open_issues: 244
+fork: false
+archived: false
+default_branch: "v2"
+created_at: "2019-06-26T23:47:29Z"
+updated_at: "2026-12-29T14:02:30Z"
+pushed_at: "2026-12-31T12:48:09Z"
+starred_at: "2025-03-18T08:23:44Z"
+domain: "web"

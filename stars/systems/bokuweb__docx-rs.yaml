@@ -1,0 +1,21 @@
+full_name: "bokuweb/docx-rs"
+owner: "bokuweb"
+name: "docx-rs"
+url: "https://github.com/bokuweb/docx-rs"
+description: ":memo:  A .docx file writer with Rust/WebAssembly."
+homepage: "https://bokuweb.github.io/docx-rs/"
+language: "Rust"
+topics: []
+license: "MIT"
+stars: 561
+forks: 131
+watchers: 561
+open_issues: 97
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-09-11T16:08:49Z"
+updated_at: "2026-12-27T22:19:32Z"
+pushed_at: "2026-12-24T15:20:29Z"
+starred_at: "2026-02-26T01:00:33Z"
+domain: "systems"

@@ -1,0 +1,21 @@
+full_name: "go-gorm/gorm"
+owner: "go-gorm"
+name: "gorm"
+url: "https://github.com/go-gorm/gorm"
+description: "The fantastic ORM library for Golang, aims to be developer friendly"
+homepage: "https://gorm.io"
+language: "Go"
+topics: ["go", "golang", "gorm", "orm", "web"]
+license: "MIT"
+stars: 40064
+forks: 4282
+watchers: 40064
+open_issues: 618
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2013-10-25T08:31:38Z"
+updated_at: "2027-01-01T05:28:07Z"
+pushed_at: "2026-12-09T03:43:41Z"
+starred_at: "2026-10-04T12:16:17Z"
+domain: "databases"

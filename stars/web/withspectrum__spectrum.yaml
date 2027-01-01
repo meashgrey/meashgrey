@@ -1,0 +1,21 @@
+full_name: "withspectrum/spectrum"
+owner: "withspectrum"
+name: "spectrum"
+url: "https://github.com/withspectrum/spectrum"
+description: "Simple, powerful online communities."
+homepage: "https://spectrum.chat"
+language: "JavaScript"
+topics: ["expo", "flowtype", "graphql", "nodejs", "react", "reactjs", "rethinkdb", "styled-components"]
+license: "BSD-3-Clause"
+stars: 10800
+forks: 1183
+watchers: 10800
+open_issues: 288
+fork: false
+archived: true
+default_branch: "alpha"
+created_at: "2016-06-29T21:47:22Z"
+updated_at: "2027-01-01T01:43:23Z"
+pushed_at: "2022-07-20T03:30:21Z"
+starred_at: "2025-03-14T11:42:49Z"
+domain: "web"

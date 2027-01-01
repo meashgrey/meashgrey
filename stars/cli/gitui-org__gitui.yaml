@@ -1,0 +1,21 @@
+full_name: "gitui-org/gitui"
+owner: "gitui-org"
+name: "gitui"
+url: "https://github.com/gitui-org/gitui"
+description: "Blazing 💥 fast terminal-ui for git written in rust 🦀"
+homepage: ""
+language: "Rust"
+topics: ["async", "bash", "command-line-interface", "command-line-tool", "git", "hacktoberfest", "rust", "terminal", "tui"]
+license: "MIT"
+stars: 22775
+forks: 829
+watchers: 22775
+open_issues: 389
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-03-16T14:38:01Z"
+updated_at: "2026-12-31T21:32:58Z"
+pushed_at: "2026-10-06T07:08:04Z"
+starred_at: "2026-02-28T02:23:26Z"
+domain: "cli"

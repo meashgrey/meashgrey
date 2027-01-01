@@ -1,0 +1,21 @@
+full_name: "openai/NavierStokesAndEuler"
+owner: "openai"
+name: "NavierStokesAndEuler"
+url: "https://github.com/openai/NavierStokesAndEuler"
+description: "Lean certificates accompanying Navier-Stokes and Euler results"
+homepage: ""
+language: "Lean"
+topics: []
+license: "Apache-2.0"
+stars: 2174
+forks: 238
+watchers: 2174
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-09-08T10:53:38Z"
+updated_at: "2027-01-01T05:54:15Z"
+pushed_at: "2026-09-10T15:14:13Z"
+starred_at: "2026-09-27T02:58:36Z"
+domain: "science"

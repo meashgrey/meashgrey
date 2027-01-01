@@ -1,0 +1,21 @@
+full_name: "grimme-lab/xtb"
+owner: "grimme-lab"
+name: "xtb"
+url: "https://github.com/grimme-lab/xtb"
+description: "Semiempirical Extended Tight-Binding Program Package"
+homepage: "https://xtb-docs.readthedocs.io/"
+language: "Fortran"
+topics: ["atomistic-simulations", "computational-chemistry", "force-field", "quantum-chemistry", "tight-binding"]
+license: "LGPL-3.0"
+stars: 909
+forks: 227
+watchers: 909
+open_issues: 110
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-09-30T12:40:09Z"
+updated_at: "2026-12-31T18:31:14Z"
+pushed_at: "2026-12-27T21:01:57Z"
+starred_at: "2026-12-16T14:21:07Z"
+domain: "science"

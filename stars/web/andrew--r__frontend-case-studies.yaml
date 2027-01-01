@@ -1,0 +1,21 @@
+full_name: "andrew--r/frontend-case-studies"
+owner: "andrew--r"
+name: "frontend-case-studies"
+url: "https://github.com/andrew--r/frontend-case-studies"
+description: "💼 A curated list of talks and articles about real world frontend development"
+homepage: "https://frontendcs.com"
+language: "Astro"
+topics: ["awesome-list", "case-study", "css", "enterprise", "frontend", "html", "javascript", "react", "real-world", "typescript"]
+license: null
+stars: 7435
+forks: 421
+watchers: 7435
+open_issues: 16
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-02-25T14:15:12Z"
+updated_at: "2026-12-31T23:42:43Z"
+pushed_at: "2026-12-21T00:21:47Z"
+starred_at: "2026-06-29T05:03:16Z"
+domain: "web"

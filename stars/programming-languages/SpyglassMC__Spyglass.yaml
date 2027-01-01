@@ -1,0 +1,21 @@
+full_name: "SpyglassMC/Spyglass"
+owner: "SpyglassMC"
+name: "Spyglass"
+url: "https://github.com/SpyglassMC/Spyglass"
+description: "Development tools for vanilla Minecraft: Java Edition data pack developers."
+homepage: "https://spyglassmc.com"
+language: "TypeScript"
+topics: ["datapack", "language-server", "lsp", "mcfunction", "minecraft"]
+license: "MIT"
+stars: 485
+forks: 57
+watchers: 485
+open_issues: 227
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-07-15T04:26:05Z"
+updated_at: "2026-12-31T12:03:17Z"
+pushed_at: "2026-12-28T22:29:34Z"
+starred_at: "2025-12-25T07:41:42Z"
+domain: "programming-languages"

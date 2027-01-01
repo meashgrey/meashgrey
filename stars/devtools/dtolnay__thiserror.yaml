@@ -1,0 +1,21 @@
+full_name: "dtolnay/thiserror"
+owner: "dtolnay"
+name: "thiserror"
+url: "https://github.com/dtolnay/thiserror"
+description: "derive(Error) for struct and enum error types"
+homepage: ""
+language: "Rust"
+topics: []
+license: "Apache-2.0"
+stars: 5711
+forks: 241
+watchers: 5711
+open_issues: 35
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-10-09T06:20:06Z"
+updated_at: "2027-01-01T05:59:08Z"
+pushed_at: "2027-01-01T04:12:35Z"
+starred_at: "2025-05-29T16:01:26Z"
+domain: "devtools"

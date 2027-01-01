@@ -1,0 +1,21 @@
+full_name: "passy/awesome-recursion-schemes"
+owner: "passy"
+name: "awesome-recursion-schemes"
+url: "https://github.com/passy/awesome-recursion-schemes"
+description: "Resources for learning and using recursion schemes."
+homepage: ""
+language: null
+topics: ["awesome", "catamorphisms", "recursion-schemes"]
+license: null
+stars: 1319
+forks: 57
+watchers: 1319
+open_issues: 6
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2016-12-30T22:30:14Z"
+updated_at: "2026-12-30T00:19:32Z"
+pushed_at: "2024-04-25T20:21:03Z"
+starred_at: "2025-02-18T11:54:02Z"
+domain: "education"

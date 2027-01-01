@@ -1,0 +1,21 @@
+full_name: "python/typeshed"
+owner: "python"
+name: "typeshed"
+url: "https://github.com/python/typeshed"
+description: "Collection of library stubs for Python, with static types"
+homepage: ""
+language: "Python"
+topics: ["python", "stub", "types", "typing"]
+license: "NOASSERTION"
+stars: 5171
+forks: 2251
+watchers: 5171
+open_issues: 457
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2015-03-05T04:51:28Z"
+updated_at: "2026-12-31T14:21:22Z"
+pushed_at: "2027-01-01T04:44:26Z"
+starred_at: "2025-05-18T13:26:58Z"
+domain: "devtools"

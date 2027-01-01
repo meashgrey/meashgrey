@@ -1,0 +1,21 @@
+full_name: "ohernandezdev/rattlekit"
+owner: "ohernandezdev"
+name: "rattlekit"
+url: "https://github.com/ohernandezdev/rattlekit"
+description: "Editor support (LSP, VS Code, Neovim, Helix, Zed, Emacs, JetBrains) and a linter for Anthropic's Rattle language. Unofficial."
+homepage: ""
+language: "C"
+topics: ["anthropic", "formal-verification", "linter", "lsp", "rattle", "tree-sitter", "vscode-extension"]
+license: "Apache-2.0"
+stars: 2
+forks: 1
+watchers: 2
+open_issues: 1
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-12-18T21:09:06Z"
+updated_at: "2026-12-27T06:40:50Z"
+pushed_at: "2026-12-29T10:37:52Z"
+starred_at: "2026-12-24T06:06:47Z"
+domain: "programming-languages"

@@ -1,0 +1,21 @@
+full_name: "tamarin-prover/tamarin-prover"
+owner: "tamarin-prover"
+name: "tamarin-prover"
+url: "https://github.com/tamarin-prover/tamarin-prover"
+description: "Main source code repository of the Tamarin prover for security protocol verification."
+homepage: "https://tamarin-prover.com/"
+language: "Haskell"
+topics: []
+license: "GPL-3.0"
+stars: 578
+forks: 172
+watchers: 578
+open_issues: 149
+fork: false
+archived: false
+default_branch: "develop"
+created_at: "2012-02-22T20:03:23Z"
+updated_at: "2026-12-31T17:13:08Z"
+pushed_at: "2026-12-17T14:52:04Z"
+starred_at: "2025-04-26T14:49:50Z"
+domain: "security"

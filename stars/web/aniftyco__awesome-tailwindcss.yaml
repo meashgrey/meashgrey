@@ -1,0 +1,21 @@
+full_name: "aniftyco/awesome-tailwindcss"
+owner: "aniftyco"
+name: "awesome-tailwindcss"
+url: "https://github.com/aniftyco/awesome-tailwindcss"
+description: "😎 Awesome things related to Tailwind CSS"
+homepage: "https://tailwindcss.com"
+language: null
+topics: ["apps", "awesome", "awesome-list", "css", "postcss", "resources", "tailwind", "tailwindcss", "websites"]
+license: "CC0-1.0"
+stars: 15252
+forks: 1040
+watchers: 15252
+open_issues: 1
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-11-08T15:35:50Z"
+updated_at: "2027-01-01T03:36:59Z"
+pushed_at: "2026-12-30T16:44:45Z"
+starred_at: "2025-02-18T11:58:40Z"
+domain: "web"

@@ -1,0 +1,21 @@
+full_name: "supermemoryai/supermemory"
+owner: "supermemoryai"
+name: "supermemory"
+url: "https://github.com/supermemoryai/supermemory"
+description: "Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era."
+homepage: "https://supermemory.ai/docs"
+language: "TypeScript"
+topics: ["agent-memory", "ai-memory", "cloudflare-kv", "cloudflare-pages", "cloudflare-workers", "drizzle-orm", "memory", "postgres", "remix", "tailwindcss", "typescript", "vite"]
+license: "MIT"
+stars: 32397
+forks: 2858
+watchers: 32397
+open_issues: 111
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-02-27T20:10:04Z"
+updated_at: "2027-01-01T04:23:19Z"
+pushed_at: "2027-01-01T00:36:36Z"
+starred_at: "2026-01-26T02:29:58Z"
+domain: "systems"

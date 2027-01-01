@@ -1,0 +1,21 @@
+full_name: "mdn/browser-compat-data"
+owner: "mdn"
+name: "browser-compat-data"
+url: "https://github.com/mdn/browser-compat-data"
+description: "Browser compatibility data for Web technologies as displayed on MDN"
+homepage: "https://developer.mozilla.org"
+language: "JSON"
+topics: ["compat", "compatibility", "data", "dataset", "json"]
+license: "CC0-1.0"
+stars: 5815
+forks: 2736
+watchers: 5815
+open_issues: 419
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2016-03-29T18:50:07Z"
+updated_at: "2026-12-31T06:14:59Z"
+pushed_at: "2027-01-01T04:36:02Z"
+starred_at: "2025-03-29T14:49:13Z"
+domain: "web"

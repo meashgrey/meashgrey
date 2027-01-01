@@ -1,0 +1,21 @@
+full_name: "microsoft/clarity"
+owner: "microsoft"
+name: "clarity"
+url: "https://github.com/microsoft/clarity"
+description: "A behavioral analytics library that uses dom mutations and user interactions to generate aggregated insights."
+homepage: "https://clarity.microsoft.com"
+language: "TypeScript"
+topics: ["clarity", "heatmap", "session-replay"]
+license: "MIT"
+stars: 2833
+forks: 300
+watchers: 2833
+open_issues: 182
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-04-30T12:42:51Z"
+updated_at: "2026-12-31T11:53:24Z"
+pushed_at: "2026-12-24T17:56:54Z"
+starred_at: "2026-02-11T08:24:34Z"
+domain: "web"

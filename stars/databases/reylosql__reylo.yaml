@@ -1,0 +1,21 @@
+full_name: "reylosql/reylo"
+owner: "reylosql"
+name: "reylo"
+url: "https://github.com/reylosql/reylo"
+description: "Import .sql files into TypeScript with full type inference and zero codegen."
+homepage: "https://reylo.dev"
+language: "Rust"
+topics: ["clickhouse", "migrations", "mysql", "postgresql", "rust", "sql", "sqlite", "typescript"]
+license: "MIT"
+stars: 2140
+forks: 34
+watchers: 2140
+open_issues: 22
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-10-21T00:16:54Z"
+updated_at: "2026-12-31T06:36:49Z"
+pushed_at: "2027-01-01T01:02:38Z"
+starred_at: "2026-12-28T12:28:40Z"
+domain: "databases"

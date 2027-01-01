@@ -1,0 +1,21 @@
+full_name: "mkdocs/mkdocs"
+owner: "mkdocs"
+name: "mkdocs"
+url: "https://github.com/mkdocs/mkdocs"
+description: "Project documentation with Markdown."
+homepage: "https://www.mkdocs.org"
+language: "Python"
+topics: ["documentation", "markdown", "mkdocs", "python", "static-site-generator"]
+license: "BSD-2-Clause"
+stars: 22628
+forks: 2695
+watchers: 22628
+open_issues: 178
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-01-11T21:05:21Z"
+updated_at: "2026-12-31T15:06:11Z"
+pushed_at: "2025-10-20T13:17:06Z"
+starred_at: "2025-02-16T07:23:01Z"
+domain: "writing"

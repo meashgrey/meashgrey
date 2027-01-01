@@ -1,0 +1,21 @@
+full_name: "mph-/lcapy"
+owner: "mph-"
+name: "lcapy"
+url: "https://github.com/mph-/lcapy"
+description: "Lcapy is a Python package for symbolic linear circuit analysis and signal processing.  It uses SymPy for symbolic mathematics."
+homepage: ""
+language: "Python"
+topics: []
+license: "LGPL-2.1"
+stars: 308
+forks: 72
+watchers: 308
+open_issues: 34
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-04-27T22:15:24Z"
+updated_at: "2026-12-30T08:28:55Z"
+pushed_at: "2027-01-01T01:34:57Z"
+starred_at: "2026-12-25T16:48:18Z"
+domain: "science"

@@ -1,0 +1,21 @@
+full_name: "aptos-labs/aptos-core"
+owner: "aptos-labs"
+name: "aptos-core"
+url: "https://github.com/aptos-labs/aptos-core"
+description: "Aptos is a layer 1 blockchain built to support the widespread use of blockchain through better technology and user experience."
+homepage: "https://aptosnetwork.com/"
+language: "Rust"
+topics: ["aptos", "blockchain", "blockchain-network", "move", "smart-contracts"]
+license: "NOASSERTION"
+stars: 6437
+forks: 3913
+watchers: 6437
+open_issues: 648
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-02-23T05:43:17Z"
+updated_at: "2026-12-27T09:18:41Z"
+pushed_at: "2027-01-01T04:15:09Z"
+starred_at: "2025-03-01T11:00:19Z"
+domain: "blockchain"

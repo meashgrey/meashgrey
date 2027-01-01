@@ -1,0 +1,21 @@
+full_name: "koodo-reader/koodo-reader"
+owner: "koodo-reader"
+name: "koodo-reader"
+url: "https://github.com/koodo-reader/koodo-reader"
+description: "A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web"
+homepage: "https://koodoreader.com"
+language: "JavaScript"
+topics: ["book", "cb7", "cbr", "cbt", "cbz", "comic", "docx", "ebook", "epub", "fb2", "html", "markdown", "mobi", "pdf", "reader", "rtf", "txt", "xml"]
+license: "AGPL-3.0"
+stars: 29372
+forks: 2198
+watchers: 29372
+open_issues: 276
+fork: false
+archived: false
+default_branch: "dev"
+created_at: "2020-03-05T02:18:30Z"
+updated_at: "2027-01-01T06:03:29Z"
+pushed_at: "2027-01-01T01:24:03Z"
+starred_at: "2026-04-21T07:50:27Z"
+domain: "writing"

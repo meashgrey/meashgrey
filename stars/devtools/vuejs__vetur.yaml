@@ -1,0 +1,21 @@
+full_name: "vuejs/vetur"
+owner: "vuejs"
+name: "vetur"
+url: "https://github.com/vuejs/vetur"
+description: "Vue tooling for VS Code."
+homepage: "https://vuejs.github.io/vetur/"
+language: "TypeScript"
+topics: ["hacktoberfest", "visual-studio-code", "vscode", "vue", "vue-tooling"]
+license: "MIT"
+stars: 5727
+forks: 603
+watchers: 5727
+open_issues: 365
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2016-10-29T23:20:43Z"
+updated_at: "2026-12-30T09:54:58Z"
+pushed_at: "2024-06-14T19:37:30Z"
+starred_at: "2025-07-21T15:03:25Z"
+domain: "devtools"

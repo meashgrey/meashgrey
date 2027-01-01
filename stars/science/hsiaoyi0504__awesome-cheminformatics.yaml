@@ -1,0 +1,21 @@
+full_name: "hsiaoyi0504/awesome-cheminformatics"
+owner: "hsiaoyi0504"
+name: "awesome-cheminformatics"
+url: "https://github.com/hsiaoyi0504/awesome-cheminformatics"
+description: "A curated list of Cheminformatics libraries and software."
+homepage: ""
+language: null
+topics: ["awesome", "awesome-list", "bioinformatics", "cheminformatics", "chemistry"]
+license: null
+stars: 899
+forks: 159
+watchers: 899
+open_issues: 42
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2016-11-17T01:29:02Z"
+updated_at: "2026-12-31T18:31:11Z"
+pushed_at: "2026-12-02T16:19:45Z"
+starred_at: "2026-06-11T09:54:16Z"
+domain: "science"

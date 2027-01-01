@@ -1,0 +1,21 @@
+full_name: "16bit-ykiko/magic-cpp"
+owner: "16bit-ykiko"
+name: "magic-cpp"
+url: "https://github.com/16bit-ykiko/magic-cpp"
+description: "A C++20 header-only library that supports powerful reflection for C++"
+homepage: ""
+language: "C++"
+topics: ["c-plus-plus", "c-plus-plus-20", "cplusplus", "cplusplus-20", "cpp", "cpp20", "easy-to-use", "enum", "field", "header-only", "no-dependencies", "powerful", "reflection", "struct", "typename"]
+license: "MIT"
+stars: 326
+forks: 20
+watchers: 326
+open_issues: 4
+fork: false
+archived: true
+default_branch: "main"
+created_at: "2023-12-15T12:32:12Z"
+updated_at: "2026-12-25T09:00:19Z"
+pushed_at: "2024-06-22T05:34:34Z"
+starred_at: "2024-07-02T08:48:45Z"
+domain: "devtools"

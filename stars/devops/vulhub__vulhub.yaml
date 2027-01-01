@@ -1,0 +1,21 @@
+full_name: "vulhub/vulhub"
+owner: "vulhub"
+name: "vulhub"
+url: "https://github.com/vulhub/vulhub"
+description: "Pre-Built Vulnerable Environments Based on Docker-Compose"
+homepage: "https://vulhub.org"
+language: "Dockerfile"
+topics: ["docker", "docker-compose", "dockerfile", "vulhub", "vulnerability-environment"]
+license: "MIT"
+stars: 21735
+forks: 4845
+watchers: 21735
+open_issues: 54
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-04-09T10:13:13Z"
+updated_at: "2027-01-01T06:03:38Z"
+pushed_at: "2026-12-28T17:01:43Z"
+starred_at: "2025-11-25T11:32:22Z"
+domain: "devops"

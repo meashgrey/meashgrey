@@ -1,0 +1,21 @@
+full_name: "FStarLang/FStar"
+owner: "FStarLang"
+name: "FStar"
+url: "https://github.com/FStarLang/FStar"
+description: "A Proof-oriented Programming Language"
+homepage: "https://fstar-lang.org"
+language: "F*"
+topics: ["c-language", "dependent-types", "dijkstra-monads", "f-sharp", "fstar", "interactive-theorem-proving", "ocaml", "program-proof", "programming-language", "proof-assistant", "smt", "theorem-proving", "verification"]
+license: "Apache-2.0"
+stars: 3188
+forks: 272
+watchers: 3188
+open_issues: 387
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-04-03T17:32:49Z"
+updated_at: "2027-01-01T01:49:31Z"
+pushed_at: "2027-01-01T05:21:52Z"
+starred_at: "2025-04-26T13:40:14Z"
+domain: "science"

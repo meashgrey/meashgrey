@@ -1,0 +1,21 @@
+full_name: "ReFirmLabs/binwalk"
+owner: "ReFirmLabs"
+name: "binwalk"
+url: "https://github.com/ReFirmLabs/binwalk"
+description: "Firmware Analysis Tool"
+homepage: ""
+language: "Rust"
+topics: []
+license: "MIT"
+stars: 14862
+forks: 1911
+watchers: 14862
+open_issues: 113
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2013-11-15T20:45:40Z"
+updated_at: "2026-12-31T14:35:03Z"
+pushed_at: "2026-08-11T15:27:34Z"
+starred_at: "2025-11-11T07:25:52Z"
+domain: "devtools"

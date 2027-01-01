@@ -1,0 +1,21 @@
+full_name: "guozhigq/pilipala"
+owner: "guozhigq"
+name: "pilipala"
+url: "https://github.com/guozhigq/pilipala"
+description: "PiliPala 是使用Flutter开发的BiliBili第三方客户端，感谢使用。"
+homepage: "https://pilipala.life"
+language: "Dart"
+topics: ["bilibili", "dart", "flutter", "material-ui"]
+license: "GPL-3.0"
+stars: 13630
+forks: 1056
+watchers: 13630
+open_issues: 778
+fork: false
+archived: true
+default_branch: "main"
+created_at: "2023-04-18T02:14:12Z"
+updated_at: "2027-01-01T05:44:54Z"
+pushed_at: "2025-05-14T15:37:04Z"
+starred_at: "2025-03-24T05:16:30Z"
+domain: "mobile"

@@ -1,0 +1,21 @@
+full_name: "verilator/verilator"
+owner: "verilator"
+name: "verilator"
+url: "https://github.com/verilator/verilator"
+description: "Verilator open-source SystemVerilog simulator and lint system"
+homepage: "https://verilator.org"
+language: "SystemVerilog"
+topics: ["compilers", "cpp", "rtl", "system-verilog", "systemc", "verilator", "verilog", "verilog-simulator"]
+license: "NOASSERTION"
+stars: 4238
+forks: 1053
+watchers: 4238
+open_issues: 310
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-06-13T22:38:59Z"
+updated_at: "2026-12-31T15:56:01Z"
+pushed_at: "2027-01-01T05:25:45Z"
+starred_at: "2026-01-05T11:24:41Z"
+domain: "hardware"

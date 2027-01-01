@@ -1,0 +1,21 @@
+full_name: "fastlane/fastlane"
+owner: "fastlane"
+name: "fastlane"
+url: "https://github.com/fastlane/fastlane"
+description: "🚀 The easiest way to automate building and releasing your iOS and Android apps"
+homepage: "https://fastlane.tools"
+language: "Ruby"
+topics: ["android", "apps", "automation", "deployment", "fastlane", "ios", "mobile", "ruby", "screenshots"]
+license: "MIT"
+stars: 42742
+forks: 6096
+watchers: 42742
+open_issues: 591
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-12-02T17:00:38Z"
+updated_at: "2027-01-01T01:20:05Z"
+pushed_at: "2027-01-01T04:05:23Z"
+starred_at: "2026-07-30T03:12:53Z"
+domain: "mobile"

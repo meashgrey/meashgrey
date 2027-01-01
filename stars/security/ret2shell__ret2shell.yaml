@@ -1,0 +1,21 @@
+full_name: "ret2shell/ret2shell"
+owner: "ret2shell"
+name: "ret2shell"
+url: "https://github.com/ret2shell/ret2shell"
+description: "A feature-riches CTF challenge platform!"
+homepage: "https://ret.sh.cn"
+language: "Rust"
+topics: ["ctf", "ctf-platform", "ctf-solutions", "ctfs"]
+license: "NOASSERTION"
+stars: 278
+forks: 34
+watchers: 278
+open_issues: 35
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-06-22T21:28:29Z"
+updated_at: "2026-12-17T00:05:25Z"
+pushed_at: "2026-12-29T14:00:24Z"
+starred_at: "2026-07-17T13:23:35Z"
+domain: "security"

@@ -1,0 +1,21 @@
+full_name: "r-lib/roxygen2"
+owner: "r-lib"
+name: "roxygen2"
+url: "https://github.com/r-lib/roxygen2"
+description: "Generate R package documentation from inline R comments"
+homepage: "https://roxygen2.r-lib.org"
+language: "R"
+topics: ["devtools", "documentation", "r"]
+license: "NOASSERTION"
+stars: 666
+forks: 240
+watchers: 666
+open_issues: 8
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2011-05-18T08:23:27Z"
+updated_at: "2026-12-06T06:50:01Z"
+pushed_at: "2026-12-02T02:43:39Z"
+starred_at: "2026-06-21T13:38:05Z"
+domain: "writing"

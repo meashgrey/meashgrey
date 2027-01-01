@@ -1,0 +1,21 @@
+full_name: "hyprwm/Hyprland"
+owner: "hyprwm"
+name: "Hyprland"
+url: "https://github.com/hyprwm/Hyprland"
+description: "Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks."
+homepage: "https://hypr.land"
+language: "C++"
+topics: ["compositor", "cpp26", "wayland", "wayland-compositor"]
+license: "BSD-3-Clause"
+stars: 41130
+forks: 2247
+watchers: 41130
+open_issues: 211
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-03-16T19:49:13Z"
+updated_at: "2027-01-01T03:12:52Z"
+pushed_at: "2026-12-30T00:10:32Z"
+starred_at: "2026-09-21T03:38:15Z"
+domain: "desktop"

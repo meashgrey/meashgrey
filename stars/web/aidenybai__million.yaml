@@ -1,0 +1,21 @@
+full_name: "aidenybai/million"
+owner: "aidenybai"
+name: "million"
+url: "https://github.com/aidenybai/million"
+description: "Optimizing compiler for React"
+homepage: "https://old.million.dev/"
+language: "TypeScript"
+topics: ["best-practices", "blockdom", "compiler", "hacktoberfest", "memo", "million", "millionjs", "optimization", "optimize", "performance", "preact", "react", "react-hooks", "react-optimize", "renderer", "rendering", "virtual-dom"]
+license: "MIT"
+stars: 17658
+forks: 588
+watchers: 17658
+open_issues: 2
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-05-29T18:38:23Z"
+updated_at: "2026-12-31T09:49:34Z"
+pushed_at: "2026-12-11T23:56:02Z"
+starred_at: "2026-05-26T08:06:20Z"
+domain: "web"

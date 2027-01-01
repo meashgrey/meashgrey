@@ -1,0 +1,21 @@
+full_name: "prisma/orm"
+owner: "prisma"
+name: "orm"
+url: "https://github.com/prisma/orm"
+description: "The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. Host your database on Prisma Postgres and your app on Prisma Compute."
+homepage: "https://www.prisma.io"
+language: "TypeScript"
+topics: ["cockroachdb", "database", "javascript", "loggy-core", "loggy-terminal", "mariadb", "mongodb", "mssql", "mysql", "nodejs", "orm", "postgres", "postgresql", "prisma", "prisma-client", "query-builder", "sql-server", "sqlite", "sqlserver", "typescript"]
+license: "Apache-2.0"
+stars: 47815
+forks: 2625
+watchers: 47815
+open_issues: 2066
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-06-20T13:33:47Z"
+updated_at: "2027-01-01T01:58:10Z"
+pushed_at: "2027-01-01T06:05:36Z"
+starred_at: "2024-12-26T03:57:15Z"
+domain: "databases"

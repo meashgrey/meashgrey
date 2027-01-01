@@ -1,0 +1,21 @@
+full_name: "zrythm/zrythm"
+owner: "zrythm"
+name: "zrythm"
+url: "https://github.com/zrythm/zrythm"
+description: "a highly automated and intuitive digital audio workstation - official mirror"
+homepage: "https://www.zrythm.org"
+language: "C++"
+topics: ["audio", "computer-music", "cpp", "cpp23", "daw", "juce", "midi", "music", "music-composition", "music-production", "qml", "qt6"]
+license: "NOASSERTION"
+stars: 3262
+forks: 158
+watchers: 3262
+open_issues: 5
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-07-11T09:24:15Z"
+updated_at: "2026-12-31T04:12:59Z"
+pushed_at: "2026-12-31T15:30:26Z"
+starred_at: "2026-04-24T03:21:50Z"
+domain: "media"

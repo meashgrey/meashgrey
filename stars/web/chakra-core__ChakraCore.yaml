@@ -1,0 +1,21 @@
+full_name: "chakra-core/ChakraCore"
+owner: "chakra-core"
+name: "ChakraCore"
+url: "https://github.com/chakra-core/ChakraCore"
+description: "ChakraCore is an open source Javascript engine with a C API."
+homepage: ""
+language: "JavaScript"
+topics: ["chakra", "chakracore", "cplusplus", "cplusplus-11", "cpp", "hacktoberfest", "help-wanted", "javascript", "javascript-engine", "js", "jsrt", "linux", "microsoft", "mit-license", "osx", "runtime", "up-for-grabs", "vm", "windows"]
+license: "MIT"
+stars: 9263
+forks: 1216
+watchers: 9263
+open_issues: 616
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2016-01-05T19:05:31Z"
+updated_at: "2026-12-30T09:54:21Z"
+pushed_at: "2026-02-19T20:35:46Z"
+starred_at: "2024-12-31T07:56:40Z"
+domain: "web"

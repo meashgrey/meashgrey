@@ -1,0 +1,21 @@
+full_name: "rune-rs/rune"
+owner: "rune-rs"
+name: "rune"
+url: "https://github.com/rune-rs/rune"
+description: "An embeddable dynamic programming language for Rust."
+homepage: "https://rune-rs.github.io"
+language: "Rust"
+topics: ["embedded", "programming-language", "scripting"]
+license: "Apache-2.0"
+stars: 2556
+forks: 136
+watchers: 2556
+open_issues: 35
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-07-25T20:03:40Z"
+updated_at: "2027-01-01T03:17:11Z"
+pushed_at: "2027-01-01T05:31:40Z"
+starred_at: "2026-12-25T18:28:35Z"
+domain: "programming-languages"

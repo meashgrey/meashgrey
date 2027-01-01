@@ -1,0 +1,21 @@
+full_name: "geogebra/geogebra"
+owner: "geogebra"
+name: "geogebra"
+url: "https://github.com/geogebra/geogebra"
+description: "GeoGebra apps (mirror)"
+homepage: "https://www.geogebra.org"
+language: "Java"
+topics: ["java", "mathematics"]
+license: null
+stars: 2434
+forks: 503
+watchers: 2434
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2011-10-09T17:57:35Z"
+updated_at: "2026-12-31T20:32:23Z"
+pushed_at: "2026-12-31T22:17:35Z"
+starred_at: "2023-12-23T16:34:36Z"
+domain: "science"

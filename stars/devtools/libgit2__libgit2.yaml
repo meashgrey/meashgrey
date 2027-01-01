@@ -1,0 +1,21 @@
+full_name: "libgit2/libgit2"
+owner: "libgit2"
+name: "libgit2"
+url: "https://github.com/libgit2/libgit2"
+description: "A cross-platform, linkable library implementation of Git that you can use in your application."
+homepage: "https://www.libgit2.org"
+language: "C"
+topics: ["c", "dvcs", "git", "libgit2", "library", "version-control"]
+license: "NOASSERTION"
+stars: 10685
+forks: 2788
+watchers: 10685
+open_issues: 710
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2010-09-10T16:17:48Z"
+updated_at: "2027-01-01T01:45:55Z"
+pushed_at: "2026-12-31T14:12:09Z"
+starred_at: "2024-12-31T08:13:16Z"
+domain: "devtools"

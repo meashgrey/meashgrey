@@ -1,0 +1,21 @@
+full_name: "gdh1995/vimium-c"
+owner: "gdh1995"
+name: "vimium-c"
+url: "https://github.com/gdh1995/vimium-c"
+description: "A keyboard shortcut browser extension for keyboard-based navigation and tab operations with an advanced omnibar"
+homepage: "https://chrome.google.com/webstore/detail/vimium-c/hfjbmagddngcpeloejdejnfgbamkjaeg"
+language: "TypeScript"
+topics: ["chrome-extension", "edge-extension", "firefox-webextension", "keyboard-assistance", "keyboard-shortcut", "vimium", "webextension"]
+license: "NOASSERTION"
+stars: 4703
+forks: 333
+watchers: 4703
+open_issues: 296
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-01-21T16:20:34Z"
+updated_at: "2026-12-30T23:43:04Z"
+pushed_at: "2026-11-16T02:26:38Z"
+starred_at: "2026-11-07T15:58:45Z"
+domain: "web"

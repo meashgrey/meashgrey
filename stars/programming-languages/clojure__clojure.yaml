@@ -1,0 +1,21 @@
+full_name: "clojure/clojure"
+owner: "clojure"
+name: "clojure"
+url: "https://github.com/clojure/clojure"
+description: "The Clojure programming language"
+homepage: "https://clojure.org"
+language: "Java"
+topics: []
+license: null
+stars: 11008
+forks: 1466
+watchers: 11008
+open_issues: 0
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2010-06-29T20:03:33Z"
+updated_at: "2027-01-01T00:25:09Z"
+pushed_at: "2026-12-30T20:41:09Z"
+starred_at: "2025-05-11T11:18:46Z"
+domain: "programming-languages"

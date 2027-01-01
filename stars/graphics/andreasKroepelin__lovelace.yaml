@@ -1,0 +1,21 @@
+full_name: "andreasKroepelin/lovelace"
+owner: "andreasKroepelin"
+name: "lovelace"
+url: "https://github.com/andreasKroepelin/lovelace"
+description: "A Typst package for typesetting pseudocode"
+homepage: "https://a5s.eu/toot-lovelace"
+language: "Typst"
+topics: []
+license: "MIT"
+stars: 103
+forks: 10
+watchers: 103
+open_issues: 18
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-09-05T19:35:19Z"
+updated_at: "2026-12-15T18:21:46Z"
+pushed_at: "2026-02-26T14:08:45Z"
+starred_at: "2025-07-13T13:46:45Z"
+domain: "graphics"

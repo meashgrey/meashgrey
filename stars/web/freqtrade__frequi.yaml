@@ -1,0 +1,21 @@
+full_name: "freqtrade/frequi"
+owner: "freqtrade"
+name: "frequi"
+url: "https://github.com/freqtrade/frequi"
+description: "Freqtrade UI - Frontend for Freqtrade"
+homepage: "https://github.com/freqtrade/freqtrade"
+language: "Vue"
+topics: ["freqtrade", "freqtrade-ui", "trading", "trading-bot", "vue", "vuejs"]
+license: "GPL-3.0"
+stars: 1146
+forks: 506
+watchers: 1146
+open_issues: 15
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-05-14T09:18:16Z"
+updated_at: "2026-12-29T00:19:40Z"
+pushed_at: "2027-01-01T05:37:21Z"
+starred_at: "2025-04-02T03:25:45Z"
+domain: "web"

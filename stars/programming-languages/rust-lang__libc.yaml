@@ -1,0 +1,21 @@
+full_name: "rust-lang/libc"
+owner: "rust-lang"
+name: "libc"
+url: "https://github.com/rust-lang/libc"
+description: "Raw bindings to platform APIs for Rust"
+homepage: "https://docs.rs/libc"
+language: "Rust"
+topics: []
+license: "Apache-2.0"
+stars: 2670
+forks: 1389
+watchers: 2670
+open_issues: 201
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2015-01-13T15:54:27Z"
+updated_at: "2026-12-30T12:17:09Z"
+pushed_at: "2027-01-01T06:02:03Z"
+starred_at: "2025-03-29T12:37:01Z"
+domain: "programming-languages"

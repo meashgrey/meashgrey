@@ -1,0 +1,21 @@
+full_name: "git/git"
+owner: "git"
+name: "git"
+url: "https://github.com/git/git"
+description: "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements."
+homepage: ""
+language: "C"
+topics: ["c", "hacktoberfest", "shell"]
+license: "NOASSERTION"
+stars: 65063
+forks: 28805
+watchers: 65063
+open_issues: 426
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2008-07-23T14:21:26Z"
+updated_at: "2027-01-01T05:22:51Z"
+pushed_at: "2026-12-25T14:48:25Z"
+starred_at: "2024-12-12T00:57:05Z"
+domain: "devtools"

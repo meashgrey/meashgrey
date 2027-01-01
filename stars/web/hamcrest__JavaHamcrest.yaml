@@ -1,0 +1,21 @@
+full_name: "hamcrest/JavaHamcrest"
+owner: "hamcrest"
+name: "JavaHamcrest"
+url: "https://github.com/hamcrest/JavaHamcrest"
+description: "Java (and original) version of Hamcrest"
+homepage: "http://hamcrest.org/"
+language: "Java"
+topics: []
+license: "BSD-3-Clause"
+stars: 2189
+forks: 386
+watchers: 2189
+open_issues: 131
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2012-04-01T19:38:04Z"
+updated_at: "2026-12-27T05:12:12Z"
+pushed_at: "2025-02-24T12:15:06Z"
+starred_at: "2025-04-16T13:59:58Z"
+domain: "web"

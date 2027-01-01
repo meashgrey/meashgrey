@@ -1,0 +1,21 @@
+full_name: "nushell/nushell"
+owner: "nushell"
+name: "nushell"
+url: "https://github.com/nushell/nushell"
+description: "A new type of shell"
+homepage: "https://www.nushell.sh/"
+language: "Rust"
+topics: ["nushell", "rust", "shell"]
+license: "MIT"
+stars: 41511
+forks: 2431
+watchers: 41511
+open_issues: 506
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-05-10T16:59:42Z"
+updated_at: "2027-01-01T05:34:53Z"
+pushed_at: "2027-01-01T03:32:59Z"
+starred_at: "2025-07-18T15:05:17Z"
+domain: "cli"

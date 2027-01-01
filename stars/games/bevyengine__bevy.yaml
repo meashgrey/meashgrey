@@ -1,0 +1,21 @@
+full_name: "bevyengine/bevy"
+owner: "bevyengine"
+name: "bevy"
+url: "https://github.com/bevyengine/bevy"
+description: "A refreshingly simple data-driven game engine built in Rust"
+homepage: "https://bevy.org"
+language: "Rust"
+topics: ["bevy", "game-development", "game-engine", "gamedev", "open-source", "rust"]
+license: "Apache-2.0"
+stars: 51065
+forks: 5294
+watchers: 51065
+open_issues: 3699
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-01-18T21:13:55Z"
+updated_at: "2027-01-01T05:08:24Z"
+pushed_at: "2026-12-30T04:57:44Z"
+starred_at: "2025-03-07T05:23:03Z"
+domain: "games"

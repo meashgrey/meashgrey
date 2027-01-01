@@ -1,0 +1,21 @@
+full_name: "vim/vim"
+owner: "vim"
+name: "vim"
+url: "https://github.com/vim/vim"
+description: "The official Vim repository"
+homepage: "https://www.vim.org"
+language: "Vim Script"
+topics: ["c", "cross-platform", "text-editor", "vim"]
+license: "Vim"
+stars: 41661
+forks: 6273
+watchers: 41661
+open_issues: 1833
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-08-18T21:03:56Z"
+updated_at: "2027-01-01T05:44:02Z"
+pushed_at: "2026-12-31T11:32:53Z"
+starred_at: "2025-03-29T12:48:06Z"
+domain: "editors"

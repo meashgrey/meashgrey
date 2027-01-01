@@ -1,0 +1,21 @@
+full_name: "tw93/Kaku"
+owner: "tw93"
+name: "Kaku"
+url: "https://github.com/tw93/Kaku"
+description: "A fast, AI-friendly Mac terminal."
+homepage: "https://kaku.fun"
+language: "Rust"
+topics: ["ai-coding", "macos", "rust", "serial", "terminal", "terminal-app", "terminal-emulator", "vibe-coding"]
+license: "MIT"
+stars: 6337
+forks: 337
+watchers: 6337
+open_issues: 3
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-02-07T13:00:49Z"
+updated_at: "2027-01-01T04:31:18Z"
+pushed_at: "2026-12-29T23:30:57Z"
+starred_at: "2026-09-28T07:25:56Z"
+domain: "cli"

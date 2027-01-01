@@ -1,0 +1,21 @@
+full_name: "farion1231/cc-switch"
+owner: "farion1231"
+name: "cc-switch"
+url: "https://github.com/farion1231/cc-switch"
+description: "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io"
+homepage: "https://ccswitch.io"
+language: "Rust"
+topics: ["ai-tools", "claude-code", "codex", "deepseek-harness", "desktop-app", "grok", "grokbuild", "hermes", "kimi-code", "mcp", "open-source", "opencode", "pi", "provider-management", "rust", "skills", "skills-management", "tauri", "wsl-support"]
+license: "MIT"
+stars: 165571
+forks: 10708
+watchers: 165571
+open_issues: 816
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-08-04T14:16:16Z"
+updated_at: "2027-01-01T05:59:08Z"
+pushed_at: "2027-01-01T05:11:32Z"
+starred_at: "2026-03-26T11:47:18Z"
+domain: "ai"

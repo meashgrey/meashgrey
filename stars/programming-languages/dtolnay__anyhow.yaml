@@ -1,0 +1,21 @@
+full_name: "dtolnay/anyhow"
+owner: "dtolnay"
+name: "anyhow"
+url: "https://github.com/dtolnay/anyhow"
+description: "Flexible concrete Error type built on std::error::Error"
+homepage: ""
+language: "Rust"
+topics: []
+license: "Apache-2.0"
+stars: 6820
+forks: 253
+watchers: 6820
+open_issues: 49
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-10-05T03:04:29Z"
+updated_at: "2027-01-01T05:59:03Z"
+pushed_at: "2027-01-01T04:25:55Z"
+starred_at: "2025-04-25T06:43:59Z"
+domain: "programming-languages"

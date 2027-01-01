@@ -1,0 +1,21 @@
+full_name: "cosmol-studio/COSMol-viewer"
+owner: "cosmol-studio"
+name: "COSMol-viewer"
+url: "https://github.com/cosmol-studio/COSMol-viewer"
+description: "Molecular visualization tools"
+homepage: "https://viewer.cosmol.org/"
+language: "Rust"
+topics: []
+license: "MIT"
+stars: 14
+forks: 1
+watchers: 14
+open_issues: 1
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-06-28T14:48:10Z"
+updated_at: "2026-12-12T06:42:58Z"
+pushed_at: "2026-12-27T09:07:26Z"
+starred_at: "2026-09-21T02:57:09Z"
+domain: "science"

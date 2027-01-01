@@ -1,0 +1,21 @@
+full_name: "duxlabs-dev/dux-shell"
+owner: "duxlabs-dev"
+name: "dux-shell"
+url: "https://github.com/duxlabs-dev/dux-shell"
+description: "Desktop shell for wayland compositors built with Qt Quick & GO, optimized for niri, hyprland, sway, MangoWC, labwc, and MiracleWM."
+homepage: "https://duxlabs.dev"
+language: "QML"
+topics: ["dwl", "go", "hyprland", "labwc", "mangowc", "miracle-wm", "niri", "quickshell", "sway", "tiling-window-manager", "wayland"]
+license: "MIT"
+stars: 9575
+forks: 670
+watchers: 9575
+open_issues: 468
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2025-07-10T15:18:23Z"
+updated_at: "2027-01-01T04:20:05Z"
+pushed_at: "2027-01-01T03:33:45Z"
+starred_at: "2026-07-22T16:20:17Z"
+domain: "desktop"

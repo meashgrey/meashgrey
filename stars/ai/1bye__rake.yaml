@@ -1,0 +1,21 @@
+full_name: "1bye/rake"
+owner: "1bye"
+name: "rake"
+url: "https://github.com/1bye/rake"
+description: "Rust framework for GPUI with native and browser apps, runtime inspection, and agent control."
+homepage: "https://github.com/1bye/rake#readme"
+language: "Rust"
+topics: ["ai-agents", "developer-tools", "gpui", "gui", "rust", "webassembly"]
+license: "Apache-2.0"
+stars: 235
+forks: 6
+watchers: 235
+open_issues: 21
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-10-23T22:04:02Z"
+updated_at: "2026-12-24T05:52:48Z"
+pushed_at: "2026-12-25T10:53:12Z"
+starred_at: "2026-11-09T04:14:19Z"
+domain: "ai"

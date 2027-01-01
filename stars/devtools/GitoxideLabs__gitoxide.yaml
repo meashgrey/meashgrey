@@ -1,0 +1,21 @@
+full_name: "GitoxideLabs/gitoxide"
+owner: "GitoxideLabs"
+name: "gitoxide"
+url: "https://github.com/GitoxideLabs/gitoxide"
+description: "A tasteful, lean, fast & safe pure Rust implementation of Git"
+homepage: ""
+language: "Rust"
+topics: ["blazingly-fast", "built-with-rust", "cli", "git", "version-control"]
+license: "Apache-2.0"
+stars: 12304
+forks: 649
+watchers: 12304
+open_issues: 39
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2018-06-07T17:33:00Z"
+updated_at: "2026-12-31T17:59:00Z"
+pushed_at: "2027-01-01T05:01:06Z"
+starred_at: "2025-02-21T06:12:10Z"
+domain: "devtools"

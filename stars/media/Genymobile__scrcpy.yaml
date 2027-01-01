@@ -1,0 +1,21 @@
+full_name: "Genymobile/scrcpy"
+owner: "Genymobile"
+name: "scrcpy"
+url: "https://github.com/Genymobile/scrcpy"
+description: "Display and control your Android device"
+homepage: ""
+language: "C"
+topics: ["android", "c", "camera", "ffmpeg", "libav", "mirroring", "recording", "screen", "sdl3", "virtualdisplay"]
+license: "Apache-2.0"
+stars: 159849
+forks: 14621
+watchers: 159849
+open_issues: 3020
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-11-21T18:00:27Z"
+updated_at: "2027-01-01T06:09:33Z"
+pushed_at: "2026-12-31T14:24:50Z"
+starred_at: "2026-03-01T07:21:38Z"
+domain: "media"

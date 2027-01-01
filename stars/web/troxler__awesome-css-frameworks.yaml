@@ -1,0 +1,21 @@
+full_name: "troxler/awesome-css-frameworks"
+owner: "troxler"
+name: "awesome-css-frameworks"
+url: "https://github.com/troxler/awesome-css-frameworks"
+description: "List of awesome CSS frameworks in 2027"
+homepage: "https://frontaid.ch/web/ui/libraries.html"
+language: "CSS"
+topics: ["awesome", "awesome-list", "collection", "css", "css-framework", "framework", "list", "scss"]
+license: null
+stars: 9630
+forks: 506
+watchers: 9630
+open_issues: 6
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-09-01T09:07:05Z"
+updated_at: "2027-01-01T03:00:08Z"
+pushed_at: "2026-12-20T12:14:09Z"
+starred_at: "2025-02-18T11:58:21Z"
+domain: "web"

@@ -1,0 +1,21 @@
+full_name: "lobehub/lobe-mygo"
+owner: "lobehub"
+name: "lobe-mygo"
+url: "https://github.com/lobehub/lobe-mygo"
+description: "🍭 Lobe MyGo - the UI kit for native Go apps: Lobe UI design language for MyGo, drawn on the GPU in pure Go"
+homepage: "https://mygo.lobehub.com"
+language: "Go"
+topics: ["design-system", "desktop", "go", "golang", "gpu", "gui", "lobe-ui", "lobehub", "lucide", "mygo", "native-ui", "ui", "ui-components", "ui-kit"]
+license: "MIT"
+stars: 346
+forks: 20
+watchers: 346
+open_issues: 6
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-11-08T12:24:46Z"
+updated_at: "2026-12-31T10:56:47Z"
+pushed_at: "2026-12-31T17:37:02Z"
+starred_at: "2026-11-18T15:16:35Z"
+domain: "web"

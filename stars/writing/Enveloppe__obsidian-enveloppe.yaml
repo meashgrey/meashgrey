@@ -1,0 +1,21 @@
+full_name: "Enveloppe/obsidian-enveloppe"
+owner: "Enveloppe"
+name: "obsidian-enveloppe"
+url: "https://github.com/Enveloppe/obsidian-enveloppe"
+description: "Enveloppe helps you to publish your notes on a GitHub repository from your Obsidian Vault, for free!"
+homepage: "https://enveloppe.ovh/"
+language: "TypeScript"
+topics: ["api", "github", "markdown", "note", "obsidian", "plugin", "publish"]
+license: "Apache-2.0"
+stars: 915
+forks: 44
+watchers: 915
+open_issues: 12
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2022-04-07T16:25:39Z"
+updated_at: "2026-12-23T05:59:15Z"
+pushed_at: "2026-11-25T13:26:40Z"
+starred_at: "2026-06-30T16:10:49Z"
+domain: "writing"

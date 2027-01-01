@@ -1,0 +1,21 @@
+full_name: "bjodah/chempy"
+owner: "bjodah"
+name: "chempy"
+url: "https://github.com/bjodah/chempy"
+description: "⚗ A package useful for chemistry written in Python"
+homepage: ""
+language: "Python"
+topics: ["chemical-formulas", "chemical-kinetics", "chemical-reaction-model", "chemistry", "physical-chemistry", "python", "speciation"]
+license: "BSD-2-Clause"
+stars: 660
+forks: 98
+watchers: 660
+open_issues: 49
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-05-25T16:49:18Z"
+updated_at: "2026-12-23T00:00:47Z"
+pushed_at: "2026-12-30T11:33:22Z"
+starred_at: "2026-07-04T03:30:12Z"
+domain: "science"

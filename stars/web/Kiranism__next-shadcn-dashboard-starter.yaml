@@ -1,0 +1,21 @@
+full_name: "Kiranism/next-shadcn-dashboard-starter"
+owner: "Kiranism"
+name: "next-shadcn-dashboard-starter"
+url: "https://github.com/Kiranism/next-shadcn-dashboard-starter"
+description: "Free, open source, AI-first admin dashboard template built with Next.js 16, shadcn/ui, Tailwind CSS, and TypeScript. Production-ready tables, forms, auth, and billing. MIT licensed."
+homepage: "https://dub.sh/shadcn-dashboard"
+language: "TypeScript"
+topics: ["admin-dashboard", "admin-template", "clerk", "dashboard", "dashboard-template", "nextjs", "nextjs-admin", "nextjs-dashboard", "shadcn-dashboard", "shadcn-ui", "tailwindcss"]
+license: "MIT"
+stars: 7430
+forks: 1649
+watchers: 7430
+open_issues: 5
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-11-02T11:54:38Z"
+updated_at: "2026-12-31T11:47:35Z"
+pushed_at: "2026-12-20T16:58:00Z"
+starred_at: "2025-04-12T03:00:49Z"
+domain: "web"

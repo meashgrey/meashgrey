@@ -1,0 +1,21 @@
+full_name: "sudo-project/sudo"
+owner: "sudo-project"
+name: "sudo"
+url: "https://github.com/sudo-project/sudo"
+description: "Utility to execute a command as another user"
+homepage: "https://www.sudo.ws"
+language: "C"
+topics: []
+license: "NOASSERTION"
+stars: 1772
+forks: 326
+watchers: 1772
+open_issues: 62
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2016-05-03T13:41:24Z"
+updated_at: "2027-01-01T02:39:45Z"
+pushed_at: "2027-01-01T03:23:35Z"
+starred_at: "2026-01-11T13:47:57Z"
+domain: "networking"

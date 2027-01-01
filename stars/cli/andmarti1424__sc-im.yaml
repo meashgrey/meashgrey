@@ -1,0 +1,21 @@
+full_name: "andmarti1424/sc-im"
+owner: "andmarti1424"
+name: "sc-im"
+url: "https://github.com/andmarti1424/sc-im"
+description: "sc-im - Spreadsheet Calculator Improvised -- An ncurses spreadsheet program for terminal"
+homepage: ""
+language: "C"
+topics: ["console", "console-application", "ncurses", "spreadsheet", "terminal", "terminal-app", "vim"]
+license: "NOASSERTION"
+stars: 5738
+forks: 237
+watchers: 5738
+open_issues: 48
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2014-10-30T16:56:12Z"
+updated_at: "2026-12-31T22:49:18Z"
+pushed_at: "2026-12-31T23:15:44Z"
+starred_at: "2026-01-19T16:50:07Z"
+domain: "cli"

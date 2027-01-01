@@ -1,0 +1,21 @@
+full_name: "organicmaps/organicmaps"
+owner: "organicmaps"
+name: "organicmaps"
+url: "https://github.com/organicmaps/organicmaps"
+description: "🍃 Organic Maps is a free Android & iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. It uses crowd-sourced OpenStreetMap data and is developed with love by the community. No ads, no tracking, no data collection, no crapware. Please donate to support the development!"
+homepage: "https://organicmaps.app"
+language: "C++"
+topics: ["android", "app", "cpp", "cyclists", "hacktoberfest", "hikers", "ios", "java", "maps", "mobile", "mobile-app", "navigation", "objective-c", "offline", "offline-maps", "openstreetmap", "privacy", "routing", "tourists", "travelers"]
+license: "NOASSERTION"
+stars: 16546
+forks: 1838
+watchers: 16546
+open_issues: 3942
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-12-27T19:02:26Z"
+updated_at: "2027-01-01T03:07:09Z"
+pushed_at: "2026-12-31T23:39:25Z"
+starred_at: "2025-06-25T15:00:09Z"
+domain: "mobile"

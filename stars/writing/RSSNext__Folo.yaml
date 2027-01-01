@@ -1,0 +1,21 @@
+full_name: "RSSNext/Folo"
+owner: "RSSNext"
+name: "Folo"
+url: "https://github.com/RSSNext/Folo"
+description: "🧡 Folo is the AI RSS Reader"
+homepage: "https://app.folo.is"
+language: "TypeScript"
+topics: ["ai", "reader", "rss", "rss-reader", "rsshub"]
+license: "AGPL-3.0"
+stars: 39600
+forks: 2181
+watchers: 39600
+open_issues: 123
+fork: false
+archived: false
+default_branch: "dev"
+created_at: "2024-04-08T03:23:35Z"
+updated_at: "2027-01-01T06:05:43Z"
+pushed_at: "2026-12-31T13:19:14Z"
+starred_at: "2025-03-24T13:04:39Z"
+domain: "writing"

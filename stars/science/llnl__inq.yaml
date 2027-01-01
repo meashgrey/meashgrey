@@ -1,0 +1,21 @@
+full_name: "llnl/inq"
+owner: "llnl"
+name: "inq"
+url: "https://github.com/llnl/inq"
+description: "This is a mirror. Please check our main website on gitlab."
+homepage: "https://gitlab.com/npneq/inq/"
+language: "C++"
+topics: ["dft", "exchange-correlation-functionals", "gpu-parallelization", "hpc", "inq", "llnl", "math-physics"]
+license: "MPL-2.0"
+stars: 36
+forks: 4
+watchers: 36
+open_issues: 2
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-01-31T23:28:01Z"
+updated_at: "2026-08-19T18:31:17Z"
+pushed_at: "2026-01-14T06:31:01Z"
+starred_at: "2026-08-14T15:54:58Z"
+domain: "science"

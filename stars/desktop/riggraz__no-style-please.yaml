@@ -1,0 +1,21 @@
+full_name: "riggraz/no-style-please"
+owner: "riggraz"
+name: "no-style-please"
+url: "https://github.com/riggraz/no-style-please"
+description: "A (nearly) no-CSS, fast, minimalist Jekyll theme."
+homepage: "https://riggraz.dev/no-style-please/"
+language: "HTML"
+topics: ["blog-theme", "jekyll", "jekyll-theme", "jekyll-theme-minimal", "jekyll-themes", "ruby-gem", "theme"]
+license: "MIT"
+stars: 1405
+forks: 634
+watchers: 1405
+open_issues: 23
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-07-10T12:23:19Z"
+updated_at: "2026-12-28T14:22:38Z"
+pushed_at: "2025-03-15T20:00:03Z"
+starred_at: "2024-08-14T09:29:56Z"
+domain: "desktop"

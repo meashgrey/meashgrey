@@ -1,0 +1,21 @@
+full_name: "ashishb/adb-enhanced"
+owner: "ashishb"
+name: "adb-enhanced"
+url: "https://github.com/ashishb/adb-enhanced"
+description: "🔪Swiss-army knife for Android testing and development 🔪 ⛺"
+homepage: "https://ashishb.net/programming/adb-enhanced/"
+language: "Python"
+topics: ["adb", "android", "android-development", "developer-tools", "mobile-development", "testing-tools"]
+license: "Apache-2.0"
+stars: 1413
+forks: 91
+watchers: 1413
+open_issues: 5
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-01-20T07:33:22Z"
+updated_at: "2026-12-31T18:27:15Z"
+pushed_at: "2026-12-31T14:42:58Z"
+starred_at: "2026-12-23T12:17:00Z"
+domain: "mobile"

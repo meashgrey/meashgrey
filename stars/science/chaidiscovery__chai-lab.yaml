@@ -1,0 +1,21 @@
+full_name: "chaidiscovery/chai-lab"
+owner: "chaidiscovery"
+name: "chai-lab"
+url: "https://github.com/chaidiscovery/chai-lab"
+description: "Chai-1, SOTA model for biomolecular structure prediction"
+homepage: "https://www.chaidiscovery.com"
+language: "Python"
+topics: []
+license: "Apache-2.0"
+stars: 2033
+forks: 308
+watchers: 2033
+open_issues: 103
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-09-09T03:47:13Z"
+updated_at: "2026-12-31T02:19:48Z"
+pushed_at: "2026-11-19T22:56:20Z"
+starred_at: "2026-05-12T16:09:04Z"
+domain: "science"

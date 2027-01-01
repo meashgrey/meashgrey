@@ -1,0 +1,21 @@
+full_name: "Universal-Debloater-Alliance/universal-android-debloater-next-generation"
+owner: "Universal-Debloater-Alliance"
+name: "universal-android-debloater-next-generation"
+url: "https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation"
+description: "Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device."
+homepage: ""
+language: "Rust"
+topics: ["adb", "android", "bloatware-list", "bloatware-removal", "debloat", "debloater", "debloating", "privacy"]
+license: "GPL-3.0"
+stars: 11035
+forks: 517
+watchers: 11035
+open_issues: 310
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-10-26T17:00:49Z"
+updated_at: "2027-01-01T02:51:00Z"
+pushed_at: "2026-12-28T19:55:37Z"
+starred_at: "2026-07-31T05:18:25Z"
+domain: "mobile"

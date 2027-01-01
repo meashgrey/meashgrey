@@ -1,0 +1,21 @@
+full_name: "opencve/opencve"
+owner: "opencve"
+name: "opencve"
+url: "https://github.com/opencve/opencve"
+description: "Vulnerability Intelligence Platform"
+homepage: "https://www.opencve.io"
+language: "Python"
+topics: ["cve", "cybersecurity", "django", "infosec", "mitre", "nvd", "python", "security-tools", "vulnerabilities", "vulnerability-management"]
+license: "NOASSERTION"
+stars: 3080
+forks: 370
+watchers: 3080
+open_issues: 135
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-09-24T20:07:03Z"
+updated_at: "2026-12-31T18:24:32Z"
+pushed_at: "2026-12-28T20:55:05Z"
+starred_at: "2026-06-22T17:02:39Z"
+domain: "security"

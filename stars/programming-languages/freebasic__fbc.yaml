@@ -1,0 +1,21 @@
+full_name: "freebasic/fbc"
+owner: "freebasic"
+name: "fbc"
+url: "https://github.com/freebasic/fbc"
+description: "FreeBASIC is a completely free, open-source, multi-platform BASIC compiler, with syntax similar to MS-QuickBASIC, that adds new features such as pointers, object orientation, unsigned data types, inline assembly, and many others."
+homepage: "https://www.freebasic.net"
+language: "FreeBASIC"
+topics: ["freebasic", "quickbasic"]
+license: null
+stars: 1144
+forks: 176
+watchers: 1144
+open_issues: 111
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2011-09-26T08:20:19Z"
+updated_at: "2027-01-01T01:59:05Z"
+pushed_at: "2026-12-30T23:24:18Z"
+starred_at: "2025-09-19T15:03:57Z"
+domain: "programming-languages"

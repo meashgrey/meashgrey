@@ -1,0 +1,21 @@
+full_name: "zh-google-styleguide/zh-google-styleguide"
+owner: "zh-google-styleguide"
+name: "zh-google-styleguide"
+url: "https://github.com/zh-google-styleguide/zh-google-styleguide"
+description: "Google 开源项目风格指南 (中文版)"
+homepage: "http://zh-google-styleguide.readthedocs.org/"
+language: "Makefile"
+topics: []
+license: null
+stars: 10992
+forks: 2775
+watchers: 10992
+open_issues: 14
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2012-07-19T05:50:54Z"
+updated_at: "2026-12-31T08:53:21Z"
+pushed_at: "2025-03-15T04:29:23Z"
+starred_at: "2024-08-14T14:41:21Z"
+domain: "web"

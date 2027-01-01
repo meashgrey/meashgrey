@@ -1,0 +1,21 @@
+full_name: "rpetit3/fastq-dl"
+owner: "rpetit3"
+name: "fastq-dl"
+url: "https://github.com/rpetit3/fastq-dl"
+description: "Download FASTQ files from SRA or ENA repositories."
+homepage: ""
+language: "Python"
+topics: []
+license: "MIT"
+stars: 417
+forks: 35
+watchers: 417
+open_issues: 5
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-10-10T13:02:30Z"
+updated_at: "2026-12-24T11:10:38Z"
+pushed_at: "2026-11-05T03:34:10Z"
+starred_at: "2026-07-16T05:56:48Z"
+domain: "networking"

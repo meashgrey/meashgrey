@@ -1,0 +1,21 @@
+full_name: "graphif/project-graph"
+owner: "graphif"
+name: "project-graph"
+url: "https://github.com/graphif/project-graph"
+description: "A node-based visual tool for organizing thoughts and notes in a non-linear way."
+homepage: "https://graphif.dev"
+language: "TypeScript"
+topics: ["canvas", "canvas2d", "canvasjs", "cross-platform", "graph-algorithms", "project-graph", "reactjs", "reactjs-project", "tailwind", "tailwind-css", "tauri-app", "vite", "vitejs"]
+license: null
+stars: 4641
+forks: 317
+watchers: 4641
+open_issues: 70
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2024-08-23T00:32:36Z"
+updated_at: "2027-01-01T02:46:14Z"
+pushed_at: "2027-01-01T05:24:55Z"
+starred_at: "2025-07-17T08:33:50Z"
+domain: "desktop"

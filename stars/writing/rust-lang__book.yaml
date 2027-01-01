@@ -1,0 +1,21 @@
+full_name: "rust-lang/book"
+owner: "rust-lang"
+name: "book"
+url: "https://github.com/rust-lang/book"
+description: "The Rust Programming Language"
+homepage: "https://doc.rust-lang.org/book/"
+language: "Rust"
+topics: ["book", "mdbook", "rust", "rust-programming-language"]
+license: "NOASSERTION"
+stars: 18828
+forks: 4227
+watchers: 18828
+open_issues: 478
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2015-12-11T22:49:49Z"
+updated_at: "2027-01-01T01:17:36Z"
+pushed_at: "2026-12-22T15:37:55Z"
+starred_at: "2025-01-05T08:39:57Z"
+domain: "writing"

@@ -1,0 +1,21 @@
+full_name: "lilaq-project/lilaq"
+owner: "lilaq-project"
+name: "lilaq"
+url: "https://github.com/lilaq-project/lilaq"
+description: "Advanced data visualization with Typst. "
+homepage: "https://lilaq.org"
+language: "Typst"
+topics: ["data-science", "plotting", "typst", "visualization"]
+license: "MIT"
+stars: 909
+forks: 28
+watchers: 909
+open_issues: 22
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-12-28T17:05:52Z"
+updated_at: "2026-12-28T15:03:50Z"
+pushed_at: "2026-12-21T17:38:31Z"
+starred_at: "2025-03-11T14:22:05Z"
+domain: "data-science"

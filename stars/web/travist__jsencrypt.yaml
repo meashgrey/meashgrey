@@ -1,0 +1,21 @@
+full_name: "travist/jsencrypt"
+owner: "travist"
+name: "jsencrypt"
+url: "https://github.com/travist/jsencrypt"
+description: "A tiny (18.5 kB gzip), zero-dependency, Javascript library to perform OpenSSL RSA Encryption, Decryption, and Key Generation."
+homepage: "http://travistidwell.com/jsencrypt"
+language: "JavaScript"
+topics: []
+license: "NOASSERTION"
+stars: 6804
+forks: 1983
+watchers: 6804
+open_issues: 146
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2013-02-15T22:39:49Z"
+updated_at: "2026-12-31T02:28:10Z"
+pushed_at: "2026-04-08T09:02:21Z"
+starred_at: "2026-01-04T08:21:33Z"
+domain: "web"

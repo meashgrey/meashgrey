@@ -1,0 +1,21 @@
+full_name: "Ephemeral-AI-Lab/layerfs"
+owner: "Ephemeral-AI-Lab"
+name: "layerfs"
+url: "https://github.com/Ephemeral-AI-Lab/layerfs"
+description: "Ephemeral Workspaces, durable shared history. LayerFS gives every agent a complete, writable filesystem Workspace over shared committed history, without copying the base. Agents work in parallel, commit what changed as deduplicated checkpoints, then branch, rewind or merge. "
+homepage: "https://layerfs.ai/"
+language: "Rust"
+topics: ["agent-infrastructure", "ai-agents", "checkpoint", "content-addressable-storage", "copy-on-write", "deduplication", "deepseek", "filesystem", "fuse", "linux", "llm", "mcts", "rust", "sandbox", "sqlite", "version-control"]
+license: "MIT"
+stars: 3661
+forks: 238
+watchers: 3661
+open_issues: 149
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-08-10T00:26:10Z"
+updated_at: "2027-01-01T06:05:15Z"
+pushed_at: "2027-01-01T04:02:59Z"
+starred_at: "2026-10-27T17:09:57Z"
+domain: "ai"

@@ -1,0 +1,21 @@
+full_name: "justinethier/cyclone"
+owner: "justinethier"
+name: "cyclone"
+url: "https://github.com/justinethier/cyclone"
+description: ":cyclone: A brand-new compiler that allows practical application development using R7RS Scheme. We provide modern features and a stable system capable of generating fast native binaries."
+homepage: "http://justinethier.github.io/cyclone/"
+language: "Scheme"
+topics: ["c", "compiler", "cyclone-scheme", "garbage-collector", "r7rs", "scheme"]
+license: "MIT"
+stars: 888
+forks: 48
+watchers: 888
+open_issues: 83
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-02-22T03:08:21Z"
+updated_at: "2026-12-27T07:52:57Z"
+pushed_at: "2026-03-13T02:47:34Z"
+starred_at: "2025-09-21T12:02:11Z"
+domain: "programming-languages"

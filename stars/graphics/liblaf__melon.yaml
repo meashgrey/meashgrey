@@ -1,0 +1,21 @@
+full_name: "liblaf/melon"
+owner: "liblaf"
+name: "melon"
+url: "https://github.com/liblaf/melon"
+description: "🍉 A comprehensive Python library for 3D mesh processing with advanced I/O capabilities, proximity analysis, and integration with external mesh processing tools."
+homepage: "https://melon.readthedocs.io"
+language: "Python"
+topics: []
+license: "MIT"
+stars: 1
+forks: 0
+watchers: 1
+open_issues: 25
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-02-01T09:19:52Z"
+updated_at: "2026-06-23T16:51:38Z"
+pushed_at: "2027-01-01T01:26:18Z"
+starred_at: "2026-06-08T14:22:53Z"
+domain: "graphics"

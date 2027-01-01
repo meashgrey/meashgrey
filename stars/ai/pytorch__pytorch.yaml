@@ -1,0 +1,21 @@
+full_name: "pytorch/pytorch"
+owner: "pytorch"
+name: "pytorch"
+url: "https://github.com/pytorch/pytorch"
+description: "Tensors and Dynamic neural networks in Python with strong GPU acceleration"
+homepage: "https://pytorch.org"
+language: "Python"
+topics: ["autograd", "deep-learning", "gpu", "machine-learning", "neural-network", "numpy", "python", "tensor"]
+license: "NOASSERTION"
+stars: 106607
+forks: 30447
+watchers: 106607
+open_issues: 20003
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2016-08-13T05:26:41Z"
+updated_at: "2027-01-01T06:05:34Z"
+pushed_at: "2027-01-01T06:01:10Z"
+starred_at: "2025-05-10T14:36:48Z"
+domain: "ai"

@@ -1,0 +1,21 @@
+full_name: "fukamachi/dexador"
+owner: "fukamachi"
+name: "dexador"
+url: "https://github.com/fukamachi/dexador"
+description: "A fast HTTP client for Common Lisp"
+homepage: "http://ultra.wikia.com/wiki/Dexador"
+language: "Common Lisp"
+topics: ["common-lisp", "http-client"]
+license: null
+stars: 437
+forks: 50
+watchers: 437
+open_issues: 49
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-02-21T07:56:36Z"
+updated_at: "2026-12-14T10:31:33Z"
+pushed_at: "2026-12-27T00:04:51Z"
+starred_at: "2026-10-29T17:03:13Z"
+domain: "web"

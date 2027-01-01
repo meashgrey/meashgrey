@@ -1,0 +1,21 @@
+full_name: "SheafificationOfG/based-cpp"
+owner: "SheafificationOfG"
+name: "based-cpp"
+url: "https://github.com/SheafificationOfG/based-cpp"
+description: "C++ is the based interpreted language"
+homepage: "https://youtu.be/cFtymODJEjs"
+language: "C++"
+topics: ["gcc", "interpreter", "metaprogramming"]
+license: "MIT"
+stars: 338
+forks: 8
+watchers: 338
+open_issues: 7
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-09-06T02:50:29Z"
+updated_at: "2026-12-29T12:14:57Z"
+pushed_at: "2026-08-27T15:39:21Z"
+starred_at: "2025-10-12T14:25:43Z"
+domain: "programming-languages"

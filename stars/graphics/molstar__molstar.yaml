@@ -1,0 +1,21 @@
+full_name: "molstar/molstar"
+owner: "molstar"
+name: "molstar"
+url: "https://github.com/molstar/molstar"
+description: "A comprehensive macromolecular library"
+homepage: "https://molstar.org"
+language: "TypeScript"
+topics: ["global-illumination", "immersive-ar", "molecular-graphics", "scientific-visualization", "virtual-reality", "web-graphics", "webgl", "webgl2", "webxr"]
+license: "MIT"
+stars: 1069
+forks: 285
+watchers: 1069
+open_issues: 105
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-01-17T10:03:49Z"
+updated_at: "2026-12-31T17:37:57Z"
+pushed_at: "2026-12-31T23:23:49Z"
+starred_at: "2026-04-21T00:30:40Z"
+domain: "graphics"

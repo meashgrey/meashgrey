@@ -1,0 +1,21 @@
+full_name: "BookStackApp/BookStack"
+owner: "BookStackApp"
+name: "BookStack"
+url: "https://github.com/BookStackApp/BookStack"
+description: "NOW MANAGED ON CODEBERG"
+homepage: "https://codeberg.org/bookstack/bookstack"
+language: "PHP"
+topics: ["bookstack", "documentation", "laravel", "php", "selfhosted", "wiki"]
+license: "MIT"
+stars: 19199
+forks: 2437
+watchers: 19199
+open_issues: 3
+fork: false
+archived: false
+default_branch: "development"
+created_at: "2015-08-29T10:26:44Z"
+updated_at: "2027-01-01T02:38:45Z"
+pushed_at: "2027-01-01T04:31:06Z"
+starred_at: "2025-07-09T11:16:08Z"
+domain: "writing"

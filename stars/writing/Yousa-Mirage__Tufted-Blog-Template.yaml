@@ -1,0 +1,21 @@
+full_name: "Yousa-Mirage/Tufted-Blog-Template"
+owner: "Yousa-Mirage"
+name: "Tufted-Blog-Template"
+url: "https://github.com/Yousa-Mirage/Tufted-Blog-Template"
+description: "基于 Typst 的 Tufte 风格博客网站模板。A beautiful blog template using the Tufte style, powered by Typst."
+homepage: "https://tufted-blog.yousa-mirage.com"
+language: "Typst"
+topics: ["blog", "blog-template", "typst"]
+license: "MIT"
+stars: 199
+forks: 32
+watchers: 199
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-12-31T11:39:54Z"
+updated_at: "2026-12-24T08:29:12Z"
+pushed_at: "2026-12-24T08:30:09Z"
+starred_at: "2026-06-15T06:35:21Z"
+domain: "writing"

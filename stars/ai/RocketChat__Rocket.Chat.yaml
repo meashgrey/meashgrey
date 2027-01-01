@@ -1,0 +1,21 @@
+full_name: "RocketChat/Rocket.Chat"
+owner: "RocketChat"
+name: "Rocket.Chat"
+url: "https://github.com/RocketChat/Rocket.Chat"
+description: "Open-source, secure collaboration for defense and government."
+homepage: "https://rocketchat.com"
+language: "TypeScript"
+topics: ["chat", "collaboration", "foss", "free", "hacktoberfest", "javascript", "meteor", "mit", "real-time", "slack", "webrtc"]
+license: "NOASSERTION"
+stars: 46950
+forks: 14419
+watchers: 46950
+open_issues: 4894
+fork: false
+archived: false
+default_branch: "develop"
+created_at: "2015-05-19T07:36:09Z"
+updated_at: "2027-01-01T05:34:11Z"
+pushed_at: "2026-12-31T21:20:45Z"
+starred_at: "2025-06-02T15:20:57Z"
+domain: "ai"

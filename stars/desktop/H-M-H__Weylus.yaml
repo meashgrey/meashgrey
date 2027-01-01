@@ -1,0 +1,21 @@
+full_name: "H-M-H/Weylus"
+owner: "H-M-H"
+name: "Weylus"
+url: "https://github.com/H-M-H/Weylus"
+description: "Use your tablet as graphic tablet/touch screen on your computer."
+homepage: ""
+language: "Rust"
+topics: ["android", "android-application", "app", "browser", "ffmpeg", "hardware-acceleration", "ipados", "linux", "multi-touch", "remote-desktop", "rust", "screen-mirroring", "stylus", "tablet", "touch-screen", "uinput", "wayland", "webapp", "x11", "xdg-desktop-portal"]
+license: "NOASSERTION"
+stars: 9930
+forks: 440
+watchers: 9930
+open_issues: 170
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-05-01T10:25:33Z"
+updated_at: "2027-01-01T06:04:12Z"
+pushed_at: "2026-04-22T20:52:38Z"
+starred_at: "2026-05-11T16:14:31Z"
+domain: "desktop"

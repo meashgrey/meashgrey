@@ -1,0 +1,21 @@
+full_name: "chakra-ui/panda"
+owner: "chakra-ui"
+name: "panda"
+url: "https://github.com/chakra-ui/panda"
+description: "🐼 Universal, Type-Safe, CSS-in-JS Framework for Design Systems ⚡️"
+homepage: "https://panda-css.com"
+language: "Rust"
+topics: ["atomic-css", "compiler", "css", "css-in-js", "design-system", "design-tokens", "engine", "framework-agnostic", "jit-compiler", "postcss", "styled-system", "theming", "typescript", "utility-classes"]
+license: "MIT"
+stars: 6292
+forks: 337
+watchers: 6292
+open_issues: 6
+fork: false
+archived: false
+default_branch: "v2"
+created_at: "2022-07-27T06:49:27Z"
+updated_at: "2026-12-30T12:03:54Z"
+pushed_at: "2026-12-29T13:51:08Z"
+starred_at: "2025-06-28T12:33:43Z"
+domain: "web"

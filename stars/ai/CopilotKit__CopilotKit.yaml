@@ -1,0 +1,21 @@
+full_name: "CopilotKit/CopilotKit"
+owner: "CopilotKit"
+name: "CopilotKit"
+url: "https://github.com/CopilotKit/CopilotKit"
+description: "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol"
+homepage: "https://docs.copilotkit.ai"
+language: "TypeScript"
+topics: ["agent", "agent-native", "agentic-ai", "agents", "ai", "ai-agent", "ai-assistant", "assistant", "assistant-chat-bots", "copilot", "copilot-chat", "generative-ui", "js", "llm", "nextjs", "open-source", "react", "reactjs", "ts", "typescript"]
+license: "MIT"
+stars: 39483
+forks: 4958
+watchers: 39483
+open_issues: 550
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-06-19T04:08:31Z"
+updated_at: "2027-01-01T02:46:34Z"
+pushed_at: "2026-12-31T21:15:51Z"
+starred_at: "2025-12-14T10:16:06Z"
+domain: "ai"

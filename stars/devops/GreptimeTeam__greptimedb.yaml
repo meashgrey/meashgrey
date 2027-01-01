@@ -1,0 +1,21 @@
+full_name: "GreptimeTeam/greptimedb"
+owner: "GreptimeTeam"
+name: "greptimedb"
+url: "https://github.com/GreptimeTeam/greptimedb"
+description: "The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage."
+homepage: "https://greptime.com/product/db"
+language: "Rust"
+topics: ["ai-agents", "cloud-native", "distributed-database", "greptimedb", "high-cardinality", "logs", "metrics", "object-storage", "observability", "observability-database", "opentelemetry", "prometheus", "promql", "rust", "self-hosted", "traces", "wide-events"]
+license: "Apache-2.0"
+stars: 6940
+forks: 632
+watchers: 6940
+open_issues: 480
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-04-11T03:46:48Z"
+updated_at: "2027-01-01T06:01:45Z"
+pushed_at: "2027-01-01T06:04:21Z"
+starred_at: "2025-03-27T11:51:49Z"
+domain: "devops"

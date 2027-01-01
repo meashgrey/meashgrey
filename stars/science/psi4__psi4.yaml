@@ -1,0 +1,21 @@
+full_name: "psi4/psi4"
+owner: "psi4"
+name: "psi4"
+url: "https://github.com/psi4/psi4"
+description: "Open-Source Quantum Chemistry – an electronic structure package in C++ driven by Python"
+homepage: "http://psicode.org"
+language: "C++"
+topics: ["c-plus-plus", "chemistry", "computational-chemistry", "physics", "python", "quantum-chemistry"]
+license: "LGPL-3.0"
+stars: 1257
+forks: 534
+watchers: 1257
+open_issues: 622
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2013-04-02T16:21:04Z"
+updated_at: "2026-12-30T04:10:11Z"
+pushed_at: "2026-12-30T19:19:20Z"
+starred_at: "2026-07-04T03:25:44Z"
+domain: "science"

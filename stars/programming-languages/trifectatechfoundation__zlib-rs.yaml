@@ -1,0 +1,21 @@
+full_name: "trifectatechfoundation/zlib-rs"
+owner: "trifectatechfoundation"
+name: "zlib-rs"
+url: "https://github.com/trifectatechfoundation/zlib-rs"
+description: "A zlib implementation in rust available as a C dynamic library and as a rust crate"
+homepage: "https://trifectatech.org/projects/zlib-rs/"
+language: "Rust"
+topics: []
+license: "Zlib"
+stars: 737
+forks: 86
+watchers: 737
+open_issues: 66
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-12-05T05:04:21Z"
+updated_at: "2026-12-31T14:21:11Z"
+pushed_at: "2026-12-31T00:10:27Z"
+starred_at: "2025-04-17T01:26:48Z"
+domain: "programming-languages"

@@ -1,0 +1,21 @@
+full_name: "rui314/chibicc"
+owner: "rui314"
+name: "chibicc"
+url: "https://github.com/rui314/chibicc"
+description: "A small C compiler"
+homepage: ""
+language: "C"
+topics: []
+license: "MIT"
+stars: 12098
+forks: 1094
+watchers: 12098
+open_issues: 135
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-08-03T02:22:25Z"
+updated_at: "2027-01-01T05:24:00Z"
+pushed_at: "2023-10-30T18:02:47Z"
+starred_at: "2024-12-31T12:49:31Z"
+domain: "programming-languages"

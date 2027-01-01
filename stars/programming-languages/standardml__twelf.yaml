@@ -1,0 +1,21 @@
+full_name: "standardml/twelf"
+owner: "standardml"
+name: "twelf"
+url: "https://github.com/standardml/twelf"
+description: "The Twelf Programming Language"
+homepage: "http://twelf.org"
+language: "Standard ML"
+topics: []
+license: "NOASSERTION"
+stars: 164
+forks: 23
+watchers: 164
+open_issues: 10
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2011-04-30T20:19:23Z"
+updated_at: "2026-12-23T11:37:29Z"
+pushed_at: "2026-09-08T03:21:58Z"
+starred_at: "2025-06-01T05:46:39Z"
+domain: "programming-languages"

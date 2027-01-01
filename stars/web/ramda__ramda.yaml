@@ -1,0 +1,21 @@
+full_name: "ramda/ramda"
+owner: "ramda"
+name: "ramda"
+url: "https://github.com/ramda/ramda"
+description: ":ram: Practical functional Javascript"
+homepage: "https://ramdajs.com"
+language: "JavaScript"
+topics: ["javascript", "ramda"]
+license: "MIT"
+stars: 24035
+forks: 1502
+watchers: 24035
+open_issues: 225
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2013-06-21T20:32:35Z"
+updated_at: "2026-12-31T10:13:56Z"
+pushed_at: "2026-12-20T17:36:55Z"
+starred_at: "2025-04-16T03:52:37Z"
+domain: "web"

@@ -1,0 +1,21 @@
+full_name: "tcltk/tcl"
+owner: "tcltk"
+name: "tcl"
+url: "https://github.com/tcltk/tcl"
+description: "The Tcl Core. (Mirror of core.tcl-lang.org) "
+homepage: "https://core.tcl-lang.org/tcl/"
+language: "C"
+topics: ["cross-platform", "interpreter", "jit-compiler", "jit-interpreter", "language", "linux", "macos", "programming-language", "script", "scripting", "scripts", "tcl", "unix", "windows"]
+license: "NOASSERTION"
+stars: 853
+forks: 216
+watchers: 853
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2011-02-03T22:06:15Z"
+updated_at: "2026-12-29T17:37:57Z"
+pushed_at: "2026-12-31T07:50:19Z"
+starred_at: "2025-01-05T01:55:10Z"
+domain: "programming-languages"

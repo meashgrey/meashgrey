@@ -1,0 +1,21 @@
+full_name: "jesseduffield/lazygit"
+owner: "jesseduffield"
+name: "lazygit"
+url: "https://github.com/jesseduffield/lazygit"
+description: "simple terminal UI for git commands"
+homepage: ""
+language: "Go"
+topics: ["cli", "git", "terminal"]
+license: "MIT"
+stars: 84905
+forks: 3263
+watchers: 84905
+open_issues: 1063
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-05-19T00:53:06Z"
+updated_at: "2027-01-01T05:17:34Z"
+pushed_at: "2026-12-31T11:37:11Z"
+starred_at: "2026-02-28T02:19:11Z"
+domain: "cli"

@@ -1,0 +1,21 @@
+full_name: "CatalaLang/catala"
+owner: "CatalaLang"
+name: "catala"
+url: "https://github.com/CatalaLang/catala"
+description: "Programming language for literate programming law specification"
+homepage: "https://catala-lang.org"
+language: "OCaml"
+topics: ["legislative-texts", "programming-language"]
+license: "Apache-2.0"
+stars: 2523
+forks: 139
+watchers: 2523
+open_issues: 107
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-04-17T15:27:10Z"
+updated_at: "2026-12-31T17:36:14Z"
+pushed_at: "2026-12-23T22:29:00Z"
+starred_at: "2026-12-25T18:29:21Z"
+domain: "programming-languages"

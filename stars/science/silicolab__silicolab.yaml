@@ -1,0 +1,21 @@
+full_name: "silicolab/silicolab"
+owner: "silicolab"
+name: "silicolab"
+url: "https://github.com/silicolab/silicolab"
+description: "Computational environment for chemistry, biology & materials research"
+homepage: ""
+language: "Rust"
+topics: []
+license: "NOASSERTION"
+stars: 12
+forks: 2
+watchers: 12
+open_issues: 1
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-06-24T05:34:10Z"
+updated_at: "2026-11-05T15:57:15Z"
+pushed_at: "2026-11-05T15:57:12Z"
+starred_at: "2026-10-11T01:38:27Z"
+domain: "science"

@@ -1,0 +1,21 @@
+full_name: "giampaolo/psutil"
+owner: "giampaolo"
+name: "psutil"
+url: "https://github.com/giampaolo/psutil"
+description: "Cross-platform lib for process and system monitoring in Python"
+homepage: "https://psutil.io"
+language: "Python"
+topics: ["cpu", "cross-platform", "disk", "memory", "monitoring", "network", "processes", "python", "sensors"]
+license: "BSD-3-Clause"
+stars: 11372
+forks: 1553
+watchers: 11372
+open_issues: 270
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-05-23T14:01:48Z"
+updated_at: "2026-12-30T17:31:48Z"
+pushed_at: "2026-12-13T14:01:17Z"
+starred_at: "2025-07-13T13:47:03Z"
+domain: "systems"

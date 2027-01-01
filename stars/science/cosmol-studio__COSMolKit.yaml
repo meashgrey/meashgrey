@@ -1,0 +1,21 @@
+full_name: "cosmol-studio/COSMolKit"
+owner: "cosmol-studio"
+name: "COSMolKit"
+url: "https://github.com/cosmol-studio/COSMolKit"
+description: "Pure-Rust cheminformatics toolkit and RDKit-compatible alternative for SMILES/SMARTS, SDF, fingerprints, substructure search, ETKDG, UFF/MMFF, and Python workflows."
+homepage: "https://kit.cosmol.org/"
+language: "Rust"
+topics: ["bioinformatics", "cheminformatics", "etkdg", "mmff94", "rust", "smarts", "smiles", "structural-biology"]
+license: "NOASSERTION"
+stars: 42
+forks: 5
+watchers: 42
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-04-25T02:55:50Z"
+updated_at: "2026-12-28T01:50:19Z"
+pushed_at: "2027-01-01T05:49:51Z"
+starred_at: "2026-09-21T02:57:32Z"
+domain: "science"

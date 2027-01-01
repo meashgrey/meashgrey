@@ -1,0 +1,21 @@
+full_name: "leanprover/theorem_proving_in_lean4"
+owner: "leanprover"
+name: "theorem_proving_in_lean4"
+url: "https://github.com/leanprover/theorem_proving_in_lean4"
+description: "Theorem Proving in Lean 4"
+homepage: "https://lean-lang.org/theorem_proving_in_lean4/"
+language: "Lean"
+topics: ["lean", "lean4"]
+license: "Apache-2.0"
+stars: 324
+forks: 157
+watchers: 324
+open_issues: 114
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2021-08-24T18:41:32Z"
+updated_at: "2026-12-31T17:06:02Z"
+pushed_at: "2026-11-23T10:17:01Z"
+starred_at: "2026-07-01T03:22:44Z"
+domain: "science"

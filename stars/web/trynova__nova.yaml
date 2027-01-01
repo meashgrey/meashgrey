@@ -1,0 +1,21 @@
+full_name: "trynova/nova"
+owner: "trynova"
+name: "nova"
+url: "https://github.com/trynova/nova"
+description: "JS engine lolz"
+homepage: "https://trynova.dev/"
+language: "Rust"
+topics: ["data-oriented-design", "javascript", "javascript-engine"]
+license: "MPL-2.0"
+stars: 1970
+forks: 85
+watchers: 1970
+open_issues: 50
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-08-24T20:23:44Z"
+updated_at: "2026-12-22T15:46:12Z"
+pushed_at: "2026-12-13T20:52:53Z"
+starred_at: "2025-03-07T01:30:12Z"
+domain: "web"

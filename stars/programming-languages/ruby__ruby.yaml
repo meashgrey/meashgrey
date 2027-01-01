@@ -1,0 +1,21 @@
+full_name: "ruby/ruby"
+owner: "ruby"
+name: "ruby"
+url: "https://github.com/ruby/ruby"
+description: "The Ruby Programming Language"
+homepage: "https://www.ruby-lang.org/"
+language: "Ruby"
+topics: ["c", "jit", "language", "object-oriented", "programming-language", "ruby", "ruby-language", "rust"]
+license: "NOASSERTION"
+stars: 23950
+forks: 5760
+watchers: 23950
+open_issues: 936
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2010-02-27T15:55:23Z"
+updated_at: "2027-01-01T03:39:45Z"
+pushed_at: "2027-01-01T03:58:34Z"
+starred_at: "2025-04-17T01:33:54Z"
+domain: "programming-languages"

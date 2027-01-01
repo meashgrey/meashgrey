@@ -1,0 +1,21 @@
+full_name: "blechschmidt/massdns"
+owner: "blechschmidt"
+name: "massdns"
+url: "https://github.com/blechschmidt/massdns"
+description: "A high-performance DNS stub resolver for bulk lookups and reconnaissance (subdomain enumeration)"
+homepage: ""
+language: "C"
+topics: ["bulk-dns", "dns", "dns-bruteforcer", "dns-client", "dns-lookup", "dns-resolution", "dns-resolver", "massdns", "reconnaissance", "subbrute", "subdomain"]
+license: "GPL-3.0"
+stars: 3681
+forks: 508
+watchers: 3681
+open_issues: 14
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2016-06-23T10:30:39Z"
+updated_at: "2026-12-31T09:27:07Z"
+pushed_at: "2026-09-27T18:50:59Z"
+starred_at: "2025-12-25T14:48:08Z"
+domain: "networking"

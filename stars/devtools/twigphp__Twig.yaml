@@ -1,0 +1,21 @@
+full_name: "twigphp/Twig"
+owner: "twigphp"
+name: "Twig"
+url: "https://github.com/twigphp/Twig"
+description: "Twig, the flexible, fast, and secure template language for PHP"
+homepage: "https://twig.symfony.com/"
+language: "PHP"
+topics: ["php", "template-engine", "template-language", "templating", "twig"]
+license: "BSD-3-Clause"
+stars: 8387
+forks: 1319
+watchers: 8387
+open_issues: 99
+fork: false
+archived: false
+default_branch: "3.x"
+created_at: "2009-10-07T21:23:38Z"
+updated_at: "2026-12-31T10:30:27Z"
+pushed_at: "2026-12-31T16:37:04Z"
+starred_at: "2025-05-08T02:45:31Z"
+domain: "devtools"

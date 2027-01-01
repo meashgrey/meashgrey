@@ -1,0 +1,21 @@
+full_name: "Drackrath/Aurelia"
+owner: "Drackrath"
+name: "Aurelia"
+url: "https://github.com/Drackrath/Aurelia"
+description: "Headless command-line Steam client for Linux, macOS and Windows, written in Rust. Install, update and launch Steam games (native, Proton/Wine on Linux, in-Wine Steam on macOS) from the terminal, plus Steam Cloud saves, Workshop, DLC, collections and friends & chat. An open-source SteamCMD and OpenSteamClient alternative, scriptable with --json."
+homepage: ""
+language: "Rust"
+topics: ["bridge", "cli", "cli-tool", "game-launcher", "games", "headless", "linux", "linux-gaming", "proton", "rust", "steam", "steam-client", "steam-launcher", "steam-workshop", "steamcmd", "terminal", "windows", "wine"]
+license: "NOASSERTION"
+stars: 214
+forks: 18
+watchers: 214
+open_issues: 24
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-06-09T23:52:43Z"
+updated_at: "2026-12-31T17:17:24Z"
+pushed_at: "2026-12-31T17:34:08Z"
+starred_at: "2026-11-04T16:25:28Z"
+domain: "games"

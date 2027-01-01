@@ -1,0 +1,21 @@
+full_name: "cue-lang/cue"
+owner: "cue-lang"
+name: "cue"
+url: "https://github.com/cue-lang/cue"
+description: "The home of the CUE language! Validate and define text-based and dynamic configuration"
+homepage: "https://cuelang.org"
+language: "Go"
+topics: ["configuration", "data", "kubernetes", "validation"]
+license: "Apache-2.0"
+stars: 6400
+forks: 377
+watchers: 6400
+open_issues: 492
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2021-07-02T14:55:44Z"
+updated_at: "2027-01-01T02:30:38Z"
+pushed_at: "2026-12-31T17:06:46Z"
+starred_at: "2026-01-02T14:07:50Z"
+domain: "programming-languages"

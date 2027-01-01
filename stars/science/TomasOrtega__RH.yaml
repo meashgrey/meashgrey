@@ -1,0 +1,21 @@
+full_name: "TomasOrtega/RH"
+owner: "TomasOrtega"
+name: "RH"
+url: "https://github.com/TomasOrtega/RH"
+description: "Lean files extracted from the archive accompanying Levent Alpöge’s Riemann Hypothesis note."
+homepage: "https://alpo.ge/remark.pdf"
+language: "Lean"
+topics: []
+license: null
+stars: 77
+forks: 15
+watchers: 77
+open_issues: 1
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-11-20T14:16:39Z"
+updated_at: "2026-12-08T06:27:02Z"
+pushed_at: "2026-11-20T22:52:19Z"
+starred_at: "2026-11-21T10:01:34Z"
+domain: "science"

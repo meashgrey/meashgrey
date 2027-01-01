@@ -1,0 +1,21 @@
+full_name: "shareAI-lab/Kode-CLI"
+owner: "shareAI-lab"
+name: "Kode-CLI"
+url: "https://github.com/shareAI-lab/Kode-CLI"
+description: "Kode CLI — Design for post-human workflows. One unit agent for every human & computer task."
+homepage: ""
+language: "TypeScript"
+topics: []
+license: "Apache-2.0"
+stars: 5244
+forks: 777
+watchers: 5244
+open_issues: 30
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-07-12T14:21:51Z"
+updated_at: "2026-12-31T23:04:54Z"
+pushed_at: "2026-11-02T18:04:25Z"
+starred_at: "2025-12-31T04:58:50Z"
+domain: "cli"

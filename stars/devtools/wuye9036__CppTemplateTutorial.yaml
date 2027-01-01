@@ -1,0 +1,21 @@
+full_name: "wuye9036/CppTemplateTutorial"
+owner: "wuye9036"
+name: "CppTemplateTutorial"
+url: "https://github.com/wuye9036/CppTemplateTutorial"
+description: "中文的C++ Template的教学指南。与知名书籍C++ Templates不同，该系列教程将C++ Templates作为一门图灵完备的语言来讲授，以求帮助读者对Meta-Programming融会贯通。(正在施工中)"
+homepage: ""
+language: "C++"
+topics: []
+license: null
+stars: 10590
+forks: 1599
+watchers: 10590
+open_issues: 18
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2013-03-12T15:09:02Z"
+updated_at: "2026-12-31T02:28:44Z"
+pushed_at: "2026-05-20T01:14:08Z"
+starred_at: "2024-12-19T14:54:33Z"
+domain: "devtools"

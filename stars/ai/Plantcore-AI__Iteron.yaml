@@ -1,0 +1,21 @@
+full_name: "Plantcore-AI/Iteron"
+owner: "Plantcore-AI"
+name: "Iteron"
+url: "https://github.com/Plantcore-AI/Iteron"
+description: "An open-source terminal coding agent built on a bounded, observable Rust runtime."
+homepage: "https://plantcore-ai.github.io/Iteron/"
+language: "Rust"
+topics: ["agent-runtime", "ai-agent", "cli", "coding-agent", "developer-tools", "llm", "rust", "tui"]
+license: "Apache-2.0"
+stars: 11
+forks: 1
+watchers: 11
+open_issues: 37
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-07-15T08:40:47Z"
+updated_at: "2026-10-26T08:38:01Z"
+pushed_at: "2026-11-29T19:08:26Z"
+starred_at: "2026-10-19T09:03:30Z"
+domain: "ai"

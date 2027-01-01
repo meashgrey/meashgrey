@@ -1,0 +1,21 @@
+full_name: "tophant-ai/osprey"
+owner: "tophant-ai"
+name: "osprey"
+url: "https://github.com/tophant-ai/osprey"
+description: null
+homepage: ""
+language: "Python"
+topics: ["osprey", "poc", "python"]
+license: null
+stars: 585
+forks: 165
+watchers: 585
+open_issues: 11
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-09-18T07:41:27Z"
+updated_at: "2026-12-30T10:22:50Z"
+pushed_at: "2022-12-08T00:00:47Z"
+starred_at: "2025-12-25T13:58:41Z"
+domain: "security"

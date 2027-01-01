@@ -1,0 +1,21 @@
+full_name: "muandane/goji"
+owner: "muandane"
+name: "goji"
+url: "https://github.com/muandane/goji"
+description: "Commitizen-like Emoji Commit Tool written in Go and AI commit message generator (think cz-emoji and other commitizen adapters but in go)  🚀"
+homepage: ""
+language: "Go"
+topics: ["commitizen", "conventional-commits", "cz-cli", "cz-emoji", "git", "gitmoji", "golang"]
+license: "Apache-2.0"
+stars: 79
+forks: 10
+watchers: 79
+open_issues: 12
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-06-16T14:43:42Z"
+updated_at: "2026-11-25T09:11:44Z"
+pushed_at: "2026-10-19T15:13:33Z"
+starred_at: "2026-02-26T04:19:03Z"
+domain: "devtools"

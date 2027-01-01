@@ -1,0 +1,21 @@
+full_name: "dundalek/liz"
+owner: "dundalek"
+name: "liz"
+url: "https://github.com/dundalek/liz"
+description: "Lisp-flavored general-purpose programming language (based on Zig)"
+homepage: ""
+language: "Clojure"
+topics: ["clojure", "compiler", "language", "lisp", "liz", "zig"]
+license: "MIT"
+stars: 294
+forks: 3
+watchers: 294
+open_issues: 0
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-11-28T11:30:32Z"
+updated_at: "2026-12-08T17:54:41Z"
+pushed_at: "2021-10-02T12:30:44Z"
+starred_at: "2026-01-11T12:02:06Z"
+domain: "programming-languages"

@@ -1,0 +1,21 @@
+full_name: "AvavaAYA/ctf-writeup-collection"
+owner: "AvavaAYA"
+name: "ctf-writeup-collection"
+url: "https://github.com/AvavaAYA/ctf-writeup-collection"
+description: "eastXueLian's reservoir of CTF puzzles."
+homepage: "https://eastxuelian.nebuu.la/"
+language: "C"
+topics: ["ctf", "pwn"]
+license: "GPL-3.0"
+stars: 19
+forks: 0
+watchers: 19
+open_issues: 1
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-03-05T07:03:08Z"
+updated_at: "2026-12-03T09:05:16Z"
+pushed_at: "2024-11-27T15:17:55Z"
+starred_at: "2026-05-26T07:52:13Z"
+domain: "security"

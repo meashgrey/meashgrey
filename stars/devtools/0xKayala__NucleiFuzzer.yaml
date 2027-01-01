@@ -1,0 +1,21 @@
+full_name: "0xKayala/NucleiFuzzer"
+owner: "0xKayala"
+name: "NucleiFuzzer"
+url: "https://github.com/0xKayala/NucleiFuzzer"
+description: "NucleiFuzzer is a robust automation tool that efficiently detects web application vulnerabilities, including XSS, SQLi, SSRF, and Open Redirects, leveraging advanced scanning and URL enumeration techniques"
+homepage: "https://nucleifuzzer.0xkayala.com"
+language: "Python"
+topics: ["fuzzing-templates", "gauplus", "hakrawler", "katana", "nuclei", "nuclei-fuzzer", "nuclei-templates", "nucleifuzzer", "paramspider", "uro", "waybackurls"]
+license: null
+stars: 2024
+forks: 281
+watchers: 2024
+open_issues: 2
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-05-22T16:21:15Z"
+updated_at: "2026-12-31T13:03:21Z"
+pushed_at: "2026-11-12T07:41:06Z"
+starred_at: "2026-04-16T12:14:22Z"
+domain: "devtools"

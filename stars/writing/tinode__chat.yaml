@@ -1,0 +1,21 @@
+full_name: "tinode/chat"
+owner: "tinode"
+name: "chat"
+url: "https://github.com/tinode/chat"
+description: "Instant messaging platform. Backend in Go. Clients: Swift iOS, Java Android, JS webapp, scriptable command line; chatbots"
+homepage: ""
+language: "Go"
+topics: ["chat", "chat-application", "chatapp", "chatbots", "chatserver", "collaboration", "go", "golang", "instant-messaging", "messaging", "messaging-api", "messenger", "telegram", "video-call", "video-chat", "video-conferencing", "webchat-server", "webrtc", "whatsapp", "xmpp"]
+license: "GPL-3.0"
+stars: 13625
+forks: 2105
+watchers: 13625
+open_issues: 42
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-11-14T22:54:28Z"
+updated_at: "2026-12-31T23:35:50Z"
+pushed_at: "2026-12-31T12:29:01Z"
+starred_at: "2025-10-26T04:14:15Z"
+domain: "writing"

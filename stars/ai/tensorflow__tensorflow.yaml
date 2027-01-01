@@ -1,0 +1,21 @@
+full_name: "tensorflow/tensorflow"
+owner: "tensorflow"
+name: "tensorflow"
+url: "https://github.com/tensorflow/tensorflow"
+description: "An Open Source Machine Learning Framework for Everyone"
+homepage: "https://tensorflow.org"
+language: "C++"
+topics: ["deep-learning", "deep-neural-networks", "distributed", "machine-learning", "ml", "neural-network", "python", "tensorflow"]
+license: "Apache-2.0"
+stars: 200517
+forks: 76848
+watchers: 200517
+open_issues: 3722
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-11-07T01:19:20Z"
+updated_at: "2027-01-01T05:50:36Z"
+pushed_at: "2027-01-01T05:14:35Z"
+starred_at: "2024-05-06T12:37:54Z"
+domain: "ai"

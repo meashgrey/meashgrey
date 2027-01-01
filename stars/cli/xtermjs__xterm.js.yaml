@@ -1,0 +1,21 @@
+full_name: "xtermjs/xterm.js"
+owner: "xtermjs"
+name: "xterm.js"
+url: "https://github.com/xtermjs/xterm.js"
+description: "A terminal for the web"
+homepage: "https://xtermjs.org/"
+language: "TypeScript"
+topics: ["console", "development", "javascript", "pty", "ssh", "terminal", "terminal-emulators", "tty", "typescript", "vt100", "webgl", "xterm"]
+license: "MIT"
+stars: 21481
+forks: 2131
+watchers: 21481
+open_issues: 454
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-03-24T16:04:04Z"
+updated_at: "2026-12-31T09:39:08Z"
+pushed_at: "2026-12-07T20:45:06Z"
+starred_at: "2026-09-14T04:05:33Z"
+domain: "cli"

@@ -1,0 +1,21 @@
+full_name: "ayanchavand/FiTui"
+owner: "ayanchavand"
+name: "FiTui"
+url: "https://github.com/ayanchavand/FiTui"
+description: "Terminal based expense tracker built in rust"
+homepage: ""
+language: "Rust"
+topics: ["expense-tracker", "personal-finance", "ratatui", "tui"]
+license: null
+stars: 142
+forks: 9
+watchers: 142
+open_issues: 0
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2026-02-11T06:48:59Z"
+updated_at: "2026-12-23T20:51:46Z"
+pushed_at: "2026-07-18T15:30:36Z"
+starred_at: "2026-02-14T15:04:22Z"
+domain: "cli"

@@ -1,0 +1,21 @@
+full_name: "rust-lang/rust-analyzer"
+owner: "rust-lang"
+name: "rust-analyzer"
+url: "https://github.com/rust-lang/rust-analyzer"
+description: "A Rust compiler front-end for IDEs"
+homepage: "https://rust-analyzer.github.io/"
+language: "Rust"
+topics: ["hacktoberfest", "lsp-server", "rust"]
+license: "Apache-2.0"
+stars: 17250
+forks: 2357
+watchers: 17250
+open_issues: 1891
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-12-21T19:24:42Z"
+updated_at: "2027-01-01T03:53:47Z"
+pushed_at: "2026-12-30T00:44:58Z"
+starred_at: "2025-01-05T10:51:45Z"
+domain: "programming-languages"

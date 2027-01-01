@@ -1,0 +1,21 @@
+full_name: "d4rken-org/sdmaid-se"
+owner: "d4rken-org"
+name: "sdmaid-se"
+url: "https://github.com/d4rken-org/sdmaid-se"
+description: "SD Maid 2/SE is Android's most thorough cleaning tool."
+homepage: "https://play.google.com/store/apps/details?id=eu.darken.sdmse"
+language: "Kotlin"
+topics: ["android", "cleaner", "cleaner-app", "filemanager", "sdmaid", "system-cleaner"]
+license: "GPL-3.0"
+stars: 8922
+forks: 871
+watchers: 8922
+open_issues: 30
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-11-20T07:07:04Z"
+updated_at: "2027-01-01T05:42:16Z"
+pushed_at: "2026-12-20T12:17:50Z"
+starred_at: "2025-09-21T16:07:31Z"
+domain: "mobile"

@@ -1,0 +1,21 @@
+full_name: "tunnckoCore/zodest"
+owner: "tunnckoCore"
+name: "zodest"
+url: "https://github.com/tunnckoCore/zodest"
+description: "Modern Zod-based CLI builder, fully type-safe, super lightweight and flexible."
+homepage: ""
+language: "TypeScript"
+topics: []
+license: "Apache-2.0"
+stars: 250
+forks: 1
+watchers: 250
+open_issues: 7
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2025-04-18T00:44:51Z"
+updated_at: "2026-09-30T14:39:19Z"
+pushed_at: "2026-02-20T16:55:56Z"
+starred_at: "2025-04-23T01:01:26Z"
+domain: "programming-languages"

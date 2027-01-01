@@ -1,0 +1,21 @@
+full_name: "wallnerlab/DockQ"
+owner: "wallnerlab"
+name: "DockQ"
+url: "https://github.com/wallnerlab/DockQ"
+description: "DockQ is a single continuous quality measure for Protein, Nucleic Acids and Small Molecule Docking Models"
+homepage: ""
+language: "Python"
+topics: []
+license: "MIT"
+stars: 437
+forks: 85
+watchers: 437
+open_issues: 36
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-12-12T05:56:21Z"
+updated_at: "2026-12-09T20:58:55Z"
+pushed_at: "2026-02-26T10:15:40Z"
+starred_at: "2026-07-24T08:37:18Z"
+domain: "science"

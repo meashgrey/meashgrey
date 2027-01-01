@@ -1,0 +1,21 @@
+full_name: "jashkenas/coffeescript"
+owner: "jashkenas"
+name: "coffeescript"
+url: "https://github.com/jashkenas/coffeescript"
+description: "Unfancy JavaScript"
+homepage: "https://coffeescript.org/"
+language: "CoffeeScript"
+topics: []
+license: "MIT"
+stars: 16596
+forks: 1974
+watchers: 16596
+open_issues: 104
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2009-12-18T01:39:53Z"
+updated_at: "2026-12-28T21:23:48Z"
+pushed_at: "2026-10-25T18:33:28Z"
+starred_at: "2025-04-16T05:02:22Z"
+domain: "web"

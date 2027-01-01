@@ -1,0 +1,21 @@
+full_name: "NJU-ProjectN/nemu"
+owner: "NJU-ProjectN"
+name: "nemu"
+url: "https://github.com/NJU-ProjectN/nemu"
+description: "NJU EMUlator, a full system x86/mips32/riscv32/riscv64 emulator for teaching"
+homepage: ""
+language: "C"
+topics: []
+license: "NOASSERTION"
+stars: 1139
+forks: 223
+watchers: 1139
+open_issues: 11
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-08-12T14:30:09Z"
+updated_at: "2026-12-28T03:41:44Z"
+pushed_at: "2026-08-12T13:02:22Z"
+starred_at: "2025-05-17T13:37:52Z"
+domain: "systems"

@@ -1,0 +1,21 @@
+full_name: "meashgrey/duxreader"
+owner: "meashgrey"
+name: "duxreader"
+url: "https://github.com/meashgrey/duxreader"
+description: "🦎 duxreader: immersive browser reader extension built for dux-shell, with dynamic website styles and compatible vimium interfaces"
+homepage: ""
+language: "TypeScript"
+topics: ["browser-extension", "darkreader", "dms-shell", "dux-shell", "linux", "matugen", "pywal", "pywalfox", "unixporn", "vim", "vimium"]
+license: "MIT"
+stars: 7
+forks: 0
+watchers: 7
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-11-05T08:31:03Z"
+updated_at: "2026-11-22T16:45:01Z"
+pushed_at: "2026-12-04T16:26:19Z"
+starred_at: "2026-11-08T04:27:32Z"
+domain: "web"

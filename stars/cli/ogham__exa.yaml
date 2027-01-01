@@ -1,0 +1,21 @@
+full_name: "ogham/exa"
+owner: "ogham"
+name: "exa"
+url: "https://github.com/ogham/exa"
+description: "A modern replacement for ‘ls’."
+homepage: "https://the.exa.website/"
+language: "Rust"
+topics: ["command-line", "files", "ls", "rust"]
+license: "MIT"
+stars: 24442
+forks: 652
+watchers: 24442
+open_issues: 214
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-05-22T12:45:16Z"
+updated_at: "2026-12-31T23:42:24Z"
+pushed_at: "2024-09-24T15:18:09Z"
+starred_at: "2026-02-27T02:38:59Z"
+domain: "cli"

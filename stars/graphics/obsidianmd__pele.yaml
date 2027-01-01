@@ -1,0 +1,21 @@
+full_name: "obsidianmd/pele"
+owner: "obsidianmd"
+name: "pele"
+url: "https://github.com/obsidianmd/pele"
+description: "Renders Mermaid diagrams faster than you'd run from a volcano! 🌋 "
+homepage: "https://pele.run"
+language: "TypeScript"
+topics: ["charts", "diagramming", "diagrams", "mermaid", "mermaid-diagrams", "mermaidjs"]
+license: "NOASSERTION"
+stars: 5190
+forks: 165
+watchers: 5190
+open_issues: 69
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-10-05T23:32:40Z"
+updated_at: "2026-12-31T15:22:01Z"
+pushed_at: "2026-10-31T00:21:43Z"
+starred_at: "2026-11-05T05:51:39Z"
+domain: "graphics"

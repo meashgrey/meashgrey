@@ -1,0 +1,21 @@
+full_name: "chalk/chalk"
+owner: "chalk"
+name: "chalk"
+url: "https://github.com/chalk/chalk"
+description: "🖍 Terminal string styling done right"
+homepage: ""
+language: "JavaScript"
+topics: ["ansi", "ansi-escape-codes", "chalk", "cli", "color", "commandline", "console", "javascript", "strip-ansi", "terminal", "terminal-emulators"]
+license: "MIT"
+stars: 23340
+forks: 1121
+watchers: 23340
+open_issues: 1
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2013-08-03T00:20:12Z"
+updated_at: "2026-12-31T10:14:28Z"
+pushed_at: "2026-12-17T17:03:35Z"
+starred_at: "2026-01-04T15:50:56Z"
+domain: "cli"

@@ -1,0 +1,21 @@
+full_name: "HFooladi/pdbrust"
+owner: "HFooladi"
+name: "pdbrust"
+url: "https://github.com/HFooladi/pdbrust"
+description: "A Rust library for parsing PDB (Protein Data Bank) files"
+homepage: "https://pypi.org/project/pdbrust/"
+language: "Rust"
+topics: ["cheminformatics", "chemistry", "mmcif", "parser", "pdb", "rust", "structural-biology"]
+license: "MIT"
+stars: 22
+forks: 3
+watchers: 22
+open_issues: 1
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-03-24T10:21:50Z"
+updated_at: "2026-11-17T16:49:34Z"
+pushed_at: "2026-12-28T20:35:32Z"
+starred_at: "2026-08-14T09:38:43Z"
+domain: "science"

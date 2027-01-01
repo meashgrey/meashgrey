@@ -1,0 +1,21 @@
+full_name: "protocolbuffers/protobuf"
+owner: "protocolbuffers"
+name: "protobuf"
+url: "https://github.com/protocolbuffers/protobuf"
+description: "Protocol Buffers - Google's data interchange format"
+homepage: "http://protobuf.dev"
+language: "C++"
+topics: ["marshalling", "protobuf", "protobuf-runtime", "protoc", "protocol-buffers", "protocol-compiler", "rpc", "serialization"]
+license: "NOASSERTION"
+stars: 72270
+forks: 16401
+watchers: 72270
+open_issues: 464
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2014-08-26T15:52:15Z"
+updated_at: "2026-12-31T23:39:33Z"
+pushed_at: "2027-01-01T06:07:36Z"
+starred_at: "2025-05-08T09:47:43Z"
+domain: "networking"

@@ -1,0 +1,21 @@
+full_name: "markdown-it/markdown-it"
+owner: "markdown-it"
+name: "markdown-it"
+url: "https://github.com/markdown-it/markdown-it"
+description: "Markdown parser, done right. 100% CommonMark support, extensions, syntax plugins & high speed"
+homepage: "https://markdown-it.github.io"
+language: "TypeScript"
+topics: ["commonmark", "javascript", "markdown"]
+license: "MIT"
+stars: 22106
+forks: 1863
+watchers: 22106
+open_issues: 11
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-12-19T22:54:53Z"
+updated_at: "2026-12-31T18:27:25Z"
+pushed_at: "2026-12-30T01:54:18Z"
+starred_at: "2025-01-01T11:23:42Z"
+domain: "web"

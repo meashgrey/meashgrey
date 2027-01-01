@@ -1,0 +1,21 @@
+full_name: "reviewdog/reviewdog"
+owner: "reviewdog"
+name: "reviewdog"
+url: "https://github.com/reviewdog/reviewdog"
+description: "🐶 Automated code review tool integrated with any code analysis tools regardless of programming language"
+homepage: "https://medium.com/@haya14busa/reviewdog-a-code-review-dog-who-keeps-your-codebase-healthy-d957c471938b#.8xctbaw5u"
+language: "Go"
+topics: ["bitbucket", "ci", "cli", "code-quality", "code-review", "codereview", "github", "gitlab", "go", "lint", "linter", "static-analysis", "static-code-analysis"]
+license: "MIT"
+stars: 9848
+forks: 530
+watchers: 9848
+open_issues: 143
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2016-10-17T11:58:34Z"
+updated_at: "2026-12-31T22:04:16Z"
+pushed_at: "2027-01-01T04:40:26Z"
+starred_at: "2025-12-31T05:31:40Z"
+domain: "devtools"

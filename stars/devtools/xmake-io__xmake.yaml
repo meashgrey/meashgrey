@@ -1,0 +1,21 @@
+full_name: "xmake-io/xmake"
+owner: "xmake-io"
+name: "xmake"
+url: "https://github.com/xmake-io/xmake"
+description: "🔥 A cross-platform build utility based on Lua"
+homepage: "https://xmake.io"
+language: "Lua"
+topics: ["build", "build-tool", "c", "c-plus-plus", "cmake", "cross-toolchains", "linux", "lua", "makefile", "objective-c", "package-manager", "tbox", "visual-studio", "wdk", "xmake"]
+license: "Apache-2.0"
+stars: 12427
+forks: 981
+watchers: 12427
+open_issues: 301
+fork: false
+archived: false
+default_branch: "dev"
+created_at: "2015-04-23T03:37:31Z"
+updated_at: "2027-01-01T03:05:54Z"
+pushed_at: "2027-01-01T04:56:06Z"
+starred_at: "2024-12-21T09:10:24Z"
+domain: "devtools"

@@ -1,0 +1,21 @@
+full_name: "rt-bishop/Look4Sat"
+owner: "rt-bishop"
+name: "Look4Sat"
+url: "https://github.com/rt-bishop/Look4Sat"
+description: "Satellite tracker and pass predictor for Android, inspired by Gpredict"
+homepage: "https://play.google.com/store/apps/details?id=com.rtbishop.look4sat"
+language: "Kotlin"
+topics: ["amsat", "celestrak", "gps", "ham-radio", "hamlib", "hamradio", "kotlin", "nasa", "radio", "satellite", "satellite-data", "satellite-position", "satellite-prediction", "satellites", "satnogs", "sdr", "space", "spacex", "starlink"]
+license: "GPL-3.0"
+stars: 1594
+forks: 181
+watchers: 1594
+open_issues: 48
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-10-13T20:04:01Z"
+updated_at: "2027-01-01T01:11:30Z"
+pushed_at: "2026-10-11T15:09:26Z"
+starred_at: "2026-06-11T23:08:53Z"
+domain: "media"

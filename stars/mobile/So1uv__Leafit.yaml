@@ -1,0 +1,21 @@
+full_name: "So1uv/Leafit"
+owner: "So1uv"
+name: "Leafit"
+url: "https://github.com/So1uv/Leafit"
+description: "🍃 A local-first Android wellness journal for workouts, activity, meals, water and sleep — built with Kotlin, Jetpack Compose & Material 3 Expressive."
+homepage: "https://leafitapp.github.io"
+language: "Kotlin"
+topics: ["android", "android-app", "compose-ui", "fitness-tracker", "health-tracker", "jetpack-compose", "kotlin", "material-design-3-expressive", "material-you", "mobile-app", "mvvm", "nutrition-tracker", "offline-first", "room-database", "sleep-tracker", "water-tracker", "wellness", "workout-tracker"]
+license: "GPL-3.0"
+stars: 26
+forks: 3
+watchers: 26
+open_issues: 1
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-03-10T21:52:02Z"
+updated_at: "2026-12-16T09:41:31Z"
+pushed_at: "2026-11-19T17:55:50Z"
+starred_at: "2026-12-05T06:48:58Z"
+domain: "mobile"

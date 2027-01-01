@@ -1,0 +1,21 @@
+full_name: "jj-vcs/jj"
+owner: "jj-vcs"
+name: "jj"
+url: "https://github.com/jj-vcs/jj"
+description: "A Git-compatible VCS that is both simple and powerful"
+homepage: "https://jj-vcs.dev"
+language: "Rust"
+topics: []
+license: "Apache-2.0"
+stars: 33079
+forks: 1353
+watchers: 33079
+open_issues: 1282
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-12-18T04:05:27Z"
+updated_at: "2027-01-01T01:47:14Z"
+pushed_at: "2027-01-01T02:36:28Z"
+starred_at: "2025-05-28T06:54:49Z"
+domain: "cli"

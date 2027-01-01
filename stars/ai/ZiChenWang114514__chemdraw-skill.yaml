@@ -1,0 +1,21 @@
+full_name: "ZiChenWang114514/chemdraw-skill"
+owner: "ZiChenWang114514"
+name: "chemdraw-skill"
+url: "https://github.com/ZiChenWang114514/chemdraw-skill"
+description: "Editable ChemDraw (.cdxml/.cdx) figures for Claude Code, Codex & any AI agent: 28 journal & group house styles (JACS, Angew, Nature, Science, Baran, MacMillan), paper & Markush rebuilds (DECIMER OCSR), Excel SAR & substrate tables, stoichiometry calculator, and live ChemDraw OLE in Word & PowerPoint."
+homepage: "https://zichenwang114514.github.io/chemdraw-skill/"
+language: "Python"
+topics: ["agent-skills", "ai-agents", "cdxml", "chemdraw", "chemical-drawing", "chemical-structure", "cheminformatics", "chemistry", "claude-code", "claude-skills", "codex", "decimer", "journal-style", "mcp", "model-context-protocol", "ocsr", "rdkit", "scientific-figures", "structure-activity-relationship", "substrate-scope"]
+license: "AGPL-3.0"
+stars: 129
+forks: 12
+watchers: 129
+open_issues: 1
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-07-13T20:28:01Z"
+updated_at: "2026-12-30T15:24:14Z"
+pushed_at: "2026-12-31T03:59:15Z"
+starred_at: "2026-10-26T12:56:12Z"
+domain: "ai"

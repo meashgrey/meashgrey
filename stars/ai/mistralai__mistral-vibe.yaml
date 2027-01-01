@@ -1,0 +1,21 @@
+full_name: "mistralai/mistral-vibe"
+owner: "mistralai"
+name: "mistral-vibe"
+url: "https://github.com/mistralai/mistral-vibe"
+description: "Minimal CLI coding agent by Mistral"
+homepage: ""
+language: "Python"
+topics: []
+license: "Apache-2.0"
+stars: 5858
+forks: 888
+watchers: 5858
+open_issues: 519
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-12-08T18:56:59Z"
+updated_at: "2027-01-01T04:53:06Z"
+pushed_at: "2026-12-30T17:36:16Z"
+starred_at: "2026-12-12T03:11:46Z"
+domain: "ai"

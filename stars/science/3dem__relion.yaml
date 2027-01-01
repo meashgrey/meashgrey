@@ -1,0 +1,21 @@
+full_name: "3dem/relion"
+owner: "3dem"
+name: "relion"
+url: "https://github.com/3dem/relion"
+description: "Image-processing software for cryo-electron microscopy"
+homepage: "https://relion.readthedocs.io/en/latest/"
+language: "C++"
+topics: ["atomistic-models", "biomolecular-dynamics", "cryo-em", "ctf", "cuda", "graphics-programming", "gui", "high-performance-computing", "hpc", "image-processing", "likelihood", "maximum-likelihood", "microscope", "microscopy", "molecular-biology", "molecular-structures", "nvidia", "optimization-algorithms", "regularization", "relion"]
+license: "GPL-2.0"
+stars: 574
+forks: 251
+watchers: 574
+open_issues: 287
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-01-26T15:21:11Z"
+updated_at: "2026-12-28T03:22:56Z"
+pushed_at: "2026-12-17T10:48:38Z"
+starred_at: "2026-12-09T06:35:51Z"
+domain: "science"

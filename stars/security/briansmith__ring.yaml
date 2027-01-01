@@ -1,0 +1,21 @@
+full_name: "briansmith/ring"
+owner: "briansmith"
+name: "ring"
+url: "https://github.com/briansmith/ring"
+description: "An experiment."
+homepage: ""
+language: "Assembly"
+topics: ["cryptography", "rust", "security"]
+license: "NOASSERTION"
+stars: 4219
+forks: 826
+watchers: 4219
+open_issues: 67
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2015-07-22T19:57:40Z"
+updated_at: "2026-12-28T04:08:33Z"
+pushed_at: "2026-12-27T00:36:48Z"
+starred_at: "2025-03-29T12:35:51Z"
+domain: "security"

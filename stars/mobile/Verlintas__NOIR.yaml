@@ -1,0 +1,21 @@
+full_name: "Verlintas/NOIR"
+owner: "Verlintas"
+name: "NOIR"
+url: "https://github.com/Verlintas/NOIR"
+description: "手机隐私审计：用 adb 扫出 Android 应用的权限、上报端点与数据流向，并给出可回滚的处置。Desktop Android leak audit: permissions, endpoints, data flows, reversible fixes."
+homepage: "https://verlintas.dev/noir/"
+language: "Kotlin"
+topics: ["adb", "android", "android-privacy", "android-security", "android-tools", "apk-analysis", "bloatware", "cli", "cross-platform", "debloat", "jadx", "kotlin", "kotlin-multiplatform", "privacy", "privacy-tools", "security-audit", "static-analysis", "telemetry", "terminal-ui", "tui"]
+license: "MIT"
+stars: 4034
+forks: 350
+watchers: 4034
+open_issues: 4
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-10-31T21:34:39Z"
+updated_at: "2026-12-31T13:54:12Z"
+pushed_at: "2026-12-19T15:42:33Z"
+starred_at: "2026-11-06T13:34:28Z"
+domain: "mobile"

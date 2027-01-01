@@ -1,0 +1,21 @@
+full_name: "oraios/serena"
+owner: "oraios"
+name: "serena"
+url: "https://github.com/oraios/serena"
+description: "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent"
+homepage: "https://oraios.github.io/serena"
+language: "Python"
+topics: ["agent", "ai", "ai-coding", "claude", "claude-code", "codex", "ide", "jetbrains", "language-server", "mcp-server", "programming"]
+license: "NOASSERTION"
+stars: 32658
+forks: 2255
+watchers: 32658
+open_issues: 187
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-03-23T22:35:24Z"
+updated_at: "2027-01-01T05:14:11Z"
+pushed_at: "2026-12-28T13:31:03Z"
+starred_at: "2026-07-25T17:01:59Z"
+domain: "ai"

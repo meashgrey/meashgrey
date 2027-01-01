@@ -1,0 +1,21 @@
+full_name: "techmc-wiki/gtmc"
+owner: "techmc-wiki"
+name: "gtmc"
+url: "https://github.com/techmc-wiki/gtmc"
+description: "Graduate Texts in Minecraft - The online Minecraft textbook"
+homepage: "https://techmc.wiki"
+language: "TypeScript"
+topics: []
+license: "Apache-2.0"
+stars: 70
+forks: 15
+watchers: 70
+open_issues: 2
+fork: false
+archived: false
+default_branch: "dev"
+created_at: "2024-12-08T10:23:30Z"
+updated_at: "2026-12-27T12:07:36Z"
+pushed_at: "2026-12-30T02:12:46Z"
+starred_at: "2026-12-12T16:02:27Z"
+domain: "games"

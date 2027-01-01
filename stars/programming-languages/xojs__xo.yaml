@@ -1,0 +1,21 @@
+full_name: "xojs/xo"
+owner: "xojs"
+name: "xo"
+url: "https://github.com/xojs/xo"
+description: "❤️ JavaScript/TypeScript linter (ESLint wrapper) with great defaults"
+homepage: ""
+language: "TypeScript"
+topics: ["best-practices", "code-style", "eslint", "eslint-plugin", "eslint-rules", "linter", "nodejs", "shareable-configs", "style-linter", "unicorns", "xo"]
+license: "MIT"
+stars: 7992
+forks: 309
+watchers: 7992
+open_issues: 1
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2015-08-01T16:57:19Z"
+updated_at: "2026-12-30T13:05:41Z"
+pushed_at: "2026-12-01T13:57:04Z"
+starred_at: "2025-04-12T15:31:36Z"
+domain: "programming-languages"

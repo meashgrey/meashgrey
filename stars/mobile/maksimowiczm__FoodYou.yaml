@@ -1,0 +1,21 @@
+full_name: "maksimowiczm/FoodYou"
+owner: "maksimowiczm"
+name: "FoodYou"
+url: "https://github.com/maksimowiczm/FoodYou"
+description: "A free, open-source, and privacy-focused food diary and nutrition tracker"
+homepage: "https://foodyou.maksimowiczm.com"
+language: "Kotlin"
+topics: ["android", "calories-tracker", "diet", "fitness", "food", "health", "nutrition"]
+license: "GPL-3.0"
+stars: 648
+forks: 76
+watchers: 648
+open_issues: 104
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-01-14T17:43:47Z"
+updated_at: "2026-12-30T11:51:40Z"
+pushed_at: "2026-11-01T11:31:16Z"
+starred_at: "2026-05-24T11:35:36Z"
+domain: "mobile"

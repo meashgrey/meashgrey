@@ -1,0 +1,21 @@
+full_name: "OI-wiki/OI-wiki"
+owner: "OI-wiki"
+name: "OI-wiki"
+url: "https://github.com/OI-wiki/OI-wiki"
+description: ":star2: Wiki of OI / ICPC for everyone. （某大型游戏线上攻略，内含炫酷算术魔法）"
+homepage: "https://oi-wiki.org"
+language: "TypeScript"
+topics: ["acm-icpc", "acm-icpc-handbook", "algorithms", "competitive-programming", "data-structures", "hacktoberfest", "icpc", "icpc-handbook", "icpc-training", "oi", "oi-handbook", "oi-training"]
+license: null
+stars: 27397
+forks: 4682
+watchers: 27397
+open_issues: 138
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-07-11T03:28:14Z"
+updated_at: "2026-12-31T14:35:15Z"
+pushed_at: "2026-12-31T16:05:20Z"
+starred_at: "2026-01-21T12:45:47Z"
+domain: "education"

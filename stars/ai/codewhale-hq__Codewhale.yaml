@@ -1,0 +1,21 @@
+full_name: "codewhale-hq/Codewhale"
+owner: "codewhale-hq"
+name: "Codewhale"
+url: "https://github.com/codewhale-hq/Codewhale"
+description: "Open-source agent for terminal, web, and desktop. Contributions always welcome!"
+homepage: "https://codewhale.net/"
+language: "Rust"
+topics: ["agent-client-protocol", "agent-orchestration", "ai-agent", "ai-coding", "cli", "coding-agent", "deepseek", "developer-tools", "llm", "local-llm", "mcp", "multi-agent", "ollama", "open-source", "openai-compatible", "rust", "terminal", "tui"]
+license: "MIT"
+stars: 41316
+forks: 3628
+watchers: 41316
+open_issues: 157
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-01-19T18:21:01Z"
+updated_at: "2027-01-01T04:52:48Z"
+pushed_at: "2027-01-01T05:25:26Z"
+starred_at: "2026-05-07T08:08:37Z"
+domain: "ai"

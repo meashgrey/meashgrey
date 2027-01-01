@@ -1,0 +1,21 @@
+full_name: "datawhalechina/hello-agents"
+owner: "datawhalechina"
+name: "hello-agents"
+url: "https://github.com/datawhalechina/hello-agents"
+description: "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程"
+homepage: "https://hello-agents.datawhale.cc"
+language: "Python"
+topics: ["agent", "llm", "rag", "tutorial"]
+license: "NOASSERTION"
+stars: 91538
+forks: 11395
+watchers: 91538
+open_issues: 224
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-09-07T09:50:24Z"
+updated_at: "2027-01-01T05:06:14Z"
+pushed_at: "2026-12-16T08:31:49Z"
+starred_at: "2026-01-04T04:18:19Z"
+domain: "ai"

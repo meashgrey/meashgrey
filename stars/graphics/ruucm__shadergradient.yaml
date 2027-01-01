@@ -1,0 +1,21 @@
+full_name: "ruucm/shadergradient"
+owner: "ruucm"
+name: "shadergradient"
+url: "https://github.com/ruucm/shadergradient"
+description: "Create beautiful moving gradients on Framer, Figma and React"
+homepage: "https://shadergradient.co"
+language: "TypeScript"
+topics: ["figma-plugin", "framer", "glsl-shaders", "gradient", "reactjs", "threejs"]
+license: null
+stars: 3462
+forks: 212
+watchers: 3462
+open_issues: 17
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-04-16T15:58:05Z"
+updated_at: "2026-12-31T10:45:46Z"
+pushed_at: "2026-12-25T08:07:43Z"
+starred_at: "2025-01-03T03:44:14Z"
+domain: "graphics"

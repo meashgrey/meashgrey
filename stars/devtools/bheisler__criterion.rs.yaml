@@ -1,0 +1,21 @@
+full_name: "bheisler/criterion.rs"
+owner: "bheisler"
+name: "criterion.rs"
+url: "https://github.com/bheisler/criterion.rs"
+description: "Statistics-driven benchmarking library for Rust"
+homepage: ""
+language: "Rust"
+topics: ["benchmark", "criterion", "gnuplot", "rust", "statistics"]
+license: "Apache-2.0"
+stars: 5567
+forks: 364
+watchers: 5567
+open_issues: 221
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-05-26T14:14:22Z"
+updated_at: "2026-12-29T13:32:45Z"
+pushed_at: "2026-04-23T01:57:38Z"
+starred_at: "2025-05-11T17:39:58Z"
+domain: "devtools"

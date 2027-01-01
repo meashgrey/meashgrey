@@ -1,0 +1,21 @@
+full_name: "yarnpkg/berry"
+owner: "yarnpkg"
+name: "berry"
+url: "https://github.com/yarnpkg/berry"
+description: "📦🐈 Yarn 4.x codebase — active development happens in yarnpkg/zpm"
+homepage: "https://v4.yarnpkg.com"
+language: "TypeScript"
+topics: ["javascript", "nodejs", "package-manager", "yarn"]
+license: "BSD-2-Clause"
+stars: 8172
+forks: 1391
+watchers: 8172
+open_issues: 1043
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-09-10T22:49:22Z"
+updated_at: "2026-12-30T22:53:04Z"
+pushed_at: "2026-12-16T05:41:21Z"
+starred_at: "2025-04-21T06:03:28Z"
+domain: "web"

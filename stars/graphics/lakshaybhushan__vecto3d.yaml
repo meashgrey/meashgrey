@@ -1,0 +1,21 @@
+full_name: "lakshaybhushan/vecto3d"
+owner: "lakshaybhushan"
+name: "vecto3d"
+url: "https://github.com/lakshaybhushan/vecto3d"
+description: "A super simple tool to convert your SVG's to 3D models."
+homepage: "https://vecto3d.app"
+language: "TypeScript"
+topics: ["design", "nextjs", "react-three-fiber", "shadcn-ui", "svg-3d-converter", "tailwindcss", "threejs", "v0", "vercel"]
+license: "MIT"
+stars: 1500
+forks: 93
+watchers: 1500
+open_issues: 2
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-03-16T07:00:10Z"
+updated_at: "2026-12-27T19:45:37Z"
+pushed_at: "2026-12-10T10:28:02Z"
+starred_at: "2025-03-25T03:17:27Z"
+domain: "graphics"

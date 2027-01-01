@@ -1,0 +1,21 @@
+full_name: "llvm/llvm-project"
+owner: "llvm"
+name: "llvm-project"
+url: "https://github.com/llvm/llvm-project"
+description: "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies."
+homepage: "http://llvm.org"
+language: "LLVM"
+topics: []
+license: "NOASSERTION"
+stars: 42052
+forks: 20545
+watchers: 42052
+open_issues: 45892
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2016-12-07T09:39:33Z"
+updated_at: "2027-01-01T04:11:11Z"
+pushed_at: "2027-01-01T05:18:34Z"
+starred_at: "2024-12-22T06:14:39Z"
+domain: "programming-languages"

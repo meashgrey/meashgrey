@@ -1,0 +1,21 @@
+full_name: "octopii-rs/octopii"
+owner: "octopii-rs"
+name: "octopii"
+url: "https://github.com/octopii-rs/octopii"
+description: "🦑 Distributed Systems Kernel written in rust"
+homepage: ""
+language: "Rust"
+topics: ["distributed-systems", "p2p", "raft", "rust"]
+license: "Apache-2.0"
+stars: 454
+forks: 25
+watchers: 454
+open_issues: 3
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2025-11-07T18:37:16Z"
+updated_at: "2026-11-25T20:55:35Z"
+pushed_at: "2026-02-18T01:42:07Z"
+starred_at: "2026-01-05T04:52:34Z"
+domain: "devops"

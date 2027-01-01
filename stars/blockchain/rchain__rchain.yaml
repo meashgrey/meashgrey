@@ -1,0 +1,21 @@
+full_name: "rchain/rchain"
+owner: "rchain"
+name: "rchain"
+url: "https://github.com/rchain/rchain"
+description: "Blockchain (smart contract) platform using CBC-Casper proof of stake + Rholang for concurrent execution."
+homepage: ""
+language: "Scala"
+topics: []
+license: "NOASSERTION"
+stars: 690
+forks: 212
+watchers: 690
+open_issues: 131
+fork: false
+archived: false
+default_branch: "dev"
+created_at: "2017-03-09T22:15:35Z"
+updated_at: "2026-12-13T11:15:19Z"
+pushed_at: "2024-05-30T09:34:59Z"
+starred_at: "2025-01-18T15:21:27Z"
+domain: "blockchain"

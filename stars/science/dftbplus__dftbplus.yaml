@@ -1,0 +1,21 @@
+full_name: "dftbplus/dftbplus"
+owner: "dftbplus"
+name: "dftbplus"
+url: "https://github.com/dftbplus/dftbplus"
+description: "DFTB+ general package for performing fast atomistic simulations"
+homepage: "http://www.dftbplus.org"
+language: "Fortran"
+topics: ["atomistic-simulations", "density-functional-theory", "dftb", "quantum-mechanics", "tight-binding"]
+license: "NOASSERTION"
+stars: 448
+forks: 197
+watchers: 448
+open_issues: 100
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2017-06-02T08:26:33Z"
+updated_at: "2026-12-31T15:14:19Z"
+pushed_at: "2026-12-27T21:13:14Z"
+starred_at: "2026-10-13T11:57:04Z"
+domain: "science"

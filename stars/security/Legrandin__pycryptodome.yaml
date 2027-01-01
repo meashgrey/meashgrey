@@ -1,0 +1,21 @@
+full_name: "Legrandin/pycryptodome"
+owner: "Legrandin"
+name: "pycryptodome"
+url: "https://github.com/Legrandin/pycryptodome"
+description: "Self-contained cryptographic library for Python, classical and post-quantum"
+homepage: "https://www.pycryptodome.org"
+language: "Python"
+topics: ["cryptography", "cryptography-library", "encryption", "key-management", "post-quantum", "pqc", "pqc-migration", "pqc-readiness", "pqc-ready", "pqcrypto", "python", "security", "signature"]
+license: "NOASSERTION"
+stars: 3312
+forks: 595
+watchers: 3312
+open_issues: 15
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-05-02T15:11:38Z"
+updated_at: "2027-01-01T03:26:23Z"
+pushed_at: "2026-12-31T22:40:29Z"
+starred_at: "2025-10-13T05:06:51Z"
+domain: "security"

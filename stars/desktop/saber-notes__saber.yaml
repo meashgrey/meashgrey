@@ -1,0 +1,21 @@
+full_name: "saber-notes/saber"
+owner: "saber-notes"
+name: "saber"
+url: "https://github.com/saber-notes/saber"
+description: "The cross-platform open-source app built for handwriting"
+homepage: "https://saber.adil.hanney.org"
+language: "Dart"
+topics: ["android", "cross-platform", "dart", "f-droid", "flatpak", "flutter", "handwritten-notes", "ios", "linux", "macos", "notes", "notes-app", "saber", "windows"]
+license: "GPL-3.0"
+stars: 5247
+forks: 484
+watchers: 5247
+open_issues: 439
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-07-22T03:39:01Z"
+updated_at: "2026-12-31T19:44:38Z"
+pushed_at: "2027-01-01T02:49:36Z"
+starred_at: "2026-12-12T15:05:33Z"
+domain: "desktop"

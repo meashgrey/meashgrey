@@ -1,0 +1,21 @@
+full_name: "sihooleebd/typCAS"
+owner: "sihooleebd"
+name: "typCAS"
+url: "https://github.com/sihooleebd/typCAS"
+description: "A Computer Algebra System (CAS) written in pure Typst."
+homepage: ""
+language: "Typst"
+topics: ["algebra", "cas", "computer", "mathematics", "typesetting", "typst"]
+license: "MIT"
+stars: 56
+forks: 1
+watchers: 56
+open_issues: 0
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2026-02-18T06:13:46Z"
+updated_at: "2026-10-07T09:37:13Z"
+pushed_at: "2026-12-12T15:24:42Z"
+starred_at: "2026-07-18T10:05:49Z"
+domain: "graphics"

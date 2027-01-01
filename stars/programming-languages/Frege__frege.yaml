@@ -1,0 +1,21 @@
+full_name: "Frege/frege"
+owner: "Frege"
+name: "frege"
+url: "https://github.com/Frege/frege"
+description: "Frege is a Haskell for the JVM. It brings purely functional programing to the Java platform."
+homepage: "https://github.com/Frege/frege/wiki/_pages"
+language: "Frege"
+topics: []
+license: "NOASSERTION"
+stars: 3719
+forks: 146
+watchers: 3719
+open_issues: 44
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2012-09-27T19:06:24Z"
+updated_at: "2026-12-15T00:14:23Z"
+pushed_at: "2026-07-11T08:33:45Z"
+starred_at: "2025-05-11T11:17:42Z"
+domain: "programming-languages"

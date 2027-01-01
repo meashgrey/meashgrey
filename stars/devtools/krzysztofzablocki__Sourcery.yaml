@@ -1,0 +1,21 @@
+full_name: "krzysztofzablocki/Sourcery"
+owner: "krzysztofzablocki"
+name: "Sourcery"
+url: "https://github.com/krzysztofzablocki/Sourcery"
+description: "Meta-programming for Swift, stop writing boilerplate code."
+homepage: "http://merowing.info"
+language: "Swift"
+topics: ["code-generation", "codegen", "codegenerator", "ios", "metaprogramming", "swift", "templates"]
+license: "MIT"
+stars: 8032
+forks: 632
+watchers: 8032
+open_issues: 94
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2016-12-11T11:49:25Z"
+updated_at: "2026-12-24T07:04:48Z"
+pushed_at: "2026-12-30T14:05:37Z"
+starred_at: "2025-05-09T13:19:04Z"
+domain: "devtools"

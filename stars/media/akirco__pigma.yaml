@@ -1,0 +1,21 @@
+full_name: "akirco/pigma"
+owner: "akirco"
+name: "pigma"
+url: "https://github.com/akirco/pigma"
+description: "A NetEase Cloud Music (网易云音乐) or local audio playback TUI client built with Ratatui."
+homepage: ""
+language: "Rust"
+topics: ["music-player", "netease-cloud-music", "ratatui", "rust"]
+license: "NOASSERTION"
+stars: 120
+forks: 16
+watchers: 120
+open_issues: 16
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-07-16T13:09:18Z"
+updated_at: "2027-01-01T01:37:06Z"
+pushed_at: "2026-12-23T05:30:34Z"
+starred_at: "2026-07-22T15:52:38Z"
+domain: "media"

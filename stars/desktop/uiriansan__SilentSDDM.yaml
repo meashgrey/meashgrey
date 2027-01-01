@@ -1,0 +1,21 @@
+full_name: "uiriansan/SilentSDDM"
+owner: "uiriansan"
+name: "SilentSDDM"
+url: "https://github.com/uiriansan/SilentSDDM"
+description: "A very customizable SDDM theme."
+homepage: ""
+language: "QML"
+topics: ["animated-backgrounds", "catppuccin", "customizable", "display-manager", "everforest", "linux", "login", "login-screen", "modern", "nix-flake", "nord", "qml", "qt6", "qtvirtualkeyboard", "sddm", "sddm-theme", "simple"]
+license: "GPL-3.0"
+stars: 1820
+forks: 104
+watchers: 1820
+open_issues: 1
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-02-07T02:48:32Z"
+updated_at: "2027-01-01T00:24:20Z"
+pushed_at: "2026-12-13T19:12:18Z"
+starred_at: "2025-12-05T06:54:41Z"
+domain: "desktop"

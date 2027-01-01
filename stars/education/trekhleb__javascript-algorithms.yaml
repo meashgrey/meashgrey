@@ -1,0 +1,21 @@
+full_name: "trekhleb/javascript-algorithms"
+owner: "trekhleb"
+name: "javascript-algorithms"
+url: "https://github.com/trekhleb/javascript-algorithms"
+description: "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings"
+homepage: ""
+language: "JavaScript"
+topics: ["algorithm", "algorithms", "computer-science", "data-structures", "interview", "interview-preparation", "javascript", "javascript-algorithms"]
+license: "MIT"
+stars: 196784
+forks: 30927
+watchers: 196784
+open_issues: 464
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-03-24T07:47:04Z"
+updated_at: "2027-01-01T00:41:33Z"
+pushed_at: "2026-07-26T02:43:08Z"
+starred_at: "2024-05-04T09:43:33Z"
+domain: "education"

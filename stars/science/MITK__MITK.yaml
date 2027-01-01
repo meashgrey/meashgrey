@@ -1,0 +1,21 @@
+full_name: "MITK/MITK"
+owner: "MITK"
+name: "MITK"
+url: "https://github.com/MITK/MITK"
+description: "The Medical Imaging Interaction Toolkit."
+homepage: "http://www.mitk.org"
+language: "C++"
+topics: ["cpp-library", "dicom", "dicom-browser", "dicom-rt", "medical-image-computing", "medical-imaging", "mitk"]
+license: "BSD-3-Clause"
+stars: 865
+forks: 362
+watchers: 865
+open_issues: 2
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2011-05-17T13:21:51Z"
+updated_at: "2026-12-31T02:34:34Z"
+pushed_at: "2026-12-11T09:15:34Z"
+starred_at: "2026-09-24T01:05:25Z"
+domain: "science"

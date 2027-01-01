@@ -1,0 +1,21 @@
+full_name: "mason-org/mason.nvim"
+owner: "mason-org"
+name: "mason.nvim"
+url: "https://github.com/mason-org/mason.nvim"
+description: "Portable package manager for Neovim that runs everywhere Neovim runs. Easily install and manage LSP servers, DAP servers, linters, and formatters."
+homepage: ""
+language: "Lua"
+topics: ["lua", "mason", "neovim", "neovim-plugin", "nvim", "nvim-lsp-installer", "nvim-plugin", "package", "package-manager", "packages"]
+license: "Apache-2.0"
+stars: 10629
+forks: 356
+watchers: 10629
+open_issues: 282
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-07-06T18:00:30Z"
+updated_at: "2026-12-31T05:41:47Z"
+pushed_at: "2026-06-19T01:05:36Z"
+starred_at: "2025-09-27T01:26:31Z"
+domain: "editors"

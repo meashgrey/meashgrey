@@ -1,0 +1,21 @@
+full_name: "huamurui/zhihu-minus-minus"
+owner: "huamurui"
+name: "zhihu-minus-minus"
+url: "https://github.com/huamurui/zhihu-minus-minus"
+description: "知乎-- ｜zhihu-- ｜ zhihu-minus-minus｜一款轻量、简洁的第三方知乎客户端"
+homepage: ""
+language: "TypeScript"
+topics: ["android", "android-app", "ios", "ios-app", "react-native", "zhihu", "zhihudaily"]
+license: "GPL-3.0"
+stars: 899
+forks: 46
+watchers: 899
+open_issues: 27
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-03-05T05:06:30Z"
+updated_at: "2027-01-01T00:32:01Z"
+pushed_at: "2027-01-01T05:50:15Z"
+starred_at: "2026-12-08T06:29:03Z"
+domain: "mobile"

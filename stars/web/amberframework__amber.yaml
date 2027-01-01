@@ -1,0 +1,21 @@
+full_name: "amberframework/amber"
+owner: "amberframework"
+name: "amber"
+url: "https://github.com/amberframework/amber"
+description: "Amber V2 is current: a Crystal web framework for fast, simple, enjoyable apps. V2 lives on v2-dev; 1.x (master, final release v1.5.0) is hard deprecated."
+homepage: "https://amberframework.org"
+language: "Crystal"
+topics: ["amber", "amber-framework", "amber-v2", "cli", "cohesive", "crystal", "crystal-lang", "efficient", "fast", "framework", "scaffolding", "web", "web-framework"]
+license: "MIT"
+stars: 2606
+forks: 204
+watchers: 2606
+open_issues: 35
+fork: false
+archived: false
+default_branch: "v2-dev"
+created_at: "2017-04-17T18:02:35Z"
+updated_at: "2026-12-30T13:03:45Z"
+pushed_at: "2027-01-01T03:18:49Z"
+starred_at: "2025-05-09T13:23:08Z"
+domain: "web"

@@ -1,0 +1,21 @@
+full_name: "LorisYounger/VPet"
+owner: "LorisYounger"
+name: "VPet"
+url: "https://github.com/LorisYounger/VPet"
+description: "虚拟桌宠模拟器 一个开源的桌宠软件, 可以内置到任何WPF应用程序"
+homepage: ""
+language: "C#"
+topics: ["desktop-pet", "wpf"]
+license: "Apache-2.0"
+stars: 7445
+forks: 721
+watchers: 7445
+open_issues: 21
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-12-13T06:37:41Z"
+updated_at: "2026-12-31T17:06:49Z"
+pushed_at: "2026-12-30T23:55:22Z"
+starred_at: "2026-04-25T07:49:43Z"
+domain: "desktop"

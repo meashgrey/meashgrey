@@ -1,0 +1,21 @@
+full_name: "OP-TEE/optee_os"
+owner: "OP-TEE"
+name: "optee_os"
+url: "https://github.com/OP-TEE/optee_os"
+description: "Trusted side of the TEE"
+homepage: ""
+language: "C"
+topics: []
+license: "NOASSERTION"
+stars: 1982
+forks: 1339
+watchers: 1982
+open_issues: 164
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-05-26T17:18:57Z"
+updated_at: "2026-12-30T09:50:52Z"
+pushed_at: "2026-12-22T14:21:01Z"
+starred_at: "2025-04-10T14:30:15Z"
+domain: "hardware"

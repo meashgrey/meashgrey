@@ -1,0 +1,21 @@
+full_name: "naxlang/nax"
+owner: "naxlang"
+name: "nax"
+url: "https://github.com/naxlang/nax"
+description: "The Nax Programming Language"
+homepage: "https://naxlang.org"
+language: "C"
+topics: ["c", "compiler", "hacktoberfest", "lang", "language", "nature", "programming-language"]
+license: "Apache-2.0"
+stars: 2272
+forks: 69
+watchers: 2272
+open_issues: 30
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-06-07T15:02:29Z"
+updated_at: "2027-01-01T04:38:47Z"
+pushed_at: "2027-01-01T06:00:30Z"
+starred_at: "2025-05-25T01:45:02Z"
+domain: "programming-languages"

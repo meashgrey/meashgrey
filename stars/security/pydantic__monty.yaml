@@ -1,0 +1,21 @@
+full_name: "pydantic/monty"
+owner: "pydantic"
+name: "monty"
+url: "https://github.com/pydantic/monty"
+description: "A secure Python sandbox, written in Rust, for code written by AI."
+homepage: "https://pydantic.dev/docs/monty/"
+language: "Rust"
+topics: ["python", "rust", "sandbox", "sandboxing"]
+license: "MIT"
+stars: 10550
+forks: 638
+watchers: 10550
+open_issues: 397
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-05-28T11:13:38Z"
+updated_at: "2027-01-01T01:47:38Z"
+pushed_at: "2026-12-28T14:54:55Z"
+starred_at: "2026-07-04T08:37:24Z"
+domain: "security"

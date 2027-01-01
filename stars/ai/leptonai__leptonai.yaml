@@ -1,0 +1,21 @@
+full_name: "leptonai/leptonai"
+owner: "leptonai"
+name: "leptonai"
+url: "https://github.com/leptonai/leptonai"
+description: "A Pythonic framework to simplify AI service building"
+homepage: "https://lepton.ai/"
+language: "Python"
+topics: ["artificial-intelligence", "cloud", "deep-learning", "gpu", "machine-learning", "python"]
+license: "Apache-2.0"
+stars: 2828
+forks: 203
+watchers: 2828
+open_issues: 24
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-09-06T20:38:00Z"
+updated_at: "2026-12-22T03:22:26Z"
+pushed_at: "2026-12-22T05:50:09Z"
+starred_at: "2026-07-05T06:10:45Z"
+domain: "ai"

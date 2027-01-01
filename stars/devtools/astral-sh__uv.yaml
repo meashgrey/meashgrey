@@ -1,0 +1,21 @@
+full_name: "astral-sh/uv"
+owner: "astral-sh"
+name: "uv"
+url: "https://github.com/astral-sh/uv"
+description: "An extremely fast Python package and project manager, written in Rust."
+homepage: "https://docs.astral.sh/uv"
+language: "Rust"
+topics: ["packaging", "python", "resolver", "uv"]
+license: "Apache-2.0"
+stars: 94155
+forks: 3997
+watchers: 94155
+open_issues: 3192
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-10-02T20:24:11Z"
+updated_at: "2027-01-01T05:36:39Z"
+pushed_at: "2027-01-01T00:46:54Z"
+starred_at: "2025-04-14T03:03:46Z"
+domain: "devtools"

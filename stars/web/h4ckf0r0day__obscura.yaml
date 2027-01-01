@@ -1,0 +1,21 @@
+full_name: "h4ckf0r0day/obscura"
+owner: "h4ckf0r0day"
+name: "obscura"
+url: "https://github.com/h4ckf0r0day/obscura"
+description: "The headless browser for AI agents and web scraping"
+homepage: "https://obscura.sh"
+language: "Rust"
+topics: ["antidetect", "antidetect-browser", "browser", "browser-automation", "cdp", "headless", "playwright", "puppeteer", "rust"]
+license: "Apache-2.0"
+stars: 47364
+forks: 3905
+watchers: 47364
+open_issues: 598
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-04-13T10:31:41Z"
+updated_at: "2027-01-01T06:06:29Z"
+pushed_at: "2026-12-31T16:20:58Z"
+starred_at: "2026-10-18T10:30:24Z"
+domain: "web"

@@ -1,0 +1,21 @@
+full_name: "marko1616/marko-riscv"
+owner: "marko1616"
+name: "marko-riscv"
+url: "https://github.com/marko1616/marko-riscv"
+description: "My learning project for HDL language."
+homepage: ""
+language: "Scala"
+topics: []
+license: "Apache-2.0"
+stars: 11
+forks: 1
+watchers: 11
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-09-15T11:17:43Z"
+updated_at: "2026-10-28T19:32:32Z"
+pushed_at: "2026-08-09T19:44:22Z"
+starred_at: "2026-06-26T07:38:26Z"
+domain: "hardware"

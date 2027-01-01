@@ -1,0 +1,21 @@
+full_name: "samirelanduk/atomium"
+owner: "samirelanduk"
+name: "atomium"
+url: "https://github.com/samirelanduk/atomium"
+description: "Python macromolecular parsing (with .pdb/.cif/.mmtf parsing and production)"
+homepage: "https://atomium.bio"
+language: "Python"
+topics: ["biology", "chemistry", "molecules", "proteins", "structural-biology"]
+license: "MIT"
+stars: 107
+forks: 19
+watchers: 107
+open_issues: 16
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2016-05-04T00:11:12Z"
+updated_at: "2026-12-16T03:12:46Z"
+pushed_at: "2023-12-07T11:48:47Z"
+starred_at: "2026-08-14T15:55:55Z"
+domain: "science"

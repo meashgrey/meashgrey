@@ -1,0 +1,21 @@
+full_name: "eigent-ai/eigent"
+owner: "eigent-ai"
+name: "eigent"
+url: "https://github.com/eigent-ai/eigent"
+description: "Eigent: The Open Source and Free Alternative to Claude Cowork"
+homepage: "https://www.eigent.ai"
+language: "TypeScript"
+topics: ["agent-framework", "agent-skills", "agentic-ai", "agentic-workflow", "claude-cowork", "claude-cowork-alternative", "claude-cowork-free", "desktop-agent", "multi-agent-systems"]
+license: "Apache-2.0"
+stars: 16098
+forks: 1897
+watchers: 16098
+open_issues: 285
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-07-29T15:56:02Z"
+updated_at: "2027-01-01T05:15:01Z"
+pushed_at: "2026-12-31T13:30:32Z"
+starred_at: "2026-01-18T03:01:22Z"
+domain: "ai"

@@ -1,0 +1,21 @@
+full_name: "pa-jesusf/KikoFlu"
+owner: "pa-jesusf"
+name: "KikoFlu"
+url: "https://github.com/pa-jesusf/KikoFlu"
+description: "Kikoeru Flutter ASMR player app, 跨平台同人音声客户端"
+homepage: ""
+language: "Dart"
+topics: ["android-app", "asmr", "flutter", "ios-app", "kikoeru", "linux-app", "macos-app", "windows-app"]
+license: "GPL-3.0"
+stars: 894
+forks: 49
+watchers: 894
+open_issues: 46
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-11-06T18:45:04Z"
+updated_at: "2027-01-01T02:46:09Z"
+pushed_at: "2026-12-14T16:43:58Z"
+starred_at: "2026-07-04T17:24:44Z"
+domain: "desktop"

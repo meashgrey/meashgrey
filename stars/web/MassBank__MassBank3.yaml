@@ -1,0 +1,21 @@
+full_name: "MassBank/MassBank3"
+owner: "MassBank"
+name: "MassBank3"
+url: "https://github.com/MassBank/MassBank3"
+description: "Current MassBank software, with frontend and REST backend."
+homepage: "https://massbank.eu/"
+language: "TypeScript"
+topics: []
+license: "GPL-3.0"
+stars: 17
+forks: 9
+watchers: 17
+open_issues: 14
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-01-19T12:17:59Z"
+updated_at: "2026-11-11T19:01:14Z"
+pushed_at: "2026-12-02T14:31:28Z"
+starred_at: "2026-06-21T09:29:55Z"
+domain: "web"

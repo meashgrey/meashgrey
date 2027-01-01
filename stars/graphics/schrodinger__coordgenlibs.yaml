@@ -1,0 +1,21 @@
+full_name: "schrodinger/coordgenlibs"
+owner: "schrodinger"
+name: "coordgenlibs"
+url: "https://github.com/schrodinger/coordgenlibs"
+description: "Schrodinger-developed 2D Coordinate Generation"
+homepage: ""
+language: "C++"
+topics: []
+license: "BSD-3-Clause"
+stars: 51
+forks: 37
+watchers: 51
+open_issues: 26
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-06-12T09:41:41Z"
+updated_at: "2026-10-19T11:55:55Z"
+pushed_at: "2026-01-15T00:02:04Z"
+starred_at: "2026-10-19T11:55:54Z"
+domain: "graphics"

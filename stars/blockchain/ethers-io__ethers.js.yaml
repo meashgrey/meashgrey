@@ -1,0 +1,21 @@
+full_name: "ethers-io/ethers.js"
+owner: "ethers-io"
+name: "ethers.js"
+url: "https://github.com/ethers-io/ethers.js"
+description: "Complete Ethereum library and wallet implementation in JavaScript."
+homepage: "https://ethers.org/"
+language: "TypeScript"
+topics: ["blockchain", "ethereum", "ethers", "javascript", "typescript", "web3"]
+license: "MIT"
+stars: 8733
+forks: 2161
+watchers: 8733
+open_issues: 706
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2016-07-16T04:35:37Z"
+updated_at: "2026-12-29T10:42:23Z"
+pushed_at: "2026-12-19T07:18:17Z"
+starred_at: "2024-12-21T14:59:32Z"
+domain: "blockchain"

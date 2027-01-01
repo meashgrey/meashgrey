@@ -1,0 +1,21 @@
+full_name: "microsoft/vscode-python"
+owner: "microsoft"
+name: "vscode-python"
+url: "https://github.com/microsoft/vscode-python"
+description: "Python extension for Visual Studio Code"
+homepage: "https://aka.ms/pvsc-marketplace"
+language: "TypeScript"
+topics: []
+license: "MIT"
+stars: 4657
+forks: 1396
+watchers: 4657
+open_issues: 435
+fork: true
+archived: false
+default_branch: "main"
+created_at: "2017-10-10T19:37:29Z"
+updated_at: "2026-12-30T17:32:11Z"
+pushed_at: "2026-12-31T04:01:10Z"
+starred_at: "2025-02-16T04:09:40Z"
+domain: "business"

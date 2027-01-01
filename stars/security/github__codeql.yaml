@@ -1,0 +1,21 @@
+full_name: "github/codeql"
+owner: "github"
+name: "codeql"
+url: "https://github.com/github/codeql"
+description: "CodeQL: the libraries and queries that power security researchers around the world, as well as code scanning in GitHub Advanced Security"
+homepage: "https://codeql.github.com"
+language: "CodeQL"
+topics: ["codeql", "github-advanced-security", "github-security-lab", "semmle-ql", "works-with-codespaces"]
+license: "MIT"
+stars: 10587
+forks: 2192
+watchers: 10587
+open_issues: 1597
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2018-07-31T16:35:51Z"
+updated_at: "2027-01-01T03:25:39Z"
+pushed_at: "2027-01-01T05:06:52Z"
+starred_at: "2025-12-19T14:53:19Z"
+domain: "security"

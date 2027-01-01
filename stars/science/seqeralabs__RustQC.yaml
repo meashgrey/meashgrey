@@ -1,0 +1,21 @@
+full_name: "seqeralabs/RustQC"
+owner: "seqeralabs"
+name: "RustQC"
+url: "https://github.com/seqeralabs/RustQC"
+description: "Fast genomics quality control tools for sequencing data, written in Rust."
+homepage: "https://seqeralabs.github.io/RustQC/"
+language: "Rust"
+topics: ["analysis", "bioinformatics", "efficien", "nf-core", "rewrite-it-in-rust", "rewrites-bio", "rnaseq", "rust", "speed"]
+license: "GPL-3.0"
+stars: 148
+forks: 8
+watchers: 148
+open_issues: 26
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-02-12T08:49:46Z"
+updated_at: "2026-12-31T08:49:42Z"
+pushed_at: "2026-12-31T01:32:33Z"
+starred_at: "2026-06-02T03:25:09Z"
+domain: "science"

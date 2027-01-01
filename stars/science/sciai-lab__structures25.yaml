@@ -1,0 +1,21 @@
+full_name: "sciai-lab/structures25"
+owner: "sciai-lab"
+name: "structures25"
+url: "https://github.com/sciai-lab/structures25"
+description: "STRUCTURES25 - Machine-learning OF-DFT implementation using equivariant graph neural networks (JACS 2025)."
+homepage: "https://sciai-lab.github.io/structures25/"
+language: "Python"
+topics: ["equivariant-graph-neural-network", "machine-learning", "orbital-free-dft", "quantum-chemistry"]
+license: "LGPL-3.0"
+stars: 28
+forks: 7
+watchers: 28
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-02-28T07:15:51Z"
+updated_at: "2026-12-20T11:13:44Z"
+pushed_at: "2026-12-17T16:09:43Z"
+starred_at: "2026-07-20T16:17:35Z"
+domain: "science"

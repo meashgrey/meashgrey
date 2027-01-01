@@ -1,0 +1,21 @@
+full_name: "deeplethe/utopia"
+owner: "deeplethe"
+name: "utopia"
+url: "https://github.com/deeplethe/utopia"
+description: "World's first open-source enterprise world model."
+homepage: ""
+language: "Rust"
+topics: ["agent-memory", "bitemporal", "graphrag", "knowledge-base", "knowledge-graph", "llm", "ontology", "pgvector", "postgresql", "rag", "rust", "self-hosted", "semantic-search", "temporal-knowledge-graph", "world-model"]
+license: "Apache-2.0"
+stars: 8428
+forks: 1258
+watchers: 8428
+open_issues: 72
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-08-07T19:33:17Z"
+updated_at: "2027-01-01T06:04:54Z"
+pushed_at: "2027-01-01T05:27:04Z"
+starred_at: "2026-12-30T06:47:43Z"
+domain: "ai"

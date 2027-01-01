@@ -1,0 +1,21 @@
+full_name: "OpenCut-app/editor"
+owner: "OpenCut-app"
+name: "editor"
+url: "https://github.com/OpenCut-app/editor"
+description: "The open-source CapCut alternative"
+homepage: "https://opencut.app"
+language: "TypeScript"
+topics: ["editor", "oss", "videoeditor"]
+license: "MIT"
+stars: 101465
+forks: 10198
+watchers: 101465
+open_issues: 391
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-06-22T08:02:17Z"
+updated_at: "2027-01-01T06:02:26Z"
+pushed_at: "2026-09-24T09:24:44Z"
+starred_at: "2025-10-05T06:38:20Z"
+domain: "editors"

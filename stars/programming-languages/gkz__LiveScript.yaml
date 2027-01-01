@@ -1,0 +1,21 @@
+full_name: "gkz/LiveScript"
+owner: "gkz"
+name: "LiveScript"
+url: "https://github.com/gkz/LiveScript"
+description: "LiveScript is a language which compiles to JavaScript. It has a straightforward mapping to JavaScript and allows you to write expressive code devoid of repetitive boilerplate. While LiveScript adds many features to assist in functional style programming, it also has many improvements for object oriented and imperative programming. "
+homepage: "http://livescript.net"
+language: "LiveScript"
+topics: []
+license: "MIT"
+stars: 2374
+forks: 156
+watchers: 2374
+open_issues: 174
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2012-02-01T05:07:14Z"
+updated_at: "2026-12-30T13:17:09Z"
+pushed_at: "2024-03-05T20:48:51Z"
+starred_at: "2025-05-09T13:08:03Z"
+domain: "programming-languages"

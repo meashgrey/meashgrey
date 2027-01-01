@@ -1,0 +1,21 @@
+full_name: "chipsalliance/chisel"
+owner: "chipsalliance"
+name: "chisel"
+url: "https://github.com/chipsalliance/chisel"
+description: "Chisel: A Modern Hardware Design Language"
+homepage: "https://www.chisel-lang.org/"
+language: "Scala"
+topics: ["chip-generator", "chisel", "chisel3", "firrtl", "rtl", "scala", "verilog"]
+license: "Apache-2.0"
+stars: 4868
+forks: 675
+watchers: 4868
+open_issues: 516
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2015-04-27T22:55:56Z"
+updated_at: "2026-12-31T16:55:42Z"
+pushed_at: "2026-12-28T17:58:16Z"
+starred_at: "2026-12-14T08:41:11Z"
+domain: "hardware"

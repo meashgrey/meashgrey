@@ -1,0 +1,21 @@
+full_name: "arktypeio/arktype"
+owner: "arktypeio"
+name: "arktype"
+url: "https://github.com/arktypeio/arktype"
+description: "TypeScript's smallest, fastest validator. One prompt away."
+homepage: "https://arktype.io/"
+language: "TypeScript"
+topics: ["aot", "compiler", "javascript", "json-schema", "oxc", "parsing", "runtime-typechecking", "schema", "standard-schema", "static-typing", "typescript", "validation"]
+license: "MIT"
+stars: 7972
+forks: 197
+watchers: 7972
+open_issues: 173
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-06-21T20:28:05Z"
+updated_at: "2027-01-01T01:30:18Z"
+pushed_at: "2026-12-22T08:46:29Z"
+starred_at: "2025-04-07T15:00:47Z"
+domain: "web"

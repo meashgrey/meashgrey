@@ -1,0 +1,21 @@
+full_name: "janl/mustache.js"
+owner: "janl"
+name: "mustache.js"
+url: "https://github.com/janl/mustache.js"
+description: "Minimal templating with {{mustaches}} in JavaScript"
+homepage: "https://mustache.github.io"
+language: "JavaScript"
+topics: []
+license: "MIT"
+stars: 16723
+forks: 2330
+watchers: 16723
+open_issues: 126
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2009-10-04T23:41:19Z"
+updated_at: "2026-12-30T20:56:26Z"
+pushed_at: "2024-06-14T19:54:48Z"
+starred_at: "2025-01-24T13:26:39Z"
+domain: "web"

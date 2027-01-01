@@ -1,0 +1,21 @@
+full_name: "chatboxai/chatbox"
+owner: "chatboxai"
+name: "chatbox"
+url: "https://github.com/chatboxai/chatbox"
+description: "Powerful AI Client"
+homepage: "https://chatboxai.app?utm_medium=github"
+language: "TypeScript"
+topics: ["assistant", "chatbot", "chatgpt", "claude", "claude-code", "copilot", "deepseek", "gemini", "gpt", "gpt-5", "ollama", "openai"]
+license: "GPL-3.0"
+stars: 42919
+forks: 4469
+watchers: 42919
+open_issues: 1474
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-03-06T12:22:15Z"
+updated_at: "2027-01-01T04:42:56Z"
+pushed_at: "2026-12-30T13:30:16Z"
+starred_at: "2026-03-05T06:00:36Z"
+domain: "ai"

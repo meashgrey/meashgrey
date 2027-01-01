@@ -1,0 +1,21 @@
+full_name: "rolldown/rolldown"
+owner: "rolldown"
+name: "rolldown"
+url: "https://github.com/rolldown/rolldown"
+description: "Fast Rust bundler for JavaScript/TypeScript with Rollup-compatible API."
+homepage: "https://rolldown.rs"
+language: "Rust"
+topics: ["bundler", "javascript", "typescript"]
+license: "MIT"
+stars: 14207
+forks: 1016
+watchers: 14207
+open_issues: 359
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-09-18T14:20:28Z"
+updated_at: "2026-12-31T21:37:46Z"
+pushed_at: "2027-01-01T06:01:16Z"
+starred_at: "2024-12-29T06:09:39Z"
+domain: "web"

@@ -1,0 +1,21 @@
+full_name: "meyfa/CobolCraft"
+owner: "meyfa"
+name: "CobolCraft"
+url: "https://github.com/meyfa/CobolCraft"
+description: "A Minecraft server written in COBOL"
+homepage: "https://hub.docker.com/r/meyfa/cobolcraft"
+language: "COBOL"
+topics: ["cobol", "minecraft", "minecraft-server"]
+license: "MIT"
+stars: 706
+forks: 64
+watchers: 706
+open_issues: 22
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-04-01T20:16:08Z"
+updated_at: "2026-12-29T19:05:44Z"
+pushed_at: "2026-12-29T17:41:06Z"
+starred_at: "2026-12-08T17:24:13Z"
+domain: "games"

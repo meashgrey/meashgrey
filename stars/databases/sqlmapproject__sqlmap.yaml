@@ -1,0 +1,21 @@
+full_name: "sqlmapproject/sqlmap"
+owner: "sqlmapproject"
+name: "sqlmap"
+url: "https://github.com/sqlmapproject/sqlmap"
+description: "Automatic SQL injection and database takeover tool"
+homepage: "http://sqlmap.org"
+language: "Python"
+topics: ["api-security", "appsec", "database", "database-security", "dbms", "detection", "exploitation", "pentesting", "python", "security-testing", "security-testing-tool", "sql-injection", "sqlinjection", "webapp-security", "webappsec"]
+license: "NOASSERTION"
+stars: 39390
+forks: 6500
+watchers: 39390
+open_issues: 10
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2012-06-26T09:52:15Z"
+updated_at: "2027-01-01T05:13:43Z"
+pushed_at: "2026-12-31T16:22:27Z"
+starred_at: "2025-05-13T14:46:37Z"
+domain: "databases"

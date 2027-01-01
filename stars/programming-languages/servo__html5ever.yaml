@@ -1,0 +1,21 @@
+full_name: "servo/html5ever"
+owner: "servo"
+name: "html5ever"
+url: "https://github.com/servo/html5ever"
+description: "High-performance browser-grade HTML5 parser"
+homepage: ""
+language: "Rust"
+topics: []
+license: "NOASSERTION"
+stars: 2682
+forks: 305
+watchers: 2682
+open_issues: 83
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2014-03-13T02:04:18Z"
+updated_at: "2026-12-24T18:46:12Z"
+pushed_at: "2026-12-24T03:14:47Z"
+starred_at: "2025-03-29T12:16:27Z"
+domain: "programming-languages"

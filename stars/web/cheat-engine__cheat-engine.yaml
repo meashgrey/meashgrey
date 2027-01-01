@@ -1,0 +1,21 @@
+full_name: "cheat-engine/cheat-engine"
+owner: "cheat-engine"
+name: "cheat-engine"
+url: "https://github.com/cheat-engine/cheat-engine"
+description: "Cheat Engine. A development environment focused on modding"
+homepage: "http://cheatengine.org"
+language: "Pascal"
+topics: []
+license: null
+stars: 19730
+forks: 2920
+watchers: 19730
+open_issues: 1320
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-04-18T11:21:57Z"
+updated_at: "2027-01-01T02:09:45Z"
+pushed_at: "2025-04-19T06:31:10Z"
+starred_at: "2025-11-11T09:07:52Z"
+domain: "web"

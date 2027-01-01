@@ -1,0 +1,21 @@
+full_name: "facebookarchive/prepack"
+owner: "facebookarchive"
+name: "prepack"
+url: "https://github.com/facebookarchive/prepack"
+description: "A JavaScript bundle optimizer."
+homepage: "http://prepack.io"
+language: "JavaScript"
+topics: ["javascript", "optimization"]
+license: "NOASSERTION"
+stars: 14087
+forks: 409
+watchers: 14087
+open_issues: 232
+fork: false
+archived: true
+default_branch: "main"
+created_at: "2015-10-28T23:25:08Z"
+updated_at: "2027-01-01T03:22:28Z"
+pushed_at: "2022-02-11T05:19:57Z"
+starred_at: "2025-05-16T16:23:41Z"
+domain: "web"

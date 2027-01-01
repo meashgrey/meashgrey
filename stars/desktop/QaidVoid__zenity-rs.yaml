@@ -1,0 +1,21 @@
+full_name: "QaidVoid/zenity-rs"
+owner: "QaidVoid"
+name: "zenity-rs"
+url: "https://github.com/QaidVoid/zenity-rs"
+description: "Display simple GUI dialogs from the command line"
+homepage: ""
+language: "Rust"
+topics: ["cli", "command-line-tool", "dialog", "gui", "lightweight", "linux", "no-gtk", "rust", "wayland", "x11", "zenity", "zenity-alternative"]
+license: "MIT"
+stars: 26
+forks: 4
+watchers: 26
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-01-18T14:37:58Z"
+updated_at: "2026-12-25T08:36:41Z"
+pushed_at: "2026-12-22T08:26:18Z"
+starred_at: "2026-11-10T17:31:16Z"
+domain: "desktop"

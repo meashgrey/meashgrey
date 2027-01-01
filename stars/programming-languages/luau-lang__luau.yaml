@@ -1,0 +1,21 @@
+full_name: "luau-lang/luau"
+owner: "luau-lang"
+name: "luau"
+url: "https://github.com/luau-lang/luau"
+description: "A small, fast, and embeddable programming language based on Lua with a gradual type system."
+homepage: "https://luau.org"
+language: "C++"
+topics: ["lua", "programming-language", "scripting-language"]
+license: "MIT"
+stars: 6309
+forks: 742
+watchers: 6309
+open_issues: 627
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-09-14T17:29:29Z"
+updated_at: "2027-01-01T03:54:46Z"
+pushed_at: "2026-12-18T16:47:39Z"
+starred_at: "2025-04-17T01:32:11Z"
+domain: "programming-languages"

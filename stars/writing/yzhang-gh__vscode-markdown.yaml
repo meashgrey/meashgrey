@@ -1,0 +1,21 @@
+full_name: "yzhang-gh/vscode-markdown"
+owner: "yzhang-gh"
+name: "vscode-markdown"
+url: "https://github.com/yzhang-gh/vscode-markdown"
+description: "Markdown All in One"
+homepage: "https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one"
+language: "TypeScript"
+topics: ["markdown", "vscode"]
+license: "MIT"
+stars: 3298
+forks: 376
+watchers: 3298
+open_issues: 470
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-01-03T11:22:01Z"
+updated_at: "2026-12-28T03:35:18Z"
+pushed_at: "2026-06-13T04:49:10Z"
+starred_at: "2024-01-21T13:29:25Z"
+domain: "writing"

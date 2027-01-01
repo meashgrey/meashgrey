@@ -1,0 +1,21 @@
+full_name: "unionlabs/union"
+owner: "unionlabs"
+name: "union"
+url: "https://github.com/unionlabs/union"
+description: "The trust-minimized, zero-knowledge bridging protocol, designed for censorship resistance, extremely high security, and usage in decentralized finance."
+homepage: "https://union.build"
+language: "Rust"
+topics: ["astro", "blockchain", "cosmos", "cosmwasm", "ethereum", "evm", "golang", "indexer", "interoperability", "move", "nix", "prover", "relayer", "rust", "solidity", "svelte", "typescipt", "typescript", "zero-knowledge"]
+license: "Apache-2.0"
+stars: 73674
+forks: 3888
+watchers: 73674
+open_issues: 201
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-05-16T22:33:39Z"
+updated_at: "2026-12-31T15:26:04Z"
+pushed_at: "2026-07-25T18:20:02Z"
+starred_at: "2025-05-06T11:51:38Z"
+domain: "blockchain"

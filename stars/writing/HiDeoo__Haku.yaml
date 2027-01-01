@@ -1,0 +1,21 @@
+full_name: "HiDeoo/Haku"
+owner: "HiDeoo"
+name: "Haku"
+url: "https://github.com/HiDeoo/Haku"
+description: "Craft, consolidate and tackle your notebooks and to-do lists all in one place."
+homepage: ""
+language: "TypeScript"
+topics: ["list", "note", "notebook", "to-do"]
+license: "MIT"
+stars: 14
+forks: 1
+watchers: 14
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-12-04T10:17:59Z"
+updated_at: "2026-10-19T04:11:59Z"
+pushed_at: "2023-04-05T12:56:30Z"
+starred_at: "2025-05-26T11:30:37Z"
+domain: "writing"

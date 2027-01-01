@@ -1,0 +1,21 @@
+full_name: "AutoMQ/automq"
+owner: "AutoMQ"
+name: "automq"
+url: "https://github.com/AutoMQ/automq"
+description: "Diskless Kafka® on S3. 10x Cost-Effective. No Cross-AZ Traffic Cost. Autoscale in seconds. Single-digit ms latency. Multi-AZ Availability."
+homepage: "https://www.automq.com"
+language: "Java"
+topics: ["automq", "diskless", "kafka", "serverless"]
+license: "Apache-2.0"
+stars: 10956
+forks: 813
+watchers: 10956
+open_issues: 70
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-08-17T07:50:13Z"
+updated_at: "2026-12-31T11:18:37Z"
+pushed_at: "2026-12-31T10:14:37Z"
+starred_at: "2025-04-03T13:00:52Z"
+domain: "devops"

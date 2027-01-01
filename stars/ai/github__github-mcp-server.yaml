@@ -1,0 +1,21 @@
+full_name: "github/github-mcp-server"
+owner: "github"
+name: "github-mcp-server"
+url: "https://github.com/github/github-mcp-server"
+description: "GitHub's official MCP Server"
+homepage: ""
+language: "Go"
+topics: ["github", "mcp", "mcp-server"]
+license: "MIT"
+stars: 35673
+forks: 5676
+watchers: 35673
+open_issues: 582
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-03-04T16:42:04Z"
+updated_at: "2027-01-01T04:03:38Z"
+pushed_at: "2026-12-31T16:24:34Z"
+starred_at: "2026-03-09T07:04:38Z"
+domain: "ai"

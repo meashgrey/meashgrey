@@ -1,0 +1,21 @@
+full_name: "rashidrazak/opencode-cmd-provider"
+owner: "rashidrazak"
+name: "opencode-cmd-provider"
+url: "https://github.com/rashidrazak/opencode-cmd-provider"
+description: "OpenCode plugin for using CommandCode as provider"
+homepage: ""
+language: "TypeScript"
+topics: []
+license: "MIT"
+stars: 155
+forks: 17
+watchers: 155
+open_issues: 15
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-08-14T16:51:21Z"
+updated_at: "2026-12-22T19:26:59Z"
+pushed_at: "2026-12-27T12:51:35Z"
+starred_at: "2026-11-05T01:14:46Z"
+domain: "editors"

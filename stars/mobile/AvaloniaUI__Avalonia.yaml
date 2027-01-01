@@ -1,0 +1,21 @@
+full_name: "AvaloniaUI/Avalonia"
+owner: "AvaloniaUI"
+name: "Avalonia"
+url: "https://github.com/AvaloniaUI/Avalonia"
+description: "Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI"
+homepage: "https://avaloniaui.net"
+language: "C#"
+topics: ["android", "app-framework", "avalonia", "avaloniaui", "browser", "c-sharp", "cross-platform", "csharp", "desktop", "dotnet", "gui", "ios", "linux", "macos", "mobile", "mvvm", "wasm", "windows", "xamarin", "xaml"]
+license: "MIT"
+stars: 32016
+forks: 2964
+watchers: 32016
+open_issues: 2057
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2013-12-05T20:13:21Z"
+updated_at: "2027-01-01T00:44:13Z"
+pushed_at: "2026-12-31T14:32:49Z"
+starred_at: "2025-01-04T15:25:43Z"
+domain: "mobile"

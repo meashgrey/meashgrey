@@ -1,0 +1,21 @@
+full_name: "vicanso/zedis"
+owner: "vicanso"
+name: "zedis"
+url: "https://github.com/vicanso/zedis"
+description: "Zedis: A blazing-fast, native Redis GUI built with Rust and GPUI."
+homepage: "https://zedis.net/"
+language: "Rust"
+topics: ["gpui", "redis", "redis-client"]
+license: "Apache-2.0"
+stars: 2329
+forks: 70
+watchers: 2329
+open_issues: 4
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-11-09T12:21:15Z"
+updated_at: "2026-12-31T07:46:30Z"
+pushed_at: "2027-01-01T01:47:29Z"
+starred_at: "2026-07-13T13:17:06Z"
+domain: "databases"

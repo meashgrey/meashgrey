@@ -1,0 +1,21 @@
+full_name: "schrodinger/sketcher"
+owner: "schrodinger"
+name: "sketcher"
+url: "https://github.com/schrodinger/sketcher"
+description: "Schrödinger Sketcher"
+homepage: "https://www.schrodinger.com/sketcher"
+language: "C++"
+topics: []
+license: "BSD-3-Clause"
+stars: 44
+forks: 23
+watchers: 44
+open_issues: 15
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-07-26T18:48:45Z"
+updated_at: "2026-12-08T10:22:24Z"
+pushed_at: "2027-01-01T04:20:58Z"
+starred_at: "2026-10-16T15:40:22Z"
+domain: "graphics"

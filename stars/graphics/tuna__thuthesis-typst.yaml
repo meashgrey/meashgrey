@@ -1,0 +1,21 @@
+full_name: "tuna/thuthesis-typst"
+owner: "tuna"
+name: "thuthesis-typst"
+url: "https://github.com/tuna/thuthesis-typst"
+description: ":page_facing_up: Typst Thesis Template for Tsinghua University (THU)"
+homepage: "https://typst.app/universe/package/tntt"
+language: "Typst"
+topics: ["chinese", "template", "thu", "tsinghua", "tsinghua-university", "typst", "typst-template"]
+license: "MIT"
+stars: 40
+forks: 8
+watchers: 40
+open_issues: 3
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-04-03T13:41:52Z"
+updated_at: "2026-12-17T08:57:55Z"
+pushed_at: "2026-12-08T15:57:29Z"
+starred_at: "2026-06-08T14:19:39Z"
+domain: "graphics"

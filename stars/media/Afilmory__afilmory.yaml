@@ -1,0 +1,21 @@
+full_name: "Afilmory/afilmory"
+owner: "Afilmory"
+name: "afilmory"
+url: "https://github.com/Afilmory/afilmory"
+description: "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer."
+homepage: "https://afilmory.art"
+language: "TypeScript"
+topics: ["exif", "hono", "live-photo", "photo-gallery", "photography", "react", "s3", "self-hosted", "typescript", "vite"]
+license: "MIT"
+stars: 2708
+forks: 339
+watchers: 2708
+open_issues: 3
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-06-05T05:16:03Z"
+updated_at: "2027-01-01T04:46:07Z"
+pushed_at: "2026-12-31T18:28:59Z"
+starred_at: "2025-06-26T14:52:54Z"
+domain: "media"

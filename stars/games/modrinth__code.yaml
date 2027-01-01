@@ -1,0 +1,21 @@
+full_name: "modrinth/code"
+owner: "modrinth"
+name: "code"
+url: "https://github.com/modrinth/code"
+description: "The Modrinth monorepo containing all code which powers Modrinth!"
+homepage: "https://modrinth.com"
+language: "Rust"
+topics: ["hacktoberfest", "minecraft", "minecraft-launcher", "modrinth", "modrinth-api"]
+license: "NOASSERTION"
+stars: 2654
+forks: 734
+watchers: 2654
+open_issues: 1124
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-06-20T21:38:30Z"
+updated_at: "2026-12-31T19:34:24Z"
+pushed_at: "2026-12-28T07:09:02Z"
+starred_at: "2026-04-24T05:59:36Z"
+domain: "games"

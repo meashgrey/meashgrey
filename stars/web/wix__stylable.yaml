@@ -1,0 +1,21 @@
+full_name: "wix/stylable"
+owner: "wix"
+name: "stylable"
+url: "https://github.com/wix/stylable"
+description: "Stylable - CSS for components "
+homepage: "https://stylable.io"
+language: "TypeScript"
+topics: ["components", "css", "design-system", "preprocessor", "style", "theme", "web-components", "webpack"]
+license: "MIT"
+stars: 1272
+forks: 59
+watchers: 1272
+open_issues: 117
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-06-25T11:07:05Z"
+updated_at: "2026-12-18T09:53:48Z"
+pushed_at: "2025-04-12T12:36:43Z"
+starred_at: "2025-07-07T07:46:02Z"
+domain: "web"

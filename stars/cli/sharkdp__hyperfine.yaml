@@ -1,0 +1,21 @@
+full_name: "sharkdp/hyperfine"
+owner: "sharkdp"
+name: "hyperfine"
+url: "https://github.com/sharkdp/hyperfine"
+description: "A command-line benchmarking tool"
+homepage: ""
+language: "Rust"
+topics: ["benchmark", "cli", "command-line", "rust", "terminal", "tool"]
+license: "Apache-2.0"
+stars: 29589
+forks: 613
+watchers: 29589
+open_issues: 117
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-01-13T15:49:54Z"
+updated_at: "2027-01-01T01:58:04Z"
+pushed_at: "2026-11-01T03:02:36Z"
+starred_at: "2026-06-04T15:44:36Z"
+domain: "cli"

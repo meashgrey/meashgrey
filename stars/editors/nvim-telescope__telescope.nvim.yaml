@@ -1,0 +1,21 @@
+full_name: "nvim-telescope/telescope.nvim"
+owner: "nvim-telescope"
+name: "telescope.nvim"
+url: "https://github.com/nvim-telescope/telescope.nvim"
+description: "Find, Filter, Preview, Pick. All lua, all the time."
+homepage: ""
+language: "Lua"
+topics: ["lua", "neovim", "neovim-plugin", "nvim", "nvim-lua"]
+license: "MIT"
+stars: 20021
+forks: 990
+watchers: 20021
+open_issues: 387
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-07-15T04:04:58Z"
+updated_at: "2026-12-31T15:03:06Z"
+pushed_at: "2026-12-19T19:00:45Z"
+starred_at: "2025-09-27T15:42:39Z"
+domain: "editors"

@@ -1,0 +1,21 @@
+full_name: "rust-lang/rustlings"
+owner: "rust-lang"
+name: "rustlings"
+url: "https://github.com/rust-lang/rustlings"
+description: ":crab: Small exercises to get you used to reading and writing Rust code!"
+homepage: "https://rustlings.rust-lang.org"
+language: "Rust"
+topics: ["beginner-friendly", "exercises", "rust", "rustlings"]
+license: "MIT"
+stars: 65248
+forks: 11302
+watchers: 65248
+open_issues: 33
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2015-09-15T02:25:18Z"
+updated_at: "2027-01-01T03:12:41Z"
+pushed_at: "2026-12-31T16:32:59Z"
+starred_at: "2025-05-16T04:13:06Z"
+domain: "education"

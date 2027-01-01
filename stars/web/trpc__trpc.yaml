@@ -1,0 +1,21 @@
+full_name: "trpc/trpc"
+owner: "trpc"
+name: "trpc"
+url: "https://github.com/trpc/trpc"
+description: "🧙‍♀️  Move Fast and Break Nothing. End-to-end typesafe APIs made easy. "
+homepage: "https://tRPC.io"
+language: "TypeScript"
+topics: ["api", "next", "nextjs", "prisma", "react", "typescript"]
+license: "MIT"
+stars: 41175
+forks: 1831
+watchers: 41175
+open_issues: 199
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-07-18T01:17:11Z"
+updated_at: "2027-01-01T05:26:56Z"
+pushed_at: "2027-01-01T00:56:12Z"
+starred_at: "2025-04-01T10:48:34Z"
+domain: "web"

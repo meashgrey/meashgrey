@@ -1,0 +1,21 @@
+full_name: "otter-sec/rctf"
+owner: "otter-sec"
+name: "rctf"
+url: "https://github.com/otter-sec/rctf"
+description: "rCTF is a platform for hosting cybersecurity capture-the-flag competitions."
+homepage: "https://rctf.osec.io/"
+language: "TypeScript"
+topics: ["ctf", "ctf-framework", "ctf-tools", "cybersecurity", "education", "security"]
+license: "Apache-2.0"
+stars: 155
+forks: 40
+watchers: 155
+open_issues: 30
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-11-02T09:51:34Z"
+updated_at: "2026-12-21T20:01:33Z"
+pushed_at: "2026-10-23T10:40:56Z"
+starred_at: "2026-08-31T17:41:24Z"
+domain: "security"

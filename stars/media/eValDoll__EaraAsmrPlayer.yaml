@@ -1,0 +1,21 @@
+full_name: "eValDoll/EaraAsmrPlayer"
+owner: "eValDoll"
+name: "EaraAsmrPlayer"
+url: "https://github.com/eValDoll/EaraAsmrPlayer"
+description: "一个专为 DLsite 音声作品设计的 Android ASMR 播放器。支持本地音声导入、播放列表管理和沉浸式聆听体验。 | An Android ASMR player designed for DLsite voice works. Supports local voice import, playlist management, and an immersive listening experience"
+homepage: ""
+language: "Kotlin"
+topics: ["android", "asmr", "asmr-app", "asmr-one", "asmr-player", "asmrplayer", "dlsite", "dlsiteplay"]
+license: null
+stars: 355
+forks: 21
+watchers: 355
+open_issues: 5
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-03-09T16:42:20Z"
+updated_at: "2027-01-01T02:18:57Z"
+pushed_at: "2026-12-30T16:32:34Z"
+starred_at: "2026-12-05T03:03:59Z"
+domain: "media"

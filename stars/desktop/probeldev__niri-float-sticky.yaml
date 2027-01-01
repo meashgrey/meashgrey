@@ -1,0 +1,21 @@
+full_name: "probeldev/niri-float-sticky"
+owner: "probeldev"
+name: "niri-float-sticky"
+url: "https://github.com/probeldev/niri-float-sticky"
+description: "A utility to make floating windows visible across all workspaces in niri — similar to \"sticky windows\" in other compositors."
+homepage: ""
+language: "Go"
+topics: ["niri"]
+license: "MIT"
+stars: 123
+forks: 9
+watchers: 123
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-04-06T15:38:45Z"
+updated_at: "2026-12-26T21:11:07Z"
+pushed_at: "2026-09-06T12:42:59Z"
+starred_at: "2026-04-15T06:08:51Z"
+domain: "desktop"

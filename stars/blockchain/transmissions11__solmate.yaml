@@ -1,0 +1,21 @@
+full_name: "transmissions11/solmate"
+owner: "transmissions11"
+name: "solmate"
+url: "https://github.com/transmissions11/solmate"
+description: "Modern, opinionated, and gas optimized building blocks for smart contract development."
+homepage: ""
+language: "Solidity"
+topics: []
+license: "NOASSERTION"
+stars: 4289
+forks: 701
+watchers: 4289
+open_issues: 130
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-07-17T20:25:46Z"
+updated_at: "2026-12-31T16:59:30Z"
+pushed_at: "2025-07-21T22:24:39Z"
+starred_at: "2025-03-18T12:24:46Z"
+domain: "blockchain"

@@ -1,0 +1,21 @@
+full_name: "akirak/flake-templates"
+owner: "akirak"
+name: "flake-templates"
+url: "https://github.com/akirak/flake-templates"
+description: "A collection of Nix flake templates for quickly adding a reproducible environment"
+homepage: "https://akirak.github.io/flake-templates/"
+language: "Nix"
+topics: ["boilerplates", "nix-flake-template"]
+license: null
+stars: 223
+forks: 24
+watchers: 223
+open_issues: 3
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2021-10-27T17:04:02Z"
+updated_at: "2026-12-28T10:55:36Z"
+pushed_at: "2026-12-30T02:54:03Z"
+starred_at: "2026-07-01T11:04:43Z"
+domain: "nix"

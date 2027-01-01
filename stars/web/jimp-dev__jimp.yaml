@@ -1,0 +1,21 @@
+full_name: "jimp-dev/jimp"
+owner: "jimp-dev"
+name: "jimp"
+url: "https://github.com/jimp-dev/jimp"
+description: "Image processing in pure JavaScript for Node.js and the browser, with zero native dependencies."
+homepage: "https://jimp-dev.github.io/jimp/"
+language: "TypeScript"
+topics: ["avif", "bmp", "browser", "crop", "gif", "image", "image-manipulation", "image-processing", "javascript", "jpeg", "nodejs", "png", "resize", "tiff", "typescript", "webp"]
+license: "MIT"
+stars: 14731
+forks: 825
+watchers: 14731
+open_issues: 17
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2014-09-13T22:53:45Z"
+updated_at: "2026-12-31T09:44:31Z"
+pushed_at: "2026-12-31T11:04:41Z"
+starred_at: "2026-11-18T06:50:08Z"
+domain: "web"

@@ -1,0 +1,21 @@
+full_name: "SnailSploit/justdastit"
+owner: "SnailSploit"
+name: "justdastit"
+url: "https://github.com/SnailSploit/justdastit"
+description: "The Burp You Can Afford — Open-source CLI DAST toolkit"
+homepage: ""
+language: "Python"
+topics: ["appsec", "bug-bounty", "dast", "offensive-security", "penetration-testing", "python", "security-tools", "vulnerability-scanner", "web-security", "xss-detection"]
+license: null
+stars: 9
+forks: 0
+watchers: 9
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-02-27T19:21:37Z"
+updated_at: "2026-12-18T07:58:46Z"
+pushed_at: "2026-05-08T16:05:35Z"
+starred_at: "2026-05-10T15:54:35Z"
+domain: "security"

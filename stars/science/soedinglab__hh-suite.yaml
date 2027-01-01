@@ -1,0 +1,21 @@
+full_name: "soedinglab/hh-suite"
+owner: "soedinglab"
+name: "hh-suite"
+url: "https://github.com/soedinglab/hh-suite"
+description: "Remote protein homology detection suite."
+homepage: "https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-019-3019-7"
+language: "C"
+topics: ["alignment", "bioinformatics", "cpp", "hh-suite", "hhblits", "hhpred", "hhsearch", "opensource", "profile-profile-search", "profile-search", "protein-structure", "sequence-search", "simd", "viterbi"]
+license: "GPL-3.0"
+stars: 632
+forks: 151
+watchers: 632
+open_issues: 175
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-05-04T12:00:48Z"
+updated_at: "2026-12-22T15:46:41Z"
+pushed_at: "2026-10-07T13:11:01Z"
+starred_at: "2026-07-16T06:15:58Z"
+domain: "science"

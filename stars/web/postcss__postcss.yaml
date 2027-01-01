@@ -1,0 +1,21 @@
+full_name: "postcss/postcss"
+owner: "postcss"
+name: "postcss"
+url: "https://github.com/postcss/postcss"
+description: "Transforming styles with JS plugins"
+homepage: "https://postcss.org"
+language: "TypeScript"
+topics: ["ast", "css", "framework", "parser", "postcss"]
+license: "MIT"
+stars: 29004
+forks: 1730
+watchers: 29004
+open_issues: 48
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2013-09-24T23:06:48Z"
+updated_at: "2026-12-31T09:51:04Z"
+pushed_at: "2026-12-31T22:53:31Z"
+starred_at: "2025-05-28T15:48:32Z"
+domain: "web"

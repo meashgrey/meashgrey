@@ -1,0 +1,21 @@
+full_name: "luzhenqian/web3-examples"
+owner: "luzhenqian"
+name: "web3-examples"
+url: "https://github.com/luzhenqian/web3-examples"
+description: "欢迎来到 Web3 世界，这里汇集了大量 Web3 示例项目和高质量学习资源。加入我们，和一百万开发者同行，一起探索并塑造未来世界的繁荣景象。立刻行动，开启您的 Web3 之旅！"
+homepage: "https://examples.web3doc.xyz"
+language: "TypeScript"
+topics: ["airdrop", "airdrop-free", "anchor", "bitcoin", "blockchain", "ethereum", "ethereum-contract", "exchange", "nextjs", "react", "rust", "smart-contracts", "solana", "solidity", "the-open-network", "ton", "truffle", "wallet", "web3"]
+license: null
+stars: 1728
+forks: 250
+watchers: 1728
+open_issues: 2
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-12-15T07:18:30Z"
+updated_at: "2026-12-31T07:54:36Z"
+pushed_at: "2026-04-08T13:40:46Z"
+starred_at: "2024-12-22T12:01:30Z"
+domain: "blockchain"

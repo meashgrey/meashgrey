@@ -1,0 +1,21 @@
+full_name: "soimort/translate-shell"
+owner: "soimort"
+name: "translate-shell"
+url: "https://github.com/soimort/translate-shell"
+description: ":speech_balloon: Command-line translator using Google Translate, Bing Translator, Yandex.Translate, etc."
+homepage: "https://www.soimort.org/translate-shell"
+language: "Awk"
+topics: []
+license: "Unlicense"
+stars: 7552
+forks: 387
+watchers: 7552
+open_issues: 118
+fork: false
+archived: false
+default_branch: "develop"
+created_at: "2013-02-03T23:05:03Z"
+updated_at: "2027-01-01T04:39:29Z"
+pushed_at: "2024-12-10T23:49:11Z"
+starred_at: "2026-02-26T09:48:10Z"
+domain: "writing"

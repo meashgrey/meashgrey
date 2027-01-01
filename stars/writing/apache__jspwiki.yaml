@@ -1,0 +1,21 @@
+full_name: "apache/jspwiki"
+owner: "apache"
+name: "jspwiki"
+url: "https://github.com/apache/jspwiki"
+description: "Apache JSPWiki is a leading open source WikiWiki engine, feature-rich and built around standard JEE components (Java, servlets, JSP)"
+homepage: "https://jspwiki.apache.org/"
+language: "Java"
+topics: ["apache", "asf", "content", "java", "jspwiki", "wiki"]
+license: "Apache-2.0"
+stars: 122
+forks: 112
+watchers: 122
+open_issues: 24
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2009-03-27T15:41:58Z"
+updated_at: "2026-12-15T14:59:51Z"
+pushed_at: "2026-12-30T06:07:31Z"
+starred_at: "2026-06-23T10:19:01Z"
+domain: "writing"

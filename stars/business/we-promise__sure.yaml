@@ -1,0 +1,21 @@
+full_name: "we-promise/sure"
+owner: "we-promise"
+name: "sure"
+url: "https://github.com/we-promise/sure"
+description: "The personal finance app for everyone (by everyone)"
+homepage: "https://sure.am"
+language: "Ruby"
+topics: []
+license: "AGPL-3.0"
+stars: 19851
+forks: 1800
+watchers: 19851
+open_issues: 1254
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-07-23T04:13:55Z"
+updated_at: "2027-01-01T02:27:10Z"
+pushed_at: "2027-01-01T05:40:04Z"
+starred_at: "2026-11-10T12:39:06Z"
+domain: "business"

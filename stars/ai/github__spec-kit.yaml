@@ -1,0 +1,21 @@
+full_name: "github/spec-kit"
+owner: "github"
+name: "spec-kit"
+url: "https://github.com/github/spec-kit"
+description: "💫 Toolkit to help you get started with SDD or any other process!"
+homepage: "https://github.github.com/spec-kit/"
+language: "Python"
+topics: ["ai", "copilot", "development", "engineering", "prd", "spec", "spec-driven"]
+license: "MIT"
+stars: 157804
+forks: 14140
+watchers: 157804
+open_issues: 260
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-08-21T22:54:31Z"
+updated_at: "2027-01-01T06:09:10Z"
+pushed_at: "2026-12-24T21:53:14Z"
+starred_at: "2025-10-14T14:31:40Z"
+domain: "ai"

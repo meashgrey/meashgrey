@@ -1,0 +1,21 @@
+full_name: "rust-unofficial/awesome-rust"
+owner: "rust-unofficial"
+name: "awesome-rust"
+url: "https://github.com/rust-unofficial/awesome-rust"
+description: "A curated list of Rust code and resources."
+homepage: ""
+language: "Rust"
+topics: ["awesome", "rust"]
+license: "CC0-1.0"
+stars: 62122
+forks: 4062
+watchers: 62122
+open_issues: 10
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2014-07-17T10:45:10Z"
+updated_at: "2027-01-01T06:06:43Z"
+pushed_at: "2026-12-31T09:33:08Z"
+starred_at: "2025-01-04T13:22:18Z"
+domain: "education"

@@ -1,0 +1,21 @@
+full_name: "napisani/procmux"
+owner: "napisani"
+name: "procmux"
+url: "https://github.com/napisani/procmux"
+description: "a TUI utility for running multiple commands in parallel in easily switchable terminals"
+homepage: ""
+language: "Python"
+topics: []
+license: "MIT"
+stars: 112
+forks: 7
+watchers: 112
+open_issues: 2
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-09-24T02:33:08Z"
+updated_at: "2026-12-19T16:01:18Z"
+pushed_at: "2025-11-23T15:52:24Z"
+starred_at: "2025-05-15T04:24:02Z"
+domain: "cli"

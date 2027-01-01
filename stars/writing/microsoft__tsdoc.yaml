@@ -1,0 +1,21 @@
+full_name: "microsoft/tsdoc"
+owner: "microsoft"
+name: "tsdoc"
+url: "https://github.com/microsoft/tsdoc"
+description: "A doc comment standard for TypeScript"
+homepage: "https://tsdoc.org/"
+language: "TypeScript"
+topics: ["comments", "doc-comments", "documentation", "jsdoc", "markdown", "parser", "rushstack", "specification", "syntax", "typescript"]
+license: "MIT"
+stars: 4980
+forks: 174
+watchers: 4980
+open_issues: 168
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2018-03-01T00:16:52Z"
+updated_at: "2026-12-30T19:49:46Z"
+pushed_at: "2026-11-20T00:24:18Z"
+starred_at: "2025-05-26T09:22:31Z"
+domain: "writing"

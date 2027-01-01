@@ -1,0 +1,21 @@
+full_name: "cetz-package/cetz"
+owner: "cetz-package"
+name: "cetz"
+url: "https://github.com/cetz-package/cetz"
+description: "CeTZ: ein Typst Zeichenpaket - A library for drawing stuff with Typst."
+homepage: "https://cetz-package.github.io"
+language: "Typst"
+topics: ["cetz", "typst", "typst-canvas"]
+license: "LGPL-3.0"
+stars: 1911
+forks: 85
+watchers: 1911
+open_issues: 79
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2023-04-15T21:19:07Z"
+updated_at: "2026-12-30T17:19:44Z"
+pushed_at: "2026-11-28T11:46:58Z"
+starred_at: "2025-10-28T14:07:41Z"
+domain: "graphics"

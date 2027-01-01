@@ -1,0 +1,21 @@
+full_name: "SPlayer-Dev/SPlayer"
+owner: "SPlayer-Dev"
+name: "SPlayer"
+url: "https://github.com/SPlayer-Dev/SPlayer"
+description: "🎵 A cross-platform music player with Jellyfin / Navidrome / Emby media server support, word-by-word lyrics, desktop & taskbar lyrics, cloud music drive, local library management, audio spectrum visualization and mobile-friendly UI. 简约的跨平台音乐播放器，支持逐字歌词、桌面歌词、任务栏歌词、云盘音乐、本地音乐管理及流媒体播放"
+homepage: "http://splayer.imsyy.top/"
+language: "TypeScript"
+topics: ["cross-platform", "emby", "javascript", "jellyfin", "media-server", "music", "music-library", "music-player", "musicplayer", "navidrome", "opensubsonic", "pinia", "splayer", "streaming", "vite", "vue", "vue3"]
+license: "AGPL-3.0"
+stars: 7322
+forks: 1185
+watchers: 7322
+open_issues: 7
+fork: false
+archived: true
+default_branch: "dev"
+created_at: "2023-01-06T15:05:33Z"
+updated_at: "2026-12-31T14:57:13Z"
+pushed_at: "2026-06-10T03:56:42Z"
+starred_at: "2026-04-15T06:23:05Z"
+domain: "media"

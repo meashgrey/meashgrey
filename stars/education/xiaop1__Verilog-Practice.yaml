@@ -1,0 +1,21 @@
+full_name: "xiaop1/Verilog-Practice"
+owner: "xiaop1"
+name: "Verilog-Practice"
+url: "https://github.com/xiaop1/Verilog-Practice"
+description: "HDLBits website practices & solutions"
+homepage: ""
+language: "Verilog"
+topics: ["hdlbits", "practice", "verilog"]
+license: null
+stars: 824
+forks: 183
+watchers: 824
+open_issues: 0
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-02-28T06:29:50Z"
+updated_at: "2026-12-03T08:40:26Z"
+pushed_at: "2023-12-27T10:54:18Z"
+starred_at: "2026-01-03T15:09:19Z"
+domain: "education"

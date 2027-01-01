@@ -1,0 +1,21 @@
+full_name: "primefaces/primeflex"
+owner: "primefaces"
+name: "primeflex"
+url: "https://github.com/primefaces/primeflex"
+description: "PrimeFlex is a lightweight responsive CSS utility library to accompany Prime UI libraries and static webpages as well"
+homepage: "https://www.primefaces.org/primeflex"
+language: "JavaScript"
+topics: ["css", "utilities"]
+license: "MIT"
+stars: 658
+forks: 192
+watchers: 658
+open_issues: 86
+fork: false
+archived: true
+default_branch: "master"
+created_at: "2018-09-01T08:53:42Z"
+updated_at: "2026-12-30T04:03:05Z"
+pushed_at: "2025-02-15T21:06:21Z"
+starred_at: "2025-04-09T03:35:22Z"
+domain: "devtools"

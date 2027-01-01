@@ -1,0 +1,21 @@
+full_name: "pacocoursey/next-themes"
+owner: "pacocoursey"
+name: "next-themes"
+url: "https://github.com/pacocoursey/next-themes"
+description: "Perfect Next.js dark mode in 2 lines of code. Support System preference and any other theme with no flashing"
+homepage: "https://next-themes-example.vercel.app/"
+language: "TypeScript"
+topics: ["dark-mode", "dark-theme", "nextjs", "react", "themes"]
+license: "MIT"
+stars: 6363
+forks: 258
+watchers: 6363
+open_issues: 77
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-10-10T05:32:52Z"
+updated_at: "2026-12-31T06:15:51Z"
+pushed_at: "2026-02-25T05:25:42Z"
+starred_at: "2025-06-22T00:34:02Z"
+domain: "web"

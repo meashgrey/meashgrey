@@ -1,0 +1,21 @@
+full_name: "sgl-project/sglang"
+owner: "sgl-project"
+name: "sglang"
+url: "https://github.com/sgl-project/sglang"
+description: "SGLang is a high-performance serving framework for large language models and multimodal models."
+homepage: "https://sglang.io"
+language: "Python"
+topics: ["attention", "blackwell", "cuda", "deepseek", "diffusion", "glm", "gpt-oss", "inference", "llama", "llm", "minimax", "moe", "qwen", "qwen-image", "reinforcement-learning", "transformer", "vlm", "wan"]
+license: "Apache-2.0"
+stars: 40357
+forks: 12218
+watchers: 40357
+open_issues: 10040
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-01-08T04:15:52Z"
+updated_at: "2027-01-01T05:21:29Z"
+pushed_at: "2027-01-01T06:07:22Z"
+starred_at: "2026-11-08T13:41:01Z"
+domain: "ai"

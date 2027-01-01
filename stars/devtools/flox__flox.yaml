@@ -1,0 +1,21 @@
+full_name: "flox/flox"
+owner: "flox"
+name: "flox"
+url: "https://github.com/flox/flox"
+description: "The Deterministic Foundation for your SDLC"
+homepage: "https://flox.dev"
+language: "Rust"
+topics: ["developer-tools", "development-environment", "nix", "package-manager", "production", "rust", "virtual-environments"]
+license: "GPL-2.0"
+stars: 4243
+forks: 149
+watchers: 4243
+open_issues: 491
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-12-22T15:52:43Z"
+updated_at: "2026-12-31T22:18:11Z"
+pushed_at: "2026-12-31T17:10:16Z"
+starred_at: "2026-12-23T14:49:17Z"
+domain: "devtools"

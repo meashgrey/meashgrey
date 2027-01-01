@@ -1,0 +1,21 @@
+full_name: "marcharper/python-ternary"
+owner: "marcharper"
+name: "python-ternary"
+url: "https://github.com/marcharper/python-ternary"
+description: ":small_red_triangle: Ternary plotting library for python with matplotlib"
+homepage: ""
+language: "Python"
+topics: ["python", "ternary-plots"]
+license: "MIT"
+stars: 775
+forks: 156
+watchers: 775
+open_issues: 39
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2012-08-07T23:48:55Z"
+updated_at: "2026-11-19T18:49:21Z"
+pushed_at: "2024-06-12T05:36:27Z"
+starred_at: "2026-04-16T03:28:02Z"
+domain: "data-science"

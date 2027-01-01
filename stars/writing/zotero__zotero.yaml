@@ -1,0 +1,21 @@
+full_name: "zotero/zotero"
+owner: "zotero"
+name: "zotero"
+url: "https://github.com/zotero/zotero"
+description: "Zotero is a free, easy-to-use tool to help you collect, organize, annotate, cite, and share your research sources."
+homepage: "https://www.zotero.org"
+language: "JavaScript"
+topics: []
+license: "NOASSERTION"
+stars: 16373
+forks: 1236
+watchers: 16373
+open_issues: 1646
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2011-10-27T07:46:48Z"
+updated_at: "2027-01-01T03:26:38Z"
+pushed_at: "2026-12-30T18:03:50Z"
+starred_at: "2024-01-22T03:07:20Z"
+domain: "writing"

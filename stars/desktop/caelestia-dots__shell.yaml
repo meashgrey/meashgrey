@@ -1,0 +1,21 @@
+full_name: "caelestia-dots/shell"
+owner: "caelestia-dots"
+name: "shell"
+url: "https://github.com/caelestia-dots/shell"
+description: "A fluid, morphing shell for your Linux desktop"
+homepage: "https://caelestiashell.com"
+language: "QML"
+topics: ["caelestia", "dotfiles", "hyprland", "hyprland-rice", "linux", "qt6", "quickshell", "rice", "wayland"]
+license: "GPL-3.0"
+stars: 13960
+forks: 1090
+watchers: 13960
+open_issues: 359
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-01-11T03:33:44Z"
+updated_at: "2026-12-31T23:37:59Z"
+pushed_at: "2026-12-31T06:48:44Z"
+starred_at: "2025-10-05T11:21:13Z"
+domain: "desktop"

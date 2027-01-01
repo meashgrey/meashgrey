@@ -1,0 +1,21 @@
+full_name: "omicverse/omicverse"
+owner: "omicverse"
+name: "omicverse"
+url: "https://github.com/omicverse/omicverse"
+description: "A python library for multi omics included bulk, single cell and spatial RNA-seq analysis."
+homepage: "https://omicverse.readthedocs.io/en/latest/"
+language: "Python"
+topics: ["bioinformatics", "bulk-rna-seq", "omics", "single-cell"]
+license: "GPL-3.0"
+stars: 1396
+forks: 155
+watchers: 1396
+open_issues: 24
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2021-03-22T15:43:03Z"
+updated_at: "2026-12-31T20:04:54Z"
+pushed_at: "2026-12-26T15:59:55Z"
+starred_at: "2026-11-10T06:44:41Z"
+domain: "science"

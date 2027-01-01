@@ -1,0 +1,21 @@
+full_name: "danielmiessler/Fabric"
+owner: "danielmiessler"
+name: "Fabric"
+url: "https://github.com/danielmiessler/Fabric"
+description: "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere."
+homepage: "https://danielmiessler.com/p/fabric-origin-story"
+language: "Go"
+topics: ["ai", "augmentation", "flourishing", "life", "work"]
+license: "MIT"
+stars: 45052
+forks: 4479
+watchers: 45052
+open_issues: 38
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-01-03T23:18:31Z"
+updated_at: "2027-01-01T03:44:49Z"
+pushed_at: "2026-12-29T07:31:21Z"
+starred_at: "2026-01-01T15:05:20Z"
+domain: "ai"

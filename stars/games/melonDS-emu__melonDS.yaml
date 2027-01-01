@@ -1,0 +1,21 @@
+full_name: "melonDS-emu/melonDS"
+owner: "melonDS-emu"
+name: "melonDS"
+url: "https://github.com/melonDS-emu/melonDS"
+description: "DS emulator, sorta"
+homepage: "https://melonds.kuribo64.net"
+language: "C++"
+topics: ["dsi", "emulator", "nds"]
+license: "GPL-3.0"
+stars: 5345
+forks: 1026
+watchers: 5345
+open_issues: 1099
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2016-05-16T01:34:13Z"
+updated_at: "2026-12-31T18:31:21Z"
+pushed_at: "2026-12-10T15:34:22Z"
+starred_at: "2026-08-31T13:16:54Z"
+domain: "games"

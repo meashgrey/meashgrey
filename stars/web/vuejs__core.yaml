@@ -1,0 +1,21 @@
+full_name: "vuejs/core"
+owner: "vuejs"
+name: "core"
+url: "https://github.com/vuejs/core"
+description: "🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web."
+homepage: "https://vuejs.org/"
+language: "TypeScript"
+topics: []
+license: "MIT"
+stars: 55646
+forks: 9363
+watchers: 55646
+open_issues: 979
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2018-06-12T13:49:36Z"
+updated_at: "2027-01-01T06:01:25Z"
+pushed_at: "2027-01-01T06:03:02Z"
+starred_at: "2024-11-15T03:10:01Z"
+domain: "web"

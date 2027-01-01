@@ -1,0 +1,21 @@
+full_name: "dwisiswant0/crlfuzz"
+owner: "dwisiswant0"
+name: "crlfuzz"
+url: "https://github.com/dwisiswant0/crlfuzz"
+description: "A fast tool to scan CRLF vulnerability written in Go"
+homepage: ""
+language: "Go"
+topics: ["crlf-injection", "go", "golang", "vulnerability-scanner", "vulnerability-scanning"]
+license: "MIT"
+stars: 1584
+forks: 144
+watchers: 1584
+open_issues: 4
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-08-12T22:47:35Z"
+updated_at: "2026-12-29T20:58:46Z"
+pushed_at: "2026-12-30T12:31:45Z"
+starred_at: "2026-05-24T18:10:43Z"
+domain: "security"

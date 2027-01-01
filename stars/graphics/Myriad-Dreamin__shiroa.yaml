@@ -1,0 +1,21 @@
+full_name: "Myriad-Dreamin/shiroa"
+owner: "Myriad-Dreamin"
+name: "shiroa"
+url: "https://github.com/Myriad-Dreamin/shiroa"
+description: "shiroa is a simple tool for creating modern online books in pure typst."
+homepage: "https://myriad-dreamin.github.io/shiroa/"
+language: "Typst"
+topics: ["cli", "typst"]
+license: "Apache-2.0"
+stars: 679
+forks: 32
+watchers: 679
+open_issues: 25
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-05-06T10:19:14Z"
+updated_at: "2026-12-26T01:25:40Z"
+pushed_at: "2026-10-08T08:03:48Z"
+starred_at: "2024-12-19T01:43:35Z"
+domain: "graphics"

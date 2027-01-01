@@ -1,0 +1,21 @@
+full_name: "FredKSchott/snowpack"
+owner: "FredKSchott"
+name: "snowpack"
+url: "https://github.com/FredKSchott/snowpack"
+description: "ESM-powered frontend build tool. Instant, lightweight, unbundled development. ✌️"
+homepage: "https://www.snowpack.dev"
+language: "JavaScript"
+topics: []
+license: "MIT"
+stars: 19243
+forks: 891
+watchers: 19243
+open_issues: 384
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-02-26T15:45:38Z"
+updated_at: "2026-12-30T22:38:50Z"
+pushed_at: "2023-03-05T16:10:07Z"
+starred_at: "2025-04-21T06:04:40Z"
+domain: "web"

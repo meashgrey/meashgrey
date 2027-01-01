@@ -1,0 +1,21 @@
+full_name: "romkatv/powerlevel10k"
+owner: "romkatv"
+name: "powerlevel10k"
+url: "https://github.com/romkatv/powerlevel10k"
+description: "A Zsh theme"
+homepage: ""
+language: "Shell"
+topics: ["zsh"]
+license: "MIT"
+stars: 55485
+forks: 2447
+watchers: 55485
+open_issues: 156
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-02-24T19:09:45Z"
+updated_at: "2027-01-01T06:07:34Z"
+pushed_at: "2026-12-31T13:02:03Z"
+starred_at: "2024-08-29T12:11:49Z"
+domain: "cli"

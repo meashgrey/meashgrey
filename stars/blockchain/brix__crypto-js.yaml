@@ -1,0 +1,21 @@
+full_name: "brix/crypto-js"
+owner: "brix"
+name: "crypto-js"
+url: "https://github.com/brix/crypto-js"
+description: "JavaScript library of crypto standards."
+homepage: ""
+language: "JavaScript"
+topics: []
+license: "NOASSERTION"
+stars: 16389
+forks: 2483
+watchers: 16389
+open_issues: 280
+fork: false
+archived: false
+default_branch: "develop"
+created_at: "2013-04-08T20:16:40Z"
+updated_at: "2026-12-31T16:09:38Z"
+pushed_at: "2024-08-09T08:16:59Z"
+starred_at: "2025-04-27T13:13:54Z"
+domain: "blockchain"

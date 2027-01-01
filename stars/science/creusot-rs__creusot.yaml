@@ -1,0 +1,21 @@
+full_name: "creusot-rs/creusot"
+owner: "creusot-rs"
+name: "creusot"
+url: "https://github.com/creusot-rs/creusot"
+description: "Creusot helps you prove your Rust code is correct."
+homepage: "https://creusot.rs"
+language: "Rust"
+topics: ["contracts", "deductive-reasoning", "formal-methods", "formal-verification", "proof", "rust", "rust-lang", "verification", "why3"]
+license: "LGPL-2.1"
+stars: 2046
+forks: 114
+watchers: 2046
+open_issues: 123
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2021-01-25T15:49:30Z"
+updated_at: "2026-12-31T00:20:08Z"
+pushed_at: "2026-12-31T02:44:42Z"
+starred_at: "2026-02-16T05:11:35Z"
+domain: "science"

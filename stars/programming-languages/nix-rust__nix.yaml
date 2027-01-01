@@ -1,0 +1,21 @@
+full_name: "nix-rust/nix"
+owner: "nix-rust"
+name: "nix"
+url: "https://github.com/nix-rust/nix"
+description: "Rust friendly bindings to *nix APIs"
+homepage: ""
+language: "Rust"
+topics: ["libc", "rust", "rust-bindings", "unix"]
+license: "MIT"
+stars: 3114
+forks: 813
+watchers: 3114
+open_issues: 403
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-08-07T20:03:36Z"
+updated_at: "2026-12-26T23:07:19Z"
+pushed_at: "2026-11-17T01:22:51Z"
+starred_at: "2025-03-29T12:45:56Z"
+domain: "programming-languages"

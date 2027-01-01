@@ -1,0 +1,21 @@
+full_name: "odoo/odoo"
+owner: "odoo"
+name: "odoo"
+url: "https://github.com/odoo/odoo"
+description: "Odoo. Open Source Apps To Grow Your Business."
+homepage: "https://www.odoo.com"
+language: "Python"
+topics: ["apps", "business", "erp", "management", "odoo", "odoo-apps", "python"]
+license: "NOASSERTION"
+stars: 56796
+forks: 34653
+watchers: 56796
+open_issues: 11908
+fork: false
+archived: false
+default_branch: "20.0"
+created_at: "2014-05-13T15:38:58Z"
+updated_at: "2027-01-01T02:22:56Z"
+pushed_at: "2027-01-01T05:06:48Z"
+starred_at: "2025-07-09T11:13:13Z"
+domain: "business"

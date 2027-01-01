@@ -1,0 +1,21 @@
+full_name: "OpenZeppelin/openzeppelin-contracts"
+owner: "OpenZeppelin"
+name: "openzeppelin-contracts"
+url: "https://github.com/OpenZeppelin/openzeppelin-contracts"
+description: "OpenZeppelin Contracts is a library for secure smart contract development."
+homepage: "https://openzeppelin.com/contracts"
+language: "Solidity"
+topics: ["ethereum", "evm", "security", "smart-contracts", "solidity"]
+license: "MIT"
+stars: 27401
+forks: 12434
+watchers: 27401
+open_issues: 385
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2016-08-01T20:54:54Z"
+updated_at: "2027-01-01T04:58:33Z"
+pushed_at: "2027-01-01T01:04:40Z"
+starred_at: "2025-02-24T07:24:52Z"
+domain: "blockchain"

@@ -1,0 +1,21 @@
+full_name: "supercollider/supercollider"
+owner: "supercollider"
+name: "supercollider"
+url: "https://github.com/supercollider/supercollider"
+description: "An audio server, programming language, and IDE for sound synthesis and algorithmic composition."
+homepage: "http://supercollider.github.io"
+language: "C++"
+topics: ["algorithmic-composition", "audio", "c-plus-plus", "computer-music", "electronic-music", "hacktoberfest", "livecoding", "music", "programming-language", "sclang", "scsynth", "sonification", "sound", "supercollider", "synthesis"]
+license: "GPL-3.0"
+stars: 6920
+forks: 865
+watchers: 6920
+open_issues: 1141
+fork: false
+archived: false
+default_branch: "develop"
+created_at: "2012-05-04T19:24:51Z"
+updated_at: "2026-12-31T22:15:26Z"
+pushed_at: "2026-12-29T23:27:30Z"
+starred_at: "2024-12-12T13:15:55Z"
+domain: "media"

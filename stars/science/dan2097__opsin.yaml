@@ -1,0 +1,21 @@
+full_name: "dan2097/opsin"
+owner: "dan2097"
+name: "opsin"
+url: "https://github.com/dan2097/opsin"
+description: "Open Parser for Systematic IUPAC Nomenclature. Chemical name to structure conversion"
+homepage: "https://opsin.ch.cam.ac.uk"
+language: "Java"
+topics: []
+license: "MIT"
+stars: 250
+forks: 49
+watchers: 250
+open_issues: 112
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-04-05T15:41:07Z"
+updated_at: "2026-12-31T09:41:24Z"
+pushed_at: "2026-12-31T18:30:17Z"
+starred_at: "2025-10-26T12:23:36Z"
+domain: "science"

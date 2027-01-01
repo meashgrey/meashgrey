@@ -1,0 +1,21 @@
+full_name: "prisma/prisma1"
+owner: "prisma"
+name: "prisma1"
+url: "https://github.com/prisma/prisma1"
+description: "💾 Database Tools incl. ORM, Migrations and Admin UI (Postgres, MySQL & MongoDB) [deprecated]"
+homepage: "https://v1.prisma.io/docs/"
+language: "Scala"
+topics: ["dao", "database", "datamapper", "graphql", "orm", "prisma1", "serverless"]
+license: "Apache-2.0"
+stars: 16353
+forks: 835
+watchers: 16353
+open_issues: 2
+fork: false
+archived: true
+default_branch: "master"
+created_at: "2016-09-25T12:54:40Z"
+updated_at: "2026-12-31T16:04:31Z"
+pushed_at: "2022-09-01T18:57:41Z"
+starred_at: "2025-05-28T17:57:21Z"
+domain: "databases"

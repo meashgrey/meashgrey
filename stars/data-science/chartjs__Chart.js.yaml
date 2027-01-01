@@ -1,0 +1,21 @@
+full_name: "chartjs/Chart.js"
+owner: "chartjs"
+name: "Chart.js"
+url: "https://github.com/chartjs/Chart.js"
+description: "Simple HTML5 Charts using the <canvas> tag"
+homepage: "https://www.chartjs.org/"
+language: "JavaScript"
+topics: ["canvas", "chart", "graph", "html5", "html5-charts", "javascript"]
+license: "MIT"
+stars: 67936
+forks: 12123
+watchers: 67936
+open_issues: 566
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2013-03-17T23:56:36Z"
+updated_at: "2027-01-01T01:43:39Z"
+pushed_at: "2026-12-31T22:30:12Z"
+starred_at: "2025-07-04T07:14:59Z"
+domain: "data-science"

@@ -1,0 +1,21 @@
+full_name: "unocss/unocss"
+owner: "unocss"
+name: "unocss"
+url: "https://github.com/unocss/unocss"
+description: "The instant on-demand atomic CSS engine."
+homepage: "https://unocss.dev"
+language: "TypeScript"
+topics: ["atomic-css", "engine", "unocss", "vite-plugin", "windicss"]
+license: "NOASSERTION"
+stars: 18991
+forks: 1055
+watchers: 18991
+open_issues: 100
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-09-30T17:06:46Z"
+updated_at: "2026-12-31T06:52:23Z"
+pushed_at: "2026-12-31T08:58:17Z"
+starred_at: "2025-04-02T08:07:17Z"
+domain: "web"

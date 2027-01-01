@@ -1,0 +1,21 @@
+full_name: "oripa/oripa"
+owner: "oripa"
+name: "oripa"
+url: "https://github.com/oripa/oripa"
+description: "ORIPA is a drawing software dedicated to designing the crease patterns of origami. The unique feature of ORIPA is calculation of the folded shape from the pattern."
+homepage: ""
+language: "Java"
+topics: []
+license: "GPL-3.0"
+stars: 348
+forks: 50
+watchers: 348
+open_issues: 16
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2013-10-08T03:20:22Z"
+updated_at: "2026-12-30T03:40:58Z"
+pushed_at: "2026-12-31T15:20:58Z"
+starred_at: "2026-01-11T10:57:47Z"
+domain: "science"

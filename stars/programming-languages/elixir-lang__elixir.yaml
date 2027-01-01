@@ -1,0 +1,21 @@
+full_name: "elixir-lang/elixir"
+owner: "elixir-lang"
+name: "elixir"
+url: "https://github.com/elixir-lang/elixir"
+description: "Simple from zero to scale"
+homepage: "https://elixir-lang.org/"
+language: "Elixir"
+topics: []
+license: "Apache-2.0"
+stars: 26836
+forks: 3568
+watchers: 26836
+open_issues: 24
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2011-01-09T08:43:57Z"
+updated_at: "2027-01-01T03:35:42Z"
+pushed_at: "2026-12-31T14:14:40Z"
+starred_at: "2025-05-11T03:33:39Z"
+domain: "programming-languages"

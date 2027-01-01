@@ -1,0 +1,21 @@
+full_name: "metasequoiaime/msime"
+owner: "metasequoiaime"
+name: "msime"
+url: "https://github.com/metasequoiaime/msime"
+description: "下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。"
+homepage: "https://msime.app/"
+language: "Rust"
+topics: ["android", "chinese", "cpp", "harmonyos", "ime", "input-method", "inputmethodkit", "ios", "linux", "macos", "pinyin", "rust", "windows"]
+license: "GPL-3.0"
+stars: 1757
+forks: 156
+watchers: 1757
+open_issues: 209
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-09-02T23:44:10Z"
+updated_at: "2026-12-31T21:19:45Z"
+pushed_at: "2026-12-31T15:48:08Z"
+starred_at: "2026-10-27T05:41:03Z"
+domain: "mobile"

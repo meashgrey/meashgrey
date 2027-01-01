@@ -1,0 +1,21 @@
+full_name: "react-navigation/react-navigation"
+owner: "react-navigation"
+name: "react-navigation"
+url: "https://github.com/react-navigation/react-navigation"
+description: "Routing and navigation for React Native and Web apps"
+homepage: "https://reactnavigation.org"
+language: "TypeScript"
+topics: ["navigation", "react", "react-native", "react-navigation"]
+license: null
+stars: 24550
+forks: 5146
+watchers: 24550
+open_issues: 172
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2017-01-26T19:51:40Z"
+updated_at: "2026-12-31T17:30:54Z"
+pushed_at: "2026-12-25T01:18:01Z"
+starred_at: "2024-09-17T05:30:50Z"
+domain: "web"

@@ -1,0 +1,21 @@
+full_name: "starkware-libs/cairo"
+owner: "starkware-libs"
+name: "cairo"
+url: "https://github.com/starkware-libs/cairo"
+description: "Cairo is the first Turing-complete language for creating provable programs for general computation."
+homepage: ""
+language: "Rust"
+topics: ["cairo", "computational-integrity", "starknet", "zero-knowledge-proofs", "zkp"]
+license: "Apache-2.0"
+stars: 1929
+forks: 808
+watchers: 1929
+open_issues: 195
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-05-19T12:19:24Z"
+updated_at: "2026-12-31T06:05:35Z"
+pushed_at: "2027-01-01T04:01:35Z"
+starred_at: "2025-01-03T04:40:30Z"
+domain: "science"

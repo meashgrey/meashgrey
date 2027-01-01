@@ -1,0 +1,21 @@
+full_name: "DIYgod/RSSHub"
+owner: "DIYgod"
+name: "RSSHub"
+url: "https://github.com/DIYgod/RSSHub"
+description: "🧡 Everything is RSSible"
+homepage: "https://docs.rsshub.app"
+language: "TypeScript"
+topics: ["bilibili", "douban", "dribbble", "instagram", "lofter", "magpie-plugin", "pixiv", "rss", "rsshub", "spotify", "telegram", "tiktok", "twitter", "v2ex", "wechat", "weibo", "ximalaya", "youtube", "zhihu"]
+license: "AGPL-3.0"
+stars: 47901
+forks: 10332
+watchers: 47901
+open_issues: 16
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-04-02T14:43:21Z"
+updated_at: "2027-01-01T06:08:10Z"
+pushed_at: "2027-01-01T04:27:15Z"
+starred_at: "2024-10-26T05:25:12Z"
+domain: "writing"

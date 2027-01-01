@@ -1,0 +1,21 @@
+full_name: "maurosoria/dirsearch"
+owner: "maurosoria"
+name: "dirsearch"
+url: "https://github.com/maurosoria/dirsearch"
+description: "Web path scanner"
+homepage: ""
+language: "Python"
+topics: ["appsec", "brute", "bug-bounty", "bugbounty", "dirsearch", "enumeration", "fuzzer", "fuzzing", "hacking", "hacking-tool", "infosec", "penetration-testing", "pentest-tool", "pentesting", "python", "red-teaming", "redteam", "scanner", "security", "wordlist"]
+license: null
+stars: 15206
+forks: 2472
+watchers: 15206
+open_issues: 44
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2013-04-30T15:57:40Z"
+updated_at: "2027-01-01T05:59:32Z"
+pushed_at: "2026-12-28T14:09:29Z"
+starred_at: "2025-12-24T16:53:15Z"
+domain: "security"

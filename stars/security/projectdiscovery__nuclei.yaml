@@ -1,0 +1,21 @@
+full_name: "projectdiscovery/nuclei"
+owner: "projectdiscovery"
+name: "nuclei"
+url: "https://github.com/projectdiscovery/nuclei"
+description: "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations."
+homepage: "https://docs.projectdiscovery.io/tools/nuclei"
+language: "Go"
+topics: ["attack-surface", "cve-scanner", "dast", "hacktoberfest", "nuclei-engine", "security", "security-scanner", "subdomain-takeover", "vulnerability-assessment", "vulnerability-detection", "vulnerability-scanner"]
+license: "MIT"
+stars: 34175
+forks: 4142
+watchers: 34175
+open_issues: 126
+fork: false
+archived: false
+default_branch: "dev"
+created_at: "2020-04-03T18:47:11Z"
+updated_at: "2027-01-01T00:40:45Z"
+pushed_at: "2027-01-01T06:01:19Z"
+starred_at: "2026-01-04T06:18:17Z"
+domain: "security"

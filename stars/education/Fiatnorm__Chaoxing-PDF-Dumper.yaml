@@ -1,0 +1,21 @@
+full_name: "Fiatnorm/Chaoxing-PDF-Dumper"
+owner: "Fiatnorm"
+name: "Chaoxing-PDF-Dumper"
+url: "https://github.com/Fiatnorm/Chaoxing-PDF-Dumper"
+description: "超星学习通 / Chaoxing 课程页 PDF 课件扫描与下载 userscript"
+homepage: "https://scriptcat.org/zh-CN/script-show-page/6451"
+language: "JavaScript"
+topics: ["chaoxing-downloader", "tampermonkey", "userscripts"]
+license: "MIT"
+stars: 7
+forks: 0
+watchers: 7
+open_issues: 1
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-05-30T06:50:22Z"
+updated_at: "2026-12-31T09:05:15Z"
+pushed_at: "2026-05-30T12:42:35Z"
+starred_at: "2026-06-10T11:25:40Z"
+domain: "education"

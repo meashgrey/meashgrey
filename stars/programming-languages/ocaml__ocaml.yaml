@@ -1,0 +1,21 @@
+full_name: "ocaml/ocaml"
+owner: "ocaml"
+name: "ocaml"
+url: "https://github.com/ocaml/ocaml"
+description: "The core OCaml system: compilers, runtime system, base libraries"
+homepage: "https://ocaml.org"
+language: "OCaml"
+topics: ["compiler", "functional-language", "ocaml"]
+license: "NOASSERTION"
+stars: 6697
+forks: 1344
+watchers: 6697
+open_issues: 792
+fork: false
+archived: false
+default_branch: "trunk"
+created_at: "2012-11-20T22:18:22Z"
+updated_at: "2027-01-01T00:51:12Z"
+pushed_at: "2026-12-31T09:54:19Z"
+starred_at: "2025-05-13T03:56:44Z"
+domain: "programming-languages"

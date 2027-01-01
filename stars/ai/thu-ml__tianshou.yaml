@@ -1,0 +1,21 @@
+full_name: "thu-ml/tianshou"
+owner: "thu-ml"
+name: "tianshou"
+url: "https://github.com/thu-ml/tianshou"
+description: "An elegant PyTorch deep reinforcement learning library."
+homepage: "https://tianshou.org"
+language: "Python"
+topics: ["a2c", "atari", "bcq", "cql", "ddpg", "double-dqn", "dqn", "drl", "imitation-learning", "mujoco", "npg", "policy-gradient", "ppo", "pytorch", "rl", "sac", "td3", "transferlab", "trpo"]
+license: "MIT"
+stars: 11143
+forks: 1404
+watchers: 11143
+open_issues: 162
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2018-04-16T22:47:38Z"
+updated_at: "2027-01-01T06:09:14Z"
+pushed_at: "2026-12-23T17:21:23Z"
+starred_at: "2026-01-18T12:29:33Z"
+domain: "ai"

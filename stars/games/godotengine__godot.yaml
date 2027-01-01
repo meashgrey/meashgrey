@@ -1,0 +1,21 @@
+full_name: "godotengine/godot"
+owner: "godotengine"
+name: "godot"
+url: "https://github.com/godotengine/godot"
+description: "Godot Engine – Multi-platform 2D and 3D game engine"
+homepage: "https://godotengine.org"
+language: "C++"
+topics: ["game-development", "game-engine", "gamedev", "godot", "godotengine", "multi-platform", "open-source"]
+license: "MIT"
+stars: 123363
+forks: 28240
+watchers: 123363
+open_issues: 19482
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-01-04T16:05:36Z"
+updated_at: "2027-01-01T05:56:14Z"
+pushed_at: "2026-12-27T14:14:55Z"
+starred_at: "2025-02-16T13:36:00Z"
+domain: "games"

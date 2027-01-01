@@ -1,0 +1,21 @@
+full_name: "librefind/librefind"
+owner: "librefind"
+name: "librefind"
+url: "https://github.com/librefind/librefind"
+description: "Discover and replace proprietary apps with FOSS alternatives"
+homepage: "librefind.net"
+language: "Kotlin"
+topics: ["android-application", "degoogle-your-life", "finder", "foss", "kotlin", "libre", "open-source", "replace-proprietary-apps"]
+license: "GPL-3.0"
+stars: 850
+forks: 21
+watchers: 850
+open_issues: 5
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-01-07T12:13:40Z"
+updated_at: "2026-12-30T22:07:41Z"
+pushed_at: "2026-12-30T18:01:27Z"
+starred_at: "2026-10-29T01:30:08Z"
+domain: "mobile"

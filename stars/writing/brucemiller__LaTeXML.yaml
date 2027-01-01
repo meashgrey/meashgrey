@@ -1,0 +1,21 @@
+full_name: "brucemiller/LaTeXML"
+owner: "brucemiller"
+name: "LaTeXML"
+url: "https://github.com/brucemiller/LaTeXML"
+description: "LaTeXML: a TeX and LaTeX to XML/HTML/ePub/MathML translator."
+homepage: "http://dlmf.nist.gov/LaTeXML/"
+language: "Perl"
+topics: []
+license: "NOASSERTION"
+stars: 1336
+forks: 164
+watchers: 1336
+open_issues: 363
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2013-10-22T05:38:14Z"
+updated_at: "2026-12-27T05:15:30Z"
+pushed_at: "2026-09-20T17:48:56Z"
+starred_at: "2026-07-24T12:41:11Z"
+domain: "writing"

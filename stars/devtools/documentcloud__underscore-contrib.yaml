@@ -1,0 +1,21 @@
+full_name: "documentcloud/underscore-contrib"
+owner: "documentcloud"
+name: "underscore-contrib"
+url: "https://github.com/documentcloud/underscore-contrib"
+description: "The brass buckles on Underscore's utility belt"
+homepage: ""
+language: "JavaScript"
+topics: []
+license: "MIT"
+stars: 622
+forks: 115
+watchers: 622
+open_issues: 47
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2013-04-17T16:24:16Z"
+updated_at: "2026-10-18T19:09:41Z"
+pushed_at: "2026-12-14T17:33:41Z"
+starred_at: "2025-07-10T16:43:54Z"
+domain: "devtools"

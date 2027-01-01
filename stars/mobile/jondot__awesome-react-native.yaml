@@ -1,0 +1,21 @@
+full_name: "jondot/awesome-react-native"
+owner: "jondot"
+name: "awesome-react-native"
+url: "https://github.com/jondot/awesome-react-native"
+description: "Awesome React Native components, news, tools, and learning material!"
+homepage: "http://www.awesome-react-native.com"
+language: null
+topics: ["awesome-list", "mobile", "react", "react-native"]
+license: null
+stars: 35716
+forks: 4076
+watchers: 35716
+open_issues: 81
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-03-26T19:58:06Z"
+updated_at: "2027-01-01T00:29:40Z"
+pushed_at: "2026-08-26T14:11:18Z"
+starred_at: "2024-09-15T06:54:55Z"
+domain: "mobile"

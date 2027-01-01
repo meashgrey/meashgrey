@@ -1,0 +1,21 @@
+full_name: "microsoft/edit"
+owner: "microsoft"
+name: "edit"
+url: "https://github.com/microsoft/edit"
+description: "We all edit."
+homepage: ""
+language: "Rust"
+topics: ["editor", "rust", "terminal", "text-editor"]
+license: "MIT"
+stars: 15005
+forks: 785
+watchers: 15005
+open_issues: 180
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-03-21T18:58:21Z"
+updated_at: "2027-01-01T05:35:54Z"
+pushed_at: "2026-12-26T09:31:59Z"
+starred_at: "2025-05-26T00:58:35Z"
+domain: "editors"

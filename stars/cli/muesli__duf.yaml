@@ -1,0 +1,21 @@
+full_name: "muesli/duf"
+owner: "muesli"
+name: "duf"
+url: "https://github.com/muesli/duf"
+description: "Disk Usage/Free Utility - a better 'df' alternative"
+homepage: ""
+language: "Go"
+topics: ["cli", "df", "disk-space", "disk-usage", "filesystem", "freebsd", "hacktoberfest", "linux", "macos", "openbsd", "terminal", "tui", "user-friendly", "windows"]
+license: "NOASSERTION"
+stars: 15449
+forks: 495
+watchers: 15449
+open_issues: 110
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-09-20T21:22:38Z"
+updated_at: "2026-12-31T19:45:30Z"
+pushed_at: "2026-11-15T09:26:20Z"
+starred_at: "2025-05-27T01:41:36Z"
+domain: "cli"

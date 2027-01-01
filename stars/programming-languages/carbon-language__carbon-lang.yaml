@@ -1,0 +1,21 @@
+full_name: "carbon-language/carbon-lang"
+owner: "carbon-language"
+name: "carbon-lang"
+url: "https://github.com/carbon-language/carbon-lang"
+description: "Carbon Language's main repository: documents, design, implementation, and related tools. (NOTE: Carbon Language is experimental; see README)"
+homepage: "http://docs.carbon-lang.dev/"
+language: "C++"
+topics: ["carbon-lang", "compiler", "cpp", "experimental", "experimental-language", "language", "programming-language"]
+license: "NOASSERTION"
+stars: 34011
+forks: 1556
+watchers: 34011
+open_issues: 303
+fork: false
+archived: false
+default_branch: "trunk"
+created_at: "2020-04-27T21:45:16Z"
+updated_at: "2027-01-01T01:59:00Z"
+pushed_at: "2027-01-01T02:17:29Z"
+starred_at: "2026-02-12T06:23:09Z"
+domain: "programming-languages"

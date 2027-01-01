@@ -1,0 +1,21 @@
+full_name: "FeathBow/degu"
+owner: "FeathBow"
+name: "degu"
+url: "https://github.com/FeathBow/degu"
+description: "User-owned cache and artifact discovery with HOME-quota triage for dev machines, GPU servers, and HPC login nodes"
+homepage: "https://feathbow.github.io/degu/"
+language: "Rust"
+topics: ["cache", "cleaner", "cli", "developer-tools", "disk-usage", "hpc", "machine-learning", "rust"]
+license: "Apache-2.0"
+stars: 7
+forks: 1
+watchers: 7
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-07-27T08:39:00Z"
+updated_at: "2026-11-01T18:20:32Z"
+pushed_at: "2026-12-13T14:17:16Z"
+starred_at: "2026-09-23T08:37:57Z"
+domain: "science"

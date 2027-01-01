@@ -1,0 +1,21 @@
+full_name: "0xisk/awesome-solidity-gas-optimization"
+owner: "0xisk"
+name: "awesome-solidity-gas-optimization"
+url: "https://github.com/0xisk/awesome-solidity-gas-optimization"
+description: "Best resources for Solidity gas optimizations ⛽"
+homepage: ""
+language: "Solidity"
+topics: ["awesome", "awesome-list", "ethereum", "ethereum-blockchain", "gas-optimization", "linter-solidity", "polygon", "resources", "smart-contracts", "smart-contracts-audit", "solidity", "solidity-compiler", "solidity-contracts", "solidity-dapps", "solidity-language", "solidity-parser", "solidity-security", "web3-dapp"]
+license: "Apache-2.0"
+stars: 1186
+forks: 102
+watchers: 1186
+open_issues: 0
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2021-08-31T11:54:48Z"
+updated_at: "2026-12-25T09:35:57Z"
+pushed_at: "2023-05-12T17:54:45Z"
+starred_at: "2025-03-28T09:33:44Z"
+domain: "blockchain"

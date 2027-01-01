@@ -1,0 +1,21 @@
+full_name: "paritytech/polkadot"
+owner: "paritytech"
+name: "polkadot"
+url: "https://github.com/paritytech/polkadot"
+description: "Polkadot Node Implementation"
+homepage: ""
+language: "Rust"
+topics: ["blockchain", "client", "node", "parity", "polkadot", "rust"]
+license: "GPL-3.0"
+stars: 7064
+forks: 1522
+watchers: 7064
+open_issues: 222
+fork: false
+archived: true
+default_branch: "master"
+created_at: "2018-08-09T10:57:23Z"
+updated_at: "2026-12-30T14:49:10Z"
+pushed_at: "2023-11-15T13:20:33Z"
+starred_at: "2025-01-08T08:28:07Z"
+domain: "blockchain"

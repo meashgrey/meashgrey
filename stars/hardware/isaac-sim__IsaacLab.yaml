@@ -1,0 +1,21 @@
+full_name: "isaac-sim/IsaacLab"
+owner: "isaac-sim"
+name: "IsaacLab"
+url: "https://github.com/isaac-sim/IsaacLab"
+description: "Unified framework for robot learning with multi-physics/renderer support"
+homepage: "https://isaac-sim.github.io/IsaacLab"
+language: "Python"
+topics: ["isaac-sim", "omniverse-kit-extension", "robot-learning", "robotics"]
+license: "NOASSERTION"
+stars: 9019
+forks: 4103
+watchers: 9019
+open_issues: 271
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-11-16T23:55:13Z"
+updated_at: "2027-01-01T04:51:26Z"
+pushed_at: "2027-01-01T05:07:44Z"
+starred_at: "2026-07-03T03:53:01Z"
+domain: "hardware"

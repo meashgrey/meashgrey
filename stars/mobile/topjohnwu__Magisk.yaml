@@ -1,0 +1,21 @@
+full_name: "topjohnwu/Magisk"
+owner: "topjohnwu"
+name: "Magisk"
+url: "https://github.com/topjohnwu/Magisk"
+description: "The Magic Mask for Android"
+homepage: ""
+language: "Kotlin"
+topics: []
+license: "GPL-3.0"
+stars: 65287
+forks: 20074
+watchers: 65287
+open_issues: 72
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2016-09-08T12:42:53Z"
+updated_at: "2027-01-01T05:09:30Z"
+pushed_at: "2026-12-27T15:39:19Z"
+starred_at: "2026-07-31T05:10:44Z"
+domain: "mobile"

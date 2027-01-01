@@ -1,0 +1,21 @@
+full_name: "aseprite/aseprite"
+owner: "aseprite"
+name: "aseprite"
+url: "https://github.com/aseprite/aseprite"
+description: "Animated sprite editor & pixel art tool (Windows, macOS, Linux)"
+homepage: "https://www.aseprite.org"
+language: "C++"
+topics: ["animated-sprites", "animation", "aseprite", "c-plus-plus", "cpp", "draw", "gif", "graphics", "pixel-art", "pixel-editor", "sprite-editor", "sprites", "spritesheet", "tile-editor", "tilemap-editor"]
+license: null
+stars: 41951
+forks: 9838
+watchers: 41951
+open_issues: 2066
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2014-08-19T23:44:50Z"
+updated_at: "2027-01-01T05:27:04Z"
+pushed_at: "2026-12-30T13:19:22Z"
+starred_at: "2024-12-18T04:35:28Z"
+domain: "graphics"

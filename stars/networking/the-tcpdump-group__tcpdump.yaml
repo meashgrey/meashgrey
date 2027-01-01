@@ -1,0 +1,21 @@
+full_name: "the-tcpdump-group/tcpdump"
+owner: "the-tcpdump-group"
+name: "tcpdump"
+url: "https://github.com/the-tcpdump-group/tcpdump"
+description: "the TCPdump network dissector"
+homepage: "https://www.tcpdump.org/"
+language: "C"
+topics: ["auditing", "berkeley-packet-filter", "bpf", "bsd-packet-filter", "libpcap", "packet-capture", "pcap", "pcapng", "security", "sniffer", "tcpdump", "troubleshooting"]
+license: "NOASSERTION"
+stars: 3296
+forks: 958
+watchers: 3296
+open_issues: 140
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2013-04-14T21:46:15Z"
+updated_at: "2026-12-28T05:57:15Z"
+pushed_at: "2026-12-24T00:12:00Z"
+starred_at: "2025-05-13T14:44:35Z"
+domain: "networking"

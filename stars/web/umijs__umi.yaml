@@ -1,0 +1,21 @@
+full_name: "umijs/umi"
+owner: "umijs"
+name: "umi"
+url: "https://github.com/umijs/umi"
+description: "A framework in react community ✨"
+homepage: "https://umijs.org/"
+language: "TypeScript"
+topics: ["react", "react-framework", "umi", "umijs"]
+license: "MIT"
+stars: 16062
+forks: 2643
+watchers: 16062
+open_issues: 318
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-11-22T10:09:36Z"
+updated_at: "2026-12-31T10:30:41Z"
+pushed_at: "2027-01-01T04:00:02Z"
+starred_at: "2025-03-20T05:27:05Z"
+domain: "web"

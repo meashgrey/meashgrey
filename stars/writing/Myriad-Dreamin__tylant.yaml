@@ -1,0 +1,21 @@
+full_name: "Myriad-Dreamin/tylant"
+owner: "Myriad-Dreamin"
+name: "tylant"
+url: "https://github.com/Myriad-Dreamin/tylant"
+description: "The static-site blog template using astro and typst"
+homepage: "https://myriad-dreamin.github.io/tylant/"
+language: "TypeScript"
+topics: ["astro", "blog", "blog-template", "ssg", "static-site", "typst"]
+license: "Apache-2.0"
+stars: 108
+forks: 12
+watchers: 108
+open_issues: 4
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-05-15T11:55:57Z"
+updated_at: "2026-12-30T02:19:29Z"
+pushed_at: "2026-10-07T10:01:46Z"
+starred_at: "2025-12-20T07:39:27Z"
+domain: "writing"

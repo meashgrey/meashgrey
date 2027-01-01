@@ -1,0 +1,21 @@
+full_name: "reasonml/reason"
+owner: "reasonml"
+name: "reason"
+url: "https://github.com/reasonml/reason"
+description: "Simple, fast & type safe code that leverages the JavaScript & OCaml ecosystems"
+homepage: "http://reasonml.github.io"
+language: "OCaml"
+topics: ["javascript", "ocaml", "programming-language", "reason", "reasonml"]
+license: "MIT"
+stars: 10345
+forks: 438
+watchers: 10345
+open_issues: 192
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-11-16T08:22:32Z"
+updated_at: "2026-12-31T04:19:40Z"
+pushed_at: "2026-12-29T22:11:06Z"
+starred_at: "2025-05-13T15:29:09Z"
+domain: "web"

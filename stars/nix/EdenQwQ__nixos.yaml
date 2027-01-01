@@ -1,0 +1,21 @@
+full_name: "EdenQwQ/nixos"
+owner: "EdenQwQ"
+name: "nixos"
+url: "https://github.com/EdenQwQ/nixos"
+description: "My personal nixos config"
+homepage: ""
+language: "Nix"
+topics: []
+license: null
+stars: 95
+forks: 10
+watchers: 95
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-03-01T14:31:10Z"
+updated_at: "2026-12-27T14:37:33Z"
+pushed_at: "2026-12-31T02:27:27Z"
+starred_at: "2025-10-08T16:52:52Z"
+domain: "nix"

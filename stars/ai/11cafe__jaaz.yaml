@@ -1,0 +1,21 @@
+full_name: "11cafe/jaaz"
+owner: "11cafe"
+name: "jaaz"
+url: "https://github.com/11cafe/jaaz"
+description: "The world's first open-source multimodal creative assistant  This is a substitute for Canva and Manus that prioritizes privacy and is usable locally."
+homepage: "https://jaaz.app"
+language: "TypeScript"
+topics: ["agent", "ai", "aiagent", "aiimage", "aiimagegenerator", "aitool", "aitools", "canva", "comfyui", "flux", "stable-diffusion"]
+license: "NOASSERTION"
+stars: 6794
+forks: 669
+watchers: 6794
+open_issues: 54
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-06-01T14:53:08Z"
+updated_at: "2026-12-31T19:57:08Z"
+pushed_at: "2026-03-02T03:46:42Z"
+starred_at: "2025-06-24T15:53:51Z"
+domain: "ai"

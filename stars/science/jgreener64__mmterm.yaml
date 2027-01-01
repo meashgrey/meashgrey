@@ -1,0 +1,21 @@
+full_name: "jgreener64/mmterm"
+owner: "jgreener64"
+name: "mmterm"
+url: "https://github.com/jgreener64/mmterm"
+description: "View proteins and trajectories in the terminal"
+homepage: ""
+language: "Python"
+topics: ["protein", "protein-structure", "terminal", "terminal-graphics", "trajectory", "visualization"]
+license: "MIT"
+stars: 119
+forks: 7
+watchers: 119
+open_issues: 1
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-03-29T16:05:28Z"
+updated_at: "2026-12-22T18:51:43Z"
+pushed_at: "2020-08-08T11:25:57Z"
+starred_at: "2026-02-26T02:34:34Z"
+domain: "science"

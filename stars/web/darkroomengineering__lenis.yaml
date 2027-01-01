@@ -1,0 +1,21 @@
+full_name: "darkroomengineering/lenis"
+owner: "darkroomengineering"
+name: "lenis"
+url: "https://github.com/darkroomengineering/lenis"
+description: "Smooth scroll as it should be"
+homepage: "https://lenis.dev"
+language: "TypeScript"
+topics: ["darkroom-engineering", "performance", "react", "scroll", "smooth", "smooth-scroll", "snap", "vanilla", "vue"]
+license: "MIT"
+stars: 18124
+forks: 892
+watchers: 18124
+open_issues: 33
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-02-21T14:57:09Z"
+updated_at: "2027-01-01T05:30:12Z"
+pushed_at: "2026-12-30T13:51:48Z"
+starred_at: "2025-08-20T13:09:57Z"
+domain: "web"

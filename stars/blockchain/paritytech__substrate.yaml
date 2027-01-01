@@ -1,0 +1,21 @@
+full_name: "paritytech/substrate"
+owner: "paritytech"
+name: "substrate"
+url: "https://github.com/paritytech/substrate"
+description: "Substrate: The platform for blockchain innovators"
+homepage: ""
+language: "Rust"
+topics: ["blockchain", "client", "node", "parity", "polkadot", "substrate"]
+license: "Apache-2.0"
+stars: 8363
+forks: 2602
+watchers: 8363
+open_issues: 620
+fork: false
+archived: true
+default_branch: "master"
+created_at: "2017-11-07T18:08:53Z"
+updated_at: "2026-12-31T04:43:42Z"
+pushed_at: "2023-09-25T20:31:30Z"
+starred_at: "2025-05-11T17:37:44Z"
+domain: "blockchain"

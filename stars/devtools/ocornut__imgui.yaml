@@ -1,0 +1,21 @@
+full_name: "ocornut/imgui"
+owner: "ocornut"
+name: "imgui"
+url: "https://github.com/ocornut/imgui"
+description: "Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies"
+homepage: ""
+language: "C++"
+topics: ["api", "cplusplus", "framework", "game-development", "game-engine", "gamedev", "gui", "imgui", "immediate-gui", "library", "multi-platform", "native", "toolkit", "tools", "ui"]
+license: "MIT"
+stars: 77705
+forks: 12084
+watchers: 77705
+open_issues: 1210
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-07-21T14:29:47Z"
+updated_at: "2027-01-01T01:22:29Z"
+pushed_at: "2026-12-23T18:34:43Z"
+starred_at: "2023-12-30T08:10:41Z"
+domain: "devtools"

@@ -1,0 +1,21 @@
+full_name: "alacritty/alacritty"
+owner: "alacritty"
+name: "alacritty"
+url: "https://github.com/alacritty/alacritty"
+description: "A cross-platform, OpenGL terminal emulator."
+homepage: "https://alacritty.org"
+language: "Rust"
+topics: ["bsd", "gpu", "linux", "macos", "opengl", "rust", "terminal", "terminal-emulators", "vte", "windows"]
+license: "Apache-2.0"
+stars: 66793
+forks: 3770
+watchers: 66793
+open_issues: 349
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2016-02-18T05:02:30Z"
+updated_at: "2027-01-01T06:06:14Z"
+pushed_at: "2026-12-20T22:00:23Z"
+starred_at: "2026-08-13T02:21:20Z"
+domain: "graphics"

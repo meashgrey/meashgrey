@@ -1,0 +1,21 @@
+full_name: "athena-harness/clio"
+owner: "athena-harness"
+name: "clio"
+url: "https://github.com/athena-harness/clio"
+description: "📜🖊️ clio: efficient Typst package for drawing math and physics figures, ready for agents"
+homepage: ""
+language: "Rust"
+topics: []
+license: null
+stars: 1
+forks: 0
+watchers: 1
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-10-14T03:42:53Z"
+updated_at: "2026-10-18T12:45:50Z"
+pushed_at: "2026-10-16T13:39:51Z"
+starred_at: "2026-10-15T03:24:10Z"
+domain: "science"

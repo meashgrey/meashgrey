@@ -1,0 +1,21 @@
+full_name: "ABCDELabs/Understanding-Ethereum-Go-version"
+owner: "ABCDELabs"
+name: "Understanding-Ethereum-Go-version"
+url: "https://github.com/ABCDELabs/Understanding-Ethereum-Go-version"
+description: "Understanding Ethereum: Go-Ethereum Code Analysis｜理解以太坊: Go-Ethereum 源码剖析"
+homepage: ""
+language: "Go"
+topics: ["analytics", "blockchain", "blockchain-technology", "ethereum", "go", "golang", "source-code", "transaction"]
+license: "GPL-3.0"
+stars: 666
+forks: 107
+watchers: 666
+open_issues: 11
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-12-28T07:02:03Z"
+updated_at: "2026-12-23T03:13:14Z"
+pushed_at: "2024-01-31T10:25:10Z"
+starred_at: "2025-09-25T07:51:59Z"
+domain: "blockchain"

@@ -1,0 +1,21 @@
+full_name: "cskwork/scopeweaver"
+owner: "cskwork"
+name: "scopeweaver"
+url: "https://github.com/cskwork/scopeweaver"
+description: "Self-hosted multi-agent security exploration console (Go, embedded Next.js, PostgreSQL, 6 locales, AGPL-3.0)."
+homepage: "https://cskwork.github.io/scopeweaver/"
+language: "Go"
+topics: []
+license: "AGPL-3.0"
+stars: 1334
+forks: 985
+watchers: 1334
+open_issues: 2
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-10-02T14:58:04Z"
+updated_at: "2026-12-31T22:03:31Z"
+pushed_at: "2027-01-01T01:34:40Z"
+starred_at: "2026-11-09T14:23:24Z"
+domain: "ai"

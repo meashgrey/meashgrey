@@ -1,0 +1,21 @@
+full_name: "voyager-crew/voyager"
+owner: "voyager-crew"
+name: "voyager"
+url: "https://github.com/voyager-crew/voyager"
+description: "Enhancement suite for Gemini, AI Studio, Claude, ChatGPT & DeepSeek — plus a prompt manager for any website, DeepSeek Harness included. / 面向 Gemini、AI Studio、Claude、ChatGPT 与 DeepSeek 的增强套件；其中的提示词管理器可用于任意网站，如 DeepSeek Harness。"
+homepage: "https://voyager.nagi.fun/en"
+language: "TypeScript"
+topics: ["ai-studio", "browser-extension", "bun", "chat-management", "chatgpt", "chrome-extension", "claude-ai", "deepseek", "dsh", "edge-addon", "firefox-addons", "gemini", "safari-extension"]
+license: "GPL-3.0"
+stars: 21135
+forks: 716
+watchers: 21135
+open_issues: 6
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-10-04T23:42:35Z"
+updated_at: "2027-01-01T05:23:41Z"
+pushed_at: "2026-12-31T07:38:17Z"
+starred_at: "2026-03-05T05:45:26Z"
+domain: "ai"

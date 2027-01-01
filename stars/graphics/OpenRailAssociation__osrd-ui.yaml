@@ -1,0 +1,21 @@
+full_name: "OpenRailAssociation/osrd-ui"
+owner: "OpenRailAssociation"
+name: "osrd-ui"
+url: "https://github.com/OpenRailAssociation/osrd-ui"
+description: "Icons, fonts, colors, components and all user interface items for OSRD project."
+homepage: ""
+language: "TypeScript"
+topics: []
+license: null
+stars: 12
+forks: 5
+watchers: 12
+open_issues: 75
+fork: false
+archived: true
+default_branch: "dev"
+created_at: "2023-12-21T17:23:59Z"
+updated_at: "2025-08-05T09:47:10Z"
+pushed_at: "2025-08-05T06:38:28Z"
+starred_at: "2025-03-25T01:11:36Z"
+domain: "graphics"

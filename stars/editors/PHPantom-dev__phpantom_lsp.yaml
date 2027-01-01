@@ -1,0 +1,21 @@
+full_name: "PHPantom-dev/phpantom_lsp"
+owner: "PHPantom-dev"
+name: "phpantom_lsp"
+url: "https://github.com/PHPantom-dev/phpantom_lsp"
+description: "Fast PHP language server with deep type intelligence. Generics, frameworks, PHPStan annotations. Ready in an instant."
+homepage: "https://phpantom-dev.github.io/phpantom_lsp/"
+language: "Rust"
+topics: ["drupal", "laravel", "lsp", "lsp-server", "neovim-plugin", "pest", "php", "phpstorm-plugin", "phpunit", "symfony", "tempestphp", "twig", "vscode-extension", "wordpress", "yii", "yii3"]
+license: "MIT"
+stars: 1390
+forks: 95
+watchers: 1390
+open_issues: 2
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-02-11T23:32:32Z"
+updated_at: "2027-01-01T02:18:45Z"
+pushed_at: "2027-01-01T02:28:58Z"
+starred_at: "2026-12-13T17:22:22Z"
+domain: "editors"

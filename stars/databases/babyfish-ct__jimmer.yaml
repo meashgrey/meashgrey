@@ -1,0 +1,21 @@
+full_name: "babyfish-ct/jimmer"
+owner: "babyfish-ct"
+name: "jimmer"
+url: "https://github.com/babyfish-ct/jimmer"
+description: "The most advanced ORM of JVM, for both java & kotlin"
+homepage: "https://jimmer.org"
+language: "Java"
+topics: ["cache", "caffine", "data", "draft", "fetch", "graphql", "immer", "immutable", "immutable-collections", "immutable-datastructures", "java", "jdbc", "kotlin", "orm", "orm-framework", "orm-library", "orms", "redis", "redis-cache"]
+license: "Apache-2.0"
+stars: 1683
+forks: 163
+watchers: 1683
+open_issues: 48
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2022-05-03T09:52:05Z"
+updated_at: "2026-12-31T00:47:04Z"
+pushed_at: "2026-12-26T13:22:47Z"
+starred_at: "2025-07-27T07:49:03Z"
+domain: "databases"

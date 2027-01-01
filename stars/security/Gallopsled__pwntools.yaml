@@ -1,0 +1,21 @@
+full_name: "Gallopsled/pwntools"
+owner: "Gallopsled"
+name: "pwntools"
+url: "https://github.com/Gallopsled/pwntools"
+description: "CTF framework and exploit development library"
+homepage: "http://pwntools.com"
+language: "Python"
+topics: ["assembly", "bsd", "capture-the-flag", "ctf", "ctf-framework", "defcon", "exploit", "hacktoberfest", "linux", "pwnable", "pwntools", "python", "python2", "python3", "rop", "shellcode", "shellcode-development", "shellcoding", "wargame"]
+license: "NOASSERTION"
+stars: 13964
+forks: 1907
+watchers: 13964
+open_issues: 150
+fork: false
+archived: false
+default_branch: "dev"
+created_at: "2013-04-29T14:43:03Z"
+updated_at: "2027-01-01T03:35:19Z"
+pushed_at: "2026-12-11T20:35:29Z"
+starred_at: "2025-05-07T15:08:00Z"
+domain: "security"

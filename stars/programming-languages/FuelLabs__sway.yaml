@@ -1,0 +1,21 @@
+full_name: "FuelLabs/sway"
+owner: "FuelLabs"
+name: "sway"
+url: "https://github.com/FuelLabs/sway"
+description: "🌴 Empowering everyone to build reliable and efficient smart contracts."
+homepage: "https://docs.fuel.network/docs/sway/"
+language: "Rust"
+topics: ["compiler", "fuel", "language", "sway"]
+license: "Apache-2.0"
+stars: 61269
+forks: 5418
+watchers: 61269
+open_issues: 999
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2021-01-19T20:54:33Z"
+updated_at: "2027-01-01T01:45:11Z"
+pushed_at: "2026-12-19T15:58:58Z"
+starred_at: "2025-03-24T14:04:31Z"
+domain: "programming-languages"

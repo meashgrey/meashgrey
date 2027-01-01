@@ -1,0 +1,21 @@
+full_name: "TypeStrong/typedoc"
+owner: "TypeStrong"
+name: "typedoc"
+url: "https://github.com/TypeStrong/typedoc"
+description: "Documentation generator for TypeScript projects."
+homepage: "https://typedoc.org"
+language: "TypeScript"
+topics: ["documentation", "generator", "typescript"]
+license: "Apache-2.0"
+stars: 8470
+forks: 790
+watchers: 8470
+open_issues: 56
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2014-05-24T14:40:16Z"
+updated_at: "2026-12-31T23:34:39Z"
+pushed_at: "2026-07-13T01:33:41Z"
+starred_at: "2025-05-26T09:21:40Z"
+domain: "web"

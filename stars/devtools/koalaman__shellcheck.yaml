@@ -1,0 +1,21 @@
+full_name: "koalaman/shellcheck"
+owner: "koalaman"
+name: "shellcheck"
+url: "https://github.com/koalaman/shellcheck"
+description: "ShellCheck, a static analysis tool for shell scripts"
+homepage: "https://www.shellcheck.net"
+language: "Haskell"
+topics: ["bash", "developer-tools", "haskell", "linter", "shell", "static-analysis"]
+license: "GPL-3.0"
+stars: 40689
+forks: 2016
+watchers: 40689
+open_issues: 1097
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2012-11-17T03:15:11Z"
+updated_at: "2027-01-01T06:08:24Z"
+pushed_at: "2026-12-09T15:10:54Z"
+starred_at: "2026-01-05T09:14:18Z"
+domain: "devtools"

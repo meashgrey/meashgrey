@@ -1,0 +1,21 @@
+full_name: "steineggerlab/foldseek"
+owner: "steineggerlab"
+name: "foldseek"
+url: "https://github.com/steineggerlab/foldseek"
+description: "Foldseek enables fast and sensitive comparisons of large structure sets."
+homepage: "https://foldseek.com"
+language: "C"
+topics: ["alignments", "bioinformatics", "clustering", "protein-structure"]
+license: "GPL-3.0"
+stars: 1362
+forks: 177
+watchers: 1362
+open_issues: 197
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2019-01-21T07:39:25Z"
+updated_at: "2026-12-30T07:21:09Z"
+pushed_at: "2026-12-27T19:13:29Z"
+starred_at: "2026-02-26T02:23:53Z"
+domain: "science"

@@ -1,0 +1,21 @@
+full_name: "livekit/livekit"
+owner: "livekit"
+name: "livekit"
+url: "https://github.com/livekit/livekit"
+description: "End-to-end realtime stack for connecting humans and AI"
+homepage: "https://docs.livekit.io"
+language: "Go"
+topics: ["golang", "media-server", "sfu", "video", "voice", "voice-ai", "webrtc"]
+license: "Apache-2.0"
+stars: 22961
+forks: 2740
+watchers: 22961
+open_issues: 283
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-09-30T06:49:46Z"
+updated_at: "2026-12-31T23:35:40Z"
+pushed_at: "2026-12-31T14:28:39Z"
+starred_at: "2026-08-11T07:21:18Z"
+domain: "media"

@@ -1,0 +1,21 @@
+full_name: "jquery/jquery"
+owner: "jquery"
+name: "jquery"
+url: "https://github.com/jquery/jquery"
+description: "jQuery JavaScript Library"
+homepage: "https://jquery.com"
+language: "JavaScript"
+topics: ["jquery"]
+license: "MIT"
+stars: 60300
+forks: 20612
+watchers: 60300
+open_issues: 108
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2009-04-03T15:20:14Z"
+updated_at: "2027-01-01T06:00:10Z"
+pushed_at: "2027-01-01T00:31:55Z"
+starred_at: "2024-12-06T15:24:55Z"
+domain: "web"

@@ -1,0 +1,21 @@
+full_name: "feddelegrand7/sicher"
+owner: "feddelegrand7"
+name: "sicher"
+url: "https://github.com/feddelegrand7/sicher"
+description: "Runtime type safety from R for R 🔐"
+homepage: "https://feddelegrand7.github.io/sicher/"
+language: "R"
+topics: []
+license: "NOASSERTION"
+stars: 13
+forks: 0
+watchers: 13
+open_issues: 1
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-03-12T14:59:55Z"
+updated_at: "2026-12-24T12:28:28Z"
+pushed_at: "2026-12-15T09:56:05Z"
+starred_at: "2026-06-27T06:22:54Z"
+domain: "programming-languages"

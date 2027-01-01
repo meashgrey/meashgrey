@@ -1,0 +1,21 @@
+full_name: "NomicFoundation/hardhat"
+owner: "NomicFoundation"
+name: "hardhat"
+url: "https://github.com/NomicFoundation/hardhat"
+description: "Hardhat is a development environment to compile, deploy, test, and debug your Ethereum software. "
+homepage: "https://hardhat.org"
+language: "TypeScript"
+topics: ["blockchain", "dapps", "debugging", "ethereum", "javascript", "smart-contracts", "solidity", "task-runner", "tooling", "typescript"]
+license: "NOASSERTION"
+stars: 8530
+forks: 1775
+watchers: 8530
+open_issues: 559
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2018-04-14T22:20:59Z"
+updated_at: "2026-12-31T21:12:59Z"
+pushed_at: "2027-01-01T03:40:28Z"
+starred_at: "2025-03-01T08:19:08Z"
+domain: "blockchain"

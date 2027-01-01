@@ -1,0 +1,21 @@
+full_name: "flash-tex/flashtex"
+owner: "flash-tex"
+name: "flashtex"
+url: "https://github.com/flash-tex/flashtex"
+description: "Blazing ⚡️ fast (La)TeX compiler + IDE written in Rust (HackCMU 2026 Winner)"
+homepage: "https://flash-tex.github.io/flashtex/"
+language: "Rust"
+topics: ["cmu", "compiler", "ide", "latex", "rust", "swift", "tex"]
+license: "MIT"
+stars: 104
+forks: 4
+watchers: 104
+open_issues: 68
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-09-12T01:40:07Z"
+updated_at: "2026-12-24T11:28:40Z"
+pushed_at: "2026-12-28T03:42:37Z"
+starred_at: "2026-11-17T17:25:34Z"
+domain: "writing"

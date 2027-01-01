@@ -1,0 +1,21 @@
+full_name: "lobehub/lobehub"
+owner: "lobehub"
+name: "lobehub"
+url: "https://github.com/lobehub/lobehub"
+description: "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week."
+homepage: "https://lobehub.com"
+language: "TypeScript"
+topics: ["agent", "agent-collaboration", "agent-harness", "loop-engineering", "mcp", "personal-assistant", "proactive-agent", "skills", "super-agent", "task-management"]
+license: "NOASSERTION"
+stars: 87039
+forks: 16517
+watchers: 87039
+open_issues: 1310
+fork: false
+archived: false
+default_branch: "canary"
+created_at: "2023-05-21T07:19:12Z"
+updated_at: "2027-01-01T04:50:06Z"
+pushed_at: "2027-01-01T06:09:05Z"
+starred_at: "2025-04-22T05:55:32Z"
+domain: "ai"

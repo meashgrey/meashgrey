@@ -1,0 +1,21 @@
+full_name: "clap-rs/clap"
+owner: "clap-rs"
+name: "clap"
+url: "https://github.com/clap-rs/clap"
+description: "A full featured, fast Command Line Argument Parser for Rust"
+homepage: "docs.rs/clap"
+language: "Rust"
+topics: ["argument-parser", "argument-parsing", "command-line", "command-line-parser", "parsed-arguments", "positional-arguments", "rust", "subcommands"]
+license: "Apache-2.0"
+stars: 17085
+forks: 1355
+watchers: 17085
+open_issues: 481
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2015-02-25T13:36:33Z"
+updated_at: "2027-01-01T03:59:34Z"
+pushed_at: "2027-01-01T03:01:00Z"
+starred_at: "2025-05-11T17:38:27Z"
+domain: "programming-languages"

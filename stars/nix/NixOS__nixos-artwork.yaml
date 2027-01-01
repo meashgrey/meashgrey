@@ -1,0 +1,21 @@
+full_name: "NixOS/nixos-artwork"
+owner: "NixOS"
+name: "nixos-artwork"
+url: "https://github.com/NixOS/nixos-artwork"
+description: "Nix related artwork"
+homepage: ""
+language: "OpenSCAD"
+topics: []
+license: null
+stars: 464
+forks: 90
+watchers: 464
+open_issues: 31
+fork: false
+archived: true
+default_branch: "master"
+created_at: "2014-10-24T09:53:25Z"
+updated_at: "2026-12-04T11:58:41Z"
+pushed_at: "2025-06-28T20:17:21Z"
+starred_at: "2026-06-10T06:26:07Z"
+domain: "nix"

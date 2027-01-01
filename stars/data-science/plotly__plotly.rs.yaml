@@ -1,0 +1,21 @@
+full_name: "plotly/plotly.rs"
+owner: "plotly"
+name: "plotly.rs"
+url: "https://github.com/plotly/plotly.rs"
+description: "Plotly for Rust"
+homepage: "https://docs.rs/plotly"
+language: "Rust"
+topics: ["barchart", "candlestick-chart", "chart", "data-visualization", "data-vizualisation", "financial", "financial-analysis", "plot", "plotly", "plotlyjs", "rust", "scatter", "scatterplot", "statistics"]
+license: "MIT"
+stars: 1464
+forks: 132
+watchers: 1464
+open_issues: 19
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-01-26T10:57:20Z"
+updated_at: "2026-12-28T20:27:05Z"
+pushed_at: "2026-12-30T17:02:23Z"
+starred_at: "2026-09-16T12:41:24Z"
+domain: "data-science"

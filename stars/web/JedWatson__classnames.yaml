@@ -1,0 +1,21 @@
+full_name: "JedWatson/classnames"
+owner: "JedWatson"
+name: "classnames"
+url: "https://github.com/JedWatson/classnames"
+description: "A simple javascript utility for conditionally joining classNames together"
+homepage: ""
+language: "JavaScript"
+topics: []
+license: "MIT"
+stars: 17756
+forks: 558
+watchers: 17756
+open_issues: 17
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2014-11-05T00:44:31Z"
+updated_at: "2026-12-29T13:22:41Z"
+pushed_at: "2026-11-05T05:13:23Z"
+starred_at: "2025-04-30T03:26:19Z"
+domain: "web"

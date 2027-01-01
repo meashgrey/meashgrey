@@ -1,0 +1,21 @@
+full_name: "glanceapp/glance"
+owner: "glanceapp"
+name: "glance"
+url: "https://github.com/glanceapp/glance"
+description: "A self-hosted dashboard that puts all your feeds in one place"
+homepage: ""
+language: "Go"
+topics: ["aggregator", "dashboard", "docker", "feed-reader", "go", "homelab", "homepage", "monitoring", "reddit", "rss", "rss-reader", "self-hosted", "startpage", "youtube"]
+license: "AGPL-3.0"
+stars: 38902
+forks: 1599
+watchers: 38902
+open_issues: 371
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-04-27T18:55:38Z"
+updated_at: "2027-01-01T05:31:27Z"
+pushed_at: "2026-12-31T15:48:26Z"
+starred_at: "2026-08-13T01:53:15Z"
+domain: "devops"

@@ -1,0 +1,21 @@
+full_name: "vladko312/SSTImap"
+owner: "vladko312"
+name: "SSTImap"
+url: "https://github.com/vladko312/SSTImap"
+description: "Automatic SSTI detection tool with interactive interface"
+homepage: ""
+language: "Python"
+topics: ["information-security", "penetration-testing", "penetration-testing-tools", "pentest", "pentest-tool", "pentesting", "pentesting-tools", "python", "rce", "ssti"]
+license: "GPL-3.0"
+stars: 1786
+forks: 202
+watchers: 1786
+open_issues: 16
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2022-06-15T06:27:32Z"
+updated_at: "2026-12-31T21:08:06Z"
+pushed_at: "2026-08-25T23:06:40Z"
+starred_at: "2026-06-03T09:55:46Z"
+domain: "devtools"

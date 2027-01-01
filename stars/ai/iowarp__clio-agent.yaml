@@ -1,0 +1,21 @@
+full_name: "iowarp/clio-agent"
+owner: "iowarp"
+name: "clio-agent"
+url: "https://github.com/iowarp/clio-agent"
+description: "A science agent supporting any general AI agent in performing data management operations at scale. Builds upon the heritage of the IOWarp platform and proudly represents work done at Gnosis Research Center at Illinois Tech. Supported by NSF."
+homepage: "https://clio.iowarp.ai"
+language: "HTML"
+topics: ["a2a", "ai", "ai4hpc", "ai4science", "dspy", "hpc", "hpc-ai", "mcp"]
+license: "NOASSERTION"
+stars: 13
+forks: 6
+watchers: 13
+open_issues: 331
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-10-18T12:45:29Z"
+updated_at: "2026-12-14T18:50:20Z"
+pushed_at: "2027-01-01T06:04:42Z"
+starred_at: "2026-10-14T16:06:21Z"
+domain: "ai"

@@ -1,0 +1,21 @@
+full_name: "pierreavn/google-hashcode-archive"
+owner: "pierreavn"
+name: "google-hashcode-archive"
+url: "https://github.com/pierreavn/google-hashcode-archive"
+description: "Archive of past Google Hash Code competitions (problems and scoreboards)"
+homepage: ""
+language: "JavaScript"
+topics: ["google", "google-hash-code", "google-hashcode", "hashcode", "hashcode-2014", "hashcode-2015", "hashcode-2016", "hashcode-2017", "hashcode-2018", "hashcode-2019", "hashcode-2020", "hashcode-2021", "hashcode-2022"]
+license: null
+stars: 92
+forks: 21
+watchers: 92
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-03-30T20:38:57Z"
+updated_at: "2026-12-30T03:14:55Z"
+pushed_at: "2023-03-30T22:49:57Z"
+starred_at: "2026-02-07T14:07:35Z"
+domain: "devtools"

@@ -1,0 +1,21 @@
+full_name: "bowen-gao/DrugCLIP"
+owner: "bowen-gao"
+name: "DrugCLIP"
+url: "https://github.com/bowen-gao/DrugCLIP"
+description: "[NeurIPS 2023] DrugCLIP: Contrastive Protein-Molecule Representation Learning for Virtual Screening"
+homepage: ""
+language: "Python"
+topics: []
+license: "NOASSERTION"
+stars: 259
+forks: 46
+watchers: 259
+open_issues: 29
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-10-23T07:09:17Z"
+updated_at: "2026-12-27T05:01:26Z"
+pushed_at: "2026-01-26T07:50:26Z"
+starred_at: "2026-06-15T12:40:02Z"
+domain: "science"

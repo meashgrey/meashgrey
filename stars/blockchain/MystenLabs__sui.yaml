@@ -1,0 +1,21 @@
+full_name: "MystenLabs/sui"
+owner: "MystenLabs"
+name: "sui"
+url: "https://github.com/MystenLabs/sui"
+description: " Sui, a next-generation smart contract platform with high throughput, low latency, and an asset-oriented programming model powered by the Move programming language"
+homepage: "https://sui.io"
+language: "Rust"
+topics: ["blockchain", "distributed-ledger-technology", "move", "smart-contracts"]
+license: "Apache-2.0"
+stars: 7791
+forks: 11594
+watchers: 7791
+open_issues: 897
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-11-09T03:17:36Z"
+updated_at: "2026-12-30T20:13:29Z"
+pushed_at: "2027-01-01T05:12:05Z"
+starred_at: "2025-05-09T14:32:26Z"
+domain: "blockchain"

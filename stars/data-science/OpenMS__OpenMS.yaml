@@ -1,0 +1,21 @@
+full_name: "OpenMS/OpenMS"
+owner: "OpenMS"
+name: "OpenMS"
+url: "https://github.com/OpenMS/OpenMS"
+description: "The codebase of the OpenMS project"
+homepage: "https://www.openms.de"
+language: "C++"
+topics: ["3-clause-bsd", "algorithms", "analyses", "c-plus-plus", "hacktoberfest", "linux", "macos", "mass-spectrometry", "metabolomics", "ms-data", "openms", "proteomics", "windows"]
+license: "NOASSERTION"
+stars: 641
+forks: 474
+watchers: 641
+open_issues: 136
+fork: false
+archived: false
+default_branch: "develop"
+created_at: "2014-01-09T10:15:13Z"
+updated_at: "2026-12-30T11:38:58Z"
+pushed_at: "2027-01-01T05:01:45Z"
+starred_at: "2026-03-11T02:40:24Z"
+domain: "data-science"

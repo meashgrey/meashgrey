@@ -1,0 +1,21 @@
+full_name: "hushenghao/AndroidEasterEggs"
+owner: "hushenghao"
+name: "AndroidEasterEggs"
+url: "https://github.com/hushenghao/AndroidEasterEggs"
+description: "Android Easter Egg Collections"
+homepage: "https://hushenghao.github.io/AndroidEasterEggs/"
+language: "Kotlin"
+topics: ["android", "dynamic-color", "easter-egg", "hilt-android", "jetpack", "jetpack-compose", "kotlin-android", "material-you", "room-database"]
+license: "Apache-2.0"
+stars: 1389
+forks: 94
+watchers: 1389
+open_issues: 3
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-10-23T13:28:40Z"
+updated_at: "2027-01-01T04:46:16Z"
+pushed_at: "2026-12-31T07:47:05Z"
+starred_at: "2024-12-17T05:29:34Z"
+domain: "mobile"

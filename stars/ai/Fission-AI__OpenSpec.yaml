@@ -1,0 +1,21 @@
+full_name: "Fission-AI/OpenSpec"
+owner: "Fission-AI"
+name: "OpenSpec"
+url: "https://github.com/Fission-AI/OpenSpec"
+description: "Spec-driven development (SDD) for AI coding assistants."
+homepage: "https://openspec.dev/"
+language: "TypeScript"
+topics: ["ai", "context-engineering", "engineering", "planning", "prd", "sdd", "sdlc", "spec", "spec-driven-development", "specification"]
+license: "MIT"
+stars: 78151
+forks: 5330
+watchers: 78151
+open_issues: 283
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-08-05T10:37:45Z"
+updated_at: "2027-01-01T05:41:52Z"
+pushed_at: "2027-01-01T05:30:28Z"
+starred_at: "2026-03-23T02:47:31Z"
+domain: "ai"

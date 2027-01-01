@@ -1,0 +1,21 @@
+full_name: "rescript-lang/rescript"
+owner: "rescript-lang"
+name: "rescript"
+url: "https://github.com/rescript-lang/rescript"
+description: "ReScript is a robustly typed language that compiles to efficient and human-readable JavaScript."
+homepage: "https://rescript-lang.org"
+language: "OCaml"
+topics: ["altjs", "compiler", "javascript", "rescript"]
+license: "NOASSERTION"
+stars: 7496
+forks: 485
+watchers: 7496
+open_issues: 194
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2016-01-06T20:34:59Z"
+updated_at: "2026-12-28T23:26:12Z"
+pushed_at: "2027-01-01T00:14:40Z"
+starred_at: "2025-04-08T09:22:13Z"
+domain: "programming-languages"

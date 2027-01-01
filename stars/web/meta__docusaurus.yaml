@@ -1,0 +1,21 @@
+full_name: "meta/docusaurus"
+owner: "meta"
+name: "docusaurus"
+url: "https://github.com/meta/docusaurus"
+description: "Easy to maintain open source documentation websites."
+homepage: "https://docusaurus.io"
+language: "TypeScript"
+topics: ["documentation", "hacktoberfest", "javascript", "open-source", "react", "website"]
+license: "MIT"
+stars: 67036
+forks: 10169
+watchers: 67036
+open_issues: 484
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2017-06-20T16:13:53Z"
+updated_at: "2026-12-31T23:43:13Z"
+pushed_at: "2026-12-30T20:15:03Z"
+starred_at: "2025-04-02T07:53:20Z"
+domain: "web"

@@ -1,0 +1,21 @@
+full_name: "jgthms/bulma"
+owner: "jgthms"
+name: "bulma"
+url: "https://github.com/jgthms/bulma"
+description: "Modern CSS framework based on Flexbox"
+homepage: "https://bulma.io"
+language: "CSS"
+topics: ["css", "css-framework", "design", "flexbox", "html"]
+license: "MIT"
+stars: 50010
+forks: 3849
+watchers: 50010
+open_issues: 533
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2016-01-23T23:48:34Z"
+updated_at: "2027-01-01T05:27:35Z"
+pushed_at: "2026-11-24T01:29:23Z"
+starred_at: "2025-06-21T15:04:56Z"
+domain: "web"

@@ -1,0 +1,21 @@
+full_name: "WebKit/WebKit"
+owner: "WebKit"
+name: "WebKit"
+url: "https://github.com/WebKit/WebKit"
+description: "Home of the WebKit project, the browser engine used by Safari, Mail, App Store and many other applications on macOS, iOS and Linux."
+homepage: ""
+language: "JavaScript"
+topics: ["browser", "gtk", "ios", "javascript", "macos", "web", "webkit"]
+license: null
+stars: 10492
+forks: 2508
+watchers: 10492
+open_issues: 3846
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-12-11T17:11:43Z"
+updated_at: "2026-12-31T22:10:09Z"
+pushed_at: "2027-01-01T04:53:12Z"
+starred_at: "2025-01-01T05:35:33Z"
+domain: "web"

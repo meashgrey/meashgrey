@@ -1,0 +1,21 @@
+full_name: "fish-shell/fish-shell"
+owner: "fish-shell"
+name: "fish-shell"
+url: "https://github.com/fish-shell/fish-shell"
+description: "The user-friendly command line shell."
+homepage: "https://fishshell.com"
+language: "Rust"
+topics: ["fish", "rust", "shell", "terminal"]
+license: "NOASSERTION"
+stars: 34764
+forks: 2445
+watchers: 34764
+open_issues: 595
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2012-05-10T03:00:55Z"
+updated_at: "2027-01-01T01:58:31Z"
+pushed_at: "2026-12-23T07:49:49Z"
+starred_at: "2025-03-20T08:30:59Z"
+domain: "cli"

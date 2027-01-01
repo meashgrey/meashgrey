@@ -1,0 +1,21 @@
+full_name: "FoundationAgents/MetaGPT"
+owner: "FoundationAgents"
+name: "MetaGPT"
+url: "https://github.com/FoundationAgents/MetaGPT"
+description: "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming"
+homepage: "https://atoms.dev/"
+language: "Python"
+topics: ["agent", "gpt", "llm", "metagpt", "multi-agent"]
+license: "MIT"
+stars: 71905
+forks: 9180
+watchers: 71905
+open_issues: 184
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-06-30T09:04:55Z"
+updated_at: "2027-01-01T03:15:30Z"
+pushed_at: "2026-01-21T10:12:33Z"
+starred_at: "2025-04-29T02:23:15Z"
+domain: "ai"

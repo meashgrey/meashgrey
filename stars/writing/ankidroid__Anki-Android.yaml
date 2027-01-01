@@ -1,0 +1,21 @@
+full_name: "ankidroid/Anki-Android"
+owner: "ankidroid"
+name: "Anki-Android"
+url: "https://github.com/ankidroid/Anki-Android"
+description: "AnkiDroid: Anki flashcards on Android. Your secret trick to achieve superhuman information retention."
+homepage: ""
+language: "Kotlin"
+topics: ["android", "anki", "ankidroid", "education", "flashcards", "kotlin", "learning", "srs"]
+license: "GPL-3.0"
+stars: 12581
+forks: 3141
+watchers: 12581
+open_issues: 491
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2013-01-20T13:55:53Z"
+updated_at: "2027-01-01T03:57:01Z"
+pushed_at: "2026-12-30T23:41:58Z"
+starred_at: "2024-09-01T14:11:48Z"
+domain: "writing"

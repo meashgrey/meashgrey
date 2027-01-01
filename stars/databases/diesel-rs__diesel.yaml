@@ -1,0 +1,21 @@
+full_name: "diesel-rs/diesel"
+owner: "diesel-rs"
+name: "diesel"
+url: "https://github.com/diesel-rs/diesel"
+description: "A safe, extensible ORM and Query Builder for Rust"
+homepage: "https://diesel.rs"
+language: "Rust"
+topics: ["mysql", "orm", "postgresql", "query-builder", "rust", "sqlite"]
+license: "Apache-2.0"
+stars: 14356
+forks: 1313
+watchers: 14356
+open_issues: 209
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2015-08-29T22:51:00Z"
+updated_at: "2027-01-01T04:02:02Z"
+pushed_at: "2026-12-30T13:21:31Z"
+starred_at: "2025-05-11T17:41:49Z"
+domain: "databases"

@@ -1,0 +1,21 @@
+full_name: "google-deepmind/formal-conjectures"
+owner: "google-deepmind"
+name: "formal-conjectures"
+url: "https://github.com/google-deepmind/formal-conjectures"
+description: "A collection of formalized statements of conjectures in Lean."
+homepage: "https://google-deepmind.github.io/formal-conjectures/"
+language: "Lean"
+topics: ["formal-mathematics", "lean4"]
+license: "Apache-2.0"
+stars: 1599
+forks: 1013
+watchers: 1599
+open_issues: 3859
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-05-12T08:22:05Z"
+updated_at: "2027-01-01T02:46:44Z"
+pushed_at: "2027-01-01T02:35:44Z"
+starred_at: "2026-12-02T15:00:16Z"
+domain: "science"

@@ -1,0 +1,21 @@
+full_name: "kulshekhar/ts-jest"
+owner: "kulshekhar"
+name: "ts-jest"
+url: "https://github.com/kulshekhar/ts-jest"
+description: "A Jest transformer with source map support that lets you use Jest to test projects written in TypeScript."
+homepage: "https://kulshekhar.github.io/ts-jest"
+language: "TypeScript"
+topics: ["jest", "testing", "typescript"]
+license: "MIT"
+stars: 7069
+forks: 484
+watchers: 7069
+open_issues: 77
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2016-08-30T13:47:17Z"
+updated_at: "2026-12-30T03:57:02Z"
+pushed_at: "2026-12-31T17:14:09Z"
+starred_at: "2025-04-16T07:14:43Z"
+domain: "devtools"

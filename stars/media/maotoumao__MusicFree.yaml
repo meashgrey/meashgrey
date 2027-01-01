@@ -1,0 +1,21 @@
+full_name: "maotoumao/MusicFree"
+owner: "maotoumao"
+name: "MusicFree"
+url: "https://github.com/maotoumao/MusicFree"
+description: "插件化、定制化、无广告的免费音乐播放器"
+homepage: "https://musicfree.catcat.work"
+language: "TypeScript"
+topics: ["free", "music-player", "musicfree", "plugin", "react", "react-native", "typescript"]
+license: "AGPL-3.0"
+stars: 30880
+forks: 2182
+watchers: 30880
+open_issues: 16
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2022-08-22T14:29:32Z"
+updated_at: "2027-01-01T05:58:07Z"
+pushed_at: "2026-12-26T14:21:11Z"
+starred_at: "2024-01-24T13:39:10Z"
+domain: "media"

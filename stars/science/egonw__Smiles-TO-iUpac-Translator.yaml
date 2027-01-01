@@ -1,0 +1,21 @@
+full_name: "egonw/Smiles-TO-iUpac-Translator"
+owner: "egonw"
+name: "Smiles-TO-iUpac-Translator"
+url: "https://github.com/egonw/Smiles-TO-iUpac-Translator"
+description: "NMT based SMILES to IUPAC Translator"
+homepage: ""
+language: "Python"
+topics: []
+license: "MIT"
+stars: 23
+forks: 37
+watchers: 23
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-12-23T08:56:18Z"
+updated_at: "2026-11-05T02:22:20Z"
+pushed_at: "2025-07-16T06:57:31Z"
+starred_at: "2026-10-19T07:17:17Z"
+domain: "science"

@@ -1,0 +1,21 @@
+full_name: "zhzyker/dismap"
+owner: "zhzyker"
+name: "dismap"
+url: "https://github.com/zhzyker/dismap"
+description: "Asset discovery and identification tools 快速识别 Web 指纹信息，定位资产类型。辅助红队快速定位目标资产信息，辅助蓝队发现疑似脆弱点"
+homepage: ""
+language: "Go"
+topics: ["cybersecurity", "detection", "fingerprint", "fingerprint-scanner", "golang-tools", "identification", "pentest-tool", "pentest-tools", "redteam", "redteam-tools", "security", "security-scan", "security-tools", "webscan"]
+license: "GPL-3.0"
+stars: 2163
+forks: 267
+watchers: 2163
+open_issues: 23
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-07-24T12:37:45Z"
+updated_at: "2027-01-01T02:33:37Z"
+pushed_at: "2024-01-29T12:11:31Z"
+starred_at: "2025-12-01T16:40:27Z"
+domain: "devtools"

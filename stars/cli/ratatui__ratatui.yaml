@@ -1,0 +1,21 @@
+full_name: "ratatui/ratatui"
+owner: "ratatui"
+name: "ratatui"
+url: "https://github.com/ratatui/ratatui"
+description: "A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs"
+homepage: "https://ratatui.rs"
+language: "Rust"
+topics: ["cli", "ratatui", "rust", "terminal", "terminal-user-interface", "tui", "widgets"]
+license: "MIT"
+stars: 23747
+forks: 866
+watchers: 23747
+open_issues: 195
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-02-12T21:56:20Z"
+updated_at: "2027-01-01T03:12:52Z"
+pushed_at: "2026-12-31T15:42:55Z"
+starred_at: "2025-07-05T12:57:14Z"
+domain: "cli"

@@ -1,0 +1,21 @@
+full_name: "hannobraun/inotify-rs"
+owner: "hannobraun"
+name: "inotify-rs"
+url: "https://github.com/hannobraun/inotify-rs"
+description: "Idiomatic inotify wrapper for the Rust programming language"
+homepage: ""
+language: "Rust"
+topics: ["inotify", "linux", "rust"]
+license: "ISC"
+stars: 298
+forks: 76
+watchers: 298
+open_issues: 15
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2014-04-10T12:53:33Z"
+updated_at: "2026-12-31T12:40:03Z"
+pushed_at: "2026-12-31T12:13:53Z"
+starred_at: "2025-05-29T14:40:40Z"
+domain: "systems"

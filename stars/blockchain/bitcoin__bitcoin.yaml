@@ -1,0 +1,21 @@
+full_name: "bitcoin/bitcoin"
+owner: "bitcoin"
+name: "bitcoin"
+url: "https://github.com/bitcoin/bitcoin"
+description: "Bitcoin Core integration/staging tree"
+homepage: "https://bitcoincore.org/en/download"
+language: "C++"
+topics: ["bitcoin", "c-plus-plus", "cryptocurrency", "cryptography", "p2p"]
+license: "MIT"
+stars: 92605
+forks: 39622
+watchers: 92605
+open_issues: 920
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2010-12-19T15:16:43Z"
+updated_at: "2027-01-01T05:31:47Z"
+pushed_at: "2026-12-30T06:38:27Z"
+starred_at: "2024-12-27T11:21:01Z"
+domain: "blockchain"

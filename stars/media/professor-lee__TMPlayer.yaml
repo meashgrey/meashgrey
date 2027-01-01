@@ -1,0 +1,21 @@
+full_name: "professor-lee/TMPlayer"
+owner: "professor-lee"
+name: "TMPlayer"
+url: "https://github.com/professor-lee/TMPlayer"
+description: "TUI visualize music player, both local audio and software playeback (with MPRIS) are supported."
+homepage: ""
+language: "Rust"
+topics: ["local-music", "local-music-player", "music", "music-player", "tui"]
+license: "AGPL-3.0"
+stars: 83
+forks: 6
+watchers: 83
+open_issues: 1
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-12-12T12:12:19Z"
+updated_at: "2026-12-17T12:18:23Z"
+pushed_at: "2026-04-08T16:44:10Z"
+starred_at: "2026-03-23T03:14:59Z"
+domain: "media"

@@ -1,0 +1,21 @@
+full_name: "weidai11/cryptopp"
+owner: "weidai11"
+name: "cryptopp"
+url: "https://github.com/weidai11/cryptopp"
+description: "free C++ class library of cryptographic schemes"
+homepage: "https://cryptopp.com"
+language: "C++"
+topics: ["c-plus-plus", "crypto", "cryptography"]
+license: "NOASSERTION"
+stars: 5536
+forks: 1677
+watchers: 5536
+open_issues: 75
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2015-06-03T21:53:52Z"
+updated_at: "2026-12-31T05:05:54Z"
+pushed_at: "2026-12-18T04:48:02Z"
+starred_at: "2025-11-13T14:01:03Z"
+domain: "security"

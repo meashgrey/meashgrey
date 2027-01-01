@@ -1,0 +1,21 @@
+full_name: "NervJS/taro"
+owner: "NervJS"
+name: "taro"
+url: "https://github.com/NervJS/taro"
+description: "开放式跨端跨框架解决方案，支持使用 React/Vue 等框架来开发微信/京东/百度/支付宝/字节跳动/ QQ 小程序/H5/React Native 等应用。"
+homepage: "https://docs.taro.zone/"
+language: "TypeScript"
+topics: ["javascript", "jquery", "nerv", "nervjs", "react", "react-native", "reactjs", "taro", "typescript", "vue", "vue3", "wechat", "wechat-mini-program", "weixin", "wxapp"]
+license: "NOASSERTION"
+stars: 37791
+forks: 4869
+watchers: 37791
+open_issues: 1490
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2018-04-08T09:32:26Z"
+updated_at: "2026-12-31T14:55:18Z"
+pushed_at: "2026-12-31T10:48:39Z"
+starred_at: "2025-05-26T07:52:30Z"
+domain: "web"

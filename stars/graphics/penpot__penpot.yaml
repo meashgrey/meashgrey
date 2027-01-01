@@ -1,0 +1,21 @@
+full_name: "penpot/penpot"
+owner: "penpot"
+name: "penpot"
+url: "https://github.com/penpot/penpot"
+description: "Penpot: The open-source design platform for Product teams that need scalable collaboration."
+homepage: "https://penpot.app"
+language: "Clojure"
+topics: ["clojure", "clojurescript", "design", "prototyping", "ui", "ux-design", "ux-experience"]
+license: "MPL-2.0"
+stars: 64009
+forks: 4636
+watchers: 64009
+open_issues: 928
+fork: false
+archived: false
+default_branch: "develop"
+created_at: "2015-12-29T22:09:07Z"
+updated_at: "2027-01-01T05:58:26Z"
+pushed_at: "2026-12-31T21:26:24Z"
+starred_at: "2026-11-22T07:25:49Z"
+domain: "graphics"

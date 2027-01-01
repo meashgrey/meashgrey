@@ -1,0 +1,21 @@
+full_name: "jvogan/motif"
+owner: "jvogan"
+name: "motif"
+url: "https://github.com/jvogan/motif"
+description: "AI-native molecular biology workbench. Ask your AI agent for a DNA, RNA, or protein analysis and it opens as a live workspace you can explore, annotate, and edit. Works in Claude Science and Codex."
+homepage: "https://jvogan.github.io/motif-site/"
+language: "TypeScript"
+topics: ["ai-agents", "bioinformatics", "claude", "claude-science", "codex", "computational-biology", "crispr", "genbank", "mcp", "mcp-app", "model-context-protocol", "molecular-biology", "multiple-sequence-alignment", "pcr", "plasmid", "primer-design", "sanger-sequencing", "sequence-alignment", "sequence-analysis", "synthetic-biology"]
+license: "MIT"
+stars: 56
+forks: 5
+watchers: 56
+open_issues: 1
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-07-14T00:46:59Z"
+updated_at: "2026-12-17T16:11:33Z"
+pushed_at: "2026-11-28T00:41:09Z"
+starred_at: "2026-10-28T16:31:41Z"
+domain: "ai"

@@ -1,0 +1,21 @@
+full_name: "mlochbaum/BQN"
+owner: "mlochbaum"
+name: "BQN"
+url: "https://github.com/mlochbaum/BQN"
+description: "An APL-like programming language"
+homepage: "https://mlochbaum.github.io/BQN/"
+language: "BQN"
+topics: ["apl", "bqn", "compiler", "functional-programming", "immutable", "language", "multidimensional-arrays"]
+license: "ISC"
+stars: 1097
+forks: 71
+watchers: 1097
+open_issues: 4
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2020-06-05T20:49:10Z"
+updated_at: "2026-12-29T19:37:50Z"
+pushed_at: "2026-12-28T13:18:09Z"
+starred_at: "2025-07-12T02:32:59Z"
+domain: "programming-languages"

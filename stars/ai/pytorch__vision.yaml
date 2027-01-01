@@ -1,0 +1,21 @@
+full_name: "pytorch/vision"
+owner: "pytorch"
+name: "vision"
+url: "https://github.com/pytorch/vision"
+description: "Datasets, Transforms and Models specific to Computer Vision"
+homepage: "https://pytorch.org/vision"
+language: "Python"
+topics: ["computer-vision", "machine-learning"]
+license: "BSD-3-Clause"
+stars: 18097
+forks: 7323
+watchers: 18097
+open_issues: 1295
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2016-11-09T23:11:43Z"
+updated_at: "2026-12-31T15:08:48Z"
+pushed_at: "2026-12-31T11:35:18Z"
+starred_at: "2026-07-20T13:52:32Z"
+domain: "ai"

@@ -1,0 +1,21 @@
+full_name: "villesau/ai-codereviewer"
+owner: "villesau"
+name: "ai-codereviewer"
+url: "https://github.com/villesau/ai-codereviewer"
+description: "AI Code Reviewer: Enhance your GitHub workflow with AI-powered code review! Get intelligent feedback and suggestions on pull requests using OpenAI's GPT-4 API, improving code quality and saving developers time."
+homepage: ""
+language: "TypeScript"
+topics: ["ai", "code-review", "github-actions", "openai"]
+license: "MIT"
+stars: 1058
+forks: 837
+watchers: 1058
+open_issues: 46
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2023-03-22T21:15:19Z"
+updated_at: "2026-12-28T03:38:40Z"
+pushed_at: "2024-08-19T14:25:31Z"
+starred_at: "2026-01-14T07:42:15Z"
+domain: "ai"

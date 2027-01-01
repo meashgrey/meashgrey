@@ -1,0 +1,21 @@
+full_name: "mcs07/PubChemPy"
+owner: "mcs07"
+name: "PubChemPy"
+url: "https://github.com/mcs07/PubChemPy"
+description: "Python wrapper for the PubChem PUG REST API."
+homepage: "http://docs.pubchempy.org"
+language: "Python"
+topics: ["cheminformatics", "chemistry", "pubchem", "python"]
+license: "MIT"
+stars: 519
+forks: 128
+watchers: 519
+open_issues: 33
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2013-01-06T02:35:45Z"
+updated_at: "2026-12-30T13:04:25Z"
+pushed_at: "2025-09-08T20:52:27Z"
+starred_at: "2026-07-10T23:44:55Z"
+domain: "science"

@@ -1,0 +1,21 @@
+full_name: "reviu-dev/reviu"
+owner: "reviu-dev"
+name: "reviu"
+url: "https://github.com/reviu-dev/reviu"
+description: "The review app for code your agent writes. Native Rust/GPUI desktop app with real Git workflows."
+homepage: "https://reviu.dev"
+language: "Rust"
+topics: ["ai-agents", "claude", "code-review", "codex", "coding-agents", "desktop-app", "git", "git-client", "github", "gpui", "macos", "pull-request-review", "rust"]
+license: "NOASSERTION"
+stars: 121
+forks: 8
+watchers: 121
+open_issues: 6
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2025-12-22T15:05:16Z"
+updated_at: "2026-12-30T22:56:08Z"
+pushed_at: "2027-01-01T06:07:41Z"
+starred_at: "2026-09-30T01:28:49Z"
+domain: "desktop"

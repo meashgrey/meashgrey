@@ -1,0 +1,21 @@
+full_name: "cooderl/wewe-rss"
+owner: "cooderl"
+name: "wewe-rss"
+url: "https://github.com/cooderl/wewe-rss"
+description: "🤗更优雅的微信公众号订阅方式，支持私有化部署、微信公众号RSS生成（基于微信读书）"
+homepage: ""
+language: "TypeScript"
+topics: ["mysql", "nestjs", "rss", "rsshub", "sqlite", "trpc", "wechat", "wechat-rss", "weread"]
+license: "MIT"
+stars: 9595
+forks: 1780
+watchers: 9595
+open_issues: 273
+fork: false
+archived: true
+default_branch: "main"
+created_at: "2024-02-27T15:41:31Z"
+updated_at: "2026-12-31T05:02:02Z"
+pushed_at: "2026-03-20T00:22:37Z"
+starred_at: "2024-09-27T14:38:53Z"
+domain: "writing"

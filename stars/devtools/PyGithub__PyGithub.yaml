@@ -1,0 +1,21 @@
+full_name: "PyGithub/PyGithub"
+owner: "PyGithub"
+name: "PyGithub"
+url: "https://github.com/PyGithub/PyGithub"
+description: "Typed interactions with the GitHub API v3"
+homepage: "https://pygithub.readthedocs.io/"
+language: "Python"
+topics: ["github", "github-api", "pygithub", "python"]
+license: "LGPL-3.0"
+stars: 7827
+forks: 1942
+watchers: 7827
+open_issues: 447
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2012-02-25T12:53:47Z"
+updated_at: "2026-12-30T09:52:48Z"
+pushed_at: "2026-12-18T19:52:00Z"
+starred_at: "2025-04-20T14:27:36Z"
+domain: "devtools"

@@ -1,0 +1,21 @@
+full_name: "hrsh7th/cmp-nvim-lsp"
+owner: "hrsh7th"
+name: "cmp-nvim-lsp"
+url: "https://github.com/hrsh7th/cmp-nvim-lsp"
+description: "nvim-cmp source for neovim builtin LSP client"
+homepage: ""
+language: "Lua"
+topics: ["hacktoberfest", "nvim-cmp"]
+license: "MIT"
+stars: 1502
+forks: 73
+watchers: 1502
+open_issues: 29
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2021-07-26T12:34:15Z"
+updated_at: "2026-12-30T13:47:39Z"
+pushed_at: "2026-11-05T09:59:24Z"
+starred_at: "2025-09-27T09:49:41Z"
+domain: "editors"

@@ -1,0 +1,21 @@
+full_name: "N283T/zsasa"
+owner: "N283T"
+name: "zsasa"
+url: "https://github.com/N283T/zsasa"
+description: "High-performance SASA (Solvent Accessible Surface Area) calculation in Zig with Python bindings"
+homepage: "https://n283t.github.io/zsasa/"
+language: "Zig"
+topics: ["bioinformatics", "python", "sasa", "structural-biology", "zig"]
+license: "MIT"
+stars: 13
+forks: 0
+watchers: 13
+open_issues: 0
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-01-23T06:36:31Z"
+updated_at: "2026-11-03T00:11:29Z"
+pushed_at: "2026-12-25T04:20:18Z"
+starred_at: "2026-07-15T07:06:16Z"
+domain: "science"

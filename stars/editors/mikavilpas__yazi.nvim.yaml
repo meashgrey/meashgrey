@@ -1,0 +1,21 @@
+full_name: "mikavilpas/yazi.nvim"
+owner: "mikavilpas"
+name: "yazi.nvim"
+url: "https://github.com/mikavilpas/yazi.nvim"
+description: "A Neovim Plugin for the yazi terminal file manager"
+homepage: ""
+language: "Lua"
+topics: ["neovim", "plugin", "yazi", "yazi-plugin"]
+license: "MIT"
+stars: 1923
+forks: 60
+watchers: 1923
+open_issues: 4
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2024-02-25T13:33:19Z"
+updated_at: "2026-12-31T19:46:02Z"
+pushed_at: "2027-01-01T05:51:53Z"
+starred_at: "2025-09-26T17:22:06Z"
+domain: "editors"

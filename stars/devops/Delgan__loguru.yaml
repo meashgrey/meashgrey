@@ -1,0 +1,21 @@
+full_name: "Delgan/loguru"
+owner: "Delgan"
+name: "loguru"
+url: "https://github.com/Delgan/loguru"
+description: "Python logging made (stupidly) simple"
+homepage: "https://loguru.readthedocs.io"
+language: "Python"
+topics: ["log", "logger", "logging", "python"]
+license: "MIT"
+stars: 24201
+forks: 879
+watchers: 24201
+open_issues: 277
+fork: false
+archived: false
+default_branch: "master"
+created_at: "2017-08-15T17:22:32Z"
+updated_at: "2026-12-31T15:10:03Z"
+pushed_at: "2026-12-27T09:23:23Z"
+starred_at: "2026-08-04T09:36:31Z"
+domain: "devops"

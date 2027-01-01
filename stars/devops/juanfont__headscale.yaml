@@ -1,0 +1,21 @@
+full_name: "juanfont/headscale"
+owner: "juanfont"
+name: "headscale"
+url: "https://github.com/juanfont/headscale"
+description: "An open source, self-hosted implementation of the Tailscale control server"
+homepage: ""
+language: "Go"
+topics: ["tailscale", "tailscale-control-server", "tailscale-server", "wireguard"]
+license: "BSD-3-Clause"
+stars: 47613
+forks: 2706
+watchers: 47613
+open_issues: 160
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2020-06-21T09:21:05Z"
+updated_at: "2027-01-01T05:33:49Z"
+pushed_at: "2027-01-01T04:35:27Z"
+starred_at: "2026-11-05T05:10:28Z"
+domain: "devops"

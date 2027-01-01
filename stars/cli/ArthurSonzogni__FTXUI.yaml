@@ -1,0 +1,21 @@
+full_name: "ArthurSonzogni/FTXUI"
+owner: "ArthurSonzogni"
+name: "FTXUI"
+url: "https://github.com/ArthurSonzogni/FTXUI"
+description: ":computer: C++ Functional Terminal User Interface. :heart:"
+homepage: "https://arthursonzogni.github.io/FTXUI/"
+language: "C++"
+topics: ["arthursonzogni", "ascii", "ascii-art", "cpp", "curse", "simple", "terminal", "terminal-based", "tui", "ui", "user-interface", "xterm"]
+license: "MIT"
+stars: 10996
+forks: 643
+watchers: 10996
+open_issues: 31
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2019-01-27T16:06:20Z"
+updated_at: "2026-12-31T15:44:48Z"
+pushed_at: "2026-12-28T18:31:55Z"
+starred_at: "2026-10-21T03:28:55Z"
+domain: "cli"
