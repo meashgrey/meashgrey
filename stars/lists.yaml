@@ -1,0 +1,260 @@
+# Snapshot of GitHub starred-repository Lists before deletion.
+# Lists are only reachable through the GraphQL API; REST has no endpoint.
+count: 32
+lists:
+  - id: "UL_kwDOBu7wfc4AV0yJ"
+    name: "🤖 AI"
+    slug: "ai"
+    description: ""
+    private: false
+    created_at: "2025-04-28T01:22:21Z"
+    updated_at: "2025-04-28T01:22:22Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AS5bL"
+    name: "♟️ Algorithm"
+    slug: "algorithm"
+    description: ""
+    private: false
+    created_at: "2024-11-18T08:21:43Z"
+    updated_at: "2025-03-18T03:12:24Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AVemz"
+    name: "🤖 Amazing TypeScript"
+    slug: "amazing-typescript"
+    description: ""
+    private: false
+    created_at: "2025-04-09T03:48:55Z"
+    updated_at: "2025-04-09T03:48:55Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AVoGI"
+    name: "⛳ Applications"
+    slug: "applications"
+    description: ""
+    private: false
+    created_at: "2025-04-17T02:49:04Z"
+    updated_at: "2025-04-17T02:49:04Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4ATrwm"
+    name: "🕶️ Awesome"
+    slug: "awesome"
+    description: ""
+    private: false
+    created_at: "2025-01-04T13:22:30Z"
+    updated_at: "2025-03-18T03:08:42Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AWKSA"
+    name: "🧩 Browser Extension"
+    slug: "browser-extension"
+    description: ""
+    private: false
+    created_at: "2025-05-17T03:58:52Z"
+    updated_at: "2025-05-17T03:58:52Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AVoBw"
+    name: "🧶 C++"
+    slug: "c"
+    description: ""
+    private: false
+    created_at: "2025-04-17T01:28:02Z"
+    updated_at: "2025-04-17T01:28:02Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AVoBc"
+    name: "🔩 C & Low-Level"
+    slug: "c-low-level"
+    description: ""
+    private: false
+    created_at: "2025-04-17T01:24:03Z"
+    updated_at: "2025-04-17T01:24:03Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AZRRX"
+    name: "🧪 Chemistry"
+    slug: "chemistry"
+    description: ""
+    private: false
+    created_at: "2025-10-26T12:23:35Z"
+    updated_at: "2025-10-26T12:23:36Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AWH9x"
+    name: "🏕️ CLI"
+    slug: "cli"
+    description: ""
+    private: false
+    created_at: "2025-05-15T03:59:59Z"
+    updated_at: "2025-05-15T03:59:59Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AVemj"
+    name: "🎨 CSS libraries"
+    slug: "css-libraries"
+    description: ""
+    private: false
+    created_at: "2025-04-09T03:44:59Z"
+    updated_at: "2025-04-09T03:47:18Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AVki9"
+    name: "🎯 Dart"
+    slug: "dart"
+    description: ""
+    private: false
+    created_at: "2025-04-14T06:31:21Z"
+    updated_at: "2025-04-14T06:31:21Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AVtrG"
+    name: "🗃️ Database"
+    slug: "database"
+    description: ""
+    private: false
+    created_at: "2025-04-22T01:22:09Z"
+    updated_at: "2025-04-22T01:22:30Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AWBO5"
+    name: "📝 Docs Generator"
+    slug: "docs-generator"
+    description: ""
+    private: false
+    created_at: "2025-05-09T06:09:54Z"
+    updated_at: "2025-05-09T06:09:54Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AVsqf"
+    name: ":fire: Frontend Toolchain"
+    slug: "fire-frontend-toolchain"
+    description: ""
+    private: false
+    created_at: "2025-04-21T05:59:59Z"
+    updated_at: "2025-04-21T05:59:59Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AVnF3"
+    name: "🗳️ Frontend Framework"
+    slug: "frontend-framework"
+    description: ""
+    private: false
+    created_at: "2025-04-16T07:19:32Z"
+    updated_at: "2025-04-16T07:19:32Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AVoKt"
+    name: "☮️ Haskell"
+    slug: "haskell"
+    description: ""
+    private: false
+    created_at: "2025-04-17T04:31:39Z"
+    updated_at: "2025-04-17T04:31:39Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AVnFt"
+    name: "♻️ HTML Template"
+    slug: "html-template"
+    description: ""
+    private: false
+    created_at: "2025-04-16T07:16:14Z"
+    updated_at: "2025-04-16T07:16:15Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AVnf6"
+    name: "☕ Java"
+    slug: "java"
+    description: ""
+    private: false
+    created_at: "2025-04-16T13:57:23Z"
+    updated_at: "2025-04-16T13:57:23Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AVX_l"
+    name: "🔧 JavaScript Packages Utils"
+    slug: "javascript-packages-utils"
+    description: ""
+    private: false
+    created_at: "2025-04-03T06:59:25Z"
+    updated_at: "2025-04-09T03:43:19Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AVuJ0"
+    name: "🐧 Linux"
+    slug: "linux"
+    description: ""
+    private: false
+    created_at: "2025-04-22T09:40:47Z"
+    updated_at: "2025-04-22T09:40:47Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AV0Nk"
+    name: ":lock: Crypto"
+    slug: "lock-crypto"
+    description: ""
+    private: false
+    created_at: "2025-04-27T13:14:18Z"
+    updated_at: "2025-04-27T13:14:18Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AWQJv"
+    name: "🧩 Neovim Extension"
+    slug: "neovim-extension"
+    description: ""
+    private: false
+    created_at: "2025-05-22T04:35:20Z"
+    updated_at: "2025-05-22T04:35:20Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AS9GN"
+    name: "🚧 Parser Compiler"
+    slug: "parser-compiler"
+    description: ""
+    private: false
+    created_at: "2024-11-21T11:29:13Z"
+    updated_at: "2025-04-03T06:58:16Z"
+    items: ["triton-lang/triton", "vega/vega"]
+  - id: "UL_kwDOBu7wfc4AVl8n"
+    name: "🦀 Rust"
+    slug: "rust"
+    description: ""
+    private: false
+    created_at: "2025-04-15T08:43:12Z"
+    updated_at: "2025-04-15T08:43:12Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AWAdP"
+    name: "🐞 Safety"
+    slug: "safety"
+    description: ""
+    private: false
+    created_at: "2025-05-08T12:42:05Z"
+    updated_at: "2025-05-08T12:42:05Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AVkYZ"
+    name: ":snake: Python"
+    slug: "snake-python"
+    description: ""
+    private: false
+    created_at: "2025-04-14T03:04:34Z"
+    updated_at: "2025-04-14T03:04:34Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AS9GS"
+    name: "📑 Tutorial"
+    slug: "tutorial"
+    description: ""
+    private: false
+    created_at: "2024-11-21T11:29:40Z"
+    updated_at: "2025-03-18T03:11:25Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4ATTI4"
+    name: "🔧 Typst"
+    slug: "typst"
+    description: ""
+    private: false
+    created_at: "2024-12-11T13:21:44Z"
+    updated_at: "2026-07-31T05:05:25Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AVmSP"
+    name: "🧱 UI & Components"
+    slug: "ui-components"
+    description: ""
+    private: false
+    created_at: "2025-04-15T14:37:11Z"
+    updated_at: "2025-04-15T14:37:11Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AWQI7"
+    name: "🧩 VSCode Extension"
+    slug: "vscode-extension"
+    description: ""
+    private: false
+    created_at: "2025-05-22T04:15:31Z"
+    updated_at: "2025-05-22T04:15:31Z"
+    items: []
+  - id: "UL_kwDOBu7wfc4AVMRi"
+    name: "💹 Web3"
+    slug: "web3"
+    description: ""
+    private: false
+    created_at: "2025-03-24T14:35:11Z"
+    updated_at: "2025-03-24T14:35:11Z"
+    items: []
