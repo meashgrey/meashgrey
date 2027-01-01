@@ -7,11 +7,11 @@ were cleared; `starred_at` records when each star was given.
 
 | domain | repos |
 | :--- | ---: |
-| `web` | 311 |
+| `web` | 310 |
 | `ai` | 216 |
 | `programming-languages` | 194 |
 | `devtools` | 191 |
-| `science` | 166 |
+| `science` | 162 |
 | `cli` | 89 |
 | `writing` | 82 |
 | `graphics` | 79 |
@@ -25,12 +25,13 @@ were cleared; `starred_at` records when each star was given.
 | `mobile` | 43 |
 | `devops` | 40 |
 | `systems` | 40 |
-| `data-science` | 35 |
+| `data-science` | 34 |
 | `databases` | 32 |
 | `hardware` | 30 |
 | `games` | 29 |
 | `business` | 17 |
 | `nix` | 11 |
+| `mass-spectrometry` | 6 |
 | `misc` | 6 |
 
 ## Metadata fields
