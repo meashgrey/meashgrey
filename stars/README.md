@@ -1,6 +1,6 @@
 # GitHub Stars Archive
 
-Snapshot of **1984** starred repositories, grouped into domain folders.
+Snapshot of **1987** starred repositories, grouped into domain folders.
 Each repository is one YAML file: `stars/<domain>/<owner>__<repo>.yaml`.
 The source list was exported with `gh api user/starred` before the stars
 were cleared; `starred_at` records when each star was given.
@@ -13,14 +13,14 @@ were cleared; `starred_at` records when each star was given.
 | `devtools` | 191 |
 | `science` | 162 |
 | `cli` | 89 |
-| `writing` | 82 |
+| `writing` | 83 |
 | `graphics` | 79 |
 | `desktop` | 72 |
 | `security` | 56 |
 | `editors` | 55 |
 | `blockchain` | 53 |
 | `networking` | 46 |
-| `media` | 45 |
+| `media` | 47 |
 | `education` | 45 |
 | `mobile` | 44 |
 | `devops` | 40 |

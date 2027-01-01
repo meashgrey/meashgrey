@@ -12,10 +12,10 @@
 
 <p align="center">
   <a href="https://github.com/huaier007">懐尓</a> ·
-  <a href="https://github.com/AshGreyG">me</a> ·
-  <a href="https://github.com/AshGreyG">resume</a> ·
+  <a href="https://github.com/meashgrey/meashgrey/tree/main/stars">stars</a> ·
+  <a href="https://github.com/meashgrey">resume</a> ·
   <a href="https://chitin-ide.dev/docs/">projects</a> ·
-  <a href="https://x.com/Huaier_AshGrey">tweets</a>
+  <a href="https://x.com/meashgrey">tweets</a>
 </p>
 
 | projects                                          | description                                                                                        |                                           stars                                           |                                         language                                          |

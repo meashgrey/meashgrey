@@ -1,0 +1,21 @@
+full_name: "bileizhen/CurrentMusicX"
+owner: "bileizhen"
+name: "CurrentMusicX"
+url: "https://github.com/bileizhen/CurrentMusicX"
+description: "CurrentMusicX 是 CurrentMusic 的原生 Android 客户端，支持网易云音乐库、Navidrome 自建曲库和双人一起听。圆形封面、动态取色、逐字歌词与悬浮播放器组成日常听歌体验，适配竖屏、横屏和宽屏布局。"
+homepage: "https://currentmusicx.netlify.app"
+language: "Kotlin"
+topics: []
+license: "GPL-3.0"
+stars: 254
+forks: 21
+watchers: 254
+open_issues: 28
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-10-05T01:24:32Z"
+updated_at: "2027-01-01T09:19:10Z"
+pushed_at: "2027-01-01T08:02:36Z"
+starred_at: "2027-01-01T10:02:12Z"
+domain: "media"
