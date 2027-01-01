@@ -1,0 +1,21 @@
+full_name: "PimpinPumpkin/Vela"
+owner: "PimpinPumpkin"
+name: "Vela"
+url: "https://github.com/PimpinPumpkin/Vela"
+description: "Maps and turn-by-turn navigation for Android without Google Play Services: the best of open map data, with Google lookups by choice. Runs on degoogled phones and can avoid Flock cameras"
+homepage: "https://velamaps.org"
+language: "Kotlin"
+topics: ["android", "degoogle", "degoogled", "foss", "grapheneos", "maps", "navigation", "android-auto", "jetpack-compose", "maplibre", "openstreetmap", "privacy", "newpipe", "osm", "overture", "overture-maps", "alpr", "flock", "google-maps", "google-maps-alternative"]
+license: "GPL-3.0"
+stars: 3242
+forks: 199
+watchers: 3242
+open_issues: 499
+fork: false
+archived: false
+default_branch: "main"
+created_at: "2026-06-15T09:15:35Z"
+updated_at: "2027-01-01T09:13:28Z"
+pushed_at: "2027-01-01T03:33:40Z"
+starred_at: "2027-01-01T09:51:22Z"
+domain: "mobile"
