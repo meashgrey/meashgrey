@@ -1,0 +1,32 @@
+github: "shigma"
+github_url: "https://github.com/shigma"
+name: "Shigma"
+type: "User"
+bio: null
+company: "@deepseek-ai"
+location: "Beijing, China"
+website: null
+email: "i@shig.ma"
+accounts: {}
+github_stats:
+  public_repos: 133
+  followers: 1240
+  following: 28
+  created_at: "2017-11-06T13:46:28Z"
+  updated_at: "2026-12-15T15:57:51Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "systems"
+    - "web"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

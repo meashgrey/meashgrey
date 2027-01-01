@@ -1,0 +1,32 @@
+github: "BFladderbeanawa"
+github_url: "https://github.com/BFladderbeanawa"
+name: "BFladderbean"
+type: "User"
+bio: "立春天，风渐暖，伊人一去不复返"
+company: null
+location: null
+website: "https://bfladderbean.me"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 26
+  followers: 24
+  following: 18
+  created_at: "2023-07-15T00:50:51Z"
+  updated_at: "2026-12-23T17:16:09Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "devtools"
+    - "graphics"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

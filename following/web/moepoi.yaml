@@ -1,0 +1,41 @@
+github: "moepoi"
+github_url: "https://github.com/moepoi"
+name: "Moe Poi ~"
+type: "User"
+bio: "Just Newbie :v"
+company: "@GNUWeeb @TeaInside @animenotifier"
+location: "Jakarta, Indonesia"
+website: "https://moepoi.dev"
+email: "moe@poi.lol"
+accounts:
+  x: "https://x.com/_moepoi"
+  linkedin: "https://linkedin.com/in/moepoi"
+  mastodon: "https://social.gnuweeb.org/@moepoi@moe.onl"
+  instagram: "https://instagram.com/_moepoi"
+  telegram: "https://t.me/moepoi"
+  other:
+    - provider: "facebook"
+      url: "https://facebook.com/moepoi.dev"
+      display_name: "moepoi.dev"
+github_stats:
+  public_repos: 73
+  followers: 676
+  following: 65
+  created_at: "2017-06-27T17:28:41Z"
+  updated_at: "2026-12-31T21:14:23Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "graphics"
+    - "mobile"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

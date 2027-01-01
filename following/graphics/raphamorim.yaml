@@ -1,0 +1,36 @@
+github: "raphamorim"
+github_url: "https://github.com/raphamorim"
+name: "Raphael Amorim"
+type: "User"
+bio: null
+company: null
+location: null
+website: "https://rapha.land"
+email: null
+accounts:
+  linkedin: "https://linkedin.com/posts/hugoraphael_i-dont-post-very-often-in-the-linkedin-but-activity-6975346956734738432-Csqi"
+  youtube:
+    - "https://youtube.com/watch?v=msSZ4CL_sNg"
+    - "https://youtube.com/watch?v=ntnJ83v2DrU"
+github_stats:
+  public_repos: 374
+  followers: 2599
+  following: 0
+  created_at: "2013-02-18T20:59:13Z"
+  updated_at: "2026-12-13T16:04:16Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "compilers"
+    - "devtools"
+  confidence: "medium"
+  basis: "non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

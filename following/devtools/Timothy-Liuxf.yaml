@@ -1,0 +1,33 @@
+github: "Timothy-Liuxf"
+github_url: "https://github.com/Timothy-Liuxf"
+name: "Timothy Liu"
+type: "User"
+bio: "Escape from the world!"
+company: "Tsinghua University, @eesast "
+location: "Haidian District, Beijing, China"
+website: null
+email: "liuxf19@163.com"
+accounts:
+  x: "https://x.com/TimothyLiuxf"
+github_stats:
+  public_repos: 84
+  followers: 157
+  following: 47
+  created_at: "2020-05-19T15:33:48Z"
+  updated_at: "2026-12-30T18:01:50Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "education"
+    - "scientific"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

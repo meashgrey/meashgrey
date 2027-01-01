@@ -1,0 +1,32 @@
+github: "thu-ml"
+github_url: "https://github.com/thu-ml"
+name: "TSAIL group"
+type: "Organization"
+bio: "Tsinghua Statistical Artificial Intelligence & Learning Group"
+company: null
+location: "FIT Building, Tsinghua University, Beijing, China"
+website: "https://ml.cs.tsinghua.edu.cn"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 93
+  followers: 1856
+  following: 0
+  created_at: "2016-05-05T03:07:54Z"
+  updated_at: "2024-12-05T10:42:24Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "graphics"
+    - "education"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

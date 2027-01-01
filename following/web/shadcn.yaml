@@ -1,0 +1,33 @@
+github: "shadcn"
+github_url: "https://github.com/shadcn"
+name: "shadcn"
+type: "User"
+bio: "I own a computer."
+company: "@vercel"
+location: null
+website: null
+email: null
+accounts:
+  x: "https://x.com/shadcn"
+github_stats:
+  public_repos: 232
+  followers: 17701
+  following: 0
+  created_at: "2009-09-08T17:49:59Z"
+  updated_at: "2026-12-10T04:17:58Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "mobile"
+    - "education"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

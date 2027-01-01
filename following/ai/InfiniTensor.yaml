@@ -1,0 +1,32 @@
+github: "InfiniTensor"
+github_url: "https://github.com/InfiniTensor"
+name: "InfiniTensor"
+type: "Organization"
+bio: null
+company: null
+location: "China"
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 68
+  followers: 268
+  following: 0
+  created_at: "2021-12-27T15:35:17Z"
+  updated_at: "2026-12-23T01:31:28Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "education"
+    - "compilers"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

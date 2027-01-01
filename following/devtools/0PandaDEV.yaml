@@ -1,0 +1,36 @@
+github: "0PandaDEV"
+github_url: "https://github.com/0PandaDEV"
+name: "PandaDEV"
+type: "User"
+bio: "Own your data."
+company: "epilogue.team"
+location: "Swizerland"
+website: "https://pandadev.net"
+email: null
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://modrinth.com/user/PandaDEV"
+      display_name: "https://modrinth.com/user/PandaDEV"
+github_stats:
+  public_repos: 83
+  followers: 169
+  following: 18
+  created_at: "2020-08-23T15:24:28Z"
+  updated_at: "2026-12-27T17:00:40Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "mobile"
+    - "data"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,32 @@
+github: "corwintines"
+github_url: "https://github.com/corwintines"
+name: "Corwin Smith"
+type: "User"
+bio: "Lead Product Engineer"
+company: "BlackHyve"
+location: null
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 27
+  followers: 713
+  following: 22
+  created_at: "2015-11-01T22:27:18Z"
+  updated_at: "2026-12-10T14:12:30Z"
+direction:
+  primary: "education"
+  labels:
+    - "education"
+    - "web"
+    - "systems"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,37 @@
+github: "LongHZ140516"
+github_url: "https://github.com/LongHZ140516"
+name: "SereinH"
+type: "User"
+bio: "Words mean nothing without action."
+company: "Sun Yat-sen University"
+location: "Zhuhai, Guangdong, China"
+website: "https://longhz140516.github.io/"
+email: "huangzlong5@mail2.sysu.edu.cn"
+accounts:
+  google_scholar: "https://scholar.google.com/citations?user=Nq2HLEUAAAAJ"
+  other:
+    - provider: "generic"
+      url: "https://serein-six.vercel.app"
+      display_name: "https://serein-six.vercel.app/"
+github_stats:
+  public_repos: 18
+  followers: 212
+  following: 243
+  created_at: "2020-10-05T14:37:58Z"
+  updated_at: "2026-11-21T11:29:13Z"
+direction:
+  primary: "education"
+  labels:
+    - "education"
+    - "graphics"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

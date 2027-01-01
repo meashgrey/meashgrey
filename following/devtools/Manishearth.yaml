@@ -1,0 +1,36 @@
+github: "Manishearth"
+github_url: "https://github.com/Manishearth"
+name: "Manish Goregaokar"
+type: "User"
+bio: "@rust-lang devtools, ex-core, internationalization @google @unicode-org "
+company: "@google"
+location: "Berkeley, CA"
+website: "http://manishearth.github.io/"
+email: "manishsmail@gmail.com"
+accounts:
+  x: "https://twitter.com/plaidfinch"
+  youtube:
+    - "https://youtube.com/watch?v=0MC55lU_L2E"
+    - "https://youtube.com/watch?v=x9acx2zgx4Q"
+github_stats:
+  public_repos: 456
+  followers: 2406
+  following: 0
+  created_at: "2012-04-06T05:41:40Z"
+  updated_at: "2026-12-30T07:34:49Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "scientific"
+    - "graphics"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

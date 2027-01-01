@@ -1,0 +1,33 @@
+github: "hrsh7th"
+github_url: "https://github.com/hrsh7th"
+name: "hrsh7th"
+type: "User"
+bio: "I'm frontend developer.\r\n\r\nPlease use Twitter DM, I can't notice E-mail.\r\n\r\nnvim, LSP, TypeScript."
+company: null
+location: "Fukuoka, Japan"
+website: null
+email: null
+accounts:
+  x: "https://x.com/hrsh7th"
+github_stats:
+  public_repos: 217
+  followers: 1607
+  following: 39
+  created_at: "2011-02-21T13:33:29Z"
+  updated_at: "2026-12-10T01:35:43Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "systems"
+    - "web"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

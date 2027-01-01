@@ -1,0 +1,32 @@
+github: "Yikun"
+github_url: "https://github.com/Yikun"
+name: "Yikun Jiang"
+type: "User"
+bio: "vllm-ascend @vllm-project /\r\nApache Spark Committer / PMC Member @apache /\r\nVolcano Reviewer @volcano-sh / openEuler / ex OpenStack Core"
+company: null
+location: "Xi'an, China"
+website: "https://www.linkedin.com/in/jiangyikun/"
+email: "yikun@apache.org"
+accounts: {}
+github_stats:
+  public_repos: 142
+  followers: 767
+  following: 375
+  created_at: "2012-05-14T07:06:05Z"
+  updated_at: "2026-12-28T12:57:18Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "devtools"
+    - "data"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

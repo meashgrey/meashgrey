@@ -1,0 +1,33 @@
+github: "tailscale"
+github_url: "https://github.com/tailscale"
+name: "Tailscale"
+type: "Organization"
+bio: "Tailscale is a WireGuard-based app that makes secure, private networks easy for teams of any scale."
+company: null
+location: "Canada"
+website: "https://tailscale.com"
+email: "info@tailscale.com"
+accounts:
+  x: "https://x.com/tailscale"
+github_stats:
+  public_repos: 143
+  followers: 5542
+  following: 0
+  created_at: "2019-03-26T00:25:42Z"
+  updated_at: "2026-12-21T14:52:21Z"
+direction:
+  primary: "security"
+  labels:
+    - "security"
+    - "systems"
+    - "mobile"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

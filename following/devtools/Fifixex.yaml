@@ -1,0 +1,36 @@
+github: "Fifixex"
+github_url: "https://github.com/Fifixex"
+name: "Bjs"
+type: "User"
+bio: "simply just developer • using rust & typescript primarily"
+company: null
+location: "Argentina"
+website: "http://127.0.0.1"
+email: null
+accounts:
+  other:
+    - provider: "npm"
+      url: "https://npmjs.com/~fifixc"
+      display_name: "fifixc"
+github_stats:
+  public_repos: 26
+  followers: 592
+  following: 4
+  created_at: "2023-01-17T04:27:47Z"
+  updated_at: "2026-12-23T23:14:26Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "systems"
+    - "web"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

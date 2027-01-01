@@ -1,0 +1,38 @@
+github: "storytold"
+github_url: "https://github.com/storytold"
+name: "ArtCraft"
+type: "Organization"
+bio: "Open Source Tools and Models for Makers, Builders, and Creatives"
+company: null
+location: null
+website: "https://getartcraft.com"
+email: null
+accounts:
+  x: "https://x.com/get_artcraft"
+  linkedin: "https://linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgetartcraft.com%2Fapps"
+  bluesky: "https://bsky.app/intent/compose?text=Crafting%20Apps%3A%20eighteen%20open-source%20creative%20apps%20from%20ArtCraft%20https%3A%2F%2Fgetartcraft.com%2Fapps"
+  instagram: "https://instagram.com/get_artcraft"
+  youtube: "https://youtube.com/@OfficialArtCraftStudios"
+  discord: "https://discord.gg/artcraft"
+github_stats:
+  public_repos: 98
+  followers: 79062
+  following: 0
+  created_at: "2021-01-03T07:27:05Z"
+  updated_at: "2026-12-03T15:32:28Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "devtools"
+    - "systems"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

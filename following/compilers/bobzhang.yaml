@@ -1,0 +1,32 @@
+github: "bobzhang"
+github_url: "https://github.com/bobzhang"
+name: "Hongbo Zhang"
+type: "User"
+bio: null
+company: null
+location: null
+website: null
+email: "bobzhang1988@gmail.com"
+accounts: {}
+github_stats:
+  public_repos: 175
+  followers: 1757
+  following: 2
+  created_at: "2011-04-23T05:38:43Z"
+  updated_at: "2026-12-20T12:50:12Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "web"
+    - "devtools"
+  confidence: "high"
+  basis: "non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

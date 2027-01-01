@@ -1,0 +1,78 @@
+github: "xuzhougeng"
+github_url: "https://github.com/xuzhougeng"
+name: "Zhougeng Xu"
+type: "User"
+bio: null
+company: null
+location: null
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 66
+  followers: 886
+  following: 22
+  created_at: "2016-05-18T15:01:41Z"
+  updated_at: "2026-12-18T03:00:59Z"
+direction:
+  primary: "scientific"
+  labels:
+    - "scientific"
+    - "ai"
+    - "mobile"
+  confidence: "high"
+  basis: "non-fork repository topics/languages"
+research:
+  status: "verified"
+  openalex_id: "A5125755719"
+  display_name: "Zhougeng Xu"
+  institutions:
+    - name: "Chinese Academy of Sciences"
+      country: null
+      ror: null
+      type: null
+    - name: "Center for Excellence in Molecular Plant Sciences"
+      country: null
+      ror: null
+      type: null
+    - name: "University of Chinese Academy of Sciences"
+      country: null
+      ror: null
+      type: null
+  topics:
+    - "Genomics and Phylogenetic Studies"
+    - "Scientific Computing and Data Management"
+    - "Single-cell and spatial transcriptomics"
+    - "Research Data Management Practices"
+    - "Plant-Microbe Interactions and Immunity"
+  papers:
+    - title: "HMA proteins produce 2′,3′-cNMP signaling molecules and activate CNL-mediated immunity in rice"
+      year: 2026
+      doi: "https://doi.org/10.64898/2026.03.15.711844"
+      venue: "bioRxiv (Cold Spring Harbor Laboratory)"
+      cited_by_count: 1
+      type: "preprint"
+    - title: "xuzhougeng/citebox: v0.39.0"
+      year: 2026
+      doi: "https://doi.org/10.5281/zenodo.21738905"
+      venue: "Zenodo (CERN European Organization for Nuclear Research)"
+      cited_by_count: 0
+      type: "software"
+    - title: "xuzhougeng/wisp-science: v1.30.0: Derivations Checked by Themselves · 图表来历自动核查"
+      year: 2026
+      doi: "https://doi.org/10.5281/zenodo.21193742"
+      venue: "Zenodo (CERN European Organization for Nuclear Research)"
+      cited_by_count: 0
+      type: "software"
+    - title: "xuzhougeng/SKSA: V1.0"
+      year: 2026
+      doi: "https://doi.org/10.5281/zenodo.18618600"
+      venue: "Zenodo (CERN European Organization for Nuclear Research)"
+      cited_by_count: 0
+      type: "software"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

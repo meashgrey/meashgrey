@@ -1,0 +1,32 @@
+github: "lhecker"
+github_url: "https://github.com/lhecker"
+name: "Leonard Hecker"
+type: "User"
+bio: null
+company: "@microsoft"
+location: null
+website: null
+email: "leonard@hecker.io"
+accounts: {}
+github_stats:
+  public_repos: 80
+  followers: 721
+  following: 9
+  created_at: "2012-08-31T20:01:57Z"
+  updated_at: "2026-12-28T01:57:55Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "mobile"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

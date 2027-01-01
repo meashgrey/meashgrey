@@ -1,0 +1,38 @@
+github: "clansty"
+github_url: "https://github.com/clansty"
+name: "凌莞~(=^▽^=)"
+type: "User"
+bio: "(Maybe) JavaScript Full stack"
+company: "@MuNET-OSS"
+location: "-猫の部屋-Neko Cat Nest-猫猫窝-"
+website: "https://nyac.at"
+email: "opensource@c5y.moe"
+accounts:
+  telegram:
+    - "https://t.me/Clansty"
+    - "https://t.me/clanstty/6"
+  other:
+    - provider: "generic"
+      url: "https://nyac.at/donate"
+      display_name: "https://nyac.at/donate"
+github_stats:
+  public_repos: 251
+  followers: 1082
+  following: 655
+  created_at: "2016-04-14T10:28:30Z"
+  updated_at: "2026-12-29T06:44:03Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

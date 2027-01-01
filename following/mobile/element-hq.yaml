@@ -1,0 +1,38 @@
+github: "element-hq"
+github_url: "https://github.com/element-hq"
+name: "Element"
+type: "Organization"
+bio: "Founded by the creators of Matrix, we build digitally sovereign, secure and interoperable real-time communication solutions for large organisations."
+company: null
+location: "Matrix"
+website: "https://www.element.io"
+email: null
+accounts:
+  linkedin: "https://linkedin.com/company/element-hq"
+  bluesky: "https://bsky.app/profile/element.io"
+  mastodon: "https://mastodon.matrix.org/@Element"
+  youtube:
+    - "https://youtube.com/c/ElementHQ"
+    - "https://youtube.com/channel/UCTW5bZLYK97SllqUQDwuxnA"
+github_stats:
+  public_repos: 156
+  followers: 3687
+  following: 0
+  created_at: "2015-07-22T05:25:59Z"
+  updated_at: "2026-08-17T08:24:10Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "web"
+    - "systems"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

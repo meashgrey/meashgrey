@@ -1,0 +1,34 @@
+github: "inference-labs-inc"
+github_url: "https://github.com/inference-labs-inc"
+name: "Inference Labs"
+type: "Organization"
+bio: "We pioneered Auditable Autonomy, Agentic verification and Security with Proof of Inference."
+company: null
+location: "Canada"
+website: "https://inferencelabs.com"
+email: "info@inferencelabs.com"
+accounts:
+  x: "https://x.com/inference_labs"
+  linkedin: "https://linkedin.com/company/inferencelabsinc"
+github_stats:
+  public_repos: 51
+  followers: 605
+  following: 0
+  created_at: "2023-06-06T19:05:28Z"
+  updated_at: "2026-10-26T20:42:51Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "ai"
+    - "security"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

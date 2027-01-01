@@ -1,0 +1,76 @@
+github: "rossberg"
+github_url: "https://github.com/rossberg"
+name: "Andreas Rossberg"
+type: "User"
+bio: "Programming Language Researcher, Designer and Engineer"
+company: null
+location: null
+website: "http://mpi-sws.org/~rossberg/"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 26
+  followers: 852
+  following: 0
+  created_at: "2013-04-24T15:52:46Z"
+  updated_at: "2026-12-24T13:53:46Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "graphics"
+    - "systems"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "verified"
+  openalex_id: "A5054382677"
+  display_name: "Andreas Rossberg"
+  institutions:
+    - name: "Google (United States)"
+      country: null
+      ror: null
+      type: null
+  topics:
+    - "Logic, programming, and type systems"
+    - "Security and Verification in Computing"
+    - "Syntax, Semantics, Linguistic Variation"
+    - "Formal Methods in Verification"
+    - "Advanced Software Engineering Methodologies"
+  papers:
+    - title: "Bringing the web up to speed with WebAssembly"
+      year: 2017
+      doi: "https://doi.org/10.1145/3062341.3062363"
+      venue: "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)"
+      cited_by_count: 988
+      type: "conference-paper"
+    - title: "Bringing the web up to speed with WebAssembly"
+      year: 2017
+      doi: "https://doi.org/10.1145/3140587.3062363"
+      venue: "ACM SIGPLAN Notices"
+      cited_by_count: 273
+      type: "article"
+    - title: "State-dependent representation independence"
+      year: 2009
+      doi: "https://doi.org/10.1145/1480881.1480925"
+      venue: "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)"
+      cited_by_count: 176
+      type: "conference-paper"
+    - title: "Bringing the web up to speed with WebAssembly"
+      year: 2018
+      doi: "https://doi.org/10.1145/3282510"
+      venue: "Communications of the ACM"
+      cited_by_count: 67
+      type: "article"
+    - title: "A relational modal logic for higher-order stateful ADTs"
+      year: 2010
+      doi: "https://doi.org/10.1145/1706299.1706323"
+      venue: "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)"
+      cited_by_count: 67
+      type: "conference-paper"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

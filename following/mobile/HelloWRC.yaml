@@ -1,0 +1,73 @@
+github: "HelloWRC"
+github_url: "https://github.com/HelloWRC"
+name: "Ruocheng Wang"
+type: "User"
+bio: "愿每个人都能为自己的故事写下属于自己的结局。"
+company: "South China Agricultural University"
+location: "Guangzhou, China"
+website: "https://hellowrc.dev/"
+email: "hello_wrc@outlook.com"
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://space.bilibili.com/355897687"
+      display_name: "https://space.bilibili.com/355897687"
+    - provider: "generic"
+      url: "https://forum.smart-teach.cn/u/HelloWRC"
+      display_name: "https://forum.smart-teach.cn/u/HelloWRC"
+    - provider: "generic"
+      url: "https://afdian.com/a/HelloWRC"
+      display_name: "https://afdian.com/a/HelloWRC"
+github_stats:
+  public_repos: 35
+  followers: 270
+  following: 9
+  created_at: "2019-09-06T23:39:06Z"
+  updated_at: "2026-12-22T10:08:27Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "compilers"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name match only; institution/field not verified."
+  candidates:
+    - openalex_id: "A5042984495"
+      display_name: "Ruocheng Wang"
+      works_count: 13
+      cited_by_count: 435
+      institutions:
+        - "Zhejiang University"
+      topics:
+        - "Advanced Neural Network Applications"
+        - "Reinforcement Learning in Robotics"
+        - "Robot Manipulation and Learning"
+        - "3D Shape Modeling and Analysis"
+        - "Human Motion and Animation"
+    - openalex_id: "A5080683301"
+      display_name: "Ruochen Wang"
+      works_count: 285
+      cited_by_count: 6869
+      institutions:
+        - "Jiangsu University"
+        - "Nanjing University"
+        - "Queen's University"
+        - "Chinese Academy of Medical Sciences & Peking Union Medical College"
+        - "Nanjing Drum Tower Hospital"
+        - "State Key Laboratory of Pharmaceutical Biotechnology"
+      topics:
+        - "Vehicle Dynamics and Control Systems"
+        - "Vibration Control and Rheological Fluids"
+        - "Advanced Thermoelectric Materials and Devices"
+        - "Magnetic Bearings and Levitation Dynamics"
+        - "Thermodynamic and Exergetic Analyses of Power and Cooling Systems"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

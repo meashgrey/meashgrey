@@ -1,0 +1,87 @@
+github: "anyeZHY"
+github_url: "https://github.com/anyeZHY"
+name: "Haoyu Zhen"
+type: "User"
+bio: "Ph.D. @ UMass｜B.Eng. @ SJTU｜Visiting Student @ MIT"
+company: "UMass Amherst"
+location: "Beijing, China"
+website: "https://haoyuzhen.com"
+email: null
+accounts:
+  x: "https://x.com/gan_chuang/status/1768715113794506843"
+  linkedin: "https://linkedin.com/in/ozyurtf"
+  youtube: "https://youtube.com/watch?v=6ik2qNcId8g"
+  google_scholar:
+    - "https://scholar.google.com/citations?user=_btLQY0AAAAJ&hl"
+    - "https://scholar.google.com/citations?user=bdlaQjkAAAAJ&hl"
+  researchgate: "https://researchgate.net/profile/Liangliang-Shi-2"
+github_stats:
+  public_repos: 21
+  followers: 187
+  following: 102
+  created_at: "2019-02-12T10:48:17Z"
+  updated_at: "2026-12-29T17:33:08Z"
+direction:
+  primary: "education"
+  labels:
+    - "education"
+    - "devtools"
+    - "scientific"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "verified"
+  openalex_id: "A5109625651"
+  display_name: "Haoyu Zhen"
+  institutions:
+    - name: "University of Massachusetts Amherst"
+      country: null
+      ror: null
+      type: null
+    - name: "Nvidia (United States)"
+      country: null
+      ror: null
+      type: null
+  topics:
+    - "Robot Manipulation and Learning"
+    - "Reinforcement Learning in Robotics"
+    - "3D Shape Modeling and Analysis"
+    - "Multimodal Machine Learning Applications"
+    - "Generative Adversarial Networks and Image Synthesis"
+  papers:
+    - title: "3D-LLM: Injecting the 3D World into Large Language Models"
+      year: 2023
+      doi: "https://doi.org/10.52202/075280-0900"
+      venue: "neural information processing systems"
+      cited_by_count: 1045
+      type: "conference-paper"
+    - title: "3D-VLA: A 3D Vision-Language-Action Generative World Model"
+      year: 2024
+      doi: "https://doi.org/10.48550/arxiv.2403.09631"
+      venue: "International Conference on Machine Learning"
+      cited_by_count: 541
+      type: "conference-paper"
+    - title: "TesserAct: Learning 4D Embodied World Models"
+      year: 2025
+      doi: "https://doi.org/10.48550/arxiv.2504.20995"
+      venue: "arXiv"
+      cited_by_count: 149
+      type: "preprint"
+    - title: "Learning 4D Embodied World Models"
+      year: 2025
+      doi: "https://doi.org/10.1109/iccv51701.2025.00507"
+      venue: "IEEE/CVF International Conference on Computer Vision (ICCV)"
+      cited_by_count: 49
+      type: "conference-paper"
+    - title: "Understanding and Generalizing Contrastive Learning from the Inverse Optimal Transport Perspective"
+      year: 2023
+      doi: null
+      venue: "International Conference on Machine Learning"
+      cited_by_count: 32
+      type: "conference-paper"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

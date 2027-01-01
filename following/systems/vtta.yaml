@@ -1,0 +1,67 @@
+github: "vtta"
+github_url: "https://github.com/vtta"
+name: "Junliang Hu"
+type: "User"
+bio: "Ph.D. candidate @ CUHK. Currently hacking the linux kernel and firecracker."
+company: "The Chinese University of Hong Kong"
+location: "Hong Kong"
+website: "https://jlhu.io"
+email: null
+accounts:
+  linkedin: "https://linkedin.com/in/junliang-hu-80b2a7186"
+  google_scholar: "https://scholar.google.com/citations?user=NdJV2EQAAAAJ"
+  orcid: "https://orcid.org/0000-0001-6253-4233"
+  dblp: "https://dblp.org/pid/351/5999"
+github_stats:
+  public_repos: 118
+  followers: 35
+  following: 55
+  created_at: "2018-07-28T13:34:01Z"
+  updated_at: "2026-12-18T08:44:06Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "education"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "verified"
+  openalex_id: "A5104075638"
+  display_name: "Junliang Hu"
+  institutions:
+    - name: "Chinese University of Hong Kong"
+      country: null
+      ror: null
+      type: null
+  topics:
+    - "Parallel Computing and Optimization Techniques"
+    - "Advanced Data Storage Technologies"
+    - "Cloud Computing and Resource Management"
+    - "Advanced Database Systems and Queries"
+    - "Distributed systems and fault tolerance"
+  papers:
+    - title: "Aceso: Achieving Efficient Fault Tolerance in Memory-Disaggregated Key-Value Stores"
+      year: 2024
+      doi: "https://doi.org/10.1145/3694715.3695951"
+      venue: "ACM SIGOPS Symposium on Operating Systems Principles (SOSP)"
+      cited_by_count: 28
+      type: "conference-paper"
+    - title: "Demeter: A Scalable and Elastic Tiered Memory Solution for Virtualized Cloud via Guest Delegation"
+      year: 2025
+      doi: "https://doi.org/10.1145/3731569.3764801"
+      venue: "ACM SIGOPS Symposium on Operating Systems Principles (SOSP)"
+      cited_by_count: 12
+      type: "conference-paper"
+    - title: "Lotus: Optimizing Disaggregated Transactions with Disaggregated Locks"
+      year: 2025
+      doi: "https://doi.org/10.48550/arxiv.2512.16136"
+      venue: "arXiv"
+      cited_by_count: 1
+      type: "preprint"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

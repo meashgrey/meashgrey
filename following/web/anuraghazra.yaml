@@ -1,0 +1,33 @@
+github: "anuraghazra"
+github_url: "https://github.com/anuraghazra"
+name: "Anurag Hazra"
+type: "User"
+bio: "❤️ TypeScript Wizard\r\n❄ Reactjs Magician\r\n🎨 Design Systems"
+company: "@razorpay"
+location: "India, West Bengal"
+website: "https://anuraghazra.dev"
+email: "hazru.anurag@gmail.com"
+accounts:
+  x: "https://x.com/anuraghazru"
+github_stats:
+  public_repos: 139
+  followers: 15009
+  following: 125
+  created_at: "2018-01-12T14:48:56Z"
+  updated_at: "2026-12-27T02:57:33Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "compilers"
+    - "scientific"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

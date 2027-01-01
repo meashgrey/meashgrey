@@ -1,0 +1,35 @@
+github: "yushijinhun"
+github_url: "https://github.com/yushijinhun"
+name: "Haowei Wen"
+type: "User"
+bio: null
+company: null
+location: null
+website: "https://yushi.moe/"
+email: null
+accounts:
+  x: "https://twitter.com/yushijinhun"
+  telegram: "https://t.me/yushijinhun"
+  orcid: "https://orcid.org/0000-0003-1901-7876"
+github_stats:
+  public_repos: 73
+  followers: 421
+  following: 362
+  created_at: "2014-08-06T09:53:23Z"
+  updated_at: "2026-12-21T10:50:23Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "security"
+    - "compilers"
+  confidence: "medium"
+  basis: "non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

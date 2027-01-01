@@ -1,0 +1,33 @@
+github: "Kuuuuuuuu"
+github_url: "https://github.com/Kuuuuuuuu"
+name: "Nayuki"
+type: "User"
+bio: "Professional Sleepy Developer!"
+company: "King Mongkut's University of Technology North Bangkok (CS 39) | @delux-asia"
+location: "Bangkok, Thailand "
+website: "https://nayuki.cyou"
+email: "me@nayuki.cyou"
+accounts:
+  x: "https://x.com/nayuukki"
+github_stats:
+  public_repos: 21
+  followers: 339
+  following: 777
+  created_at: "2020-08-17T13:19:08Z"
+  updated_at: "2026-12-16T23:46:29Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "web"
+    - "data"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

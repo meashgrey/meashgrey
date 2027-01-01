@@ -1,0 +1,39 @@
+github: "liangmiQwQ"
+github_url: "https://github.com/liangmiQwQ"
+name: "Liang"
+type: "User"
+bio: "A bird that yearns for freedom can never be caged."
+company: "Hangzhou High School"
+location: "Hangzhou, China"
+website: "https://liangmi.dev/"
+email: "hi@liangmi.dev"
+accounts:
+  x: "https://x.com/liangmiQwQ"
+  bluesky: "https://bsky.app/profile/liangmi.dev"
+  youtube: "https://youtube.com/@liangmiQwQ"
+  other:
+    - provider: "generic"
+      url: "https://liangmi.dev/bilibili"
+      display_name: "https://liangmi.dev/bilibili/"
+github_stats:
+  public_repos: 99
+  followers: 117
+  following: 100
+  created_at: "2022-12-28T09:36:51Z"
+  updated_at: "2026-12-21T22:04:22Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "web"
+    - "mobile"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

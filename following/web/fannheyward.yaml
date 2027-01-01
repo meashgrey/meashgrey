@@ -1,0 +1,33 @@
+github: "fannheyward"
+github_url: "https://github.com/fannheyward"
+name: "Heyward Fann"
+type: "User"
+bio: null
+company: null
+location: "Beijing, China"
+website: "https://fann.im"
+email: null
+accounts:
+  x: "https://x.com/fannheyward"
+github_stats:
+  public_repos: 49
+  followers: 572
+  following: 482
+  created_at: "2010-07-27T03:32:50Z"
+  updated_at: "2026-12-16T03:33:55Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "devtools"
+    - "systems"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

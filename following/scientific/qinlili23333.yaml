@@ -1,0 +1,39 @@
+github: "qinlili23333"
+github_url: "https://github.com/qinlili23333"
+name: "琴梨梨OvO"
+type: "User"
+bio: "Technology should be free for everyone.  \r\nLanguages:中文,English\r\n\r\n头像是我自设璃夏Lucianna"
+company: null
+location: "Brisbane"
+website: "https://qinlili.bid/"
+email: null
+accounts:
+  x: "https://x.com/real_qinlili"
+  other:
+    - provider: "generic"
+      url: "https://afdian.net/a/qinliliAPP"
+      display_name: "https://afdian.net/a/qinliliAPP"
+    - provider: "generic"
+      url: "https://zhihu.com/people/qinlili233"
+      display_name: "https://www.zhihu.com/people/qinlili233"
+github_stats:
+  public_repos: 109
+  followers: 848
+  following: 13
+  created_at: "2016-12-14T13:13:09Z"
+  updated_at: "2026-11-10T07:36:45Z"
+direction:
+  primary: "scientific"
+  labels:
+    - "scientific"
+    - "web"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,33 @@
+github: "jktrn"
+github_url: "https://github.com/jktrn"
+name: "enscribe"
+type: "User"
+bio: "Designing with love @otter-sec"
+company: "@otter-sec"
+location: "Los Angeles, CA"
+website: "https://enscri.be"
+email: "jason@enscribe.dev"
+accounts:
+  x: "https://x.com/enscribe"
+github_stats:
+  public_repos: 5
+  followers: 472
+  following: 67
+  created_at: "2020-09-27T04:06:40Z"
+  updated_at: "2026-12-17T23:59:17Z"
+direction:
+  primary: "security"
+  labels:
+    - "security"
+    - "web"
+    - "graphics"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

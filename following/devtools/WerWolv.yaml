@@ -1,0 +1,34 @@
+github: "WerWolv"
+github_url: "https://github.com/WerWolv"
+name: "Nik"
+type: "User"
+bio: "I'm an embedded systems electronics engineer and hacker from Switzerland.  Mostly interested in reverse engineering, low-level coding and homebrew development"
+company: null
+location: "Switzerland"
+website: "https://werwolv.net"
+email: "hey@werwolv.net"
+accounts:
+  x: "https://x.com/WerWolv"
+  bluesky: "https://bsky.app/profile/werwolv.net"
+github_stats:
+  public_repos: 135
+  followers: 3218
+  following: 8
+  created_at: "2015-02-03T18:27:23Z"
+  updated_at: "2026-12-30T00:30:13Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "security"
+    - "systems"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

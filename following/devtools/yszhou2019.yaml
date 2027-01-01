@@ -1,0 +1,32 @@
+github: "yszhou2019"
+github_url: "https://github.com/yszhou2019"
+name: "Yunshuai Zhou"
+type: "User"
+bio: "SWE. Tongji Univ."
+company: "was @zoom @bytedance"
+location: null
+website: null
+email: null
+accounts:
+  linkedin: "https://linkedin.com/in/yunshuai-zhou-432a16281"
+github_stats:
+  public_repos: 12
+  followers: 22
+  following: 20
+  created_at: "2020-01-16T08:14:33Z"
+  updated_at: "2026-12-11T03:58:40Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "mobile"
+  confidence: "low"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,32 @@
+github: "ShengzhiWu"
+github_url: "https://github.com/ShengzhiWu"
+name: null
+type: "User"
+bio: null
+company: null
+location: null
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 25
+  followers: 20
+  following: 3
+  created_at: "2021-04-10T14:31:04Z"
+  updated_at: "2026-12-18T15:07:49Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "scientific"
+    - "devtools"
+  confidence: "high"
+  basis: "non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

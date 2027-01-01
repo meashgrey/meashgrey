@@ -1,0 +1,33 @@
+github: "mizchi"
+github_url: "https://github.com/mizchi"
+name: "Kotaro Chikuba"
+type: "User"
+bio: null
+company: null
+location: "Tokyo/Japan"
+website: "https://mizchi.dev"
+email: "miz404@gmail.com"
+accounts:
+  x: "https://x.com/mizchi"
+github_stats:
+  public_repos: 727
+  followers: 1921
+  following: 103
+  created_at: "2009-04-15T07:43:45Z"
+  updated_at: "2026-11-29T11:51:31Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "graphics"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

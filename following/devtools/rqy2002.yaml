@@ -1,0 +1,31 @@
+github: "rqy2002"
+github_url: "https://github.com/rqy2002"
+name: "_rqy"
+type: "User"
+bio: "Tsinghua University Qiuzhen College undergraduate"
+company: "Tsinghua University"
+location: null
+website: "https://rqy.moe"
+email: "renqy2002@qq.com"
+accounts: {}
+github_stats:
+  public_repos: 12
+  followers: 374
+  following: 36
+  created_at: "2016-10-10T08:55:58Z"
+  updated_at: "2026-09-25T15:30:06Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "education"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

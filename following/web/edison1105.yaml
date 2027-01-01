@@ -1,0 +1,31 @@
+github: "edison1105"
+github_url: "https://github.com/edison1105"
+name: "edison"
+type: "User"
+bio: "@vuejs core team member"
+company: "@vuejs "
+location: null
+website: null
+email: "edison@vuejs.org"
+accounts:
+  x: "https://x.com/edison11051"
+github_stats:
+  public_repos: 65
+  followers: 913
+  following: 147
+  created_at: "2013-02-26T13:45:35Z"
+  updated_at: "2026-12-08T06:28:58Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

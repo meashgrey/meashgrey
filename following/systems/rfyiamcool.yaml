@@ -1,0 +1,36 @@
+github: "rfyiamcool"
+github_url: "https://github.com/rfyiamcool"
+name: "fengyun.rui"
+type: "User"
+bio: "🌈  march forward courageously !  Happy every day ! 🦀\r\n@rosedblabs @go-redsync @ServiceMesher @b3log @openimsdk @go-co-op\r\n"
+company: "haha"
+location: "China / BeiJing"
+website: "https://xiaorui.cc"
+email: "rfyiamcool@163.com"
+accounts:
+  x: "https://x.com/rfyiamcool521"
+  other:
+    - provider: "generic"
+      url: "https://zhihu.com/people/rfyiamcool"
+      display_name: "https://www.zhihu.com/people/rfyiamcool"
+github_stats:
+  public_repos: 325
+  followers: 5119
+  following: 482
+  created_at: "2013-03-06T09:15:50Z"
+  updated_at: "2026-09-22T23:06:28Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "data"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,32 @@
+github: "l0uisgrange"
+github_url: "https://github.com/l0uisgrange"
+name: "Louis"
+type: "User"
+bio: null
+company: "FORWARD SYSTEMS"
+location: "Switzerland"
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 13
+  followers: 15
+  following: 11
+  created_at: "2020-08-31T15:56:59Z"
+  updated_at: "2026-12-29T07:35:46Z"
+direction:
+  primary: "education"
+  labels:
+    - "education"
+    - "embedded"
+    - "ai"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

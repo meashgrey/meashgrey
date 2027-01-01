@@ -1,0 +1,31 @@
+github: "huanyushi"
+github_url: "https://github.com/huanyushi"
+name: "Huanyu Shi"
+type: "User"
+bio: "PhD candidate in theoretical physics."
+company: "Kavli Institute for Theoretical Sciences"
+location: "Beijing"
+website: "https://huanyushi.github.io"
+email: "huanyushi2001@gmail.com"
+accounts: {}
+github_stats:
+  public_repos: 9
+  followers: 40
+  following: 0
+  created_at: "2022-02-28T11:16:44Z"
+  updated_at: "2026-10-23T17:37:22Z"
+direction:
+  primary: "scientific"
+  labels:
+    - "scientific"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

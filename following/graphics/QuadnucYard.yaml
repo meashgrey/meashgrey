@@ -1,0 +1,36 @@
+github: "QuadnucYard"
+github_url: "https://github.com/QuadnucYard"
+name: null
+type: "User"
+bio: null
+company: "Nanjing University"
+location: "Nanjing, China"
+website: null
+email: null
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://space.bilibili.com/39837097"
+      display_name: "https://space.bilibili.com/39837097"
+github_stats:
+  public_repos: 71
+  followers: 66
+  following: 16
+  created_at: "2019-04-28T13:47:12Z"
+  updated_at: "2026-12-25T16:54:09Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "scientific"
+    - "education"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

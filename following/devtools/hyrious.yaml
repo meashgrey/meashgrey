@@ -1,0 +1,33 @@
+github: "hyrious"
+github_url: "https://github.com/hyrious"
+name: "hyrious"
+type: "User"
+bio: "no reason other than laziness"
+company: "@oomol-lab"
+location: "Jiangsu, China"
+website: "https://hyrious.me"
+email: "hyrious@outlook.com"
+accounts:
+  x: "https://x.com/hyrious"
+github_stats:
+  public_repos: 186
+  followers: 280
+  following: 64
+  created_at: "2014-07-08T03:24:39Z"
+  updated_at: "2026-12-17T08:16:55Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "web"
+    - "compilers"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

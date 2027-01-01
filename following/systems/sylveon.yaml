@@ -1,0 +1,30 @@
+github: "sylveon"
+github_url: "https://github.com/sylveon"
+name: "Charles Milette"
+type: "User"
+bio: "Once a fight breaks out, it will unflinchingly charge at dragon Pokémon that are many times larger than itself."
+company: null
+location: "Montreal, Canada"
+website: "https://sylveon.dev/"
+email: "charles.milette@gmail.com"
+accounts: {}
+github_stats:
+  public_repos: 38
+  followers: 547
+  following: 32
+  created_at: "2014-01-19T00:25:15Z"
+  updated_at: "2026-12-24T03:58:53Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+  confidence: "low"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

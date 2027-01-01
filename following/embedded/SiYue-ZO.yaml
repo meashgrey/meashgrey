@@ -1,0 +1,36 @@
+github: "SiYue-ZO"
+github_url: "https://github.com/SiYue-ZO"
+name: "肆月"
+type: "User"
+bio: "Mygo!!!!!"
+company: "no company"
+location: "China GuangDong"
+website: "https://blog.siyue01.top"
+email: "2835601846@qq.com"
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://space.bilibili.com/306427109"
+      display_name: "https://space.bilibili.com/306427109"
+github_stats:
+  public_repos: 63
+  followers: 19
+  following: 29
+  created_at: "2024-06-25T15:32:25Z"
+  updated_at: "2026-12-29T10:29:42Z"
+direction:
+  primary: "embedded"
+  labels:
+    - "embedded"
+    - "ai"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

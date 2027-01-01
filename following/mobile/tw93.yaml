@@ -1,0 +1,37 @@
+github: "tw93"
+github_url: "https://github.com/tw93"
+name: "Tw93"
+type: "User"
+bio: "Anything added dilutes everything else."
+company: null
+location: null
+website: "https://faberon.io/"
+email: "hitw93@gmail.com"
+accounts:
+  x: "https://x.com/HiTw93"
+  other:
+    - provider: "generic"
+      url: "https://tw93.fun"
+      display_name: "https://tw93.fun"
+github_stats:
+  public_repos: 104
+  followers: 14335
+  following: 7
+  created_at: "2014-09-11T11:54:35Z"
+  updated_at: "2026-12-22T09:37:41Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "devtools"
+    - "ai"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

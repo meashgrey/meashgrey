@@ -1,0 +1,37 @@
+github: "marsevilspirit"
+github_url: "https://github.com/marsevilspirit"
+name: "marsevilspirit"
+type: "User"
+bio: null
+company: null
+location: null
+website: "https://www.marsevilspirit.com"
+email: "marsevilspirit@gmail.com"
+accounts:
+  mastodon: "https://infosec.exchange/@marsevilspirit"
+  other:
+    - provider: "generic"
+      url: "https://wakatime.com/marsevilspirit"
+      display_name: "https://wakatime.com/marsevilspirit"
+github_stats:
+  public_repos: 88
+  followers: 57
+  following: 36
+  created_at: "2022-05-06T06:58:08Z"
+  updated_at: "2026-12-30T12:29:08Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "devtools"
+    - "data"
+  confidence: "high"
+  basis: "non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

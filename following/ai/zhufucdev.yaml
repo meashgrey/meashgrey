@@ -1,0 +1,36 @@
+github: "zhufucdev"
+github_url: "https://github.com/zhufucdev"
+name: "Caturday Reed"
+type: "User"
+bio: "Moving away from Github (see links)"
+company: null
+location: "Canton"
+website: "https://zhufucdev.com"
+email: null
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://codeberg.org/zhufucdev"
+      display_name: "https://codeberg.org/zhufucdev"
+github_stats:
+  public_repos: 100
+  followers: 73
+  following: 27
+  created_at: "2017-06-29T09:00:15Z"
+  updated_at: "2026-12-28T06:17:16Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "mobile"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,36 @@
+github: "AzurIce"
+github_url: "https://github.com/AzurIce"
+name: "AzurIce"
+type: "User"
+bio: "「看清世界的真相后仍热爱生活」"
+company: "Beijing Jiaotong University"
+location: "China Beijing"
+website: "https://azurice.github.io"
+email: "973562770@qq.com"
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://space.bilibili.com/46452693"
+      display_name: "https://space.bilibili.com/46452693"
+github_stats:
+  public_repos: 129
+  followers: 106
+  following: 75
+  created_at: "2016-09-10T10:55:26Z"
+  updated_at: "2026-12-09T03:40:39Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "systems"
+    - "education"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,32 @@
+github: "QiYongchuan"
+github_url: "https://github.com/QiYongchuan"
+name: "QI"
+type: "User"
+bio: null
+company: null
+location: null
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 108
+  followers: 137
+  following: 30
+  created_at: "2022-05-06T06:30:32Z"
+  updated_at: "2026-10-26T08:57:45Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "embedded"
+    - "mobile"
+  confidence: "medium"
+  basis: "non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

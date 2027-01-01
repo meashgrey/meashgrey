@@ -1,0 +1,76 @@
+github: "zdaxie"
+github_url: "https://github.com/zdaxie"
+name: "Zhenda Xie"
+type: "User"
+bio: "Researcher @deepseek-ai "
+company: "DeepSeek AI"
+location: "Beijing, China"
+website: "https://zdaxie.github.io"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 7
+  followers: 6009
+  following: 25
+  created_at: "2017-11-16T03:10:07Z"
+  updated_at: "2026-11-16T15:30:28Z"
+direction:
+  primary: "education"
+  labels:
+    - "education"
+    - "ai"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "verified"
+  openalex_id: "A5112985153"
+  display_name: "Zhenda Xie"
+  institutions:
+    - name: "DeepSeek (China)"
+      country: null
+      ror: null
+      type: null
+  topics:
+    - "Advanced Neural Network Applications"
+    - "Domain Adaptation and Few-Shot Learning"
+    - "Multimodal Machine Learning Applications"
+    - "Topic Modeling"
+    - "Natural Language Processing Techniques"
+  papers:
+    - title: "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning"
+      year: 2025
+      doi: "https://doi.org/10.1038/s41586-025-09422-z"
+      venue: "Nature"
+      cited_by_count: 21461
+      type: "article"
+    - title: "DeepSeek-V3 Technical Report"
+      year: 2024
+      doi: "https://doi.org/10.48550/arxiv.2412.19437"
+      venue: "arXiv"
+      cited_by_count: 10694
+      type: "preprint"
+    - title: "Swin Transformer V2: Scaling Up Capacity and Resolution"
+      year: 2022
+      doi: "https://doi.org/10.1109/cvpr52688.2022.01170"
+      venue: "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings"
+      cited_by_count: 4437
+      type: "conference-paper"
+    - title: "SimMIM: a Simple Framework for Masked Image Modeling"
+      year: 2022
+      doi: "https://doi.org/10.1109/cvpr52688.2022.00943"
+      venue: "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings"
+      cited_by_count: 2438
+      type: "conference-paper"
+    - title: "DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models"
+      year: 2024
+      doi: "https://doi.org/10.18653/v1/2024.acl-long.70"
+      venue: "Proceedings of the conference - Association for Computational Linguistics. Meeting"
+      cited_by_count: 1882
+      type: "conference-paper"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

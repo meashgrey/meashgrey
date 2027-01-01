@@ -1,0 +1,37 @@
+github: "Taishi-N324"
+github_url: "https://github.com/Taishi-N324"
+name: "Taishi Nakamura"
+type: "User"
+bio: null
+company: "Institute of Science Tokyo"
+location: "Tokyo, Japan"
+website: "https://taishi-n324.github.io/"
+email: null
+accounts:
+  x: "https://x.com/taishinakamura_"
+  linkedin: "https://linkedin.com/in/taishi-nakamura"
+  google_scholar:
+    - "https://scholar.google.com/citations?user=nbPQwgUAAAAJ"
+    - "https://scholar.google.com/citations?hl=en&user=nbPQwgUAAAAJ"
+github_stats:
+  public_repos: 58
+  followers: 177
+  following: 550
+  created_at: "2021-04-11T13:04:03Z"
+  updated_at: "2026-12-25T03:53:55Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "education"
+    - "ai"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,38 @@
+github: "airingursb"
+github_url: "https://github.com/airingursb"
+name: "Airing"
+type: "User"
+bio: "I dream of coding and then I code my dream. \r\n🏆 2019 WWDC Scholarship Winner "
+company: "ByteDance"
+location: "Singapore"
+website: "https://ursb.me"
+email: "airing@ursb.me"
+accounts:
+  x: "https://x.com/airingursb"
+  telegram:
+    - "https://t.me/zaihua_news"
+    - "https://t.me/airingchannel"
+    - "https://t.me/ZaiHuaPd"
+    - "https://t.me/zaihuatg"
+    - "https://t.me/ZaiHuabot"
+github_stats:
+  public_repos: 130
+  followers: 1912
+  following: 36
+  created_at: "2015-01-13T09:55:59Z"
+  updated_at: "2027-01-01T03:32:06Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "ai"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

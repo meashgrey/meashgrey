@@ -1,0 +1,36 @@
+github: "Pi-Cla"
+github_url: "https://github.com/Pi-Cla"
+name: "石蕊 (Pi-Cla)"
+type: "User"
+bio: "又一個代碼清道夫\r\nYet another code janitor"
+company: null
+location: null
+website: null
+email: null
+accounts:
+  mastodon: "https://fosstodon.org/@PiCla"
+  other:
+    - provider: "generic"
+      url: "https://codeberg.org/pi-cla"
+      display_name: "https://codeberg.org/pi-cla"
+github_stats:
+  public_repos: 69
+  followers: 9
+  following: 2
+  created_at: "2019-02-05T19:43:39Z"
+  updated_at: "2026-11-16T18:43:07Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "devtools"
+    - "graphics"
+  confidence: "low"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

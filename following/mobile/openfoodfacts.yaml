@@ -1,0 +1,34 @@
+github: "openfoodfacts"
+github_url: "https://github.com/openfoodfacts"
+name: "Open Food Facts"
+type: "Organization"
+bio: "Open Food Facts is a collaborative, free and open database of food products from around the world."
+company: null
+location: "Paris, France"
+website: "https://world.openfoodfacts.org/"
+email: "contact@openfoodfacts.org"
+accounts:
+  x: "https://x.com/openfoodfacts"
+  instagram: "https://instagram.com/open.food.facts"
+github_stats:
+  public_repos: 128
+  followers: 1684
+  following: 0
+  created_at: "2012-07-08T08:17:38Z"
+  updated_at: "2026-05-07T07:18:57Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "web"
+    - "systems"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

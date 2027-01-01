@@ -1,0 +1,35 @@
+github: "abmfy"
+github_url: "https://github.com/abmfy"
+name: "Bowen Wang"
+type: "User"
+bio: "MTS @Inferact "
+company: "Inferact, Inc."
+location: "Singapore"
+website: "https://abmfy.github.io"
+email: "abmfy@icloud.com"
+accounts:
+  x: "https://x.com/abmfy_"
+  linkedin: "https://linkedin.com/in/abmfy"
+  google_scholar: "https://scholar.google.com/citations?user=_g2KaUUAAAAJ"
+github_stats:
+  public_repos: 27
+  followers: 242
+  following: 71
+  created_at: "2016-07-24T11:05:04Z"
+  updated_at: "2026-12-16T02:57:37Z"
+direction:
+  primary: "education"
+  labels:
+    - "education"
+    - "systems"
+    - "mobile"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

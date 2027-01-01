@@ -1,0 +1,33 @@
+github: "milksense"
+github_url: "https://github.com/milksense"
+name: null
+type: "User"
+bio: "Building software for sovereign minded"
+company: null
+location: "Decentralized"
+website: null
+email: null
+accounts:
+  x: "https://x.com/milksense1337"
+github_stats:
+  public_repos: 17
+  followers: 1154
+  following: 0
+  created_at: "2017-06-01T17:50:04Z"
+  updated_at: "2026-12-28T17:40:46Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "mobile"
+    - "ai"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

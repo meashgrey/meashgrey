@@ -1,0 +1,33 @@
+github: "maliming"
+github_url: "https://github.com/maliming"
+name: "Ma Liming"
+type: "User"
+bio: "Software Developer at @volosoft"
+company: "@Volosoft"
+location: null
+website: "https://maliming.net"
+email: "liming.ma@volosoft.com"
+accounts:
+  linkedin: "https://linkedin.com/in/realmaliming"
+github_stats:
+  public_repos: 59
+  followers: 3820
+  following: 108
+  created_at: "2014-03-10T14:57:38Z"
+  updated_at: "2026-11-04T01:00:02Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "data"
+    - "systems"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

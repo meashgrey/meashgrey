@@ -1,0 +1,35 @@
+github: "discord"
+github_url: "https://github.com/discord"
+name: "Discord"
+type: "Organization"
+bio: "A new way to chat with your communities and friends. Discord is the easiest way to communicate over voice, video, and text."
+company: null
+location: "San Francisco, CA"
+website: "https://discord.com"
+email: "jobs@discord.com"
+accounts:
+  x: "https://x.com/discord"
+  instagram: "https://instagram.com/discord"
+  youtube: "https://youtube.com/discord"
+github_stats:
+  public_repos: 333
+  followers: 12261
+  following: 0
+  created_at: "2012-07-12T19:03:26Z"
+  updated_at: "2026-08-12T18:32:26Z"
+direction:
+  primary: "security"
+  labels:
+    - "security"
+    - "systems"
+    - "data"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

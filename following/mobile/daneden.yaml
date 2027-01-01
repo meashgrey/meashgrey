@@ -1,0 +1,39 @@
+github: "daneden"
+github_url: "https://github.com/daneden"
+name: "Daniel Eden"
+type: "User"
+bio: "Designer"
+company: "@figma"
+location: "Manchester, UK"
+website: "https://daneden.me"
+email: "dan.eden@me.com"
+accounts:
+  youtube:
+    - "https://youtube.com/watch?v=G_58lgdPdw8"
+    - "https://youtube.com/watch?v=zmjfh099zYg"
+  other:
+    - provider: "generic"
+      url: "https://threads.com/@_dte"
+      display_name: "https://threads.com/@_dte"
+github_stats:
+  public_repos: 107
+  followers: 8255
+  following: 90
+  created_at: "2010-10-14T13:35:34Z"
+  updated_at: "2026-08-05T10:14:07Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "web"
+    - "ai"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

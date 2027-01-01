@@ -1,0 +1,33 @@
+github: "xldenis"
+github_url: "https://github.com/xldenis"
+name: "Xavier Denis"
+type: "User"
+bio: "databases, verification & rust @ turbopuffer"
+company: "turbopuffer"
+location: null
+website: "https://xav.io/about"
+email: null
+accounts:
+  bluesky: "https://bsky.app/profile/xavxav.bsky.social"
+github_stats:
+  public_repos: 121
+  followers: 306
+  following: 66
+  created_at: "2010-10-23T23:28:55Z"
+  updated_at: "2026-12-29T14:08:38Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "systems"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

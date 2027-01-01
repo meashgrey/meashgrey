@@ -1,0 +1,38 @@
+github: "yihong0618"
+github_url: "https://github.com/yihong0618"
+name: "yihong"
+type: "User"
+bio: "The best is yet to come."
+company: "@apache"
+location: "China"
+website: "https://yihong.run"
+email: "yihong0618@apache.org"
+accounts:
+  x: "https://x.com/yihong0618"
+  telegram: "https://telegram.me/hyi0618"
+  other:
+    - provider: "generic"
+      url: "https://blog.yihong0618.me"
+      display_name: "http://blog.yihong0618.me"
+github_stats:
+  public_repos: 192
+  followers: 6654
+  following: 938
+  created_at: "2015-11-23T07:03:26Z"
+  updated_at: "2026-12-05T06:03:13Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "education"
+    - "data"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

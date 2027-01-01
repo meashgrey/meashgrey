@@ -1,0 +1,32 @@
+github: "algebraic-dev"
+github_url: "https://github.com/algebraic-dev"
+name: "Sofia Rodrigues"
+type: "User"
+bio: "i like functional programming languages"
+company: null
+location: null
+website: "https://algebraic.dev"
+email: "sofia@algebraic.dev"
+accounts: {}
+github_stats:
+  public_repos: 91
+  followers: 1409
+  following: 445
+  created_at: "2020-09-16T23:34:56Z"
+  updated_at: "2026-12-29T16:20:43Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "systems"
+    - "web"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

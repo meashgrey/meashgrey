@@ -1,0 +1,33 @@
+github: "aidenybai"
+github_url: "https://github.com/aidenybai"
+name: "Aiden Bai"
+type: "User"
+bio: "building @millionco  "
+company: null
+location: "sf"
+website: "https://aidenybai.com"
+email: null
+accounts:
+  x: "https://x.com/aidenybai"
+github_stats:
+  public_repos: 209
+  followers: 5896
+  following: 39
+  created_at: "2018-04-03T03:08:03Z"
+  updated_at: "2026-12-23T00:30:55Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "compilers"
+    - "graphics"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

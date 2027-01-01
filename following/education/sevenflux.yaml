@@ -1,0 +1,32 @@
+github: "sevenflux"
+github_url: "https://github.com/sevenflux"
+name: "7FLUX"
+type: "Organization"
+bio: null
+company: null
+location: null
+website: "https://7flux.com"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 11
+  followers: 51
+  following: 0
+  created_at: "2025-03-06T13:29:42Z"
+  updated_at: "2025-05-05T06:52:45Z"
+direction:
+  primary: "education"
+  labels:
+    - "education"
+    - "devtools"
+    - "data"
+  confidence: "high"
+  basis: "non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

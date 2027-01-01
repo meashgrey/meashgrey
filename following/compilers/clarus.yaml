@@ -1,0 +1,81 @@
+github: "clarus"
+github_url: "https://github.com/clarus"
+name: "Guillaume Claret"
+type: "User"
+bio: "Security researcher at @formal-land 🌲 for Web3 applications\r\n\r\nApplying the 🐓 proof system to find all the vulnerabilities.\r\n\r\n🐻‍❄️"
+company: "Formal Land"
+location: "Paris"
+website: "https://formal.land/"
+email: "dev@clarus.me"
+accounts:
+  x: "https://x.com/guillaumeclaret"
+  linkedin: "https://linkedin.com/in/guillaume-claret-76785918"
+  bluesky: "https://bsky.app/profile/formalland.bsky.social"
+  instagram: "https://instagram.com/formal.land"
+  telegram: "https://t.me/formal_land"
+github_stats:
+  public_repos: 188
+  followers: 352
+  following: 1178
+  created_at: "2010-06-28T17:20:31Z"
+  updated_at: "2026-11-18T14:17:13Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "security"
+    - "graphics"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "verified"
+  openalex_id: "A5024463465"
+  display_name: "Guillaume Claret"
+  institutions:
+    - name: "Sorbonne Paris Cité"
+      country: null
+      ror: null
+      type: null
+  topics:
+    - "Logic, programming, and type systems"
+    - "Formal Methods in Verification"
+    - "Bayesian Modeling and Causal Inference"
+    - "Gaussian Processes and Bayesian Inference"
+    - "Teaching and Learning Programming"
+  papers:
+    - title: "Bayesian inference using data flow analysis"
+      year: 2013
+      doi: "https://doi.org/10.1145/2491411.2491423"
+      venue: "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)"
+      cited_by_count: 87
+      type: "conference-paper"
+    - title: "A model-learner pattern for bayesian reasoning"
+      year: 2013
+      doi: "https://doi.org/10.1145/2429069.2429119"
+      venue: "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)"
+      cited_by_count: 31
+      type: "conference-paper"
+    - title: "Lightweight Proof by Reflection Using a Posteriori Simulation of Effectful Computation"
+      year: 2013
+      doi: "https://doi.org/10.1007/978-3-642-39634-2_8"
+      venue: "Lecture Notes in Computer Science"
+      cited_by_count: 28
+      type: "conference-paper"
+    - title: "Making Tezos Smart Contracts More Reliable with Coq"
+      year: 2020
+      doi: "https://doi.org/10.1007/978-3-030-61467-6_5"
+      venue: "Lecture Notes in Computer Science"
+      cited_by_count: 12
+      type: "conference-paper"
+    - title: "A model-learner pattern for bayesian reasoning"
+      year: 2013
+      doi: "https://doi.org/10.1145/2480359.2429119"
+      venue: "ACM SIGPLAN Notices"
+      cited_by_count: 9
+      type: "article"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

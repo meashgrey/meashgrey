@@ -1,0 +1,32 @@
+github: "carbofish"
+github_url: "https://github.com/carbofish"
+name: "CarboFish"
+type: "User"
+bio: "Ahhhhhhh~"
+company: null
+location: "China"
+website: "https://carbo.ink"
+email: "superpokes482@gmail.com"
+accounts: {}
+github_stats:
+  public_repos: 33
+  followers: 52
+  following: 16
+  created_at: "2017-01-02T08:06:04Z"
+  updated_at: "2026-12-27T14:22:40Z"
+direction:
+  primary: "security"
+  labels:
+    - "security"
+    - "systems"
+    - "web"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

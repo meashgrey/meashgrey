@@ -1,0 +1,32 @@
+github: "wangrunji0408"
+github_url: "https://github.com/wangrunji0408"
+name: "Runji Wang"
+type: "User"
+bio: "Building systems just for fun."
+company: null
+location: "Beijing, China"
+website: null
+email: "wangrunji0408@163.com"
+accounts: {}
+github_stats:
+  public_repos: 90
+  followers: 1499
+  following: 97
+  created_at: "2015-10-16T13:47:25Z"
+  updated_at: "2026-12-19T09:40:42Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "systems"
+    - "web"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

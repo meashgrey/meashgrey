@@ -1,0 +1,31 @@
+github: "Guo-Shiyu"
+github_url: "https://github.com/Guo-Shiyu"
+name: "Shiyu"
+type: "User"
+bio: "amateur"
+company: null
+location: "everywhere"
+website: null
+email: "im.shiyu1225@gmail.com"
+accounts: {}
+github_stats:
+  public_repos: 10
+  followers: 22
+  following: 30
+  created_at: "2020-07-23T08:53:24Z"
+  updated_at: "2026-10-11T17:27:50Z"
+direction:
+  primary: "systems"
+  labels:
+    - "devtools"
+    - "systems"
+  confidence: "low"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

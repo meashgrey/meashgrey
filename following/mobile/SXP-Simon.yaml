@@ -1,0 +1,36 @@
+github: "SXP-Simon"
+github_url: "https://github.com/SXP-Simon"
+name: "Helian Nuits"
+type: "User"
+bio: "“成一事者，矢志不渝之愚者；毁一事者，停滞不前之贤者。”"
+company: "@Prism-Shadow Intern"
+location: "Jiangxi, China"
+website: "https://heliannuits.me"
+email: "NightHelianthus@email.ncu.edu.cn"
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://qm.qq.com/q/lm22VsxgwE"
+      display_name: "https://qm.qq.com/q/lm22VsxgwE"
+github_stats:
+  public_repos: 80
+  followers: 284
+  following: 352
+  created_at: "2024-08-08T04:04:25Z"
+  updated_at: "2026-12-21T13:20:23Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "devtools"
+    - "scientific"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

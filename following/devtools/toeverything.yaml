@@ -1,0 +1,33 @@
+github: "toeverything"
+github_url: "https://github.com/toeverything"
+name: "Toeverything"
+type: "Organization"
+bio: "Building for a semantic future. To shape, not to adapt. https://affine.pro"
+company: null
+location: "Singapore"
+website: null
+email: "developer@affine.pro"
+accounts:
+  x: "https://x.com/AffineOfficial"
+github_stats:
+  public_repos: 45
+  followers: 1740
+  following: 0
+  created_at: "2021-02-08T09:54:14Z"
+  updated_at: "2026-08-18T14:57:20Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "systems"
+    - "education"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

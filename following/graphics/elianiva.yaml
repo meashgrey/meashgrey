@@ -1,0 +1,35 @@
+github: "elianiva"
+github_url: "https://github.com/elianiva"
+name: "Dicha Zelianivan Arkana"
+type: "User"
+bio: "i build software, i guess"
+company: "@Aerotalon"
+location: "Indonesia"
+website: "https://elianiva.com"
+email: null
+accounts:
+  x: "https://x.com/elianiva_"
+  linkedin: "https://linkedin.com/in/dichaa"
+  bluesky: "https://bsky.app/profile/elianiva.com"
+github_stats:
+  public_repos: 117
+  followers: 873
+  following: 281
+  created_at: "2019-06-16T10:14:15Z"
+  updated_at: "2026-12-02T06:43:45Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "mobile"
+    - "web"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

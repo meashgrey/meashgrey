@@ -1,0 +1,32 @@
+github: "Vanessa219"
+github_url: "https://github.com/Vanessa219"
+name: "V"
+type: "User"
+bio: "破茧成蝶"
+company: "b3log.org"
+location: "Kunming, China"
+website: "https://vanessa.b3log.org"
+email: "v@b3log.org"
+accounts: {}
+github_stats:
+  public_repos: 14
+  followers: 2057
+  following: 73
+  created_at: "2011-08-10T07:09:53Z"
+  updated_at: "2026-07-26T14:55:01Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "graphics"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

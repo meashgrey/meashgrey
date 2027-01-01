@@ -1,0 +1,36 @@
+github: "StardustXR"
+github_url: "https://github.com/StardustXR"
+name: "Stardust XR"
+type: "Organization"
+bio: "Stardust XR is a display server for VR and AR headsets on Linux-based systems"
+company: null
+location: null
+website: "https://stardustxr.org"
+email: "stardustxr@protonmail.com"
+accounts:
+  x: "https://x.com/stardustxr"
+  bluesky: "https://bsky.app/profile/stardustxr.org"
+  youtube: "https://youtube.com/embed/v2WblwbaLaA"
+  discord: "https://discord.gg/A9w7fKE"
+github_stats:
+  public_repos: 52
+  followers: 211
+  following: 0
+  created_at: "2021-07-21T16:12:08Z"
+  updated_at: "2025-06-25T22:38:28Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "systems"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

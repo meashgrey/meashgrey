@@ -1,0 +1,35 @@
+github: "yangky11"
+github_url: "https://github.com/yangky11"
+name: "Kaiyu Yang"
+type: "User"
+bio: null
+company: null
+location: null
+website: "https://yangky11.github.io"
+email: "kaiyuy@alumni.princeton.edu"
+accounts:
+  x: "https://x.com/KaiyuYang4"
+  linkedin: "https://linkedin.com/in/kaiyuy"
+  google_scholar: "https://scholar.google.com/citations?hl=en&user=FciCu4EAAAAJ&view_op=list_works&sortby=pubdate"
+github_stats:
+  public_repos: 105
+  followers: 306
+  following: 57
+  created_at: "2013-09-11T01:20:16Z"
+  updated_at: "2026-12-21T21:46:43Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "compilers"
+    - "education"
+  confidence: "medium"
+  basis: "non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

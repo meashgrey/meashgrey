@@ -1,0 +1,38 @@
+github: "felixrieseberg"
+github_url: "https://github.com/felixrieseberg"
+name: "Felix Rieseberg"
+type: "User"
+bio: "🙇 ✨🌳 "
+company: "Anthropic"
+location: "San Francisco"
+website: "http://www.felixrieseberg.com"
+email: "felix@felixrieseberg.com"
+accounts:
+  x: "https://twitter.com/felixrieseberg"
+  linkedin: "https://linkedin.com/in/felixrieseberg"
+  bluesky: "https://bsky.app/profile/felixrieseberg.bsky.social"
+  youtube:
+    - "https://youtube.com/watch?v=_FSxDLhTQ5o&ref=felixrieseberg.com"
+    - "https://youtube.com/watch?v=D-SVFneJ_Nk&ref=felixrieseberg.com"
+github_stats:
+  public_repos: 279
+  followers: 6846
+  following: 16
+  created_at: "2012-02-10T16:04:35Z"
+  updated_at: "2026-12-11T04:28:00Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "mobile"
+    - "embedded"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

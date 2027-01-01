@@ -1,0 +1,37 @@
+github: "Acylation"
+github_url: "https://github.com/Acylation"
+name: "Chiyu Liang"
+type: "User"
+bio: "Doctoral student in Chemistry"
+company: "Johns Hopkins University"
+location: "Baltimore, MD, United States"
+website: null
+email: "cliang30@johnshopkins.edu"
+accounts:
+  researchgate: "https://researchgate.net/profile/Chiyu-Liang"
+  other:
+    - provider: "generic"
+      url: "https://leetcode.com/Acylation"
+      display_name: "https://leetcode.com/Acylation/"
+github_stats:
+  public_repos: 39
+  followers: 40
+  following: 18
+  created_at: "2020-10-19T14:32:51Z"
+  updated_at: "2026-12-30T15:58:05Z"
+direction:
+  primary: "scientific"
+  labels:
+    - "scientific"
+    - "education"
+    - "graphics"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

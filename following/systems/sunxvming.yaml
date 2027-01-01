@@ -1,0 +1,32 @@
+github: "sunxvming"
+github_url: "https://github.com/sunxvming"
+name: "忧郁的大能猫"
+type: "User"
+bio: "好奇的探索者，理性的思考者，踏实的行动者。"
+company: null
+location: "beijing"
+website: "https://www.sunxvming.com"
+email: "sunxvming@Gmail.com"
+accounts: {}
+github_stats:
+  public_repos: 22
+  followers: 37
+  following: 5
+  created_at: "2016-01-22T08:08:58Z"
+  updated_at: "2026-12-12T04:49:31Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "devtools"
+    - "education"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

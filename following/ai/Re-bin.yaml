@@ -1,0 +1,85 @@
+github: "Re-bin"
+github_url: "https://github.com/Re-bin"
+name: "Xubin Ren"
+type: "User"
+bio: "Ph.D. student of the University of Hong Kong @HKUDS. Trying to be a good researcher."
+company: "The University of Hong Kong"
+location: null
+website: "https://ren-xubin.github.io"
+email: null
+accounts:
+  x: "https://x.com/xubinrencs"
+github_stats:
+  public_repos: 10
+  followers: 656
+  following: 88
+  created_at: "2019-07-03T17:55:27Z"
+  updated_at: "2026-12-29T14:40:55Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "education"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "verified"
+  openalex_id: "A5003117295"
+  display_name: "Xubin Ren"
+  institutions:
+    - name: "University of Hong Kong"
+      country: null
+      ror: null
+      type: null
+    - name: "Sun Yat-sen University"
+      country: null
+      ror: null
+      type: null
+    - name: "Chengdu University of Traditional Chinese Medicine"
+      country: null
+      ror: null
+      type: null
+  topics:
+    - "Recommender Systems and Techniques"
+    - "Information Retrieval and Search Behavior"
+    - "Advanced Bandit Algorithms Research"
+    - "Topic Modeling"
+    - "Advanced Graph Neural Networks"
+  papers:
+    - title: "LightGCL: Simple Yet Effective Graph Contrastive Learning for Recommendation"
+      year: 2023
+      doi: "https://doi.org/10.48550/arxiv.2302.08191"
+      venue: "International Conference on Learning Representations"
+      cited_by_count: 699
+      type: "conference-paper"
+    - title: "LLMRec: Large Language Models with Graph Augmentation for Recommendation"
+      year: 2024
+      doi: "https://doi.org/10.1145/3616855.3635853"
+      venue: "ACM International Conference on Web Search and Data Mining (WSDM)"
+      cited_by_count: 656
+      type: "conference-paper"
+    - title: "Representation Learning with Large Language Models for Recommendation"
+      year: 2024
+      doi: "https://doi.org/10.1145/3589334.3645458"
+      venue: "International World Wide Web Conference (WWW)"
+      cited_by_count: 577
+      type: "conference-paper"
+    - title: "Disentangled Contrastive Collaborative Filtering"
+      year: 2023
+      doi: "https://doi.org/10.1145/3539618.3591665"
+      venue: "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)"
+      cited_by_count: 269
+      type: "conference-paper"
+    - title: "A Survey of Large Language Models for Graphs"
+      year: 2024
+      doi: "https://doi.org/10.1145/3637528.3671460"
+      venue: "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)"
+      cited_by_count: 221
+      type: "conference-paper"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

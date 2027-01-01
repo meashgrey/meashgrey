@@ -1,0 +1,31 @@
+github: "PadorFelice"
+github_url: "https://github.com/PadorFelice"
+name: "AdeleFelice"
+type: "User"
+bio: "Просто человек, интересующийся компьютерами."
+company: null
+location: null
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 13
+  followers: 11
+  following: 2
+  created_at: "2022-05-12T15:10:47Z"
+  updated_at: "2026-11-28T07:04:26Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "education"
+  confidence: "low"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

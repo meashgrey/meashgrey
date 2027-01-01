@@ -1,0 +1,58 @@
+github: "yujincheng08"
+github_url: "https://github.com/yujincheng08"
+name: "LoveSy"
+type: "User"
+bio: "@NVIDIA\r\nHKUST@CSE@Mphil\r\nZJU@CS@Bachelor"
+company: "Zhejiang University"
+location: "Hong Kong"
+website: "https://lovesykun.cn"
+email: null
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://afdian.net/a/yujincheng08"
+      display_name: "https://afdian.net/a/yujincheng08"
+github_stats:
+  public_repos: 125
+  followers: 5893
+  following: 132
+  created_at: "2013-07-16T14:41:36Z"
+  updated_at: "2026-12-25T14:07:11Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "education"
+  confidence: "low"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name search only; no exact-name match was confirmed."
+  candidates:
+    - openalex_id: "A5068428572"
+      display_name: "Noelle Lovesy"
+      works_count: 1
+      cited_by_count: 44
+      institutions:
+        - "University of Hawaii at Hilo"
+      topics:
+        - "Parasite Biology and Host Interactions"
+        - "Helminth infection and control"
+        - "Mollusks and Parasites Studies"
+    - openalex_id: "A5009857170"
+      display_name: "Sarah Lovesy"
+      works_count: 4
+      cited_by_count: 13
+      institutions:
+        - "NSW Department of Education"
+      topics:
+        - "Theatre and Performance Studies"
+        - "Creative Drama in Education"
+        - "Artistic and Creative Research"
+        - "Art Education and Development"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

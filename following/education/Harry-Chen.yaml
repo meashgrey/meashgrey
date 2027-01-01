@@ -1,0 +1,60 @@
+github: "Harry-Chen"
+github_url: "https://github.com/Harry-Chen"
+name: "Shengqi Chen"
+type: "User"
+bio: "Debian Developer"
+company: "@tuna @thu-pacman @canokeys @nfcim @vllm-project @mirrorz-org"
+location: "Tsinghua University"
+website: "https://harrychen.xyz/"
+email: "i@harrychen.xyz"
+accounts:
+  telegram: "https://t.me/Harry_Chen"
+github_stats:
+  public_repos: 84
+  followers: 1513
+  following: 287
+  created_at: "2012-11-17T06:59:32Z"
+  updated_at: "2026-12-23T05:42:33Z"
+direction:
+  primary: "education"
+  labels:
+    - "education"
+    - "scientific"
+    - "web"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name match only; institution/field not verified."
+  candidates:
+    - openalex_id: "A5013665230"
+      display_name: "Shengqi Chen"
+      works_count: 60
+      cited_by_count: 2151
+      institutions:
+        - "Anhui University of Traditional Chinese Medicine"
+      topics:
+        - "Nanoparticle-Based Drug Delivery"
+        - "Advanced Drug Delivery Systems"
+        - "Drug Solubulity and Delivery Systems"
+        - "Hydrogels: synthesis, properties, applications"
+        - "Advanced Polymer Synthesis and Characterization"
+    - openalex_id: "A5101491053"
+      display_name: "Chen Shengqi"
+      works_count: 20
+      cited_by_count: 821
+      institutions:
+        - "The University of Queensland"
+        - "Commonwealth Scientific and Industrial Research Organisation"
+      topics:
+        - "Metallurgical Processes and Thermodynamics"
+        - "Geological and Geochemical Analysis"
+        - "Iron and Steelmaking Processes"
+        - "MXene and MAX Phase Materials"
+        - "Advanced ceramic materials synthesis"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

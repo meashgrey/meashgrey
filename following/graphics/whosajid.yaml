@@ -1,0 +1,35 @@
+github: "whosajid"
+github_url: "https://github.com/whosajid"
+name: "Sajid"
+type: "User"
+bio: "I 🤎 cat memes"
+company: null
+location: null
+website: "https://iamsajid.com"
+email: null
+accounts:
+  youtube: "https://youtube.com/@whosajid"
+  other:
+    - provider: "generic"
+      url: "https://codepen.io/whosajid"
+      display_name: "https://codepen.io/whosajid"
+github_stats:
+  public_repos: 4
+  followers: 174
+  following: 0
+  created_at: "2023-04-13T06:57:16Z"
+  updated_at: "2026-05-24T07:34:29Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+  confidence: "low"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

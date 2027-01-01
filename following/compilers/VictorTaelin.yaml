@@ -1,0 +1,33 @@
+github: "VictorTaelin"
+github_url: "https://github.com/VictorTaelin"
+name: "Victor Taelin"
+type: "User"
+bio: "Functional-programming enthusiast, author of Kind and HVM."
+company: "Higher Order Company"
+location: "Rio de Janeiro, Brazil"
+website: null
+email: "victor.taelin@gmail.com"
+accounts:
+  x: "https://x.com/VictorTaelin"
+github_stats:
+  public_repos: 263
+  followers: 7252
+  following: 24
+  created_at: "2015-06-28T20:11:59Z"
+  updated_at: "2026-12-08T02:10:03Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "ai"
+    - "graphics"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

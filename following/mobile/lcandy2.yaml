@@ -1,0 +1,40 @@
+github: "lcandy2"
+github_url: "https://github.com/lcandy2"
+name: "citron"
+type: "User"
+bio: "Design Engineer, former @Tencent, @Langgenius"
+company: null
+location: null
+website: null
+email: null
+accounts:
+  linkedin: "https://linkedin.com/in/soleil-chao"
+  other:
+    - provider: "generic"
+      url: "https://bento.me/srl"
+      display_name: "https://bento.me/srl"
+    - provider: "generic"
+      url: "https://lcandy.bsky.social"
+      display_name: "https://lcandy.bsky.social"
+github_stats:
+  public_repos: 139
+  followers: 259
+  following: 111
+  created_at: "2018-12-11T08:17:56Z"
+  updated_at: "2026-12-29T07:03:19Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "devtools"
+    - "ai"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

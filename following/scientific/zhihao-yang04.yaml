@@ -1,0 +1,30 @@
+github: "zhihao-yang04"
+github_url: "https://github.com/zhihao-yang04"
+name: "zhihao_yang"
+type: "User"
+bio: null
+company: "tsinghua"
+location: null
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 1
+  followers: 1
+  following: 0
+  created_at: "2023-07-10T06:08:55Z"
+  updated_at: "2026-09-06T12:38:38Z"
+direction:
+  primary: "scientific"
+  labels:
+    - "scientific"
+  confidence: "low"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,35 @@
+github: "Doctor-wu"
+github_url: "https://github.com/Doctor-wu"
+name: "Doctor Wu"
+type: "User"
+bio: "Just call me Doctor · @vuejs  & @vueuse core team member · Open source enthusiast · @MoeGolibrary  · pre @Tencent · Dangerous Coder"
+company: "MoeGo"
+location: "Borderlands"
+website: "https://doctorwu.me"
+email: null
+accounts:
+  x: "https://x.com/Doctorwu666"
+  instagram: "https://instagram.com/doctorwu666"
+  youtube: "https://youtube.com/Doctorwu666"
+  discord: "https://discord.gg/WggDRY3K48"
+github_stats:
+  public_repos: 45
+  followers: 444
+  following: 109
+  created_at: "2018-10-31T05:55:04Z"
+  updated_at: "2026-11-10T16:24:34Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "web"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

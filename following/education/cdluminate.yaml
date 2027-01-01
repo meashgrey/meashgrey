@@ -1,0 +1,63 @@
+github: "cdluminate"
+github_url: "https://github.com/cdluminate"
+name: "M. Zhou"
+type: "User"
+bio: "PhD@JHU; @Debian Developer."
+company: "Johns Hopkins University"
+location: "Baltimore, MD"
+website: "https://cdluminate.github.io/"
+email: null
+accounts:
+  x: "https://twitter.com"
+  linkedin: "https://linkedin.com/in/mo-zhou-9bb99021b"
+  google_scholar: "https://scholar.google.com/citations?user=BVIO95UAAAAJ"
+github_stats:
+  public_repos: 34
+  followers: 364
+  following: 248
+  created_at: "2013-10-19T03:01:19Z"
+  updated_at: "2026-12-24T20:55:49Z"
+direction:
+  primary: "education"
+  labels:
+    - "education"
+    - "ai"
+    - "graphics"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name search only; no exact-name match was confirmed."
+  candidates:
+    - openalex_id: "A5079747338"
+      display_name: "Maigeng Zhou"
+      works_count: 505
+      cited_by_count: 151970
+      institutions:
+        - "National Center for Chronic and Noncommunicable Disease Control and Prevention"
+        - "Chinese Center For Disease Control and Prevention"
+        - "Guangdong Provincial Center for Disease Control and Prevention"
+      topics:
+        - "Air Quality and Health Impacts"
+        - "Climate Change and Health Impacts"
+        - "Global Cancer Incidence and Screening"
+        - "Healthcare Systems and Public Health"
+        - "Thermoregulation and physiological responses"
+    - openalex_id: "A5008978429"
+      display_name: "Minchuan Zhou"
+      works_count: 126
+      cited_by_count: 102563
+      institutions:
+        - "Northwestern University"
+      topics:
+        - "Pulsars and Gravitational Waves Research"
+        - "Gamma-ray bursts and supernovae"
+        - "Astrophysical Phenomena and Observations"
+        - "Mechanical and Optical Resonators"
+        - "Geophysics and Sensor Technology"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,57 @@
+github: "duskmoon314"
+github_url: "https://github.com/duskmoon314"
+name: "Campbell He"
+type: "User"
+bio: "A common PhD student at Tsinghua University (research area: Network Security + Programmable Network)"
+company: "THUCS / @eesast"
+location: "Beijing China"
+website: "https://duskmoon314.com"
+email: "kp.campbell.he@duskmoon314.com"
+accounts: {}
+github_stats:
+  public_repos: 166
+  followers: 147
+  following: 58
+  created_at: "2016-07-15T13:19:25Z"
+  updated_at: "2026-12-14T15:11:37Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "scientific"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name match only; institution/field not verified."
+  candidates:
+    - openalex_id: "A5018240514"
+      display_name: "Campbell He"
+      works_count: 2
+      cited_by_count: 12
+      institutions: []
+      topics:
+        - "Liver Disease and Transplantation"
+        - "Abdominal Trauma and Injuries"
+        - "Abdominal vascular conditions and treatments"
+        - "Ultrasound in Clinical Applications"
+        - "Vascular anomalies and interventions"
+    - openalex_id: "A5035168190"
+      display_name: "Hector E. Campbell"
+      works_count: 26
+      cited_by_count: 326
+      institutions:
+        - "Universidad Autónoma de Baja California"
+      topics:
+        - "Building Energy and Comfort Optimization"
+        - "Biodiesel Production and Applications"
+        - "Building energy efficiency and sustainability"
+        - "Thermochemical Biomass Conversion Processes"
+        - "Solar Thermal and Photovoltaic Systems"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,32 @@
+github: "84634E1A607A"
+github_url: "https://github.com/84634E1A607A"
+name: "Ajax Dong"
+type: "User"
+bio: "PhD student at Tsinghua Univ. Majors in CS. Like to mess around and break things."
+company: null
+location: "Hubei, China"
+website: "https://aajax.top"
+email: "i@aajax.top"
+accounts: {}
+github_stats:
+  public_repos: 43
+  followers: 60
+  following: 12
+  created_at: "2020-02-06T09:32:44Z"
+  updated_at: "2026-12-30T07:12:28Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "systems"
+    - "graphics"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

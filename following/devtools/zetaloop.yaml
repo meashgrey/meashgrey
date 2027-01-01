@@ -1,0 +1,34 @@
+github: "zetaloop"
+github_url: "https://github.com/zetaloop"
+name: "zetaloop"
+type: "User"
+bio: "Fix everything by any means necessary."
+company: null
+location: "Cloud"
+website: "https://loop.build"
+email: "zetaloop@outlook.com"
+accounts:
+  x: "https://x.com/zetaloop"
+  bluesky: "https://bsky.app/profile/loop.build"
+github_stats:
+  public_repos: 142
+  followers: 548
+  following: 172
+  created_at: "2018-02-12T17:44:58Z"
+  updated_at: "2026-12-08T19:37:53Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "systems"
+    - "ai"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

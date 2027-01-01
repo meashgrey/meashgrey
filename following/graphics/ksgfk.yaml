@@ -1,0 +1,32 @@
+github: "ksgfk"
+github_url: "https://github.com/ksgfk"
+name: null
+type: "User"
+bio: null
+company: null
+location: "China"
+website: "https://1537100607@qq.com"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 28
+  followers: 19
+  following: 97
+  created_at: "2018-03-08T11:45:37Z"
+  updated_at: "2026-12-07T00:25:18Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "systems"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

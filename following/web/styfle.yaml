@@ -1,0 +1,35 @@
+github: "styfle"
+github_url: "https://github.com/styfle"
+name: "Steven"
+type: "User"
+bio: "🐏Software Shepherd,\r\n🛡️TypeScript enthusiast,\r\n✏️@markedjs maintainer,\r\n💚@nodejs contributor,\r\n🟧 @tc39 delegate,\r\n🤵husband of @wyfle,\r\n✝️Jesus lover\r\n"
+company: "@vercel"
+location: "::1"
+website: "https://styfle.dev"
+email: null
+accounts:
+  x: "https://x.com/styfle"
+  bluesky: "https://bsky.app/profile/styfle.dev"
+  mastodon: "https://mstdn.io/@styfle"
+github_stats:
+  public_repos: 526
+  followers: 3400
+  following: 1050
+  created_at: "2010-03-25T01:40:27Z"
+  updated_at: "2026-10-26T19:10:50Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "education"
+    - "systems"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

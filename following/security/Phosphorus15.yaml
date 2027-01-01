@@ -1,0 +1,33 @@
+github: "Phosphorus15"
+github_url: "https://github.com/Phosphorus15"
+name: "phosphorus"
+type: "User"
+bio: "\r\n    Various-Lingual Developer, Binary Security, Program Analysis, CATs and cats🐱 lover | \r\nLearning Latin (Sed quid ?)"
+company: "Somewhere earthly"
+location: "Gensokyo"
+website: "https://phosphorus15.github.io"
+email: "phosphorus151@gmail.com"
+accounts:
+  x: "https://x.com/Phosphorus151"
+github_stats:
+  public_repos: 52
+  followers: 123
+  following: 76
+  created_at: "2015-10-13T19:33:01Z"
+  updated_at: "2026-11-16T16:03:53Z"
+direction:
+  primary: "security"
+  labels:
+    - "security"
+    - "ai"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

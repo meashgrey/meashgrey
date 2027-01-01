@@ -1,0 +1,36 @@
+github: "agentzh"
+github_url: "https://github.com/agentzh"
+name: "Yichun Zhang"
+type: "User"
+bio: "The Creator of OpenResty, Founder & CEO of OpenResty Inc."
+company: "OpenResty Inc."
+location: "San Francisco Bay Area"
+website: "http://agentzh.org"
+email: "agentzh@gmail.com"
+accounts:
+  x: "https://twitter.com/agentzh"
+  youtube:
+    - "https://youtube.com/watch?v=vUgTHeXM5m8"
+    - "https://youtube.com/watch?v=Z0fQabvVhIk"
+github_stats:
+  public_repos: 66
+  followers: 11893
+  following: 3
+  created_at: "2009-02-20T11:46:31Z"
+  updated_at: "2026-09-15T01:00:41Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "devtools"
+    - "compilers"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

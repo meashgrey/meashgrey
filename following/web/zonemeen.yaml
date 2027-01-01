@@ -1,0 +1,33 @@
+github: "zonemeen"
+github_url: "https://github.com/zonemeen"
+name: "烽宁"
+type: "User"
+bio: null
+company: null
+location: "Hangzhou, China"
+website: null
+email: "miqilin18@gmail.com"
+accounts:
+  x: "https://x.com/zonemeen"
+github_stats:
+  public_repos: 60
+  followers: 115
+  following: 15
+  created_at: "2018-10-30T04:39:32Z"
+  updated_at: "2026-12-16T05:56:51Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "devtools"
+    - "ai"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

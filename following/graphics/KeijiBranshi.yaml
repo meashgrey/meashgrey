@@ -1,0 +1,32 @@
+github: "KeijiBranshi"
+github_url: "https://github.com/KeijiBranshi"
+name: "Brandon Keiji"
+type: "User"
+bio: "Hello, my name is Brandon. "
+company: null
+location: "Seattle, WA"
+website: "https://www.linkedin.com/in/bkhorton"
+email: "brandon.keiji@gmail.com"
+accounts: {}
+github_stats:
+  public_repos: 26
+  followers: 138
+  following: 2
+  created_at: "2015-01-14T02:55:55Z"
+  updated_at: "2026-12-29T10:12:32Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "mobile"
+    - "systems"
+  confidence: "low"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

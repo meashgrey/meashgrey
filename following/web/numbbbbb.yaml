@@ -1,0 +1,32 @@
+github: "numbbbbb"
+github_url: "https://github.com/numbbbbb"
+name: "Jie Liang"
+type: "User"
+bio: "Living in the moment."
+company: "Cresta"
+location: "Oakville, ON"
+website: "http://numbbbbb.com"
+email: "lj925184928@gmail.com"
+accounts: {}
+github_stats:
+  public_repos: 70
+  followers: 4689
+  following: 56
+  created_at: "2012-10-16T13:16:59Z"
+  updated_at: "2026-10-04T11:53:30Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "devtools"
+    - "education"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

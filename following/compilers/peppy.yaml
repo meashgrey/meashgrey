@@ -1,0 +1,34 @@
+github: "peppy"
+github_url: "https://github.com/peppy"
+name: "Dean Herbert"
+type: "User"
+bio: "(๑・ω・๑)"
+company: "@ppy "
+location: "Japan"
+website: "https://ppy.sh"
+email: "pe@ppy.sh"
+accounts:
+  x: "https://x.com/ppy"
+  instagram: "https://instagram.com/__ppy"
+  youtube: "https://youtube.com/channel/UCfFstf5a-EbrCZsaBHj_b7A"
+github_stats:
+  public_repos: 89
+  followers: 5307
+  following: 32
+  created_at: "2010-01-28T03:46:31Z"
+  updated_at: "2026-12-28T03:39:12Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "devtools"
+  confidence: "low"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

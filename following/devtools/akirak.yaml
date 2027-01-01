@@ -1,0 +1,33 @@
+github: "akirak"
+github_url: "https://github.com/akirak"
+name: "Akira Komamura"
+type: "User"
+bio: "A junior homelab SRE (private)"
+company: null
+location: "Japan Standard Time"
+website: "https://jingsi.space/"
+email: null
+accounts:
+  bluesky: "https://bsky.app/profile/akirakom.bsky.social"
+github_stats:
+  public_repos: 393
+  followers: 125
+  following: 192
+  created_at: "2013-12-27T11:49:51Z"
+  updated_at: "2026-12-30T13:05:36Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "systems"
+    - "ai"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

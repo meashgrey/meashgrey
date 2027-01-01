@@ -1,0 +1,58 @@
+github: "sshwy"
+github_url: "https://github.com/sshwy"
+name: "Weiyao Huang"
+type: "User"
+bio: "To be not to be. | @OI-wiki"
+company: "Peking University"
+location: "Beijing, China"
+website: "https://notes.sshwy.name"
+email: "jy.cat@qq.com"
+accounts: {}
+github_stats:
+  public_repos: 71
+  followers: 178
+  following: 61
+  created_at: "2017-12-31T00:31:36Z"
+  updated_at: "2026-12-24T13:46:46Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "education"
+    - "compilers"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name match only; institution/field not verified."
+  candidates:
+    - openalex_id: "A5055500263"
+      display_name: "Weiyao Huang"
+      works_count: 12
+      cited_by_count: 203
+      institutions:
+        - "Sun Yat-sen University"
+      topics:
+        - "Advanced Neural Network Applications"
+        - "Robot Manipulation and Learning"
+        - "Adversarial Robustness in Machine Learning"
+        - "Video Surveillance and Tracking Methods"
+        - "Reinforcement Learning in Robotics"
+    - openalex_id: "A5153053700"
+      display_name: "Weiyao Huang"
+      works_count: 2
+      cited_by_count: 57
+      institutions:
+        - "Guangzhou University"
+        - "Linköping University"
+      topics:
+        - "Anaerobic Digestion and Biogas Production"
+        - "Landfill Environmental Impact Studies"
+        - "Microbial Fuel Cells and Bioremediation"
+        - "Composting and Vermicomposting Techniques"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

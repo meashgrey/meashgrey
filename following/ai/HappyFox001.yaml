@@ -1,0 +1,31 @@
+github: "HappyFox001"
+github_url: "https://github.com/HappyFox001"
+name: "fox"
+type: "User"
+bio: "Building a time machine only takes two steps: imagine it and take action"
+company: "resonai"
+location: "China"
+website: null
+email: "qianzhang.happyfox@gmail.com"
+accounts: {}
+github_stats:
+  public_repos: 32
+  followers: 48
+  following: 20
+  created_at: "2024-05-18T15:34:12Z"
+  updated_at: "2026-11-29T07:30:49Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "education"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,36 @@
+github: "thunderbird"
+github_url: "https://github.com/thunderbird"
+name: "Thunderbird"
+type: "Organization"
+bio: null
+company: null
+location: null
+website: "https://thunderbird.net"
+email: null
+accounts:
+  linkedin: "https://linkedin.com/company/thunderbird-email"
+  bluesky: "https://bsky.app/profile/thunderbird.net"
+  mastodon: "https://mastodon.online/@thunderbird"
+  youtube: "https://youtube.com/@ThunderbirdProject"
+github_stats:
+  public_repos: 155
+  followers: 1828
+  following: 0
+  created_at: "2015-10-19T00:40:04Z"
+  updated_at: "2026-07-23T07:00:22Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "web"
+    - "devtools"
+  confidence: "high"
+  basis: "non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

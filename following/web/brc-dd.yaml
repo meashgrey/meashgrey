@@ -1,0 +1,39 @@
+github: "brc-dd"
+github_url: "https://github.com/brc-dd"
+name: "Divyansh Singh"
+type: "User"
+bio: "Open source developer. @vuejs core team. VitePress maintainer. Director @globalbrain"
+company: null
+location: "India"
+website: null
+email: null
+accounts:
+  linkedin: "https://linkedin.com/in/brc-dd"
+  bluesky: "https://bsky.app/profile/brc-dd.dev"
+  discord: "https://discordapp.com/users/665278975161008153"
+  other:
+    - provider: "generic"
+      url: "https://stackoverflow.com/users/brc-dd"
+      display_name: "https://stackoverflow.com/users/brc-dd"
+github_stats:
+  public_repos: 137
+  followers: 564
+  following: 100
+  created_at: "2018-06-19T06:00:32Z"
+  updated_at: "2026-11-18T03:56:46Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "devtools"
+    - "scientific"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

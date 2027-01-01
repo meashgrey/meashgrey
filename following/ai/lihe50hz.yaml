@@ -1,0 +1,32 @@
+github: "lihe50hz"
+github_url: "https://github.com/lihe50hz"
+name: "He Li（李赫）"
+type: "User"
+bio: "Undergrad @ IIIS, THU, focusing on Computer Vision, Generative Model"
+company: "Yao Class (IIIS), Tsinghua University"
+location: "Beijing, China"
+website: "https://lihe50hz.github.io"
+email: "lihe50hz@gmail.com"
+accounts: {}
+github_stats:
+  public_repos: 11
+  followers: 48
+  following: 25
+  created_at: "2022-07-11T15:19:43Z"
+  updated_at: "2026-11-19T20:22:01Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "education"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

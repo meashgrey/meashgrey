@@ -1,0 +1,30 @@
+github: "Akizon77"
+github_url: "https://github.com/Akizon77"
+name: "Akizon"
+type: "User"
+bio: "Have a nice day, my friend."
+company: null
+location: null
+website: "https://motd.akz.moe"
+email: "hytf233@163.com"
+accounts: {}
+github_stats:
+  public_repos: 36
+  followers: 37
+  following: 3
+  created_at: "2020-05-02T10:30:32Z"
+  updated_at: "2026-12-15T14:03:41Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+  confidence: "low"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

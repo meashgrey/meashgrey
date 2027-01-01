@@ -1,0 +1,32 @@
+github: "saiblo"
+github_url: "https://github.com/saiblo"
+name: null
+type: "Organization"
+bio: null
+company: null
+location: null
+website: "https://www.saiblo.net/"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 15
+  followers: 16
+  following: 0
+  created_at: "2020-03-10T05:19:59Z"
+  updated_at: "2023-03-21T03:44:25Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "security"
+    - "systems"
+  confidence: "medium"
+  basis: "non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

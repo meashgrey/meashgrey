@@ -1,0 +1,35 @@
+github: "luoling8192"
+github_url: "https://github.com/luoling8192"
+name: "RainbowBird"
+type: "User"
+bio: "👩‍💻  / Digital Nomad / Full stack developer"
+company: "@proj-airi"
+location: "Shanghai"
+website: "https://blog.luoling.moe/"
+email: "luoling8192@gmail.com"
+accounts:
+  x: "https://x.com/luoling8192"
+  linkedin: "https://linkedin.com/in/luoling8192"
+  telegram: "https://t.me/luolingov"
+github_stats:
+  public_repos: 91
+  followers: 744
+  following: 310
+  created_at: "2018-11-04T07:20:44Z"
+  updated_at: "2026-12-29T18:27:40Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "devtools"
+    - "web"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

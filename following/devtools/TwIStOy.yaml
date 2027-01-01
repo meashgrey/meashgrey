@@ -1,0 +1,33 @@
+github: "TwIStOy"
+github_url: "https://github.com/TwIStOy"
+name: "Hawtian Wang"
+type: "User"
+bio: null
+company: null
+location: "Shanghai, China"
+website: "https://twistoy.cn"
+email: "hawtian.wang@twistoy.cn"
+accounts:
+  x: "https://twitter.com/hawtian_wang"
+  telegram: "https://t.me/TwIStOy"
+github_stats:
+  public_repos: 126
+  followers: 39
+  following: 15
+  created_at: "2014-01-09T14:18:57Z"
+  updated_at: "2026-12-18T15:56:18Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "education"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

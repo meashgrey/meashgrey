@@ -1,0 +1,66 @@
+github: "UNIDY2002"
+github_url: "https://github.com/UNIDY2002"
+name: "Xun Sun"
+type: "User"
+bio: "@thu-info-community\r\n@kvcache-ai\r\n@madsys-dev"
+company: "Tsinghua University"
+location: "Beijing, China"
+website: null
+email: "UNIDY2002@outlook.com"
+accounts: {}
+github_stats:
+  public_repos: 26
+  followers: 157
+  following: 37
+  created_at: "2018-07-24T15:40:39Z"
+  updated_at: "2026-12-28T19:32:08Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "web"
+    - "education"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name match only; institution/field not verified."
+  candidates:
+    - openalex_id: "A5101822446"
+      display_name: "Xun Sun"
+      works_count: 277
+      cited_by_count: 13991
+      institutions:
+        - "Sichuan University"
+      topics:
+        - "Nanoparticle-Based Drug Delivery"
+        - "Advanced Drug Delivery Systems"
+        - "RNA Interference and Gene Delivery"
+        - "Immunotherapy and Immune Responses"
+        - "Advancements in Transdermal Drug Delivery"
+    - openalex_id: "A5014226106"
+      display_name: "Xun Sun"
+      works_count: 346
+      cited_by_count: 10204
+      institutions:
+        - "Shandong University"
+        - "Bureau of Economic Geology"
+        - "Paul Scherrer Institute"
+        - "Shanghai Jiao Tong University"
+        - "Baidu (China)"
+        - "Chinese Academy of Sciences"
+        - "Anhui University of Science and Technology"
+        - "Guizhou Normal University"
+        - "Academy of Mathematics and Systems Science"
+      topics:
+        - "Crystal Structures and Properties"
+        - "Ultrasound and Cavitation Phenomena"
+        - "Solid State Laser Technologies"
+        - "Hydrocarbon exploration and reservoir analysis"
+        - "Cavitation Phenomena in Pumps"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,33 @@
+github: "haruue"
+github_url: "https://github.com/haruue"
+name: "Haruue"
+type: "User"
+bio: "Networking | BGP Player | former Android App Dev | I use Arch, btw"
+company: null
+location: "Osaka"
+website: "https://haruue.moe"
+email: "i@haruue.moe"
+accounts:
+  mastodon: "https://sddn.space/@haruue"
+github_stats:
+  public_repos: 23
+  followers: 1306
+  following: 83
+  created_at: "2015-07-01T08:23:20Z"
+  updated_at: "2025-12-19T08:21:09Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "systems"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

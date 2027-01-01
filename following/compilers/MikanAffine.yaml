@@ -1,0 +1,61 @@
+github: "MikanAffine"
+github_url: "https://github.com/MikanAffine"
+name: "Qinghe"
+type: "User"
+bio: "Junior @ XJTU,\r\n10 years coding experience,\r\nMLSys & Compiler"
+company: "Xi'an Jiaotong University"
+location: "Shanghai, China"
+website: "https://xq.gl"
+email: "mikanaffine@outlook.com"
+accounts: {}
+github_stats:
+  public_repos: 22
+  followers: 129
+  following: 261
+  created_at: "2019-03-16T11:51:54Z"
+  updated_at: "2026-12-11T17:26:38Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "scientific"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name search only; no exact-name match was confirmed."
+  candidates:
+    - openalex_id: "A5076221477"
+      display_name: "Qinghe Zhao"
+      works_count: 101
+      cited_by_count: 8624
+      institutions:
+        - "Fujian Normal University"
+        - "China Academy of Chinese Medical Sciences"
+        - "Institute of Chinese Materia Medica"
+      topics:
+        - "Lithium- and Sodium-Ion Battery Electrodes"
+        - "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries"
+        - "Aqueous and Flow Batteries"
+        - "Battery Modeling and Management"
+        - "Nanoparticle-Based Drug Delivery"
+    - openalex_id: "A5001759017"
+      display_name: "Qing Li Xia"
+      works_count: 427
+      cited_by_count: 18222
+      institutions:
+        - "China Waterborne Transport Research Institute"
+        - "University of Chinese Academy of Sciences"
+      topics:
+        - "Electric Power System Optimization"
+        - "Integrated Energy Systems Optimization"
+        - "Smart Grid Energy Management"
+        - "Power System Reliability and Maintenance"
+        - "Optimal Power Flow Distribution"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,34 @@
+github: "hahwul"
+github_url: "https://github.com/hahwul"
+name: "hahwul"
+type: "User"
+bio: "Security engineer by day, free-spirited hacker by night."
+company: null
+location: "Republic of Korea"
+website: "https://hahwul.com"
+email: "hahwul@gmail.com"
+accounts:
+  x: "https://x.com/hahwul"
+  instagram: "https://instagram.com/hahwul_"
+github_stats:
+  public_repos: 238
+  followers: 3165
+  following: 107
+  created_at: "2015-07-07T03:24:23Z"
+  updated_at: "2026-12-26T02:57:53Z"
+direction:
+  primary: "security"
+  labels:
+    - "security"
+    - "devtools"
+    - "systems"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

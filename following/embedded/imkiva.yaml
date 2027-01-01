@@ -1,0 +1,32 @@
+github: "imkiva"
+github_url: "https://github.com/imkiva"
+name: "Kiva"
+type: "User"
+bio: "PL beginner. I write compilers and IDEs."
+company: "Gensokyo"
+location: null
+website: "https://blog.kiva.moe"
+email: "imkiva@islovely.icu"
+accounts: {}
+github_stats:
+  public_repos: 25
+  followers: 391
+  following: 36
+  created_at: "2014-11-22T17:57:12Z"
+  updated_at: "2026-12-04T10:18:23Z"
+direction:
+  primary: "embedded"
+  labels:
+    - "embedded"
+    - "compilers"
+    - "graphics"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

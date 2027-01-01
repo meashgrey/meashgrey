@@ -1,0 +1,35 @@
+github: "jiashengguo"
+github_url: "https://github.com/jiashengguo"
+name: "Jiasheng"
+type: "User"
+bio: "Creator of ZenStack | Building tools to enable more people to pursue work they truly enjoy"
+company: "@zenstackhq "
+location: "London"
+website: "https://zenstack.dev/"
+email: null
+accounts:
+  x: "https://x.com/jiashenggo"
+  linkedin: "https://linkedin.com/in/jiasheng-guo-2399b338"
+  discord: "https://discord.gg/Ykhr738dUe"
+github_stats:
+  public_repos: 71
+  followers: 55
+  following: 43
+  created_at: "2016-01-13T16:28:30Z"
+  updated_at: "2026-11-03T03:03:29Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "security"
+    - "web"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

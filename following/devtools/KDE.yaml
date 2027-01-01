@@ -1,0 +1,38 @@
+github: "KDE"
+github_url: "https://github.com/KDE"
+name: "KDE GitHub Mirror"
+type: "Organization"
+bio: "Official read-only mirror of the KDE project. Please don't send pull requests; to contribute code see https://community.kde.org/Infrastructure/Github_Mirror"
+company: null
+location: null
+website: "https://kde.org"
+email: "kde-community@kde.org"
+accounts:
+  linkedin: "https://linkedin.com/company/29561"
+  bluesky: "https://bsky.app/profile/kde.org"
+  instagram: "https://instagram.com/kdecommunity"
+  youtube:
+    - "https://youtube.com/channel/UCF3I1gf7GcbmAb0mR6vxkZQ"
+    - "https://youtube.com/@KdeOrg"
+github_stats:
+  public_repos: 1236
+  followers: 3765
+  following: 0
+  created_at: "2015-09-16T12:48:45Z"
+  updated_at: "2024-04-02T17:40:21Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "systems"
+    - "compilers"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

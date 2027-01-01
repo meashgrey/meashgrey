@@ -1,0 +1,31 @@
+github: "chenzomi12"
+github_url: "https://github.com/chenzomi12"
+name: "ZOMI"
+type: "User"
+bio: null
+company: null
+location: "China"
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 6
+  followers: 3207
+  following: 10
+  created_at: "2014-01-09T01:39:47Z"
+  updated_at: "2026-12-01T06:35:26Z"
+direction:
+  primary: "education"
+  labels:
+    - "education"
+    - "ai"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

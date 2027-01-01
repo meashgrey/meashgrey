@@ -1,0 +1,32 @@
+github: "lean-dojo"
+github_url: "https://github.com/lean-dojo"
+name: "LeanDojo"
+type: "Organization"
+bio: "Machine Learning for Theorem Proving in Lean"
+company: null
+location: "United States of America"
+website: "https://leandojo.org/"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 20
+  followers: 465
+  following: 0
+  created_at: "2023-06-13T20:33:57Z"
+  updated_at: "2024-11-24T21:52:19Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "scientific"
+    - "ai"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

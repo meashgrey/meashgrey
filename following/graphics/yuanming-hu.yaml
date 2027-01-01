@@ -1,0 +1,47 @@
+github: "yuanming-hu"
+github_url: "https://github.com/yuanming-hu"
+name: "Yuanming Hu"
+type: "User"
+bio: "Ph.D. in Computer Science (MIT CSAIL) Creator of Taichi Lang"
+company: null
+location: null
+website: "https://www.linkedin.com/in/ethan-yuanming-hu/"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 50
+  followers: 7431
+  following: 48
+  created_at: "2014-01-31T11:49:49Z"
+  updated_at: "2026-12-05T02:49:53Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "scientific"
+    - "education"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "verified"
+  openalex_id: "A5132873358"
+  display_name: "Yuanming Hu"
+  institutions:
+    - name: "Chinese University of Hong Kong, Shenzhen"
+      country: null
+      ror: null
+      type: null
+  topics:
+    - "Computer Graphics and Visualization Techniques"
+    - "3D Shape Modeling and Analysis"
+    - "Parallel Computing and Optimization Techniques"
+    - "Logic, programming, and type systems"
+    - "Generative Adversarial Networks and Image Synthesis"
+  papers: []
+  papers_note: "OpenAlex work lookup was rate-limited; author metadata is from the matched OpenAlex author record."
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

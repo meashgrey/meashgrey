@@ -1,0 +1,39 @@
+github: "LittleSound"
+github_url: "https://github.com/LittleSound"
+name: "Rizumu Ayaka"
+type: "User"
+bio: "A happy pessimist and love open source!"
+company: null
+location: "China / Shanghai"
+website: "https://rizumu.me"
+email: "rizumu@ayaka.moe"
+accounts:
+  x: "https://x.com/RizumuA3"
+  bluesky: "https://bsky.app/profile/rizumu.ayaka.moe"
+  instagram: "https://instagram.com/aarzmu"
+  other:
+    - provider: "generic"
+      url: "https://nolebase.ayaka.io"
+      display_name: "https://nolebase.ayaka.io"
+github_stats:
+  public_repos: 89
+  followers: 1047
+  following: 313
+  created_at: "2016-05-05T10:28:45Z"
+  updated_at: "2026-12-21T16:08:44Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "devtools"
+    - "web"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,32 @@
+github: "Deali-Axy"
+github_url: "https://github.com/Deali-Axy"
+name: "Deali"
+type: "User"
+bio: "Full-stack dev focused on C#/Python/Go/TypeScript/Kotlin · Building AI tools & internal platforms "
+company: "CodeInstitute"
+location: "Earth"
+website: "https://deali.cn"
+email: "deali@live.com"
+accounts: {}
+github_stats:
+  public_repos: 85
+  followers: 215
+  following: 39
+  created_at: "2015-03-16T01:23:33Z"
+  updated_at: "2026-12-27T16:09:06Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "ai"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

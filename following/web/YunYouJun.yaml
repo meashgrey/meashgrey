@@ -1,0 +1,34 @@
+github: "YunYouJun"
+github_url: "https://github.com/YunYouJun"
+name: "云游君"
+type: "User"
+bio: "I hope to create things that can become memories for others.\r\nAll at sea and light.\r\n\r\n希望能成为一个有趣的人。\r\n希望能创造出可以成为他人回忆的事物。"
+company: null
+location: null
+website: "https://www.yunyoujun.cn"
+email: "me@yunyoujun.cn"
+accounts:
+  x: "https://x.com/YunYouJun"
+  telegram: "https://t.me/elpsycn"
+github_stats:
+  public_repos: 228
+  followers: 5170
+  following: 69
+  created_at: "2017-01-16T15:07:36Z"
+  updated_at: "2026-12-21T07:10:10Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "graphics"
+    - "mobile"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

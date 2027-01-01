@@ -1,0 +1,66 @@
+github: "xnning"
+github_url: "https://github.com/xnning"
+name: "Ningning"
+type: "User"
+bio: "Types are all you need."
+company: "University of Toronto"
+location: null
+website: "http://xnning.github.io/"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 31
+  followers: 714
+  following: 72
+  created_at: "2014-09-21T08:19:17Z"
+  updated_at: "2026-11-19T02:21:08Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "education"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name search only; no exact-name match was confirmed."
+  candidates:
+    - openalex_id: "A5008472627"
+      display_name: "Ningning Ma"
+      works_count: 19
+      cited_by_count: 13921
+      institutions:
+        - "Nio (China)"
+      topics:
+        - "Advanced Neural Network Applications"
+        - "Domain Adaptation and Few-Shot Learning"
+        - "3D Shape Modeling and Analysis"
+        - "Generative Adversarial Networks and Image Synthesis"
+        - "Advanced Vision and Imaging"
+    - openalex_id: "A5100783980"
+      display_name: "Ning Hu"
+      works_count: 1002
+      cited_by_count: 33072
+      institutions:
+        - "Xihua University"
+        - "Hebei University of Technology"
+        - "Hangzhou Dianzi University"
+        - "Chongqing University"
+        - "State Key Laboratory of Reliability and Intelligence of Electrical Equipment"
+        - "Changchun University of Technology"
+        - "Changchun University of Science and Technology"
+        - "State Grid Corporation of China (China)"
+        - "Hezhou University"
+      topics:
+        - "Mechanical Behavior of Composites"
+        - "Ultrasonics and Acoustic Wave Propagation"
+        - "Advanced Sensor and Energy Harvesting Materials"
+        - "Carbon Nanotubes in Composites"
+        - "Fiber-reinforced polymer composites"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

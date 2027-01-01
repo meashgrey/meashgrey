@@ -1,0 +1,54 @@
+github: "profetia"
+github_url: "https://github.com/profetia"
+name: "Linshu Yang"
+type: "User"
+bio: "A cat chasing planes"
+company: "University of Illinois Urbana Champaign"
+location: "Champaign, Illinois, United States"
+website: "https://mpi.run"
+email: "ly4ng@outlook.com"
+accounts:
+  linkedin: "https://linkedin.com/in/ly4ng"
+github_stats:
+  public_repos: 31
+  followers: 35
+  following: 50
+  created_at: "2018-12-21T10:12:33Z"
+  updated_at: "2026-11-28T08:21:27Z"
+direction:
+  primary: "education"
+  labels:
+    - "education"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name match only; institution/field not verified."
+  candidates:
+    - openalex_id: "A5145408926"
+      display_name: "Linshu Yang"
+      works_count: 2
+      cited_by_count: 2
+      institutions:
+        - "Capital Medical University"
+        - "Xuan Wu Hospital of the Capital Medical University"
+      topics:
+        - "Advanced MRI Techniques and Applications"
+        - "Vascular Malformations and Hemangiomas"
+        - "Vascular Malformations Diagnosis and Treatment"
+    - openalex_id: "A5102205666"
+      display_name: "Yang Linshu"
+      works_count: 2
+      cited_by_count: 28
+      institutions: []
+      topics:
+        - "Heavy metals in environment"
+        - "Plant Micronutrient Interactions and Effects"
+        - "Heavy Metals in Plants"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

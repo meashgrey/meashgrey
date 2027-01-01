@@ -1,0 +1,39 @@
+github: "dimitropoulos"
+github_url: "https://github.com/dimitropoulos"
+name: "Dimitri Mitropoulos"
+type: "User"
+bio: null
+company: null
+location: "Michigan"
+website: "https://youtube.com/@MichiganTypeScript"
+email: null
+accounts:
+  youtube:
+    - "https://youtube.com/@MichiganTypeScript?referring_app=com.apple.mobilesafari-smartbanner"
+    - "https://youtube.com/error_204?t=jserror&level=ERROR"
+  other:
+    - provider: "generic"
+      url: "https://discord.com/dimitropoulos"
+      display_name: "https://discord.com/dimitropoulos"
+github_stats:
+  public_repos: 157
+  followers: 404
+  following: 0
+  created_at: "2015-10-21T13:53:32Z"
+  updated_at: "2027-01-01T04:00:52Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "web"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,78 @@
+github: "tonyqus"
+github_url: "https://github.com/tonyqus"
+name: "Tony Q."
+type: "User"
+bio: "Senior Full-stack developer, PM, Father & husband, Web3 Evangelist"
+company: "@nissl-lab "
+location: null
+website: null
+email: null
+accounts:
+  mastodon: "https://dotnet.social/@tonyqus"
+  youtube: "https://youtube.com/@codingwithtonyqus"
+  other:
+    - provider: "generic"
+      url: "https://tonyqus.medium.com"
+      display_name: "https://tonyqus.medium.com/"
+github_stats:
+  public_repos: 71
+  followers: 661
+  following: 971
+  created_at: "2011-05-06T16:11:45Z"
+  updated_at: "2026-12-05T07:50:56Z"
+direction:
+  primary: "web"
+  labels:
+    - "devtools"
+    - "education"
+    - "web"
+  confidence: "low"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name search only; no exact-name match was confirmed."
+  candidates:
+    - openalex_id: "A5030858163"
+      display_name: "Tony Q. S. Quek"
+      works_count: 1491
+      cited_by_count: 42364
+      institutions:
+        - "Singapore University of Technology and Design"
+        - "Kyung Hee University"
+        - "Yonsei University"
+        - "Purple Mountain Laboratories"
+        - "Zhejiang University"
+        - "Tsinghua University"
+        - "Xidian University"
+        - "State Key Laboratory of Integrated Service Network Theory and Key Technology"
+        - "Southeast University"
+      topics:
+        - "IoT and Edge/Fog Computing"
+        - "Reconfigurable Intelligent Surfaces and NOMA"
+        - "Advanced MIMO Systems Optimization"
+        - "Advanced Wireless Network Optimization"
+        - "Age of Information Optimization"
+    - openalex_id: "A5101859733"
+      display_name: "Qi Xin Zhou"
+      works_count: 254
+      cited_by_count: 16796
+      institutions:
+        - "Chengdu University of Traditional Chinese Medicine"
+        - "Affiliated Hospital of Southwest Medical University"
+        - "McMaster University"
+        - "Beijing Tian Tan Hospital"
+        - "Southwest Medical University"
+        - "First Affiliated Hospital of Soochow University"
+        - "Baotou Medical College"
+      topics:
+        - "Meta-analysis and systematic reviews"
+        - "Clinical practice guidelines implementation"
+        - "COVID-19 Clinical Research Studies"
+        - "Respiratory Support and Mechanisms"
+        - "Delphi Technique in Research"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

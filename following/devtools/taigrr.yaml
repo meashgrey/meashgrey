@@ -1,0 +1,41 @@
+github: "taigrr"
+github_url: "https://github.com/taigrr"
+name: "Tai Groot"
+type: "User"
+bio: "National Design Studio ;\r\nOpen Source Contributor"
+company: "National Design Studio @nationaldesignstudio "
+location: "US-East-1"
+website: "https://taigrr.com"
+email: null
+accounts:
+  x: "https://x.com/taigrr"
+  youtube: "https://youtube.com/@TaiGroot"
+  other:
+    - provider: "twitch"
+      url: "https://twitch.tv/warp_tux"
+      display_name: "warp_tux"
+    - provider: "generic"
+      url: "https://ndstudio.gov"
+      display_name: "https://ndstudio.gov"
+github_stats:
+  public_repos: 229
+  followers: 381
+  following: 189
+  created_at: "2014-07-24T21:33:05Z"
+  updated_at: "2026-12-23T17:14:56Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "systems"
+    - "ai"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

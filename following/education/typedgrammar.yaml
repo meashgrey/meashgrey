@@ -1,0 +1,32 @@
+github: "typedgrammar"
+github_url: "https://github.com/typedgrammar"
+name: "Typed Grammar"
+type: "Organization"
+bio: "Read a language the way it's built."
+company: null
+location: "Singapore"
+website: "https://typedgrammar.com"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 6
+  followers: 68
+  following: 0
+  created_at: "2025-03-19T21:24:17Z"
+  updated_at: "2026-10-22T08:07:40Z"
+direction:
+  primary: "education"
+  labels:
+    - "education"
+    - "web"
+    - "compilers"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

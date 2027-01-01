@@ -1,0 +1,36 @@
+github: "Luboy23"
+github_url: "https://github.com/Luboy23"
+name: "lllu_23"
+type: "User"
+bio: "Conflux 杰出贡献者\r\n智能合约开发/审计\r\nBilibili 创作者，翻译零知识证明 与 Web3 领域相关的精品优质课程"
+company: null
+location: "China，Yunnan"
+website: null
+email: null
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://space.bilibili.com/3493288753498847"
+      display_name: "https://space.bilibili.com/3493288753498847"
+github_stats:
+  public_repos: 13
+  followers: 138
+  following: 6
+  created_at: "2023-02-22T12:54:16Z"
+  updated_at: "2026-12-27T01:33:35Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "education"
+    - "graphics"
+    - "systems"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

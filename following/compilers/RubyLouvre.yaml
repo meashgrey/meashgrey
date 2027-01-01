@@ -1,0 +1,32 @@
+github: "RubyLouvre"
+github_url: "https://github.com/RubyLouvre"
+name: "司徒正美"
+type: "User"
+bio: "穿梭于二进制与二次元的JS魔术师"
+company: "qunar.com"
+location: "China"
+website: "http://www.cnblogs.com/rubylouvre/"
+email: "cheng19840218@gmail.com"
+accounts: {}
+github_stats:
+  public_repos: 129
+  followers: 14719
+  following: 34
+  created_at: "2010-01-27T12:26:59Z"
+  updated_at: "2024-02-22T09:10:00Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "web"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

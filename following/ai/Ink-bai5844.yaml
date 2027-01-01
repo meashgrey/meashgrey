@@ -1,0 +1,36 @@
+github: "Ink-bai5844"
+github_url: "https://github.com/Ink-bai5844"
+name: "Ink Bai"
+type: "User"
+bio: "A cat that records time.\r\nBuilding small things with code, AI, and imagination."
+company: null
+location: "China"
+website: "https://inkbai.fun"
+email: "liuyanhaokang@163.com"
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://space.bilibili.com/26639305"
+      display_name: "https://space.bilibili.com/26639305"
+github_stats:
+  public_repos: 25
+  followers: 18
+  following: 17
+  created_at: "2023-09-20T11:43:44Z"
+  updated_at: "2026-12-21T04:55:48Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "web"
+    - "graphics"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

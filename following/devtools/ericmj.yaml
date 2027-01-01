@@ -1,0 +1,31 @@
+github: "ericmj"
+github_url: "https://github.com/ericmj"
+name: "Eric Meadows-Jönsson"
+type: "User"
+bio: "@elixir-lang core team member and creator of the @hexpm package manager"
+company: null
+location: "Gothenburg, Sweden"
+website: null
+email: "eric.meadows.jonsson@gmail.com"
+accounts:
+  x: "https://x.com/emjii"
+github_stats:
+  public_repos: 116
+  followers: 1208
+  following: 4
+  created_at: "2010-06-28T22:22:26Z"
+  updated_at: "2026-12-23T18:19:13Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

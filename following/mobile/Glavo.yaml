@@ -1,0 +1,51 @@
+github: "Glavo"
+github_url: "https://github.com/Glavo"
+name: "Glavo"
+type: "User"
+bio: "PLCT Lab"
+company: null
+location: null
+website: "https://glavo.site"
+email: "zjx001202@gmail.com"
+accounts:
+  x: "https://twitter.com/CattusGlavo"
+  other:
+    - provider: "generic"
+      url: "https://space.bilibili.com/20314891"
+      display_name: "https://space.bilibili.com/20314891"
+github_stats:
+  public_repos: 216
+  followers: 1113
+  following: 14
+  created_at: "2016-07-28T03:04:53Z"
+  updated_at: "2026-12-26T22:16:45Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "compilers"
+    - "systems"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name search only; no exact-name match was confirmed."
+  candidates:
+    - openalex_id: "A5114289499"
+      display_name: "Otto Glavo"
+      works_count: 23
+      cited_by_count: 13
+      institutions:
+        - "Slovak University of Technology in Bratislava"
+      topics:
+        - "Nuclear Physics and Applications"
+        - "Nuclear reactor physics and engineering"
+        - "Radiation Detection and Scintillator Technologies"
+        - "Nuclear and radioactivity studies"
+        - "Nuclear physics research studies"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

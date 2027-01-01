@@ -1,0 +1,36 @@
+github: "ishiko732"
+github_url: "https://github.com/ishiko732"
+name: "ishiko"
+type: "User"
+bio: null
+company: null
+location: "Tokyo"
+website: null
+email: "ishiko732@gmail.com"
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://zenn.dev/ishiko"
+      display_name: "https://zenn.dev/ishiko"
+github_stats:
+  public_repos: 75
+  followers: 43
+  following: 13
+  created_at: "2020-03-31T08:20:25Z"
+  updated_at: "2026-11-28T15:31:21Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "ai"
+    - "education"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

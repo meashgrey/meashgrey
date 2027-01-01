@@ -1,0 +1,33 @@
+github: "Chanzhaoyu"
+github_url: "https://github.com/Chanzhaoyu"
+name: "Redon"
+type: "User"
+bio: "最近患有拖延症，很懒。"
+company: null
+location: "DongGuan, China"
+website: "https://redon.cc"
+email: null
+accounts:
+  x: "https://x.com/YuZhao48340494"
+github_stats:
+  public_repos: 54
+  followers: 1282
+  following: 22
+  created_at: "2016-12-27T08:49:08Z"
+  updated_at: "2026-11-23T07:03:36Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "devtools"
+    - "systems"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

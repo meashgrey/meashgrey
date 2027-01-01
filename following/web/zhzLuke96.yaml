@@ -1,0 +1,36 @@
+github: "zhzLuke96"
+github_url: "https://github.com/zhzLuke96"
+name: "len"
+type: "User"
+bio: "\r\n    The absence of bugs is the biggest bug\r\n"
+company: null
+location: "广东, China"
+website: null
+email: "zhzluke96@outlook.com"
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://huggingface.co/lenML"
+      display_name: "https://huggingface.co/lenML"
+github_stats:
+  public_repos: 124
+  followers: 42
+  following: 31
+  created_at: "2018-03-15T07:19:29Z"
+  updated_at: "2026-11-17T12:28:19Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "devtools"
+    - "systems"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

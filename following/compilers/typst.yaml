@@ -1,0 +1,37 @@
+github: "typst"
+github_url: "https://github.com/typst"
+name: "Typst"
+type: "Organization"
+bio: "The new foundation for documents: Limitless power to write, create, and automate anything that you can fit on a page."
+company: null
+location: "Berlin"
+website: "https://typst.app"
+email: "hello@typst.app"
+accounts:
+  linkedin: "https://linkedin.com/company/typst"
+  bluesky: "https://bsky.app/profile/typst.app"
+  mastodon: "https://mastodon.social/@typst"
+  instagram: "https://instagram.com/typstapp"
+  discord: "https://discord.gg/2uDybryKPe"
+github_stats:
+  public_repos: 36
+  followers: 3698
+  following: 0
+  created_at: "2020-06-29T15:08:38Z"
+  updated_at: "2026-12-14T11:42:31Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "scientific"
+    - "graphics"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,34 @@
+github: "sanidhyy"
+github_url: "https://github.com/sanidhyy"
+name: "Sanidhya Kumar Verma"
+type: "User"
+bio: "I code in JavaScript (mostly React), I am currently a high school student. It's not all fun, but I learn and make awesome things. I'm gonna make big footprint."
+company: "@Jaro-dev-studio"
+location: "Sitapur, UP, India"
+website: "https://sanidhyy.dev"
+email: "sanidhyyy@gmail.com"
+accounts:
+  x: "https://x.com/_sanidhyy"
+  linkedin: "https://linkedin.com/in/sanidhyy"
+github_stats:
+  public_repos: 92
+  followers: 725
+  following: 17
+  created_at: "2020-09-15T02:00:26Z"
+  updated_at: "2026-12-09T17:47:31Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "devtools"
+    - "education"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

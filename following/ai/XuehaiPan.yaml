@@ -1,0 +1,78 @@
+github: "XuehaiPan"
+github_url: "https://github.com/XuehaiPan"
+name: "Xuehai Pan"
+type: "User"
+bio: "Ph.D. from Peking University\r\nInterested in Reinforcement Learning & Multi-Agent Systems & Distributed Computing."
+company: "CFCS @ PKU"
+location: "Peking University, Beijing"
+website: null
+email: "XuehaiPan@outlook.com"
+accounts:
+  x: "https://x.com/XuehaiPan"
+  linkedin: "https://linkedin.com/in/xuehai-pan"
+github_stats:
+  public_repos: 97
+  followers: 1276
+  following: 60
+  created_at: "2015-11-30T07:36:35Z"
+  updated_at: "2026-12-28T21:52:40Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "education"
+    - "systems"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "verified"
+  openalex_id: "A5001682354"
+  display_name: "Xuehai Pan"
+  institutions:
+    - name: "Peking University"
+      country: null
+      ror: null
+      type: null
+  topics:
+    - "Reinforcement Learning in Robotics"
+    - "Topic Modeling"
+    - "Natural Language Processing Techniques"
+    - "Ethics and Social Impacts of AI"
+    - "Energy Efficient Wireless Sensor Networks"
+  papers:
+    - title: "DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models"
+      year: 2025
+      doi: "https://doi.org/10.48550/arxiv.2512.02556"
+      venue: "arXiv"
+      cited_by_count: 2098
+      type: "preprint"
+    - title: "Kimi k1.5: Scaling Reinforcement Learning with LLMs"
+      year: 2025
+      doi: "https://doi.org/10.48550/arxiv.2501.12599"
+      venue: "arXiv"
+      cited_by_count: 1777
+      type: "preprint"
+    - title: "Baichuan 2: Open Large-scale Language Models"
+      year: 2023
+      doi: "https://doi.org/10.48550/arxiv.2309.10305"
+      venue: "arXiv"
+      cited_by_count: 1398
+      type: "preprint"
+    - title: "BeaverTails: Towards Improved Safety Alignment of LLM via a Human-Preference Dataset"
+      year: 2023
+      doi: "https://doi.org/10.52202/075280-1072"
+      venue: "neural information processing systems"
+      cited_by_count: 1363
+      type: "conference-paper"
+    - title: "Safe RLHF: Safe Reinforcement Learning from Human Feedback"
+      year: 2024
+      doi: "https://doi.org/10.48550/arxiv.2310.12773"
+      venue: "International Conference on Learning Representations"
+      cited_by_count: 1084
+      type: "conference-paper"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

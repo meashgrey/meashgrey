@@ -1,0 +1,36 @@
+github: "smd1121"
+github_url: "https://github.com/smd1121"
+name: "咸鱼暄"
+type: "User"
+bio: "曾经是 ZJUer，19 级信息安全本科生。现在在乾象搞开发。\r\n \r\n想学喜欢的技术、造好玩的轮子、产出有趣的内容。想做很酷的事情！"
+company: "Metabit Trading"
+location: "北京 | 西安"
+website: "https://xuan-insr.github.io"
+email: null
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://space.bilibili.com/18777618"
+      display_name: "https://space.bilibili.com/18777618"
+github_stats:
+  public_repos: 20
+  followers: 251
+  following: 63
+  created_at: "2017-08-01T01:24:33Z"
+  updated_at: "2026-12-30T16:30:11Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "compilers"
+    - "mobile"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

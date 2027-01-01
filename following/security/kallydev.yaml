@@ -1,0 +1,38 @@
+github: "kallydev"
+github_url: "https://github.com/kallydev"
+name: "KallyDev"
+type: "User"
+bio: "💭💡🎈 Full Stack Developer | Gen Z 24 y.o | Prev @NaturalSelectionLabs"
+company: "@Linktivity"
+location: "Tokyo"
+website: "https://kallydev.com"
+email: "kallydev@gmail.com"
+accounts:
+  x: "https://x.com/KallyDev"
+  mastodon: "https://mastodon.social/@KallyDev"
+  other:
+    - provider: "reddit"
+      url: "https://reddit.com/user/kallydev"
+      display_name: "u/kallydev"
+github_stats:
+  public_repos: 66
+  followers: 1092
+  following: 88
+  created_at: "2018-02-10T02:48:22Z"
+  updated_at: "2026-12-16T04:08:36Z"
+direction:
+  primary: "security"
+  labels:
+    - "security"
+    - "devtools"
+    - "web"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

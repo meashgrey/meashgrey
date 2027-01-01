@@ -1,0 +1,36 @@
+github: "iseki0"
+github_url: "https://github.com/iseki0"
+name: "iseki"
+type: "User"
+bio: null
+company: null
+location: "？？？"
+website: "https://iseki.space"
+email: "admin@iseki.space"
+accounts:
+  x: "https://x.com/iseki_zero"
+  telegram:
+    - "https://t.me/iseki_disk"
+    - "https://t.me/iseki_zero"
+github_stats:
+  public_repos: 119
+  followers: 207
+  following: 265
+  created_at: "2015-08-07T02:39:04Z"
+  updated_at: "2026-12-25T20:01:05Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "web"
+    - "mobile"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

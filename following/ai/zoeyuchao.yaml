@@ -1,0 +1,59 @@
+github: "zoeyuchao"
+github_url: "https://github.com/zoeyuchao"
+name: "Chao Yu"
+type: "User"
+bio: "Assistant Professor at SIGS of Tsinghua University, interested in MARL, and Embodied AI."
+company: "Tsinghua University"
+location: "Haidian, Beijing"
+website: null
+email: "zoeyuchao@gmail.com"
+accounts: {}
+github_stats:
+  public_repos: 52
+  followers: 754
+  following: 54
+  created_at: "2014-10-12T01:29:29Z"
+  updated_at: "2026-12-13T08:14:51Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "education"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name search only; no exact-name match was confirmed."
+  candidates:
+    - openalex_id: "A5107885587"
+      display_name: "Y. Chao"
+      works_count: 1446
+      cited_by_count: 196162
+      institutions:
+        - "National Taiwan University"
+      topics:
+        - "Particle physics theoretical and experimental studies"
+        - "Quantum Chromodynamics and Particle Interactions"
+        - "Particle Detector Development and Performance"
+        - "High-Energy Particle Collisions Research"
+        - "Dark Matter and Cosmic Phenomena"
+    - openalex_id: "A5006656995"
+      display_name: "Chun‐Sing Lee"
+      works_count: 1324
+      cited_by_count: 86698
+      institutions:
+        - "City University of Hong Kong"
+        - "Soochow University"
+      topics:
+        - "Organic Light-Emitting Diodes Research"
+        - "Luminescence and Fluorescent Materials"
+        - "Organic Electronics and Photovoltaics"
+        - "Luminescence Properties of Advanced Materials"
+        - "Nanowire Synthesis and Applications"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

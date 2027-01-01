@@ -1,0 +1,66 @@
+github: "KonjacSource"
+github_url: "https://github.com/KonjacSource"
+name: "Qu"
+type: "User"
+bio: "Interested in Peace, Love, and Type Theory.\r\n"
+company: "Nagoya University"
+location: "Jinan/Qingdao China; Nagoya Japan"
+website: "https://konjacsource.github.io"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 27
+  followers: 87
+  following: 52
+  created_at: "2018-07-17T07:00:52Z"
+  updated_at: "2026-12-01T12:56:40Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "devtools"
+    - "education"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name search only; no exact-name match was confirmed."
+  candidates:
+    - openalex_id: "A5090202020"
+      display_name: "Xiaogang Qu"
+      works_count: 718
+      cited_by_count: 72179
+      institutions:
+        - "Chinese Academy of Sciences"
+        - "Changchun Institute of Applied Chemistry"
+        - "University of Science and Technology of China"
+        - "State Key Laboratory of Rare Earth Resources Utilization"
+        - "University of Chinese Academy of Sciences"
+        - "Shanghai University"
+      topics:
+        - "Advanced biosensing and bioanalysis techniques"
+        - "Nanoplatforms for cancer theranostics"
+        - "Advanced Nanomaterials in Catalysis"
+        - "DNA and Nucleic Acid Chemistry"
+        - "Nanoparticle-Based Drug Delivery"
+    - openalex_id: "A5073836005"
+      display_name: "Jiuhui Qu"
+      works_count: 891
+      cited_by_count: 61257
+      institutions:
+        - "Chinese Academy of Sciences"
+        - "Research Center for Eco-Environmental Sciences"
+        - "Tsinghua University"
+        - "University of Chinese Academy of Sciences"
+      topics:
+        - "Advanced oxidation water treatment"
+        - "Coagulation and Flocculation Studies"
+        - "Water Treatment and Disinfection"
+        - "Advanced Photocatalysis Techniques"
+        - "Environmental remediation with nanomaterials"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,32 @@
+github: "undefined-moe"
+github_url: "https://github.com/undefined-moe"
+name: "undefined"
+type: "User"
+bio: "菜鸡开发 学生狗 没啥特长\r\n"
+company: null
+location: "Shanghai, China"
+website: "https://undefined.moe/"
+email: "i@undefined.moe"
+accounts: {}
+github_stats:
+  public_repos: 88
+  followers: 582
+  following: 198
+  created_at: "2017-07-08T01:31:26Z"
+  updated_at: "2026-12-03T07:17:51Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "mobile"
+    - "systems"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

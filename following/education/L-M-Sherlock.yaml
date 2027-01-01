@@ -1,0 +1,42 @@
+github: "L-M-Sherlock"
+github_url: "https://github.com/L-M-Sherlock"
+name: "Jarrett Ye"
+type: "User"
+bio: "Doing research on human memory at @maimemo"
+company: "@maimemo"
+location: "Qingyuan, Guangdong, China"
+website: "https://l-m-sherlock.github.io"
+email: "jarrett.ye@outlook.com"
+accounts:
+  x: "https://x.com/JarrettYe"
+  discord: "https://discordapp.com/users/449662392314494987"
+  google_scholar: "https://scholar.google.com/citations?view_op=view_citation&citation_for_view=S_n2CcIAAAAJ:d1gkVwhDpl0C"
+  other:
+    - provider: "reddit"
+      url: "https://reddit.com/user/LMSherlock"
+      display_name: "u/LMSherlock"
+    - provider: "generic"
+      url: "https://l-m-sherlock.notion.site/Jarrett-Ye-s-Blog-132c250163a1801bb232d59e921a5e87"
+      display_name: "https://l-m-sherlock.notion.site/Jarrett-Ye-s-Blog-132c250163a1801bb232d59e921a5e87"
+github_stats:
+  public_repos: 109
+  followers: 1853
+  following: 84
+  created_at: "2017-10-06T15:29:15Z"
+  updated_at: "2026-10-27T12:29:17Z"
+direction:
+  primary: "education"
+  labels:
+    - "education"
+    - "web"
+    - "scientific"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

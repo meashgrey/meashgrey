@@ -1,0 +1,32 @@
+github: "thefullgc"
+github_url: "https://github.com/thefullgc"
+name: "Full GC"
+type: "User"
+bio: "Line up to heaven"
+company: null
+location: null
+website: null
+email: "tomsun28@outlook.com"
+accounts:
+  x: "https://x.com/akgongchao"
+github_stats:
+  public_repos: 66
+  followers: 514
+  following: 81
+  created_at: "2016-12-27T07:19:32Z"
+  updated_at: "2026-12-31T17:04:12Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "mobile"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

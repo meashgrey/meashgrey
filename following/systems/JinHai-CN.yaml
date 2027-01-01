@@ -1,0 +1,32 @@
+github: "JinHai-CN"
+github_url: "https://github.com/JinHai-CN"
+name: "Jin Hai"
+type: "User"
+bio: "Co-founder @infiniflow,\r\nInfinity project creator, \r\nMilvus project creator"
+company: "infiniflow"
+location: "Shanghai"
+website: null
+email: "haijin.chn@gmail.com"
+accounts: {}
+github_stats:
+  public_repos: 41
+  followers: 521
+  following: 19
+  created_at: "2017-10-27T03:21:40Z"
+  updated_at: "2026-12-28T18:09:49Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "data"
+    - "education"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

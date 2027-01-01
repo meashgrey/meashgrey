@@ -1,0 +1,36 @@
+github: "shapoco"
+github_url: "https://github.com/shapoco"
+name: "Shapoco"
+type: "User"
+bio: null
+company: null
+location: null
+website: "http://www.shapoco.net/"
+email: null
+accounts:
+  x: "https://x.com/shapoco"
+  bluesky: "https://bsky.app/profile/shapoco.net"
+  instagram: "https://instagram.com/shapoco"
+  youtube: "https://youtube.com/channel/UCbYWU-9PGcmEdjTOvL6AFOg"
+github_stats:
+  public_repos: 58
+  followers: 396
+  following: 17
+  created_at: "2018-06-10T23:02:55Z"
+  updated_at: "2026-12-30T16:26:37Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "embedded"
+    - "education"
+  confidence: "medium"
+  basis: "non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

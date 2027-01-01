@@ -1,0 +1,39 @@
+github: "TimeBather"
+github_url: "https://github.com/TimeBather"
+name: "沐辰-TimeBather"
+type: "User"
+bio: "这里是沐辰！"
+company: "Shenzhen MSU-BIT University ( МГУ-ППИ )"
+location: "ShenZhen, GuangDong Province"
+website: "https://www.timebather.cn"
+email: "open-source@timebather.cn"
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://space.bilibili.com/244377195"
+      display_name: "https://space.bilibili.com/244377195"
+    - provider: "generic"
+      url: "https://center.mcmod.cn/34759"
+      display_name: "https://center.mcmod.cn/34759"
+github_stats:
+  public_repos: 66
+  followers: 27
+  following: 13
+  created_at: "2017-01-29T01:49:10Z"
+  updated_at: "2026-12-24T09:13:29Z"
+direction:
+  primary: "security"
+  labels:
+    - "security"
+    - "web"
+    - "graphics"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

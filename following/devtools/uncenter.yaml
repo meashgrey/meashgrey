@@ -1,0 +1,33 @@
+github: "uncenter"
+github_url: "https://github.com/uncenter"
+name: "leah"
+type: "User"
+bio: "open source fanatic | catppuccin enjoyer"
+company: null
+location: null
+website: "https://uncenter.dev"
+email: "uncenter@uncenter.dev"
+accounts:
+  bluesky: "https://bsky.app/profile/spacegirl.ing"
+github_stats:
+  public_repos: 121
+  followers: 444
+  following: 302
+  created_at: "2019-02-10T14:07:25Z"
+  updated_at: "2026-12-28T05:13:03Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "education"
+    - "mobile"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

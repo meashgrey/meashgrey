@@ -1,0 +1,32 @@
+github: "fox0430"
+github_url: "https://github.com/fox0430"
+name: "Shuu"
+type: "User"
+bio: "🍺🍺🍺🍺🍺"
+company: null
+location: "Tokyo, Japan"
+website: "https://fox0430.github.io"
+email: "shuu.n@protonmail.com"
+accounts: {}
+github_stats:
+  public_repos: 75
+  followers: 129
+  following: 9
+  created_at: "2015-11-22T12:24:21Z"
+  updated_at: "2026-12-28T15:26:32Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "data"
+    - "systems"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

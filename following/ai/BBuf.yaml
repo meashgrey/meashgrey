@@ -1,0 +1,32 @@
+github: "BBuf"
+github_url: "https://github.com/BBuf"
+name: "Xiaoyu Zhang"
+type: "User"
+bio: "SGLang core developer at RadixArk. I work on GPU kernels and LLM inference, build tools for coding agents, and write GiantPandaLLM."
+company: "RadixArk"
+location: "XiChang"
+website: "https://bbuf.github.io/sglang-rings/?u=BBuf"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 39
+  followers: 3076
+  following: 61
+  created_at: "2018-01-19T02:21:25Z"
+  updated_at: "2026-12-26T14:25:24Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "compilers"
+    - "graphics"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

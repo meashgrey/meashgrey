@@ -1,0 +1,46 @@
+github: "sunqm"
+github_url: "https://github.com/sunqm"
+name: "Qiming Sun"
+type: "User"
+bio: null
+company: null
+location: null
+website: null
+email: "osirpt.sun@gmail.com"
+accounts: {}
+github_stats:
+  public_repos: 62
+  followers: 377
+  following: 18
+  created_at: "2012-03-11T02:22:44Z"
+  updated_at: "2026-11-20T20:28:30Z"
+direction:
+  primary: "scientific"
+  labels:
+    - "scientific"
+    - "education"
+  confidence: "medium"
+  basis: "non-fork repository topics/languages"
+research:
+  status: "verified"
+  openalex_id: "A5037766138"
+  display_name: "Qiming Sun"
+  institutions:
+    - name: "ByteDance (China)"
+      country: null
+      ror: null
+      type: null
+  topics:
+    - "Advanced Chemical Physics Studies"
+    - "Advanced Physical and Chemical Molecular Interactions"
+    - "Atomic and Molecular Physics"
+    - "Physics of Superconductivity and Magnetism"
+    - "Parallel Computing and Optimization Techniques"
+  papers: []
+  papers_note: "OpenAlex work lookup was rate-limited; author metadata is from the matched OpenAlex author record."
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

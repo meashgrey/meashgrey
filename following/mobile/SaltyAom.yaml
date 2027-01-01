@@ -1,0 +1,33 @@
+github: "SaltyAom"
+github_url: "https://github.com/SaltyAom"
+name: "SaltyAom"
+type: "User"
+bio: "Hi~ did you miss me?"
+company: null
+location: "Thailand"
+website: "https://saltyaom.com"
+email: "saltyaom@gmail.com"
+accounts:
+  x: "https://x.com/saltyaom"
+github_stats:
+  public_repos: 330
+  followers: 4204
+  following: 29
+  created_at: "2018-01-02T10:00:32Z"
+  updated_at: "2026-12-21T04:59:07Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "devtools"
+    - "mobile"
+    - "education"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

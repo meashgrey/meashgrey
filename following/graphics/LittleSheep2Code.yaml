@@ -1,0 +1,32 @@
+github: "LittleSheep2Code"
+github_url: "https://github.com/LittleSheep2Code"
+name: "LittleSheep"
+type: "User"
+bio: "It's me, the LittleSheep."
+company: "@Solsynth "
+location: "Goatland"
+website: "https://littlesheep.me"
+email: "hi@littlesheep.me"
+accounts: {}
+github_stats:
+  public_repos: 30
+  followers: 29
+  following: 2
+  created_at: "2019-10-22T11:57:44Z"
+  updated_at: "2026-12-12T14:48:05Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "mobile"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

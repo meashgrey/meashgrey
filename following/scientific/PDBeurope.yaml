@@ -1,0 +1,37 @@
+github: "PDBeurope"
+github_url: "https://github.com/PDBeurope"
+name: "PDBe EMBL-EBI"
+type: "Organization"
+bio: "Engineering at @PDBeurope : building open-source tools, APIs and data infrastructure for structural biology. Part of @EMBL-EBI."
+company: null
+location: "United Kingdom"
+website: "https://www.ebi.ac.uk/pdbe/"
+email: "pdbehelp@ebi.ac.uk"
+accounts:
+  x: "https://x.com/pdbeurope"
+  linkedin: "https://linkedin.com/company/pdbe"
+  bluesky: "https://bsky.app/profile/pdbeurope.bsky.social"
+  instagram: "https://instagram.com/pdbeurope"
+  youtube: "https://youtube.com/user/ProteinDataBank"
+github_stats:
+  public_repos: 54
+  followers: 96
+  following: 0
+  created_at: "2014-09-17T14:56:45Z"
+  updated_at: "2026-10-30T10:13:15Z"
+direction:
+  primary: "scientific"
+  labels:
+    - "scientific"
+    - "systems"
+    - "ai"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

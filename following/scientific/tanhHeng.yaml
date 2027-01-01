@@ -1,0 +1,36 @@
+github: "tanhHeng"
+github_url: "https://github.com/tanhHeng"
+name: "tanh丶桁"
+type: "User"
+bio: "风雪拂枕，北星饮尘。"
+company: "Nanjing University @LazyAlienServer"
+location: "Jiangsu Province, China"
+website: "https://tanh.moe"
+email: null
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://space.bilibili.com/454721668"
+      display_name: "https://space.bilibili.com/454721668"
+github_stats:
+  public_repos: 15
+  followers: 29
+  following: 7
+  created_at: "2022-03-01T07:24:44Z"
+  updated_at: "2026-12-27T22:51:30Z"
+direction:
+  primary: "scientific"
+  labels:
+    - "scientific"
+    - "education"
+    - "systems"
+  confidence: "low"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

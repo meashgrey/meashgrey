@@ -1,0 +1,36 @@
+github: "zly2006"
+github_url: "https://github.com/zly2006"
+name: "Liyan Zhao"
+type: "User"
+bio: "XJTU / Minecraft / Full Stack Developer"
+company: null
+location: "Xi'an, Shaanxi Province, P.R. China"
+website: "https://zly2006.me"
+email: null
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://redenmc.com"
+      display_name: "https://redenmc.com"
+github_stats:
+  public_repos: 129
+  followers: 237
+  following: 6
+  created_at: "2020-05-31T08:02:12Z"
+  updated_at: "2026-12-02T17:45:25Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "devtools"
+    - "ai"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

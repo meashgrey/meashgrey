@@ -1,0 +1,33 @@
+github: "bartlomieju"
+github_url: "https://github.com/bartlomieju"
+name: "Bartek Iwańczuk"
+type: "User"
+bio: "Principal Systems Engineer at @cloudflare"
+company: "@cloudflare"
+location: "Warsaw, PL"
+website: null
+email: null
+accounts:
+  x: "https://x.com/biwanczuk"
+github_stats:
+  public_repos: 200
+  followers: 1291
+  following: 8
+  created_at: "2015-08-01T17:24:46Z"
+  updated_at: "2026-11-18T13:07:26Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "data"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

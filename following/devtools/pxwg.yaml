@@ -1,0 +1,37 @@
+github: "pxwg"
+github_url: "https://github.com/pxwg"
+name: "Xinyu Xiang"
+type: "User"
+bio: null
+company: "Tsinghua University"
+location: "Beijing, China"
+website: "https://homeward-sky.top/"
+email: null
+accounts:
+  x: "https://x.com/ppxwg"
+  other:
+    - provider: "generic"
+      url: "https://zhihu.com/people/bu-hui-fei-de-qi-e-71"
+      display_name: "https://www.zhihu.com/people/bu-hui-fei-de-qi-e-71"
+github_stats:
+  public_repos: 52
+  followers: 29
+  following: 27
+  created_at: "2023-11-03T07:36:25Z"
+  updated_at: "2026-12-22T18:53:39Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "scientific"
+    - "graphics"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

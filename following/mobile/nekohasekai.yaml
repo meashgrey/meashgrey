@@ -1,0 +1,35 @@
+github: "nekohasekai"
+github_url: "https://github.com/nekohasekai"
+name: "nekohasekai"
+type: "User"
+bio: "We own the night"
+company: null
+location: "Crazy Universe"
+website: "https://sekai.icu"
+email: "i@sekai.icu"
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://sekai.icu/about"
+      display_name: "https://sekai.icu/about/"
+github_stats:
+  public_repos: 39
+  followers: 2689
+  following: 54
+  created_at: "2019-10-13T11:37:03Z"
+  updated_at: "2026-12-26T23:43:08Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

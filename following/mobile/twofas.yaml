@@ -1,0 +1,36 @@
+github: "twofas"
+github_url: "https://github.com/twofas"
+name: "2FAS"
+type: "Organization"
+bio: null
+company: null
+location: "United States of America"
+website: "https://2fas.com"
+email: null
+accounts:
+  x: "https://x.com/2fas_com"
+  linkedin: "https://linkedin.com/company/2fasapp"
+  youtube: "https://youtube.com/@2fas"
+  discord: "https://discord.gg/dAW64pMPae"
+github_stats:
+  public_repos: 10
+  followers: 2256
+  following: 0
+  created_at: "2016-03-31T11:48:30Z"
+  updated_at: "2025-06-30T07:25:25Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "security"
+    - "web"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

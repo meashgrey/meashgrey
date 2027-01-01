@@ -1,0 +1,36 @@
+github: "ekzhang"
+github_url: "https://github.com/ekzhang"
+name: "Eric Zhang"
+type: "User"
+bio: "An honest, more human kind of software"
+company: "@modal-labs"
+location: "New York, NY"
+website: "https://www.ekzhang.com"
+email: "ekzhang1@gmail.com"
+accounts:
+  x: "https://x.com/ekzhang1"
+  youtube:
+    - "https://youtube.com/live/_T4IVv0becE"
+    - "https://youtu.be/4ysgUA-rKUw"
+github_stats:
+  public_repos: 85
+  followers: 3312
+  following: 40
+  created_at: "2014-05-11T18:08:40Z"
+  updated_at: "2026-12-31T21:45:41Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "systems"
+    - "web"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

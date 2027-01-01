@@ -1,0 +1,53 @@
+github: "YaLTeR"
+github_url: "https://github.com/YaLTeR"
+name: "Ivan Molodetskikh"
+type: "User"
+bio: "Working on a PhD in computer vision by day"
+company: null
+location: null
+website: "https://bxt.rs"
+email: "yalterz@gmail.com"
+accounts:
+  x: "https://twitter.com/YaLTeRz"
+  linkedin: "https://linkedin.com/in/ivan-molodetskikh"
+  mastodon: "https://mastodon.online/@YaLTeR"
+  other:
+    - provider: "generic"
+      url: "https://gitlab.gnome.org/YaLTeR"
+      display_name: "https://gitlab.gnome.org/YaLTeR"
+github_stats:
+  public_repos: 133
+  followers: 1627
+  following: 4
+  created_at: "2012-05-30T16:34:21Z"
+  updated_at: "2026-12-29T13:24:04Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "ai"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name search only; no exact-name match was confirmed."
+  candidates:
+    - openalex_id: "A5004307612"
+      display_name: "Ivan Andreevich Molodetskikh"
+      works_count: 20
+      cited_by_count: 91
+      institutions:
+        - "Lomonosov Moscow State University"
+      topics:
+        - "Image and Video Quality Assessment"
+        - "Advanced Image Processing Techniques"
+        - "Digital Media Forensic Detection"
+        - "Video Coding and Compression Technologies"
+        - "Generative Adversarial Networks and Image Synthesis"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

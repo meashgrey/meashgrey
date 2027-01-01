@@ -1,0 +1,32 @@
+github: "eczn"
+github_url: "https://github.com/eczn"
+name: "eczn*"
+type: "User"
+bio: "https://eczn.github.io"
+company: "<cite>也许吧</cite>"
+location: "127.0.0.1"
+website: "https://eczn.github.io"
+email: "eczn@eczn.me"
+accounts: {}
+github_stats:
+  public_repos: 48
+  followers: 135
+  following: 132
+  created_at: "2015-07-01T08:06:04Z"
+  updated_at: "2026-12-23T12:50:26Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "web"
+    - "compilers"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

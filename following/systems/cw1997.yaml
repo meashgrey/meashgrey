@@ -1,0 +1,74 @@
+github: "cw1997"
+github_url: "https://github.com/cw1997"
+name: "Chang Wei"
+type: "User"
+bio: "昌维(Chang Wei) focuses on Computer Science and Electronic Engineering.\r\nAs a full stack engineer,I research everything from Digital Circuits to User Interface."
+company: "National Taiwan Normal University"
+location: "No. 129, Sec. 1, Heping E. Rd., Da’an District, Taipei City 106010, Taiwan"
+website: "https://www.changwei.me"
+email: "changwei1006@gmail.com"
+accounts:
+  x: "https://x.com/changwei1006"
+  instagram: "https://instagram.com/changwei1997"
+  other:
+    - provider: "facebook"
+      url: "https://facebook.com/changwei1006"
+      display_name: "changwei1006"
+    - provider: "generic"
+      url: "https://zhihu.com/people/changwei1006"
+      display_name: "https://www.zhihu.com/people/changwei1006"
+github_stats:
+  public_repos: 207
+  followers: 1236
+  following: 371
+  created_at: "2015-03-21T18:13:16Z"
+  updated_at: "2026-12-25T13:34:47Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "embedded"
+    - "web"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name search only; no exact-name match was confirmed."
+  candidates:
+    - openalex_id: "A5127838054"
+      display_name: "Ming-Wei Chang"
+      works_count: 35
+      cited_by_count: 192938
+      institutions:
+        - "Google DeepMind (United Kingdom)"
+      topics:
+        - "Topic Modeling"
+        - "Natural Language Processing Techniques"
+        - "Information Retrieval and Search Behavior"
+        - "Multimodal Machine Learning Applications"
+        - "Domain Adaptation and Few-Shot Learning"
+    - openalex_id: "A5087096372"
+      display_name: "Kai-Wei Chang"
+      works_count: 439
+      cited_by_count: 49504
+      institutions:
+        - "University of California, Los Angeles"
+        - "Massachusetts Institute of Technology"
+        - "Amazon (United States)"
+        - "MIT Computer Science and Artificial Intelligence Laboratory"
+        - "University of Southern California"
+        - "Far Eastern Memorial Hospital"
+        - "Imperial College London"
+        - "Carnegie Mellon University"
+      topics:
+        - "Topic Modeling"
+        - "Natural Language Processing Techniques"
+        - "Multimodal Machine Learning Applications"
+        - "Ethics and Social Impacts of AI"
+        - "Adversarial Robustness in Machine Learning"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

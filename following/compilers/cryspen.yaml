@@ -1,0 +1,33 @@
+github: "cryspen"
+github_url: "https://github.com/cryspen"
+name: "Cryspen"
+type: "Organization"
+bio: "High Assurance Software & Tools"
+company: null
+location: "France"
+website: "https://www.cryspen.com"
+email: "info@cryspen.com"
+accounts:
+  linkedin: "https://linkedin.com/company/pereq"
+github_stats:
+  public_repos: 39
+  followers: 82
+  following: 0
+  created_at: "2021-08-10T19:09:38Z"
+  updated_at: "2026-12-02T01:06:44Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "devtools"
+    - "systems"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

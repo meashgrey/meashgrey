@@ -1,0 +1,38 @@
+github: "t3dotgg"
+github_url: "https://github.com/t3dotgg"
+name: "Theo Browne"
+type: "User"
+bio: "I'm just here for the vibes, man"
+company: "CEO @ Ping.gg"
+location: "San Francisco, CA"
+website: "https://t3.gg"
+email: null
+accounts:
+  x: "https://x.com/theo"
+  bluesky: "https://bsky.app/profile/t3.gg"
+  youtube:
+    - "https://youtube.com/@t3dotgg"
+    - "https://youtube.com/@theo"
+  discord: "https://discord.gg/xHdCpcPHRE"
+github_stats:
+  public_repos: 143
+  followers: 23323
+  following: 67
+  created_at: "2014-02-21T21:06:44Z"
+  updated_at: "2026-12-29T07:48:32Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "ai"
+    - "graphics"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

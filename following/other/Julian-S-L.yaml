@@ -1,0 +1,30 @@
+github: "Julian-S-L"
+github_url: "https://github.com/Julian-S-L"
+name: "白井嘿子_"
+type: "User"
+bio: null
+company: null
+location: null
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 1
+  followers: 1
+  following: 2
+  created_at: "2026-06-01T03:11:34Z"
+  updated_at: "2026-09-19T06:50:03Z"
+direction:
+  primary: "other"
+  labels:
+    - "other"
+  confidence: "low"
+  basis: "non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

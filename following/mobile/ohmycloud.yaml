@@ -1,0 +1,32 @@
+github: "ohmycloud"
+github_url: "https://github.com/ohmycloud"
+name: "ohmycloud"
+type: "User"
+bio: null
+company: "新新向绒"
+location: "北京"
+website: "https://ohmycloud.github.io"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 248
+  followers: 85
+  following: 302
+  created_at: "2013-12-19T13:59:42Z"
+  updated_at: "2026-12-26T15:51:39Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "ai"
+    - "education"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

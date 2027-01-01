@@ -1,0 +1,34 @@
+github: "JamesGallicchio"
+github_url: "https://github.com/JamesGallicchio"
+name: "James Gallicchio"
+type: "User"
+bio: "\"Sandbox everything now! Condone first-class functions! Advocate compilation! Typecheck!\" -Divine, probably"
+company: null
+location: "Pittsburgh, PA"
+website: "https://gallicch.io"
+email: null
+accounts:
+  mastodon: "https://types.pl/@james"
+  youtube: "https://youtube.com/watch?v=RKhwitXvVj8"
+github_stats:
+  public_repos: 54
+  followers: 53
+  following: 24
+  created_at: "2015-08-11T19:21:28Z"
+  updated_at: "2026-12-08T14:27:18Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "security"
+    - "systems"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

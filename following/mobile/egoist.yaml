@@ -1,0 +1,34 @@
+github: "egoist"
+github_url: "https://github.com/egoist"
+name: "EGOIST"
+type: "User"
+bio: "CEO of ChatWise.app"
+company: "Umida Inc."
+location: "China"
+website: "https://chatwise.app"
+email: "hi@egoist.dev"
+accounts:
+  x: "https://x.com/localhost_5173"
+  bluesky: "https://bsky.app/profile/egoist.dev"
+github_stats:
+  public_repos: 854
+  followers: 14263
+  following: 25
+  created_at: "2014-09-15T22:08:21Z"
+  updated_at: "2026-12-31T17:24:33Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "ai"
+    - "web"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

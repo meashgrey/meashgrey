@@ -1,0 +1,36 @@
+github: "hushenghao"
+github_url: "https://github.com/hushenghao"
+name: "Hu Shenghao "
+type: "User"
+bio: null
+company: null
+location: "Nanjing China"
+website: null
+email: "dede.hu@qq.com"
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://juejin.cn/user/1151943915091485"
+      display_name: "https://juejin.cn/user/1151943915091485"
+github_stats:
+  public_repos: 49
+  followers: 135
+  following: 8
+  created_at: "2017-05-18T07:52:32Z"
+  updated_at: "2026-12-31T06:16:54Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "systems"
+    - "data"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

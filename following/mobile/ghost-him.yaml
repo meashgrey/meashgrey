@@ -1,0 +1,36 @@
+github: "ghost-him"
+github_url: "https://github.com/ghost-him"
+name: "ghost_him"
+type: "User"
+bio: "爱代码，爱生活！"
+company: "中国海洋大学"
+location: "中国"
+website: "https://ghost-him.com/"
+email: "ghost_him@126.com"
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://steamcommunity.com/id/ghost_him"
+      display_name: "https://steamcommunity.com/id/ghost_him/"
+github_stats:
+  public_repos: 40
+  followers: 45
+  following: 5
+  created_at: "2020-09-04T01:56:11Z"
+  updated_at: "2026-12-19T18:46:11Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "ai"
+    - "web"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

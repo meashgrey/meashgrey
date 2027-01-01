@@ -1,0 +1,33 @@
+github: "colmugx"
+github_url: "https://github.com/colmugx"
+name: "colmugx"
+type: "User"
+bio: "In my heart, I am a gamer"
+company: null
+location: "Miraland, +08:00"
+website: "https://blog.colmugx.top"
+email: "colmugx@gmail.com"
+accounts:
+  x: "https://x.com/colmugx"
+github_stats:
+  public_repos: 82
+  followers: 121
+  following: 198
+  created_at: "2016-08-30T04:27:18Z"
+  updated_at: "2026-12-17T14:47:19Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "embedded"
+    - "systems"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

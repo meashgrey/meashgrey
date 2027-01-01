@@ -1,0 +1,32 @@
+github: "mystor"
+github_url: "https://github.com/mystor"
+name: "Nika Layzell"
+type: "User"
+bio: "I work on web platform APIs, Gecko, Rust, and break things. Often at the same time."
+company: "@Mozilla"
+location: "Toronto, ON"
+website: null
+email: "nika@thelayzells.com"
+accounts: {}
+github_stats:
+  public_repos: 218
+  followers: 388
+  following: 14
+  created_at: "2011-12-13T23:33:03Z"
+  updated_at: "2026-11-17T16:16:07Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "devtools"
+    - "web"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

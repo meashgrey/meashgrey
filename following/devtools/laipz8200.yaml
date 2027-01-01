@@ -1,0 +1,34 @@
+github: "laipz8200"
+github_url: "https://github.com/laipz8200"
+name: "-LAN-"
+type: "User"
+bio: "Coding, reading, and thinking."
+company: null
+location: "Earth"
+website: "https://yeningxue.com"
+email: "laipz8200@outlook.com"
+accounts:
+  x: "https://x.com/laipz8200"
+  telegram: "https://t.me/ningxueye"
+github_stats:
+  public_repos: 27
+  followers: 418
+  following: 77
+  created_at: "2015-12-30T07:04:31Z"
+  updated_at: "2026-12-31T21:33:09Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "graphics"
+    - "mobile"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

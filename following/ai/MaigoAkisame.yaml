@@ -1,0 +1,34 @@
+github: "MaigoAkisame"
+github_url: "https://github.com/MaigoAkisame"
+name: "Yun Wang (Maigo)"
+type: "User"
+bio: null
+company: "xAI"
+location: "Mountain View, CA"
+website: "https://maigoakisame.github.io"
+email: "maigoakisame@gmail.com"
+accounts:
+  linkedin: "https://linkedin.com/in/maigo"
+  google_scholar: "https://scholar.google.com/citations?user=RAag0LUAAAAJ"
+github_stats:
+  public_repos: 19
+  followers: 623
+  following: 10
+  created_at: "2014-03-19T00:57:48Z"
+  updated_at: "2026-09-26T05:49:31Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "education"
+    - "mobile"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

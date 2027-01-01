@@ -1,0 +1,33 @@
+github: "Jarred-Sumner"
+github_url: "https://github.com/Jarred-Sumner"
+name: "Jarred Sumner"
+type: "User"
+bio: null
+company: null
+location: "San Francisco, CA"
+website: "https://jarredsumner.com"
+email: "jarred@jarredsumner.com"
+accounts:
+  x: "https://x.com/jarredsumner"
+github_stats:
+  public_repos: 280
+  followers: 8871
+  following: 27
+  created_at: "2011-04-04T21:48:06Z"
+  updated_at: "2026-12-21T03:16:26Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "systems"
+    - "web"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

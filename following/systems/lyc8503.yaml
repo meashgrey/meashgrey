@@ -1,0 +1,32 @@
+github: "lyc8503"
+github_url: "https://github.com/lyc8503"
+name: null
+type: "User"
+bio: "Truth above all | GitHub 佛系写代码"
+company: null
+location: "Suzhou Jiangsu"
+website: "https://lyc8503.net"
+email: "me@lyc8503.net"
+accounts: {}
+github_stats:
+  public_repos: 73
+  followers: 824
+  following: 100
+  created_at: "2018-02-24T03:49:52Z"
+  updated_at: "2026-12-14T02:29:12Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "devtools"
+    - "mobile"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

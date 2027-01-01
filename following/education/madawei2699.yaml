@@ -1,0 +1,35 @@
+github: "madawei2699"
+github_url: "https://github.com/madawei2699"
+name: "Dawei Ma"
+type: "User"
+bio: "Building Domain Harnesses and Human-Agent collaboration systems."
+company: "@i365dev"
+location: "China"
+website: "https://www.bmpi.dev/"
+email: null
+accounts:
+  x: "https://x.com/madawei2699"
+  linkedin: "https://linkedin.com/in/madawei2699"
+  telegram: "https://t.me/s/bmpi365"
+github_stats:
+  public_repos: 144
+  followers: 2568
+  following: 487
+  created_at: "2012-09-28T16:10:29Z"
+  updated_at: "2026-12-23T15:24:24Z"
+direction:
+  primary: "education"
+  labels:
+    - "education"
+    - "web"
+    - "ai"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

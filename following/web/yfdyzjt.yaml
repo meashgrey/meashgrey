@@ -1,0 +1,32 @@
+github: "yfdyzjt"
+github_url: "https://github.com/yfdyzjt"
+name: null
+type: "User"
+bio: null
+company: null
+location: null
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 20
+  followers: 43
+  following: 5
+  created_at: "2019-07-14T12:53:39Z"
+  updated_at: "2026-11-13T04:36:05Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "embedded"
+    - "systems"
+  confidence: "medium"
+  basis: "non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

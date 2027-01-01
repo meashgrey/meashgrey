@@ -1,0 +1,74 @@
+github: "danpage"
+github_url: "https://github.com/danpage"
+name: "Daniel Page"
+type: "User"
+bio: null
+company: "University of Bristol"
+location: "Bristol, UK"
+website: "https://www.phoo.org"
+email: "dan@phoo.org"
+accounts:
+  x: "https://twitter.com/danpag3"
+  linkedin: "https://linkedin.com/in/dan-page-644591"
+  google_scholar: "https://scholar.google.com/citations?user=z55uDZcAAAAJ"
+github_stats:
+  public_repos: 9
+  followers: 50
+  following: 6
+  created_at: "2014-06-04T18:37:33Z"
+  updated_at: "2026-11-24T17:56:21Z"
+direction:
+  primary: "embedded"
+  labels:
+    - "embedded"
+    - "education"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name match only; institution/field not verified."
+  candidates:
+    - openalex_id: "A5089700651"
+      display_name: "Daniel Pagé"
+      works_count: 21
+      cited_by_count: 1395
+      institutions:
+        - "AstraZeneca (Canada)"
+      topics:
+        - "Carbohydrate Chemistry and Synthesis"
+        - "Glycosylation and Glycoproteins Research"
+        - "Heterocyclic Compound Synthesis and Bioactivity"
+        - "Cannabis and Cannabinoid Research"
+        - "Receptor Mechanisms and Signaling"
+    - openalex_id: "A5082511819"
+      display_name: "Daniel R. Page"
+      works_count: 172
+      cited_by_count: 3241
+      institutions:
+        - "University of Bristol"
+        - "University of the Sunshine Coast"
+      topics:
+        - "Cryptographic Implementations and Security"
+        - "Cryptography and Residue Arithmetic"
+        - "Cryptography and Data Security"
+        - "Security and Verification in Computing"
+        - "Coding theory and cryptography"
+    - openalex_id: "A5113531963"
+      display_name: "Daniel P. Stites"
+      works_count: 125
+      cited_by_count: 8960
+      institutions:
+        - "University of California, San Francisco"
+      topics:
+        - "T-cell and B-cell Immunology"
+        - "Reproductive System and Pregnancy"
+        - "HIV Research and Treatment"
+        - "Immunotherapy and Immune Responses"
+        - "Immunodeficiency and Autoimmune Disorders"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

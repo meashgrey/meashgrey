@@ -1,0 +1,40 @@
+github: "vintagewang"
+github_url: "https://github.com/vintagewang"
+name: "Xiaorui Wang"
+type: "User"
+bio: "Founder, PMC Chair of Apache RocketMQ. Now, I focus on @AutoMQ. My mission is to build a cloud-first Kafka to make stream processing more efficient."
+company: "AutoMQ"
+location: "San Francisco, CA"
+website: "https://github.com/automq/automq"
+email: "vintagewang@apache.org"
+accounts:
+  x: "https://x.com/vintagewang"
+  linkedin: "https://linkedin.com/in/vintagewang"
+  other:
+    - provider: "generic"
+      url: "https://automq.com"
+      display_name: "https://www.automq.com"
+    - provider: "generic"
+      url: "https://medium.com/@xiaoruiwng"
+      display_name: "https://medium.com/@xiaoruiwng"
+github_stats:
+  public_repos: 98
+  followers: 2133
+  following: 4323
+  created_at: "2012-03-12T06:08:22Z"
+  updated_at: "2026-12-30T03:15:33Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "data"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

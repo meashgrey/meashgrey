@@ -1,0 +1,33 @@
+github: "Zheaoli"
+github_url: "https://github.com/Zheaoli"
+name: "Nadeshiko Manju"
+type: "User"
+bio: "摇曳露营 S4 制作决定！"
+company: "@apache "
+location: "Beijing, China"
+website: "https://manjusaka.blog"
+email: "me@manjusaka.me"
+accounts:
+  x: "https://x.com/Manjusaka_Lee"
+github_stats:
+  public_repos: 268
+  followers: 1945
+  following: 340
+  created_at: "2014-03-25T04:30:05Z"
+  updated_at: "2026-12-29T14:15:42Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "data"
+    - "education"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

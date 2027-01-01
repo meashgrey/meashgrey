@@ -1,0 +1,33 @@
+github: "huozhi"
+github_url: "https://github.com/huozhi"
+name: "Jiachi Liu"
+type: "User"
+bio: "creativity in minimalism"
+company: "@vercel"
+location: null
+website: "https://huozhi.im"
+email: null
+accounts:
+  x: "https://x.com/huozhi"
+github_stats:
+  public_repos: 66
+  followers: 2483
+  following: 143
+  created_at: "2013-06-24T11:34:01Z"
+  updated_at: "2026-12-09T10:47:41Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "compilers"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

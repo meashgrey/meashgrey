@@ -1,0 +1,34 @@
+github: "drkameleon"
+github_url: "https://github.com/drkameleon"
+name: "Yanis Zafirópulos"
+type: "User"
+bio: "Numquam fugiens respexeris"
+company: null
+location: "Granada, Spain"
+website: "https://arturo-lang.io"
+email: null
+accounts:
+  x: "https://twitter.com/ArturoLanguage"
+  discord: "https://discord.gg/YdVK2CB"
+github_stats:
+  public_repos: 147
+  followers: 452
+  following: 1535
+  created_at: "2011-12-15T08:32:53Z"
+  updated_at: "2026-12-23T12:45:37Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "devtools"
+    - "systems"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

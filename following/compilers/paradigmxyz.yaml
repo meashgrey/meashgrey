@@ -1,0 +1,33 @@
+github: "paradigmxyz"
+github_url: "https://github.com/paradigmxyz"
+name: "Paradigm"
+type: "Organization"
+bio: "A research-driven technology investment firm."
+company: null
+location: null
+website: "https://paradigm.xyz"
+email: null
+accounts:
+  x: "https://x.com/paradigm"
+github_stats:
+  public_repos: 76
+  followers: 2068
+  following: 0
+  created_at: "2022-01-09T00:44:39Z"
+  updated_at: "2026-11-10T17:12:39Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "systems"
+    - "scientific"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

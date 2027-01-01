@@ -1,0 +1,31 @@
+github: "matklad"
+github_url: "https://github.com/matklad"
+name: "Alex Kladov"
+type: "User"
+bio: "Computers, democracy, and nervous disorder."
+company: "@tigerbeetle"
+location: "Lisbon"
+website: "https://matklad.github.io/"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 509
+  followers: 7326
+  following: 1
+  created_at: "2012-05-06T22:03:43Z"
+  updated_at: "2026-12-30T12:08:14Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "systems"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

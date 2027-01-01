@@ -1,0 +1,34 @@
+github: "MarisaKirisame"
+github_url: "https://github.com/MarisaKirisame"
+name: "霧雨魔理沙"
+type: "User"
+bio: "Ordinary Magician"
+company: null
+location: "魔法の森, Gensokyo"
+website: "http://marisa.moe"
+email: "marisa@cs.utah.edu"
+accounts:
+  x: "https://x.com/MarisaVeryMoe"
+  google_scholar: "https://scholar.google.com/citations?user=YPjuFe8AAAAJ"
+github_stats:
+  public_repos: 84
+  followers: 3482
+  following: 198
+  created_at: "2013-01-27T14:05:49Z"
+  updated_at: "2026-06-04T07:01:18Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "devtools"
+    - "scientific"
+  confidence: "low"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

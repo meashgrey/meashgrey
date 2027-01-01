@@ -1,0 +1,31 @@
+github: "AsakuraMizu"
+github_url: "https://github.com/AsakuraMizu"
+name: "朝倉水希"
+type: "User"
+bio: null
+company: null
+location: null
+website: "https://mzk1.dev"
+email: "mizuk1@mzk1.dev"
+accounts: {}
+github_stats:
+  public_repos: 112
+  followers: 245
+  following: 495
+  created_at: "2016-02-05T02:36:03Z"
+  updated_at: "2026-12-29T18:33:30Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "ai"
+  confidence: "low"
+  basis: "non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

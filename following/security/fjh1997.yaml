@@ -1,0 +1,39 @@
+github: "fjh1997"
+github_url: "https://github.com/fjh1997"
+name: "Jihan Fu"
+type: "User"
+bio: "划水路人"
+company: null
+location: "Hangzhou"
+website: "https://csdn.fjh1997.top/"
+email: "549308442@qq.com"
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://space.bilibili.com/33827572"
+      display_name: "https://space.bilibili.com/33827572"
+    - provider: "generic"
+      url: "https://zhihu.com/people/fjh1997"
+      display_name: "https://www.zhihu.com/people/fjh1997"
+github_stats:
+  public_repos: 203
+  followers: 110
+  following: 139
+  created_at: "2017-01-22T14:55:56Z"
+  updated_at: "2026-12-31T07:11:43Z"
+direction:
+  primary: "security"
+  labels:
+    - "security"
+    - "devtools"
+    - "graphics"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

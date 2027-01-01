@@ -1,0 +1,34 @@
+github: "MiniMax-AI"
+github_url: "https://github.com/MiniMax-AI"
+name: "MiniMax"
+type: "Organization"
+bio: "Intelligence with Everyone"
+company: null
+location: null
+website: "https://www.minimax.io"
+email: "model@minimax.io"
+accounts:
+  x: "https://x.com/MiniMax_AI"
+  linkedin: "https://linkedin.com/company/minimax-ai"
+github_stats:
+  public_repos: 45
+  followers: 8936
+  following: 0
+  created_at: "2025-01-14T04:26:10Z"
+  updated_at: "2026-12-09T02:21:59Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "systems"
+    - "graphics"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

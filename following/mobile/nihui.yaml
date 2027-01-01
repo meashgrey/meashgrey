@@ -1,0 +1,33 @@
+github: "nihui"
+github_url: "https://github.com/nihui"
+name: null
+type: "User"
+bio: "マジやばくね"
+company: null
+location: "Shanghai"
+website: null
+email: null
+accounts:
+  x: "https://x.com/nihui"
+github_stats:
+  public_repos: 215
+  followers: 8748
+  following: 39
+  created_at: "2009-12-22T15:59:35Z"
+  updated_at: "2026-12-01T05:50:13Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "graphics"
+    - "compilers"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

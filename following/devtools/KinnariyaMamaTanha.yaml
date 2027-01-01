@@ -1,0 +1,36 @@
+github: "KinnariyaMamaTanha"
+github_url: "https://github.com/KinnariyaMamaTanha"
+name: "Jingyu Zhou"
+type: "User"
+bio: null
+company: "Shanghai Jiao Tong University"
+location: "Shanghai, China"
+website: "https://kinnari-notes.vercel.app/"
+email: "jy_zhou@sjtu.edu.cn"
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://zhihu.com/people/Kinnariya"
+      display_name: "https://www.zhihu.com/people/Kinnariya"
+github_stats:
+  public_repos: 20
+  followers: 140
+  following: 106
+  created_at: "2023-08-08T05:41:06Z"
+  updated_at: "2026-12-17T09:48:53Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "education"
+    - "compilers"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,76 @@
+github: "jozefg"
+github_url: "https://github.com/jozefg"
+name: "daniel gratzer"
+type: "User"
+bio: "I am a researcher interested in type theory and category theory."
+company: null
+location: "Aarhus"
+website: "https://www.danielgratzer.com/"
+email: "danny.gratzer@gmail.com"
+accounts: {}
+github_stats:
+  public_repos: 79
+  followers: 499
+  following: 29
+  created_at: "2011-05-27T20:19:55Z"
+  updated_at: "2026-12-19T12:54:24Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "devtools"
+    - "education"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "verified"
+  openalex_id: "A5056800630"
+  display_name: "Daniel Gratzer"
+  institutions:
+    - name: "Aarhus University"
+      country: null
+      ror: null
+      type: null
+  topics:
+    - "Logic, programming, and type systems"
+    - "Advanced Algebra and Logic"
+    - "Logic, Reasoning, and Knowledge"
+    - "Homotopy and Cohomology in Algebraic Topology"
+    - "Formal Methods in Verification"
+  papers:
+    - title: "Multimodal Dependent Type Theory"
+      year: 2020
+      doi: "https://doi.org/10.1145/3373718.3394736"
+      venue: "ACM/IEEE Symposium on Logic in Computer Science (LICS)"
+      cited_by_count: 71
+      type: "conference-paper"
+    - title: "Implementing a modal dependent type theory"
+      year: 2019
+      doi: "https://doi.org/10.1145/3341711"
+      venue: "Proceedings of the ACM on Programming Languages"
+      cited_by_count: 71
+      type: "article"
+    - title: "Transfinite Iris: resolving an existential dilemma of step-indexed separation logic"
+      year: 2021
+      doi: "https://doi.org/10.1145/3453483.3454031"
+      venue: "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)"
+      cited_by_count: 63
+      type: "conference-paper"
+    - title: "Multimodal Dependent Type Theory"
+      year: 2021
+      doi: "https://doi.org/10.46298/lmcs-17(3:11)2021"
+      venue: "Logical Methods in Computer Science"
+      cited_by_count: 62
+      type: "article"
+    - title: "Normalization for Multimodal Type Theory"
+      year: 2022
+      doi: "https://doi.org/10.1145/3531130.3532398"
+      venue: "ACM/IEEE Symposium on Logic in Computer Science (LICS)"
+      cited_by_count: 47
+      type: "conference-paper"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

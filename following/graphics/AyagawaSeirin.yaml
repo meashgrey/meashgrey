@@ -1,0 +1,33 @@
+github: "AyagawaSeirin"
+github_url: "https://github.com/AyagawaSeirin"
+name: "綾川星凛"
+type: "User"
+bio: "其生若浮，其死若休\r\n\r\n"
+company: null
+location: "深圳市 南山区"
+website: "https://seir.in/"
+email: null
+accounts:
+  x: "https://x.com/AyagawaSeirin"
+github_stats:
+  public_repos: 43
+  followers: 299
+  following: 39
+  created_at: "2017-02-01T06:24:55Z"
+  updated_at: "2026-12-24T19:44:00Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "devtools"
+    - "security"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

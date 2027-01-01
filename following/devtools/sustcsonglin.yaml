@@ -1,0 +1,57 @@
+github: "sustcsonglin"
+github_url: "https://github.com/sustcsonglin"
+name: "Songlin Yang"
+type: "User"
+bio: "An INTP 🐱.  she/her/hers"
+company: "Thinking Machines Lab"
+location: "San Francisco"
+website: "https://sustcsonglin.github.io/"
+email: "songlin@thinkingmachines.ai"
+accounts:
+  x: "https://x.com/SonglinYang4"
+  linkedin: "https://linkedin.com/in/songlin-yang-b8a69728b"
+  discord: "https://discord.gg/vDaJTmKNcS"
+  google_scholar: "https://scholar.google.com/citations?user=1chlis0AAAAJ"
+github_stats:
+  public_repos: 101
+  followers: 1871
+  following: 213
+  created_at: "2017-08-08T11:25:55Z"
+  updated_at: "2026-11-30T02:41:45Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "verified"
+  openalex_id: "A5100541272"
+  display_name: "Songlin Yang"
+  institutions:
+    - name: "Beijing Jiaotong University"
+      country: null
+      ror: null
+      type: null
+    - name: "MIT Computer Science and Artificial Intelligence Laboratory"
+      country: null
+      ror: null
+      type: null
+    - name: "Massachusetts Institute of Technology"
+      country: null
+      ror: null
+      type: null
+  topics:
+    - "Natural Language Processing Techniques"
+    - "Topic Modeling"
+    - "Ship Hydrodynamics and Maneuverability"
+    - "Synthetic Aperture Radar (SAR) Applications and Techniques"
+    - "Maritime Navigation and Safety"
+  papers: []
+  papers_note: "OpenAlex work lookup was rate-limited; author metadata is from the matched OpenAlex author record."
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

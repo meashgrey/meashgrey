@@ -1,0 +1,35 @@
+github: "Menci"
+github_url: "https://github.com/Menci"
+name: "Menci"
+type: "User"
+bio: "Full-Stack Software Engineer @Microsoft / Self-Motivated Code Artist"
+company: "Microsoft"
+location: "Suzhou, China"
+website: "https://men.ci"
+email: "mencici@msn.com"
+accounts:
+  x: "https://x.com/lcMenci"
+  linkedin: "https://linkedin.com/in/mencici"
+  telegram: "https://t.me/lcMenci"
+github_stats:
+  public_repos: 160
+  followers: 2031
+  following: 40
+  created_at: "2015-03-06T00:47:36Z"
+  updated_at: "2026-12-27T10:36:17Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "web"
+    - "compilers"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

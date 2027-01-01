@@ -1,0 +1,31 @@
+github: "phanghonghao"
+github_url: "https://github.com/phanghonghao"
+name: "PhangHongHao"
+type: "User"
+bio: "Robot Learning × Sim2Real × Locomanipulation | Undergraduate @ Tsinghua University | Malaysia"
+company: "Tsinghua University"
+location: "Malaysia"
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 4
+  followers: 19
+  following: 39
+  created_at: "2024-01-25T01:41:59Z"
+  updated_at: "2026-11-22T08:37:32Z"
+direction:
+  primary: "education"
+  labels:
+    - "education"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

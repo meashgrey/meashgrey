@@ -1,0 +1,33 @@
+github: "bilibilifmk"
+github_url: "https://github.com/bilibilifmk"
+name: "发明控"
+type: "User"
+bio: null
+company: "家里蹲"
+location: "中国"
+website: "https://keai.icu"
+email: null
+accounts:
+  x: "https://x.com/blblfmk"
+github_stats:
+  public_repos: 40
+  followers: 382
+  following: 3
+  created_at: "2017-08-01T16:13:44Z"
+  updated_at: "2026-12-17T03:07:51Z"
+direction:
+  primary: "data"
+  labels:
+    - "data"
+    - "devtools"
+    - "mobile"
+  confidence: "low"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

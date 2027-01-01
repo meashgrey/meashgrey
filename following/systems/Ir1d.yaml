@@ -1,0 +1,37 @@
+github: "Ir1d"
+github_url: "https://github.com/Ir1d"
+name: "Dejia Xu"
+type: "User"
+bio: "雨夜 不必撑伞"
+company: "@LumaLabs, @VITA-Group, UT Austin, PKU, @24OI"
+location: "Palo Alto, CA"
+website: "https://ir1d.github.io"
+email: "dejia@utexas.edu"
+accounts:
+  x: "https://twitter.com/ir1dxd"
+  linkedin: "https://linkedin.com/in/dejiaxu"
+  youtube:
+    - "https://youtube.com/embed/XJT-cMt_xVo"
+    - "https://youtube.com/embed/9q8SV1Xf_Xw"
+  google_scholar: "https://scholar.google.com/citations?user=ET0e93cAAAAJ"
+github_stats:
+  public_repos: 143
+  followers: 1084
+  following: 1364
+  created_at: "2015-01-26T14:23:19Z"
+  updated_at: "2026-12-30T09:10:50Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "devtools"
+  confidence: "low"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

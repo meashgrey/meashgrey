@@ -1,0 +1,37 @@
+github: "sophiajt"
+github_url: "https://github.com/sophiajt"
+name: "Sophia J. Turner"
+type: "User"
+bio: "Previously: @nushell / @rust-lang / TypeScript core team."
+company: null
+location: "New Zealand"
+website: "https://www.sophiajt.com/"
+email: null
+accounts:
+  bluesky: "https://bsky.app/profile/sophiajt.com"
+  other:
+    - provider: "generic"
+      url: "https://fedi.prismata.press/@soph"
+      display_name: "https://fedi.prismata.press/@soph"
+github_stats:
+  public_repos: 127
+  followers: 1591
+  following: 0
+  created_at: "2011-01-04T15:44:31Z"
+  updated_at: "2026-11-08T15:51:23Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "devtools"
+    - "mobile"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,58 @@
+github: "BlackHole1"
+github_url: "https://github.com/BlackHole1"
+name: "Kevin Cui"
+type: "User"
+bio: "Coder, Gamer, Father"
+company: "@oomol / @oomol-lab"
+location: null
+website: null
+email: "bh@bugs.cc"
+accounts:
+  x: "https://x.com/Free_BlackHole"
+github_stats:
+  public_repos: 299
+  followers: 897
+  following: 47
+  created_at: "2014-07-18T06:13:21Z"
+  updated_at: "2026-12-22T15:58:30Z"
+direction:
+  primary: "embedded"
+  labels:
+    - "embedded"
+    - "devtools"
+    - "web"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name match only; institution/field not verified."
+  candidates:
+    - openalex_id: "A5053088200"
+      display_name: "Kevin Cui"
+      works_count: 2
+      cited_by_count: 13
+      institutions:
+        - "University of Florida"
+      topics:
+        - "Protein Structure and Dynamics"
+        - "Autism Spectrum Disorder Research"
+        - "Computational Drug Discovery Methods"
+        - "Social Robot Interaction and HRI"
+        - "Innovative Human-Technology Interaction"
+    - openalex_id: "A5113153791"
+      display_name: "Kevin Zheyuan Cui"
+      works_count: 2
+      cited_by_count: 635
+      institutions:
+        - "Princeton University"
+      topics:
+        - "Software Engineering Research"
+        - "Artificial Intelligence Applications"
+        - "Software Engineering Techniques and Practices"
+        - "AI and HR Technologies"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,33 @@
+github: "doodlewind"
+github_url: "https://github.com/doodlewind"
+name: "Evan (Yifeng) Wang"
+type: "User"
+bio: "Created @pocket-nexus / ex @lovartai / ex-cofounded @toeverything / juggling parenting and code commits."
+company: null
+location: "China ⇔ Singapore"
+website: "https://zhihu.com/people/doodlewind"
+email: null
+accounts:
+  x: "https://x.com/ewind_dev"
+github_stats:
+  public_repos: 133
+  followers: 4802
+  following: 304
+  created_at: "2014-04-16T09:44:18Z"
+  updated_at: "2026-12-27T04:56:18Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "web"
+    - "compilers"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

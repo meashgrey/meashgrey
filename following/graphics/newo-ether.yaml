@@ -1,0 +1,32 @@
+github: "newo-ether"
+github_url: "https://github.com/newo-ether"
+name: "Newo Ether"
+type: "User"
+bio: null
+company: null
+location: null
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 24
+  followers: 87
+  following: 27
+  created_at: "2024-06-19T06:07:18Z"
+  updated_at: "2026-12-30T18:43:44Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "mobile"
+    - "ai"
+  confidence: "high"
+  basis: "non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,32 @@
+github: "OriSnow420"
+github_url: "https://github.com/OriSnow420"
+name: "OriSnow420_"
+type: "User"
+bio: "前借りしてるこの命を\r\n使い切らなくちゃ 今この時も"
+company: "Tsinghua University"
+location: "Beijing, China"
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 25
+  followers: 4
+  following: 3
+  created_at: "2024-04-25T08:11:11Z"
+  updated_at: "2026-11-20T05:39:33Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "systems"
+    - "education"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

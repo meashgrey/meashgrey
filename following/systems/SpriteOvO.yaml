@@ -1,0 +1,32 @@
+github: "SpriteOvO"
+github_url: "https://github.com/SpriteOvO"
+name: "Asuna"
+type: "User"
+bio: "C++, C, Rust / Cross-platform desktop & former Windows kernel driver developer, reverse engineer / Owning a HomeLab / Working at late night / BTW, I use Arch."
+company: null
+location: null
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 78
+  followers: 788
+  following: 62
+  created_at: "2017-11-14T13:49:37Z"
+  updated_at: "2026-12-18T17:09:44Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "devtools"
+    - "mobile"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

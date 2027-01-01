@@ -1,0 +1,33 @@
+github: "xai-org"
+github_url: "https://github.com/xai-org"
+name: "SpaceXSI Org"
+type: "Organization"
+bio: "Understand the Universe"
+company: null
+location: "United States of America"
+website: "https://x.ai/"
+email: null
+accounts:
+  x: "https://x.com/SpaceXSI"
+github_stats:
+  public_repos: 12
+  followers: 15281
+  following: 0
+  created_at: "2023-04-09T20:11:18Z"
+  updated_at: "2026-10-15T21:19:40Z"
+direction:
+  primary: "education"
+  labels:
+    - "education"
+    - "web"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

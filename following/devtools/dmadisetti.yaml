@@ -1,0 +1,37 @@
+github: "dmadisetti"
+github_url: "https://github.com/dmadisetti"
+name: "Dylan Madisetti"
+type: "User"
+bio: "Add a bio"
+company: "@marimo-team"
+location: "sf"
+website: "https://readme.dm"
+email: "contact@dylanmadisetti.com"
+accounts:
+  x: "https://x.com/dylanmadisetti"
+  other:
+    - provider: "generic"
+      url: "https://keybase.io/dmadisetti"
+      display_name: "https://keybase.io/dmadisetti"
+github_stats:
+  public_repos: 76
+  followers: 188
+  following: 85
+  created_at: "2012-10-31T07:11:02Z"
+  updated_at: "2026-12-31T16:18:02Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "systems"
+    - "embedded"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

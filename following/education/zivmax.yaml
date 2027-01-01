@@ -1,0 +1,32 @@
+github: "zivmax"
+github_url: "https://github.com/zivmax"
+name: "Zivmax"
+type: "User"
+bio: "An undergraduate of ShanghaiTech University."
+company: "ShanghaiTech University"
+location: "Shanghai, China"
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 57
+  followers: 8
+  following: 6
+  created_at: "2022-07-09T06:06:30Z"
+  updated_at: "2026-11-01T05:17:57Z"
+direction:
+  primary: "education"
+  labels:
+    - "education"
+    - "ai"
+    - "scientific"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

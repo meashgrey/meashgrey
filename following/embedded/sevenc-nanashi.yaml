@@ -1,0 +1,41 @@
+github: "sevenc-nanashi"
+github_url: "https://github.com/sevenc-nanashi"
+name: "Nanashi."
+type: "User"
+bio: "I like making thing that creates another thing."
+company: "@Voicevox"
+location: "Tokyo, Japan"
+website: "https://sevenc7c.com"
+email: "sevenc7c@sevenc7c.com"
+accounts:
+  x: "https://x.com/sevenc_nanashi"
+  youtube: "https://youtube.com/@sevenc-nanashi"
+  other:
+    - provider: "generic"
+      url: "https://voskey.icalo.net/@sevenc_nanashi"
+      display_name: "https://voskey.icalo.net/@sevenc_nanashi"
+    - provider: "generic"
+      url: "https://huggingface.co/sevenc-nanashi"
+      display_name: "https://huggingface.co/sevenc-nanashi"
+github_stats:
+  public_repos: 520
+  followers: 430
+  following: 97
+  created_at: "2020-01-09T11:47:15Z"
+  updated_at: "2026-12-30T06:48:46Z"
+direction:
+  primary: "embedded"
+  labels:
+    - "embedded"
+    - "security"
+    - "mobile"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

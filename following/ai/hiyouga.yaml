@@ -1,0 +1,81 @@
+github: "hiyouga"
+github_url: "https://github.com/hiyouga"
+name: "Yaowei Zheng"
+type: "User"
+bio: "No code All live"
+company: "Millennium Science School"
+location: "Beijing, China"
+website: "https://x.com/code_hiyouga"
+email: "hiyouga@buaa.edu.cn"
+accounts:
+  x: "https://x.com/code_hiyouga"
+github_stats:
+  public_repos: 65
+  followers: 7047
+  following: 100
+  created_at: "2015-12-11T14:43:24Z"
+  updated_at: "2026-12-11T10:02:57Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "education"
+    - "scientific"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "verified"
+  openalex_id: "A5037995911"
+  display_name: "Yaowei Zheng"
+  institutions:
+    - name: "Beihang University"
+      country: null
+      ror: null
+      type: null
+    - name: "ByteDance (China)"
+      country: null
+      ror: null
+      type: null
+  topics:
+    - "Topic Modeling"
+    - "Natural Language Processing Techniques"
+    - "Domain Adaptation and Few-Shot Learning"
+    - "Multimodal Machine Learning Applications"
+    - "Parallel Computing and Optimization Techniques"
+  papers:
+    - title: "LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models"
+      year: 2024
+      doi: "https://doi.org/10.18653/v1/2024.acl-demos.38"
+      venue: "Proceedings of the conference - Association for Computational Linguistics. Meeting"
+      cited_by_count: 2662
+      type: "conference-paper"
+    - title: "UI-TARS: Pioneering Automated GUI Interaction with Native Agents"
+      year: 2025
+      doi: "https://doi.org/10.48550/arxiv.2501.12326"
+      venue: "arXiv"
+      cited_by_count: 1067
+      type: "preprint"
+    - title: "Seed1.5-Thinking: Advancing Superb Reasoning Models with Reinforcement Learning"
+      year: 2025
+      doi: "https://doi.org/10.48550/arxiv.2504.13914"
+      venue: "arXiv"
+      cited_by_count: 246
+      type: "preprint"
+    - title: "Dual Contrastive Learning: Text Classification via Label-Aware Data Augmentation"
+      year: 2022
+      doi: "https://doi.org/10.48550/arxiv.2201.08702"
+      venue: "arXiv"
+      cited_by_count: 145
+      type: "preprint"
+    - title: "Regularizing Neural Networks via Adversarial Model Perturbation"
+      year: 2021
+      doi: "https://doi.org/10.1109/cvpr46437.2021.00806"
+      venue: "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings"
+      cited_by_count: 132
+      type: "conference-paper"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

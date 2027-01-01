@@ -1,0 +1,37 @@
+github: "technobaboo"
+github_url: "https://github.com/technobaboo"
+name: "Nova King"
+type: "User"
+bio: null
+company: null
+location: null
+website: "https://stardustxr.org/"
+email: "technobaboo@gmail.com"
+accounts:
+  x: "https://x.com/technobaboo"
+  bluesky: "https://bsky.app/profile/stardustxr.org"
+  mastodon: "https://tech.lgbt/@technobaboo"
+  youtube: "https://youtube.com/embed/v2WblwbaLaA"
+  discord: "https://discord.gg/A9w7fKE"
+github_stats:
+  public_repos: 108
+  followers: 144
+  following: 10
+  created_at: "2013-05-27T17:20:15Z"
+  updated_at: "2026-11-20T02:01:56Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "scientific"
+    - "systems"
+  confidence: "medium"
+  basis: "non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

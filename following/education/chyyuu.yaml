@@ -1,0 +1,31 @@
+github: "chyyuu"
+github_url: "https://github.com/chyyuu"
+name: "chyyuu"
+type: "User"
+bio: "I'm teaching & researching AI4OS & OS4AI in Dept. of Computer Sci. & Tech., Tsinghua Univ. \r\n"
+company: "Tsinghua Unviersity"
+location: "Beijing, China"
+website: "https://chyyuu.github.io/"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 403
+  followers: 4420
+  following: 7
+  created_at: "2012-08-01T12:47:07Z"
+  updated_at: "2026-11-26T00:32:37Z"
+direction:
+  primary: "education"
+  labels:
+    - "education"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

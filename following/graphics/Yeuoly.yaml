@@ -1,0 +1,33 @@
+github: "Yeuoly"
+github_url: "https://github.com/Yeuoly"
+name: null
+type: "User"
+bio: "可愛いのは最高"
+company: "YeuolyWorks"
+location: "あなたの心に"
+website: "https://blogs.yeuoly.org"
+email: null
+accounts:
+  x: "https://x.com/yeuoly1"
+github_stats:
+  public_repos: 59
+  followers: 1641
+  following: 14
+  created_at: "2018-12-08T12:35:09Z"
+  updated_at: "2026-12-08T05:21:22Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "mobile"
+    - "security"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

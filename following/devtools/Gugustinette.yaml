@@ -1,0 +1,37 @@
+github: "Gugustinette"
+github_url: "https://github.com/Gugustinette"
+name: "Gugustinette"
+type: "User"
+bio: "24 years old |\r\nMusic Composer |\r\nWeb Developer"
+company: "Enedis"
+location: "Nantes, France"
+website: "https://gugustinette.com"
+email: null
+accounts:
+  x: "https://x.com/gugustinette"
+  linkedin: "https://linkedin.com/in/augustin-mercier-gugustinette"
+  bluesky: "https://bsky.app/profile/gugustinette.com"
+  mastodon: "https://mastodon.social/@Gugustinette"
+  instagram: "https://instagram.com/gugustinette"
+github_stats:
+  public_repos: 39
+  followers: 67
+  following: 197
+  created_at: "2020-04-10T17:50:17Z"
+  updated_at: "2026-12-03T09:39:11Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "web"
+    - "graphics"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

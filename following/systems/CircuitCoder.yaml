@@ -1,0 +1,71 @@
+github: "CircuitCoder"
+github_url: "https://github.com/CircuitCoder"
+name: " Liu Xiaoyi"
+type: "User"
+bio: "Meow~"
+company: "Tsinghua University / @tuna"
+location: "Beijing, China"
+website: "https://c-3.moe"
+email: null
+accounts:
+  x: "https://twitter.com/CircuitCoder"
+github_stats:
+  public_repos: 214
+  followers: 533
+  following: 295
+  created_at: "2012-07-27T10:45:08Z"
+  updated_at: "2026-11-03T15:42:48Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "devtools"
+    - "education"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name search only; no exact-name match was confirmed."
+  candidates:
+    - openalex_id: "A5100667629"
+      display_name: "Xiaoyi Liu"
+      works_count: 141
+      cited_by_count: 2452
+      institutions:
+        - "China Academy of Engineering Physics"
+        - "Bohai University"
+      topics:
+        - "Crystal structures of chemical compounds"
+        - "Graphene research and applications"
+        - "Crystallography and molecular interactions"
+        - "Crystal Structures and Properties"
+        - "Luminescence Properties of Advanced Materials"
+    - openalex_id: "A5100667632"
+      display_name: "Xiaoyi Liu"
+      works_count: 259
+      cited_by_count: 5043
+      institutions:
+        - "Yancheng Third People's Hospital"
+        - "Nantong University"
+        - "Guangzhou University of Chinese Medicine"
+        - "Peking University"
+        - "Chinese PLA General Hospital"
+        - "Tianjin University of Traditional Chinese Medicine"
+        - "Chinese People's Liberation Army"
+        - "Capital Medical University"
+        - "Shantou University Medical College"
+        - "Shenzhen Institute for Drug Control"
+        - "Qingdao City University"
+        - "Guangdong Province Women and Children Hospital"
+      topics:
+        - "Traditional Chinese Medicine Analysis"
+        - "Cancer-related molecular mechanisms research"
+        - "Immunotherapy and Immune Responses"
+        - "Autophagy in Disease and Therapy"
+        - "Cancer, Hypoxia, and Metabolism"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

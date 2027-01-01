@@ -1,0 +1,34 @@
+github: "BlankParticle"
+github_url: "https://github.com/BlankParticle"
+name: "Rahul Mishra"
+type: "User"
+bio: "🛰️ Trying to make an impact on your life\r\n🎄 one line at a time"
+company: "@alchemy-run"
+location: "India"
+website: "https://blankparticle.com"
+email: "hello@blankparticle.com"
+accounts:
+  x: "https://x.com/blankparticle"
+  linkedin: "https://linkedin.com/in/blankparticle"
+github_stats:
+  public_repos: 92
+  followers: 123
+  following: 11
+  created_at: "2023-04-12T12:32:01Z"
+  updated_at: "2026-12-30T20:51:21Z"
+direction:
+  primary: "web"
+  labels:
+    - "devtools"
+    - "web"
+    - "education"
+  confidence: "low"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

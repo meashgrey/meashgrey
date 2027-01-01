@@ -1,0 +1,36 @@
+github: "hypengw"
+github_url: "https://github.com/hypengw"
+name: null
+type: "User"
+bio: null
+company: null
+location: "China"
+website: "https://blog.bluempty.com"
+email: "hypengwip@gmail.com"
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://ko-fi.com/hypengw"
+      display_name: "https://ko-fi.com/hypengw"
+github_stats:
+  public_repos: 71
+  followers: 60
+  following: 179
+  created_at: "2022-03-24T04:21:38Z"
+  updated_at: "2026-10-08T06:49:44Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "graphics"
+    - "web"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,32 @@
+github: "ayamir"
+github_url: "https://github.com/ayamir"
+name: null
+type: "User"
+bio: "All is for liberty. lgt986452565#gmail.com"
+company: "ByteDance"
+location: "Beijing"
+website: "https://ayamir.github.io"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 133
+  followers: 436
+  following: 115
+  created_at: "2020-03-01T14:36:37Z"
+  updated_at: "2026-12-27T13:51:10Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "education"
+    - "compilers"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

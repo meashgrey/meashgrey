@@ -1,0 +1,67 @@
+github: "jeanwsr"
+github_url: "https://github.com/jeanwsr"
+name: "Shirong Wang"
+type: "User"
+bio: "Quantum Chemistry Programmer"
+company: "Fudan University"
+location: "Shanghai"
+website: null
+email: "srwang20@fudan.edu.cn"
+accounts:
+  researchgate: "https://researchgate.net/profile/Shirong-Wang-3"
+  other:
+    - provider: "generic"
+      url: "https://gitlab.com/jeanwsr"
+      display_name: "https://gitlab.com/jeanwsr"
+github_stats:
+  public_repos: 88
+  followers: 158
+  following: 391
+  created_at: "2017-10-26T15:14:27Z"
+  updated_at: "2026-12-16T16:06:22Z"
+direction:
+  primary: "scientific"
+  labels:
+    - "scientific"
+    - "education"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name match only; institution/field not verified."
+  candidates:
+    - openalex_id: "A5101554902"
+      display_name: "Shirong Wang"
+      works_count: 350
+      cited_by_count: 8611
+      institutions:
+        - "Tianjin University"
+        - "Collaborative Innovation Center of Chemical Science and Engineering Tianjin"
+        - "Kunming University of Science and Technology"
+        - "First Affiliated Hospital of GuangXi Medical University"
+      topics:
+        - "Organic Electronics and Photovoltaics"
+        - "Perovskite Materials and Applications"
+        - "Organic Light-Emitting Diodes Research"
+        - "TiO2 Photocatalysis and Solar Cells"
+        - "Luminescence Properties of Advanced Materials"
+    - openalex_id: "A5101554901"
+      display_name: "Shirong Wang"
+      works_count: 67
+      cited_by_count: 2387
+      institutions:
+        - "Transcend Vivoscope (China)"
+        - "Nanjing Tech University"
+        - "Tsinghua University"
+      topics:
+        - "Hematopoietic Stem Cell Transplantation"
+        - "Neuroscience and Neural Engineering"
+        - "Acute Myeloid Leukemia Research"
+        - "Neuroscience and Neuropharmacology Research"
+        - "Blood transfusion and management"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

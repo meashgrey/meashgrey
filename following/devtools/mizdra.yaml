@@ -1,0 +1,35 @@
+github: "mizdra"
+github_url: "https://github.com/mizdra"
+name: "mizdra"
+type: "User"
+bio: "My nickname is pronounced \"mizudora\"."
+company: "@hatena"
+location: "Japan"
+website: "https://mizdra.net"
+email: "pp.mizdra@gmail.com"
+accounts:
+  x: "https://x.com/mizdra"
+  bluesky: "https://bsky.app/profile/mizdra.bsky.social"
+  mastodon: "https://mastodon.social/@mizdra"
+github_stats:
+  public_repos: 172
+  followers: 121
+  following: 29
+  created_at: "2014-11-09T14:43:12Z"
+  updated_at: "2026-06-17T10:24:37Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "web"
+    - "graphics"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

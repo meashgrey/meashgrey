@@ -1,0 +1,30 @@
+github: "950288"
+github_url: "https://github.com/950288"
+name: "95028"
+type: "User"
+bio: null
+company: "SIMM"
+location: "Shanghai"
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 40
+  followers: 26
+  following: 72
+  created_at: "2021-10-13T05:25:59Z"
+  updated_at: "2026-09-21T09:16:57Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

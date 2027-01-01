@@ -1,0 +1,33 @@
+github: "xiaguan"
+github_url: "https://github.com/xiaguan"
+name: "Jinyang Su"
+type: "User"
+bio: "Have a nice day!"
+company: null
+location: null
+website: null
+email: "jinyansu792@gmail.com"
+accounts:
+  linkedin: "https://linkedin.com/in/%E9%87%91%E9%98%B3-%E8%8B%8F-10973a281"
+github_stats:
+  public_repos: 70
+  followers: 418
+  following: 163
+  created_at: "2017-02-25T04:02:53Z"
+  updated_at: "2026-12-10T07:28:59Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "devtools"
+    - "graphics"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

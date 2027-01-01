@@ -1,0 +1,32 @@
+github: "cloudwu"
+github_url: "https://github.com/cloudwu"
+name: "云风"
+type: "User"
+bio: "coder ( c , lua , open source )"
+company: "ejoy.com"
+location: "China"
+website: "http://blog.codingnow.com"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 142
+  followers: 21724
+  following: 2
+  created_at: "2011-04-14T15:57:13Z"
+  updated_at: "2026-11-12T01:14:50Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "graphics"
+    - "scientific"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

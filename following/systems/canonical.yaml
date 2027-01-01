@@ -1,0 +1,36 @@
+github: "canonical"
+github_url: "https://github.com/canonical"
+name: "Canonical"
+type: "Organization"
+bio: null
+company: null
+location: "London, UK"
+website: "https://canonical.com"
+email: null
+accounts:
+  x: "https://x.com/Canonical"
+  linkedin: "https://linkedin.com/company/canonical"
+  instagram: "https://instagram.com/ubuntu_os"
+  youtube: "https://youtube.com/@UbuntuOS"
+github_stats:
+  public_repos: 2637
+  followers: 4398
+  following: 0
+  created_at: "2019-07-18T18:01:10Z"
+  updated_at: "2026-11-18T09:26:17Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "graphics"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,33 @@
+github: "guyutongxue"
+github_url: "https://github.com/guyutongxue"
+name: "Guyutongxue"
+type: "User"
+bio: null
+company: null
+location: "Beijing, China"
+website: "https://guyutongxue.site"
+email: "guyutongxue@163.com"
+accounts:
+  x: "https://x.com/guyutongxue"
+github_stats:
+  public_repos: 84
+  followers: 309
+  following: 0
+  created_at: "2017-10-26T14:27:33Z"
+  updated_at: "2026-12-27T08:31:24Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "web"
+    - "compilers"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

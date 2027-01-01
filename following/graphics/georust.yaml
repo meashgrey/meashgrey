@@ -1,0 +1,33 @@
+github: "georust"
+github_url: "https://github.com/georust"
+name: "GeoRust"
+type: "Organization"
+bio: "An ecosystem of geospatial tools and libraries written in Rust"
+company: null
+location: null
+website: "https://georust.org"
+email: null
+accounts:
+  discord: "https://discord.gg/Fp2aape"
+github_stats:
+  public_repos: 38
+  followers: 954
+  following: 0
+  created_at: "2014-12-27T03:19:13Z"
+  updated_at: "2025-03-04T05:16:36Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "systems"
+    - "scientific"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

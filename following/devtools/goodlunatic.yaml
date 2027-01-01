@@ -1,0 +1,32 @@
+github: "goodlunatic"
+github_url: "https://github.com/goodlunatic"
+name: "Lunatic"
+type: "User"
+bio: "CTF@Misc | 天枢Dubhe | 4th Captain of A1natas"
+company: "Beijing University of Posts and Telecommunications"
+location: "Beijing, China"
+website: "https://goodlunatic.github.io"
+email: "goodlunatic0@gmail.com"
+accounts: {}
+github_stats:
+  public_repos: 54
+  followers: 116
+  following: 221
+  created_at: "2022-01-10T02:40:19Z"
+  updated_at: "2026-07-21T02:13:56Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "security"
+    - "education"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

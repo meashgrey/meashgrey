@@ -1,0 +1,38 @@
+github: "GenshinMinecraft"
+github_url: "https://github.com/GenshinMinecraft"
+name: "GenshinMinecraft"
+type: "User"
+bio: "没错，那就是我"
+company: "HIGH PING LTD."
+location: "China"
+website: "https://genmin.icu"
+email: "gm@highp.ing"
+accounts:
+  x: "https://x.com/C1oudF1are"
+  telegram: "https://t.me/C1oudF1are"
+  other:
+    - provider: "generic"
+      url: "https://gravatar.com/weloveopensource"
+      display_name: "https://gravatar.com/weloveopensource"
+github_stats:
+  public_repos: 30
+  followers: 33
+  following: 13
+  created_at: "2020-07-29T23:40:35Z"
+  updated_at: "2027-01-01T05:21:25Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "embedded"
+    - "graphics"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,61 @@
+github: "ZiYang-xie"
+github_url: "https://github.com/ZiYang-xie"
+name: "Zyan"
+type: "User"
+bio: "3DV Researcher & Founder\r\nCS PhD Dropout @ UCLA \r\nprev MSCS @ UIUC | BS @ FDU"
+company: "University of California, Los Angeles"
+location: "San Francisco"
+website: "https://ziyangxie.site/"
+email: null
+accounts:
+  x: "https://x.com/ZiyangXie_"
+  linkedin: "https://linkedin.com/company/braintrance-net/posts/?feedView=all"
+  google_scholar: "https://scholar.google.com/citations?user=heomgGYAAAAJ"
+github_stats:
+  public_repos: 53
+  followers: 277
+  following: 177
+  created_at: "2019-12-26T06:51:55Z"
+  updated_at: "2026-12-28T17:40:31Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "ai"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name search only; no exact-name match was confirmed."
+  candidates:
+    - openalex_id: "A5035013512"
+      display_name: "Kamel A. Zyan"
+      works_count: 17
+      cited_by_count: 59
+      institutions:
+        - "Benha University"
+      topics:
+        - "Animal Virus Infections Studies"
+        - "Virology and Viral Diseases"
+        - "Microbial infections and disease research"
+        - "Animal Disease Management and Epidemiology"
+        - "Animal Nutrition and Physiology"
+    - openalex_id: "A5065180636"
+      display_name: "Ahmed Zian"
+      works_count: 16
+      cited_by_count: 58
+      institutions:
+        - "Agricultural Research Center"
+      topics:
+        - "Plant-Microbe Interactions and Immunity"
+        - "Plant Disease Management Techniques"
+        - "Fungal Plant Pathogen Control"
+        - "Nanoparticles: synthesis and applications"
+        - "Plant Disease Resistance and Genetics"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

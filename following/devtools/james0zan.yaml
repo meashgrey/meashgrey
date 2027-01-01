@@ -1,0 +1,52 @@
+github: "james0zan"
+github_url: "https://github.com/james0zan"
+name: "Mingxing Zhang"
+type: "User"
+bio: "Assistant professor, MADSys @ Tsinghua"
+company: "Tsinghua"
+location: null
+website: "http://madsys.cs.tsinghua.edu.cn/~zhangmx/"
+email: "zhang.mingxing@outlook.com"
+accounts:
+  google_scholar: "https://scholar.google.com/citations?user=akQ4TOYAAAAJ"
+github_stats:
+  public_repos: 11
+  followers: 342
+  following: 11
+  created_at: "2012-01-19T06:42:58Z"
+  updated_at: "2026-12-03T07:51:03Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "systems"
+    - "scientific"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "verified"
+  openalex_id: "A5065660009"
+  display_name: "Mingxing Zhang"
+  institutions:
+    - name: "Nantong University"
+      country: null
+      ror: null
+      type: null
+    - name: "Tsinghua University"
+      country: null
+      ror: null
+      type: null
+  topics:
+    - "Crystal structures of chemical compounds"
+    - "Crystallography and molecular interactions"
+    - "Crystal Structures and Properties"
+    - "Metal-Organic Frameworks: Synthesis and Applications"
+    - "Covalent Organic Framework Applications"
+  papers: []
+  papers_note: "OpenAlex work lookup was rate-limited; author metadata is from the matched OpenAlex author record."
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

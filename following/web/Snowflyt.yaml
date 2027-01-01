@@ -1,0 +1,73 @@
+github: "Snowflyt"
+github_url: "https://github.com/Snowflyt"
+name: "Ge Gao"
+type: "User"
+bio: null
+company: "Soochow University"
+location: "Suzhou, Jiangsu, China"
+website: null
+email: "gaoge011022@gmail.com"
+accounts: {}
+github_stats:
+  public_repos: 39
+  followers: 153
+  following: 88
+  created_at: "2019-07-28T09:19:00Z"
+  updated_at: "2026-12-16T16:59:20Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "devtools"
+    - "ai"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name match only; institution/field not verified."
+  candidates:
+    - openalex_id: "A5048549975"
+      display_name: "Ge Gao"
+      works_count: 115
+      cited_by_count: 31950
+      institutions:
+        - "Peking University"
+        - "Changping Laboratory"
+        - "State Key Laboratory of Protein and Plant Gene Research"
+        - "China Geological Survey"
+      topics:
+        - "Genomics and Phylogenetic Studies"
+        - "Bioinformatics and Genomic Networks"
+        - "Genomics and Chromatin Dynamics"
+        - "Chromosomal and Genetic Variations"
+        - "Plant Molecular Biology Research"
+    - openalex_id: "A5055694167"
+      display_name: "Ge Gao"
+      works_count: 270
+      cited_by_count: 9931
+      institutions:
+        - "Peking University First Hospital"
+        - "Beijing Normal University"
+        - "Beijing Institute of Technology"
+        - "State Key Laboratory of Remote Sensing Science"
+        - "First Affiliated Hospital of Xi'an Jiaotong University"
+        - "Jilin University"
+        - "Chengde Medical University"
+        - "Beijing Forestry University"
+        - "Second Affiliated Hospital of Jilin University"
+        - "Shaanxi Provincial People's Hospital"
+        - "Chinese Research Academy of Environmental Sciences"
+        - "Shenyang Sport University"
+        - "Northeastern University"
+      topics:
+        - "3D Printing in Biomedical Research"
+        - "Tissue Engineering and Regenerative Medicine"
+        - "Parkinson's Disease Mechanisms and Treatments"
+        - "Cellular Mechanics and Interactions"
+        - "Hydrogels: synthesis, properties, applications"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

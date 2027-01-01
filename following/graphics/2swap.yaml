@@ -1,0 +1,32 @@
+github: "2swap"
+github_url: "https://github.com/2swap"
+name: "2swap"
+type: "User"
+bio: "I like to learn stuff"
+company: null
+location: null
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 14
+  followers: 834
+  following: 1
+  created_at: "2015-12-31T22:07:34Z"
+  updated_at: "2026-12-25T21:56:35Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "education"
+    - "scientific"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

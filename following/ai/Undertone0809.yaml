@@ -1,0 +1,32 @@
+github: "Undertone0809"
+github_url: "https://github.com/Undertone0809"
+name: "Zeeland"
+type: "User"
+bio: "Creator of Rudder, Spark Lab. I design SDKs, infra and software for human and the NEW WORLD."
+company: "Foundria"
+location: "Mars"
+website: null
+email: "zeeland4work@gmail.com"
+accounts: {}
+github_stats:
+  public_repos: 185
+  followers: 255
+  following: 122
+  created_at: "2020-10-07T06:34:39Z"
+  updated_at: "2026-12-11T02:20:34Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "web"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

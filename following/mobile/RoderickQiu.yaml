@@ -1,0 +1,33 @@
+github: "RoderickQiu"
+github_url: "https://github.com/RoderickQiu"
+name: "Tianrun Qiu"
+type: "User"
+bio: "Builder | Former @SUSTC | Now CMU"
+company: "CMU Silicon Valley"
+location: "Mountain View"
+website: "https://r-q.name/"
+email: "scrisqiu@hotmail.com"
+accounts:
+  linkedin: "https://linkedin.com/in/tianrun-qiu"
+github_stats:
+  public_repos: 55
+  followers: 136
+  following: 68
+  created_at: "2018-08-11T06:39:55Z"
+  updated_at: "2026-12-29T22:31:34Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "graphics"
+    - "education"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

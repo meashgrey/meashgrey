@@ -1,0 +1,38 @@
+github: "killme2008"
+github_url: "https://github.com/killme2008"
+name: "dennis zhuang"
+type: "User"
+bio: "To be a good man.\r\n\r\nCEO & Founder of \r\nGreptime.com"
+company: "@GreptimeTeam"
+location: "Sunnyvale, CA"
+website: "https://greptime.com/"
+email: "killme2008@gmail.com"
+accounts:
+  x: "https://x.com/killme20082"
+  linkedin: "https://linkedin.com/in/dennis-zhuang"
+  other:
+    - provider: "generic"
+      url: "https://blog.fnil.net"
+      display_name: "https://blog.fnil.net/"
+github_stats:
+  public_repos: 191
+  followers: 2592
+  following: 99
+  created_at: "2008-06-18T04:39:35Z"
+  updated_at: "2026-11-30T09:56:31Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "systems"
+    - "scientific"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

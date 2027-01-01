@@ -1,0 +1,32 @@
+github: "ayanamists"
+github_url: "https://github.com/ayanamists"
+name: "Li Chenxi"
+type: "User"
+bio: null
+company: "MeiTuan"
+location: "Beijing, China"
+website: "https://ayayaya.org"
+email: "me@ayayaya.org"
+accounts: {}
+github_stats:
+  public_repos: 146
+  followers: 76
+  following: 115
+  created_at: "2018-10-16T09:33:51Z"
+  updated_at: "2026-12-30T10:57:39Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "web"
+    - "compilers"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

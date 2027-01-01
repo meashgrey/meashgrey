@@ -1,0 +1,32 @@
+github: "felinics"
+github_url: "https://github.com/felinics"
+name: "Felinic"
+type: "Organization"
+bio: "Felinic principle changes the world ! ✨📦"
+company: null
+location: "Singapore"
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 13
+  followers: 68
+  following: 0
+  created_at: "2026-01-12T09:25:44Z"
+  updated_at: "2026-10-12T21:42:02Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "ai"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

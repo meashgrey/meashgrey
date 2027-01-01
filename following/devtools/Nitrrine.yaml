@@ -1,0 +1,33 @@
+github: "Nitrrine"
+github_url: "https://github.com/Nitrrine"
+name: "Nitrrine"
+type: "User"
+bio: "Software Engineering Student"
+company: null
+location: "Almaty, Kazakhstan"
+website: "https://nitrrine.github.io/"
+email: null
+accounts:
+  bluesky: "https://bsky.app/profile/nitrrine.lodine.xyz"
+github_stats:
+  public_repos: 18
+  followers: 15
+  following: 21
+  created_at: "2018-09-17T17:25:34Z"
+  updated_at: "2026-12-10T12:34:06Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "graphics"
+    - "education"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

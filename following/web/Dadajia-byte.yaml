@@ -1,0 +1,32 @@
+github: "Dadajia-byte"
+github_url: "https://github.com/Dadajia-byte"
+name: "Dadajia"
+type: "User"
+bio: "<Brain>{blank}</Brain>"
+company: "HDU -- Tencent"
+location: "中国大陆 北京"
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 36
+  followers: 15
+  following: 4
+  created_at: "2022-09-12T06:48:33Z"
+  updated_at: "2026-12-22T11:56:22Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "mobile"
+    - "systems"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

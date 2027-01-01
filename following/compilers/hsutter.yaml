@@ -1,0 +1,37 @@
+github: "hsutter"
+github_url: "https://github.com/hsutter"
+name: "Herb Sutter"
+type: "User"
+bio: "I write here solely in my personal capacity and am not conveying any rights to any intellectual property of any third parties."
+company: null
+location: null
+website: "http://herbsutter.com"
+email: null
+accounts:
+  x: "https://x.com/lifeof_jer/status/2048103471019434248?s=12"
+  linkedin: "https://linkedin.com/posts/gabriel-dos-reis_cplusplus-coroutines-inmemoriam-activity-7477203816602509314-XtHe"
+  youtube:
+    - "https://youtube.com/watch?v=lI7tMxzSJ7w"
+    - "https://youtube.com/watch?v=zMYZ5MFQAho"
+github_stats:
+  public_repos: 11
+  followers: 3336
+  following: 0
+  created_at: "2012-05-31T23:43:13Z"
+  updated_at: "2026-09-22T20:03:21Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "systems"
+    - "scientific"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

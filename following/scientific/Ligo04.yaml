@@ -1,0 +1,59 @@
+github: "Ligo04"
+github_url: "https://github.com/Ligo04"
+name: "Ligo"
+type: "User"
+bio: "SZU.  Simulation, Physically Based Animation, (Differentiable) Real-time Rendering."
+company: "Shenzhen University"
+location: "Hongkong"
+website: "https://www.cnblogs.com/Ligo-Z/"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 52
+  followers: 153
+  following: 364
+  created_at: "2018-10-04T02:51:53Z"
+  updated_at: "2026-11-20T03:21:07Z"
+direction:
+  primary: "scientific"
+  labels:
+    - "scientific"
+    - "graphics"
+    - "education"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name search only; no exact-name match was confirmed."
+  candidates:
+    - openalex_id: "A5078403963"
+      display_name: "Keith Riles"
+      works_count: 875
+      cited_by_count: 182452
+      institutions:
+        - "University of Michigan"
+      topics:
+        - "Particle physics theoretical and experimental studies"
+        - "Pulsars and Gravitational Waves Research"
+        - "Quantum Chromodynamics and Particle Interactions"
+        - "Gamma-ray bursts and supernovae"
+        - "Astrophysical Phenomena and Observations"
+    - openalex_id: "A5015109396"
+      display_name: "Camila Vieira Ligo Teixeira"
+      works_count: 98
+      cited_by_count: 2107
+      institutions:
+        - "West Virginia University"
+        - "Blanchette Rockefeller Neurosciences Institute"
+      topics:
+        - "Dementia and Cognitive Impairment Research"
+        - "Alzheimer's disease research and treatments"
+        - "Physical Activity and Health"
+        - "Functional Brain Connectivity Studies"
+        - "Balance, Gait, and Falls Prevention"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

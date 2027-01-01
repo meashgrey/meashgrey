@@ -1,0 +1,38 @@
+github: "mizorewww"
+github_url: "https://github.com/mizorewww"
+name: "雨夹雪"
+type: "User"
+bio: "写着玩玩("
+company: "家里蹲"
+location: "Shanghai,China"
+website: "https://mizore.blog"
+email: "aac6fef@icloud.com"
+accounts:
+  x: "https://x.com/mizorewww"
+  telegram: "https://t.me/aac6fef"
+  other:
+    - provider: "generic"
+      url: "https://huggingface.co/aac6fef"
+      display_name: "https://huggingface.co/aac6fef"
+github_stats:
+  public_repos: 83
+  followers: 507
+  following: 46
+  created_at: "2026-01-04T09:07:35Z"
+  updated_at: "2026-12-23T04:45:06Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "web"
+    - "education"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

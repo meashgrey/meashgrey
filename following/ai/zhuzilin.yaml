@@ -1,0 +1,37 @@
+github: "zhuzilin"
+github_url: "https://github.com/zhuzilin"
+name: "Zilin Zhu"
+type: "User"
+bio: "☀️ RL infra @Z.ai, ex WeChat AI"
+company: "Z.ai"
+location: "Beijing"
+website: null
+email: "zhuzilinallen@gmail.com"
+accounts:
+  x: "https://x.com/zhuzilinallen"
+  other:
+    - provider: "generic"
+      url: "https://zhihu.com/people/zhu-xiao-lin-22-96"
+      display_name: "https://www.zhihu.com/people/zhu-xiao-lin-22-96"
+github_stats:
+  public_repos: 85
+  followers: 2279
+  following: 174
+  created_at: "2015-01-07T01:08:04Z"
+  updated_at: "2026-12-18T03:57:02Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "compilers"
+    - "web"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

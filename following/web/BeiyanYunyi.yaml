@@ -1,0 +1,31 @@
+github: "BeiyanYunyi"
+github_url: "https://github.com/BeiyanYunyi"
+name: "北雁云依"
+type: "User"
+bio: "为之斗斛以量之，则并与斗斛而窃之；\r\n为之权衡以称之，则并与权衡而窃之；\r\n为之符玺而信之，则并与符玺而窃之；\r\n为之仁义以矫之，则并与仁义而窃之。\r\n圣人不死，大盗不止。虽重圣人而治天下，则是重利盗跖也。"
+company: null
+location: "Sol.3"
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 117
+  followers: 410
+  following: 44
+  created_at: "2015-09-04T03:59:40Z"
+  updated_at: "2026-12-23T16:58:47Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "systems"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

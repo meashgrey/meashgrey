@@ -1,0 +1,50 @@
+github: "3b1b"
+github_url: "https://github.com/3b1b"
+name: "Grant Sanderson"
+type: "User"
+bio: "I make videos about math."
+company: "3Blue1Brown"
+location: null
+website: "https://www.3blue1brown.com"
+email: null
+accounts:
+  x: "https://x.com/3blue1brown"
+  bluesky: "https://bsky.app/profile/3blue1brown.com"
+  instagram: "https://instagram.com/3blue1brown"
+  youtube:
+    - "https://youtube.com/@3blue1brown"
+    - "https://youtube.com/@grantsanderson"
+github_stats:
+  public_repos: 9
+  followers: 42772
+  following: 0
+  created_at: "2015-03-22T18:42:35Z"
+  updated_at: "2026-12-13T20:21:39Z"
+direction:
+  primary: "scientific"
+  labels:
+    - "scientific"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name match only; institution/field not verified."
+  candidates:
+    - openalex_id: "A5035140446"
+      display_name: "Grant Sanderson"
+      works_count: 2
+      cited_by_count: 27
+      institutions:
+        - "University of Hawaii at Hilo"
+      topics:
+        - "Genomics and Phylogenetic Studies"
+        - "Scientific Computing and Data Management"
+        - "Environmental DNA in Biodiversity Studies"
+        - "Defense, Military, and Policy Studies"
+        - "Military and Defense Studies"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

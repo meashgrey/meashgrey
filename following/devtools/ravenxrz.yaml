@@ -1,0 +1,32 @@
+github: "ravenxrz"
+github_url: "https://github.com/ravenxrz"
+name: "Raven"
+type: "User"
+bio: null
+company: null
+location: "Chongqing"
+website: "https://ravenxrz.github.io"
+email: "zhang.xingrui@foxmail.com"
+accounts: {}
+github_stats:
+  public_repos: 59
+  followers: 127
+  following: 17
+  created_at: "2018-11-04T11:54:41Z"
+  updated_at: "2026-12-12T19:16:00Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "ai"
+    - "systems"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

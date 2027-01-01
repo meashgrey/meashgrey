@@ -1,0 +1,33 @@
+github: "JustinLin610"
+github_url: "https://github.com/JustinLin610"
+name: "Junyang Lin"
+type: "User"
+bio: "💗 ☕️ 🍷 🥃"
+company: null
+location: "Beijing"
+website: "https://justinlin610.github.io"
+email: "justinlin930319@hotmail.com"
+accounts:
+  x: "https://x.com/JustinLin610"
+  linkedin: "https://linkedin.com/in/%E4%BF%8A%E6%97%B8-%E6%9E%97-0b2b38151"
+  google_scholar: "https://scholar.google.com/citations?user=qp6IwtgAAAAJ"
+github_stats:
+  public_repos: 29
+  followers: 1292
+  following: 123
+  created_at: "2017-04-17T05:16:10Z"
+  updated_at: "2026-06-01T11:04:21Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,36 @@
+github: "Drakulix"
+github_url: "https://github.com/Drakulix"
+name: "Victoria Brekenfeld"
+type: "User"
+bio: null
+company: "@system76"
+location: "Berlin"
+website: null
+email: null
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://social.dreampi.es/@drakulix"
+      display_name: "https://social.dreampi.es/@drakulix"
+github_stats:
+  public_repos: 68
+  followers: 509
+  following: 22
+  created_at: "2013-05-11T15:20:57Z"
+  updated_at: "2026-11-20T09:16:27Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "education"
+    - "systems"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

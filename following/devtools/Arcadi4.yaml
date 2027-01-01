@@ -1,0 +1,39 @@
+github: "Arcadi4"
+github_url: "https://github.com/Arcadi4"
+name: "4rcadia"
+type: "User"
+bio: "student @cwru"
+company: "@cwru"
+location: "Shanghai, China"
+website: "https://arcadia.moe"
+email: null
+accounts:
+  x: "https://x.com/_4rcadia"
+  instagram: "https://instagram.com/4rcadia__"
+  discord: "https://discord.com/users/1197162581127860226"
+  other:
+    - provider: "npm"
+      url: "https://npmjs.com/~4rcadia"
+      display_name: "4rcadia"
+github_stats:
+  public_repos: 44
+  followers: 74
+  following: 80
+  created_at: "2022-01-03T12:57:43Z"
+  updated_at: "2026-12-29T04:39:44Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "graphics"
+    - "ai"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

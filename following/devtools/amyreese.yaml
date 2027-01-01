@@ -1,0 +1,34 @@
+github: "amyreese"
+github_url: "https://github.com/amyreese"
+name: "Amethyst Reese"
+type: "User"
+bio: "👩‍🎤 🏳️‍⚧️🏳️‍🌈 🐍 Python developer tools"
+company: "@omnilib "
+location: "California"
+website: "https://amethyst.cat"
+email: "amethyst@n7.gg"
+accounts:
+  bluesky: "https://bsky.app/profile/amethyst.cat"
+  mastodon: "https://toots.n7.gg/@amethyst"
+github_stats:
+  public_repos: 178
+  followers: 658
+  following: 11
+  created_at: "2008-04-11T03:11:20Z"
+  updated_at: "2026-11-24T05:09:20Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "education"
+    - "systems"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

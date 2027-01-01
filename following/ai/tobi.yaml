@@ -1,0 +1,32 @@
+github: "tobi"
+github_url: "https://github.com/tobi"
+name: "Tobias Lütke"
+type: "User"
+bio: null
+company: "Shopify"
+location: "Ottawa, Canada"
+website: "https://tobi.lutke.com"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 146
+  followers: 6841
+  following: 58
+  created_at: "2008-02-17T20:58:38Z"
+  updated_at: "2026-12-31T13:09:12Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "systems"
+    - "data"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

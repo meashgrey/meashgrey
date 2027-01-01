@@ -1,0 +1,32 @@
+github: "sumimakito"
+github_url: "https://github.com/sumimakito"
+name: "Makito"
+type: "User"
+bio: "My bio is not empty now."
+company: "@Kong"
+location: "Japan"
+website: "https://maki.to"
+email: "i@maki.to"
+accounts: {}
+github_stats:
+  public_repos: 153
+  followers: 1261
+  following: 104
+  created_at: "2013-08-21T09:53:27Z"
+  updated_at: "2026-11-27T07:33:38Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "mobile"
+    - "data"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

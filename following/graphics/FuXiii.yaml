@@ -1,0 +1,32 @@
+github: "FuXiii"
+github_url: "https://github.com/FuXiii"
+name: "画卦伏羲"
+type: "User"
+bio: "VulKan & Computer Graphic Is My Favorite"
+company: null
+location: null
+website: null
+email: "g1018505124@outlook.com"
+accounts: {}
+github_stats:
+  public_repos: 16
+  followers: 37
+  following: 16
+  created_at: "2018-06-10T03:05:01Z"
+  updated_at: "2026-12-30T05:21:22Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "devtools"
+    - "web"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

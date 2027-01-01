@@ -1,0 +1,33 @@
+github: "Bluefissure"
+github_url: "https://github.com/Bluefissure"
+name: null
+type: "User"
+bio: null
+company: null
+location: "Texas"
+website: "https://bluefissure.com"
+email: null
+accounts:
+  x: "https://x.com/bluefissure"
+github_stats:
+  public_repos: 177
+  followers: 461
+  following: 66
+  created_at: "2014-11-13T12:32:28Z"
+  updated_at: "2026-12-28T06:46:27Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "systems"
+    - "ai"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

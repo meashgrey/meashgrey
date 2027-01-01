@@ -1,0 +1,32 @@
+github: "ivaquero"
+github_url: "https://github.com/ivaquero"
+name: "ivaquerozz"
+type: "User"
+bio: "Minimalism Follower & Fan of Command Lines"
+company: null
+location: null
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 37
+  followers: 134
+  following: 274
+  created_at: "2019-01-04T14:27:07Z"
+  updated_at: "2026-11-20T14:11:29Z"
+direction:
+  primary: "education"
+  labels:
+    - "education"
+    - "scientific"
+    - "ai"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

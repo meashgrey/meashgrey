@@ -1,0 +1,33 @@
+github: "lyricat"
+github_url: "https://github.com/lyricat"
+name: "Lyric Wai"
+type: "User"
+bio: null
+company: null
+location: null
+website: "https://lyric.im"
+email: null
+accounts:
+  x: "https://x.com/lyricwai"
+github_stats:
+  public_repos: 95
+  followers: 1412
+  following: 29
+  created_at: "2009-03-26T14:25:40Z"
+  updated_at: "2026-10-03T23:34:08Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "devtools"
+    - "web"
+  confidence: "low"
+  basis: "non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

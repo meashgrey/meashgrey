@@ -1,0 +1,82 @@
+github: "chrisdonahue"
+github_url: "https://github.com/chrisdonahue"
+name: "Chris Donahue"
+type: "User"
+bio: "Assistant professor @ CMU CSD. Part-time research scientist at Google Magenta. Machine learning for music, and creative interaction."
+company: null
+location: "Pittsburgh"
+website: "https://chrisdonahue.com"
+email: null
+accounts:
+  x: "https://x.com/chrisdonahuey"
+  instagram: "https://instagram.com/darksidetheband/p/DGoaAIhS4q8/?img_index=1"
+  youtube:
+    - "https://youtu.be/K_VimNeSKJ8"
+    - "https://youtube.com/watch?v=RlSkLc38hL4&t=10457s"
+  google_scholar: "https://scholar.google.com/citations?user=MgzHAPQAAAAJ"
+github_stats:
+  public_repos: 63
+  followers: 722
+  following: 24
+  created_at: "2011-04-24T05:50:59Z"
+  updated_at: "2026-10-19T04:02:18Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "ai"
+    - "graphics"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "verified"
+  openalex_id: "A5019674079"
+  display_name: "Chris Donahue"
+  institutions:
+    - name: "Carnegie Mellon University"
+      country: null
+      ror: null
+      type: null
+  topics:
+    - "Music and Audio Processing"
+    - "Music Technology and Sound Studies"
+    - "Speech Recognition and Synthesis"
+    - "Musicology and Musical Analysis"
+    - "Generative Adversarial Networks and Image Synthesis"
+  papers:
+    - title: "On the Opportunities and Risks of Foundation Models"
+      year: 2021
+      doi: "https://doi.org/10.48550/arxiv.2108.07258"
+      venue: "arXiv"
+      cited_by_count: 14440
+      type: "preprint"
+    - title: "Adversarial Audio Synthesis"
+      year: 2018
+      doi: "https://doi.org/10.48550/arxiv.1802.04208"
+      venue: "arXiv"
+      cited_by_count: 880
+      type: "preprint"
+    - title: "GANSynth: Adversarial Neural Audio Synthesis"
+      year: 2019
+      doi: "https://doi.org/10.48550/arxiv.1902.08710"
+      venue: "arXiv"
+      cited_by_count: 544
+      type: "preprint"
+    - title: "It's Raw! Audio Generation with State-Space Models"
+      year: 2022
+      doi: "https://doi.org/10.48550/arxiv.2202.09729"
+      venue: "International Conference on Machine Learning"
+      cited_by_count: 329
+      type: "conference-paper"
+    - title: "Exploring Speech Enhancement with Generative Adversarial Networks for Robust Speech Recognition"
+      year: 2018
+      doi: "https://doi.org/10.1109/icassp.2018.8462581"
+      venue: "IEEE International Conference on Acoustics Speech and Signal Processing"
+      cited_by_count: 282
+      type: "conference-paper"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

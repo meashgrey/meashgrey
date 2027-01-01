@@ -1,0 +1,38 @@
+github: "plotly"
+github_url: "https://github.com/plotly"
+name: "Plotly"
+type: "Organization"
+bio: null
+company: null
+location: "Montréal"
+website: "https://plotly.com/"
+email: null
+accounts:
+  x: "https://x.com/plotlygraphs"
+  linkedin: "https://linkedin.com/company/plotly"
+  bluesky: "https://bsky.app/profile/plotly.com"
+  instagram: "https://instagram.com/plotly"
+  youtube: "https://youtube.com/@Plotly"
+  discord: "https://discord.gg/Pa8scsgepB"
+github_stats:
+  public_repos: 235
+  followers: 2172
+  following: 0
+  created_at: "2013-11-21T05:41:13Z"
+  updated_at: "2025-11-26T08:00:30Z"
+direction:
+  primary: "scientific"
+  labels:
+    - "scientific"
+    - "web"
+    - "data"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

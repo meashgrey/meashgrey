@@ -1,0 +1,37 @@
+github: "joshstevens19"
+github_url: "https://github.com/joshstevens19"
+name: "Josh Stevens"
+type: "User"
+bio: "VP, Eng @polymarket ex SVP, Eng @aave (5 years)"
+company: "VP, Eng @polymarket ex SVP, Eng @aave"
+location: "England"
+website: null
+email: "joshstevens19@hotmail.co.uk"
+accounts:
+  x: "https://x.com/devjoshstevens"
+  other:
+    - provider: "generic"
+      url: "https://joshstevens.io"
+      display_name: "https://joshstevens.io"
+github_stats:
+  public_repos: 51
+  followers: 1038
+  following: 11
+  created_at: "2016-04-14T22:11:42Z"
+  updated_at: "2026-12-22T10:32:50Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "systems"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

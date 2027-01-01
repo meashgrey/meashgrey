@@ -1,0 +1,71 @@
+github: "thosvarley"
+github_url: "https://github.com/thosvarley"
+name: "Thomas Varley"
+type: "User"
+bio: "Postdoctoral scientist at the Vermont Complex Systems Institute\r\nDual PhD: Complex systems and computational neuroscience. "
+company: null
+location: null
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 14
+  followers: 19
+  following: 5
+  created_at: "2017-07-29T17:30:14Z"
+  updated_at: "2026-10-22T19:59:57Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "scientific"
+    - "ai"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name match only; institution/field not verified."
+  candidates:
+    - openalex_id: "A5008056080"
+      display_name: "Thomas Varley"
+      works_count: 11
+      cited_by_count: 8
+      institutions: []
+      topics:
+        - "Extraction and Separation Processes"
+        - "Metal Extraction and Bioleaching"
+        - "Mineral Processing and Grinding"
+        - "Research, Science, and Academia"
+        - "Metallurgical Processes and Thermodynamics"
+    - openalex_id: "A5025272478"
+      display_name: "Thomas F. Varley"
+      works_count: 61
+      cited_by_count: 1693
+      institutions:
+        - "University of Vermont"
+        - "Indiana University Bloomington"
+        - "Indiana University"
+      topics:
+        - "Neural dynamics and brain function"
+        - "Functional Brain Connectivity Studies"
+        - "Complex Systems and Dynamics"
+        - "Anesthesia and Sedative Agents"
+        - "Complex Network Analysis Techniques"
+    - openalex_id: "A5076976329"
+      display_name: "Thomas Stephen Varley"
+      works_count: 29
+      cited_by_count: 993
+      institutions:
+        - "University of Hull"
+      topics:
+        - "Conducting polymers and applications"
+        - "Transition Metal Oxide Nanomaterials"
+        - "Crystal structures of chemical compounds"
+        - "Crystallography and molecular interactions"
+        - "Crystal Structures and Properties"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

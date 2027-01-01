@@ -1,0 +1,32 @@
+github: "agentclientprotocol"
+github_url: "https://github.com/agentclientprotocol"
+name: "Agent Client Protocol (ACP)"
+type: "Organization"
+bio: "A protocol for connecting any editor to any agent "
+company: null
+location: null
+website: "https://agentclientprotocol.com/"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 15
+  followers: 783
+  following: 0
+  created_at: "2025-09-30T12:28:53Z"
+  updated_at: "2026-06-22T11:38:54Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "devtools"
+    - "systems"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

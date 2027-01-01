@@ -1,0 +1,34 @@
+github: "tomwhite"
+github_url: "https://github.com/tomwhite"
+name: "Tom White"
+type: "User"
+bio: null
+company: null
+location: "Wales, UK"
+website: "https://tom-e-white.com/"
+email: "tom.e.white@gmail.com"
+accounts:
+  bluesky: "https://bsky.app/profile/tom-e-white.bsky.social"
+  mastodon: "https://mstdn.social/@tom_e_white"
+github_stats:
+  public_repos: 247
+  followers: 994
+  following: 2
+  created_at: "2009-05-15T20:30:34Z"
+  updated_at: "2026-11-17T17:03:19Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "data"
+    - "scientific"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

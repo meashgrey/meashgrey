@@ -1,0 +1,34 @@
+github: "AprilNEA"
+github_url: "https://github.com/AprilNEA"
+name: "Xuan Zhang"
+type: "User"
+bio: "Full Stack Engineer / Open Sorcerer / Serial Entrepreneur"
+company: "Manus AI @Manus-AI"
+location: null
+website: "https://aprilnea.me"
+email: null
+accounts:
+  x: "https://x.com/AprilNEA"
+  linkedin: "https://linkedin.com/in/aprilnea"
+github_stats:
+  public_repos: 281
+  followers: 708
+  following: 88
+  created_at: "2018-04-01T11:39:11Z"
+  updated_at: "2026-12-19T10:06:37Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "systems"
+    - "security"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

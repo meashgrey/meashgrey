@@ -1,0 +1,51 @@
+github: "GindaChen"
+github_url: "https://github.com/GindaChen"
+name: "Junda Chen"
+type: "User"
+bio: "MLSys @ UCSD CS PhD "
+company: null
+location: "San Diego, CA"
+website: "https://gindachen.github.io"
+email: null
+accounts:
+  linkedin: "https://linkedin.com/in/junda-chen"
+github_stats:
+  public_repos: 288
+  followers: 311
+  following: 254
+  created_at: "2017-09-28T18:33:28Z"
+  updated_at: "2026-12-07T16:18:19Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "systems"
+    - "graphics"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "verified"
+  openalex_id: "A5102606945"
+  display_name: "Junda Chen"
+  institutions:
+    - name: "University of California San Diego"
+      country: null
+      ror: null
+      type: null
+  topics:
+    - "Parallel Computing and Optimization Techniques"
+    - "Cloud Computing and Resource Management"
+    - "Natural Language Processing Techniques"
+  papers:
+    - title: "DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving"
+      year: 2024
+      doi: "https://doi.org/10.48550/arxiv.2401.09670"
+      venue: "arXiv"
+      cited_by_count: 1608
+      type: "preprint"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

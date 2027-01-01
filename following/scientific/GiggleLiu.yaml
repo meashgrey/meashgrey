@@ -1,0 +1,52 @@
+github: "GiggleLiu"
+github_url: "https://github.com/GiggleLiu"
+name: "Jinguo Liu"
+type: "User"
+bio: "I am an assistant professor at The Hong Kong University of Science and Technology (Guangzhou). My research field is quantum information and scientific computing"
+company: "Hong Kong University of Science and Technology (Guangzhou)"
+location: "Guangzhou, China"
+website: "https://www.jinguo-group.science/"
+email: "cacate0129@gmail.com"
+accounts:
+  x: "https://x.com/GiggleLiu"
+github_stats:
+  public_repos: 206
+  followers: 574
+  following: 237
+  created_at: "2013-12-25T04:15:04Z"
+  updated_at: "2026-12-01T11:06:01Z"
+direction:
+  primary: "scientific"
+  labels:
+    - "scientific"
+    - "systems"
+    - "ai"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "verified"
+  openalex_id: "A5101814977"
+  display_name: "Jin-Guo Liu"
+  institutions:
+    - name: "The Hong Kong University of Science and Technology (Guangzhou)"
+      country: null
+      ror: null
+      type: null
+    - name: "Hong Kong University of Science and Technology"
+      country: null
+      ror: null
+      type: null
+  topics:
+    - "Quantum Computing Algorithms and Architecture"
+    - "Quantum many-body systems"
+    - "Quantum Information and Cryptography"
+    - "Parallel Computing and Optimization Techniques"
+    - "Tensor decomposition and applications"
+  papers: []
+  papers_note: "OpenAlex work lookup was rate-limited; author metadata is from the matched OpenAlex author record."
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,33 @@
+github: "clovu"
+github_url: "https://github.com/clovu"
+name: "Clover You"
+type: "User"
+bio: "Life is like an ocean, only a strong-willed person can reach the other side of life."
+company: "None"
+location: "China, Guangdong"
+website: "https://clovu.me"
+email: "hi@clovu.me"
+accounts:
+  bluesky: "https://bsky.app/profile/clovu.me"
+github_stats:
+  public_repos: 76
+  followers: 56
+  following: 14
+  created_at: "2019-05-24T07:54:22Z"
+  updated_at: "2026-12-07T23:34:02Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "devtools"
+    - "mobile"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,32 @@
+github: "alpha-beta-eta"
+github_url: "https://github.com/alpha-beta-eta"
+name: null
+type: "User"
+bio: "I am interested in programming languages, classical AI, and logic."
+company: "TLAIC"
+location: null
+website: "https://alpha-beta-eta.github.io"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 15
+  followers: 32
+  following: 26
+  created_at: "2021-11-26T16:28:20Z"
+  updated_at: "2026-12-21T11:51:08Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "devtools"
+    - "graphics"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

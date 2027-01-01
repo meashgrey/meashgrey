@@ -1,0 +1,40 @@
+github: "nekomeowww"
+github_url: "https://github.com/nekomeowww"
+name: "Neko"
+type: "User"
+bio: "To boldly go where no man has gone before."
+company: "Now at @LobeHub ex @DaoCloud @bilibili"
+location: "UG 892 - β4, Ayaka Universe"
+website: "https://nolebase.ayaka.io"
+email: "neko@ayaka.moe"
+accounts:
+  x: "https://x.com/ayakaneko"
+  linkedin: "https://linkedin.com/in/fanshi-zhang-851980271"
+  mastodon: "https://mas.to/@ayakaneko"
+  discord: "https://discord.gg/XuNFDcDZGj"
+  other:
+    - provider: "generic"
+      url: "https://huggingface.co/nekomeowww"
+      display_name: "https://huggingface.co/nekomeowww"
+github_stats:
+  public_repos: 121
+  followers: 1739
+  following: 431
+  created_at: "2015-02-19T21:34:03Z"
+  updated_at: "2026-12-22T20:02:39Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "systems"
+    - "mobile"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

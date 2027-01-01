@@ -1,0 +1,33 @@
+github: "NyaMisty"
+github_url: "https://github.com/NyaMisty"
+name: null
+type: "User"
+bio: "I do all sorts of things."
+company: null
+location: null
+website: "http://misty.moe"
+email: null
+accounts:
+  x: "https://x.com/MiscMisty"
+github_stats:
+  public_repos: 337
+  followers: 1025
+  following: 128
+  created_at: "2013-08-30T05:33:19Z"
+  updated_at: "2026-10-05T13:14:23Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "web"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

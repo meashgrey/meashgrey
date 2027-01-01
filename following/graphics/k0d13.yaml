@@ -1,0 +1,33 @@
+github: "k0d13"
+github_url: "https://github.com/k0d13"
+name: "Kodie"
+type: "User"
+bio: "kia ora"
+company: null
+location: "New Zealand"
+website: "https://kodie.nz"
+email: null
+accounts:
+  linkedin: "https://linkedin.com/in/kodie-morgan"
+github_stats:
+  public_repos: 92
+  followers: 45
+  following: 41
+  created_at: "2018-06-28T06:21:26Z"
+  updated_at: "2026-12-29T06:27:11Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "web"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

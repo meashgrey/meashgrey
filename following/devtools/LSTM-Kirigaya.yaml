@@ -1,0 +1,39 @@
+github: "LSTM-Kirigaya"
+github_url: "https://github.com/LSTM-Kirigaya"
+name: "锦恢"
+type: "User"
+bio: "AI Infra & Agentic RL"
+company: "Senior Algorithm Engineer, Alibaba"
+location: "hangzhou, China"
+website: "https://kirigaya.cn"
+email: null
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://document.kirigaya.cn"
+      display_name: "https://document.kirigaya.cn"
+    - provider: "generic"
+      url: "https://steamcommunity.com/profiles/76561199183298707"
+      display_name: "https://steamcommunity.com/profiles/76561199183298707/"
+github_stats:
+  public_repos: 95
+  followers: 669
+  following: 25
+  created_at: "2020-01-01T15:52:09Z"
+  updated_at: "2026-12-31T09:01:37Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "ai"
+    - "web"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

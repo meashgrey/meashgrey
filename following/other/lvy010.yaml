@@ -1,0 +1,30 @@
+github: "lvy010"
+github_url: "https://github.com/lvy010"
+name: "lvy010"
+type: "User"
+bio: "code weaves world"
+company: "Kimi"
+location: "Beijing"
+website: "https://lvyovo-wiki.tech"
+email: "lvyovo010@163.com"
+accounts: {}
+github_stats:
+  public_repos: 500
+  followers: 4923
+  following: 73
+  created_at: "2024-07-15T05:47:42Z"
+  updated_at: "2026-12-27T10:16:20Z"
+direction:
+  primary: "other"
+  labels:
+    - "other"
+  confidence: "low"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

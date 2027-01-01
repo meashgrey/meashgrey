@@ -1,0 +1,32 @@
+github: "hayleigh-dot-dev"
+github_url: "https://github.com/hayleigh-dot-dev"
+name: "Hayleigh Thompson"
+type: "User"
+bio: "Hi, I'm Hayleigh! Building an isomorphic web framework @lustre-labs, doing core team things at @gleam-lang, and making node-shaped uis @xyflow ^.^"
+company: "@xyflow "
+location: null
+website: null
+email: "me@hayleigh.dev"
+accounts: {}
+github_stats:
+  public_repos: 50
+  followers: 640
+  following: 0
+  created_at: "2014-10-02T20:17:19Z"
+  updated_at: "2026-12-27T09:35:11Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "compilers"
+    - "graphics"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

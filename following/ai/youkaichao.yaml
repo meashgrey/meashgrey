@@ -1,0 +1,34 @@
+github: "youkaichao"
+github_url: "https://github.com/youkaichao"
+name: "youkaichao"
+type: "User"
+bio: "Ph.D. from Tsinghua University. Core maintainer of @vllm-project . \r\nCo-Founder & Chief Scientist @Inferact ."
+company: "@vllm-project"
+location: "Beijing, China"
+website: "https://youkaichao.github.io"
+email: null
+accounts:
+  x: "https://x.com/KaichaoYou"
+  linkedin: "https://linkedin.com/in/youkaichao"
+github_stats:
+  public_repos: 79
+  followers: 4181
+  following: 4788
+  created_at: "2016-11-03T11:27:18Z"
+  updated_at: "2026-11-16T16:37:53Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "devtools"
+    - "education"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

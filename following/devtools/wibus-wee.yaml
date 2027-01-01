@@ -1,0 +1,38 @@
+github: "wibus-wee"
+github_url: "https://github.com/wibus-wee"
+name: "Wibus Wu"
+type: "User"
+bio: "Uaena / Piano & Vocal / Indie Developer / Building with @cradleapp & @LodyAI "
+company: "@loro-dev + @LodyAI"
+location: "NaN"
+website: "https://wibus.ren"
+email: null
+accounts:
+  x: "https://x.com/wibus_wee"
+  telegram: "https://t.me/wibusChannel"
+  other:
+    - provider: "generic"
+      url: "https://dvd.chat/@wibus"
+      display_name: "https://dvd.chat/@wibus"
+github_stats:
+  public_repos: 63
+  followers: 522
+  following: 144
+  created_at: "2020-03-13T07:59:50Z"
+  updated_at: "2026-12-28T23:37:06Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "ai"
+    - "web"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

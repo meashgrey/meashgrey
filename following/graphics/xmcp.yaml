@@ -1,0 +1,32 @@
+github: "xmcp"
+github_url: "https://github.com/xmcp"
+name: "xmcp"
+type: "User"
+bio: "叶氏筛法第 NaN 代传人"
+company: "Changping Machikou University"
+location: "240c:c001::/32"
+website: "https://xmcp.ltd"
+email: "xmcp@pku.edu.cn"
+accounts: {}
+github_stats:
+  public_repos: 80
+  followers: 574
+  following: 12
+  created_at: "2014-02-11T04:31:03Z"
+  updated_at: "2026-12-23T13:35:25Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "compilers"
+    - "education"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

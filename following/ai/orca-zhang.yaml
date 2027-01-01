@@ -1,0 +1,32 @@
+github: "orca-zhang"
+github_url: "https://github.com/orca-zhang"
+name: null
+type: "User"
+bio: "[AI Infra Architect • LLM Inference • Systems Performance • Agent Runtime]"
+company: "@orcastor @agentex-ai"
+location: "Shanghai, China"
+website: null
+email: "orca.zhang@yahoo.com"
+accounts: {}
+github_stats:
+  public_repos: 33
+  followers: 419
+  following: 158
+  created_at: "2015-08-18T09:08:21Z"
+  updated_at: "2026-12-20T15:27:05Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "systems"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

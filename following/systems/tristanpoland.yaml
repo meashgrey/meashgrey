@@ -1,0 +1,38 @@
+github: "tristanpoland"
+github_url: "https://github.com/tristanpoland"
+name: "Tristan Poland (Trident_For_U)"
+type: "User"
+bio: "DevOps / Cloud Engineer, Generalist programmer, Anything and everything tech.\r\n\r\n[ Looking for work ]"
+company: "Five Twenty Inc, Far Beyond LLC"
+location: "NY,USA"
+website: null
+email: null
+accounts:
+  linkedin: "https://linkedin.com/in/tristan-poland"
+  discord: "https://discordapp.com/users/395306779795390464"
+  other:
+    - provider: "generic"
+      url: "https://tridentforu.com"
+      display_name: "https://tridentforu.com/"
+github_stats:
+  public_repos: 299
+  followers: 115
+  following: 112
+  created_at: "2017-12-26T19:54:12Z"
+  updated_at: "2026-12-23T15:53:51Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "mobile"
+    - "devtools"
+  confidence: "low"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

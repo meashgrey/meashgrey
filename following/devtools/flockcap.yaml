@@ -1,0 +1,32 @@
+github: "flockcap"
+github_url: "https://github.com/flockcap"
+name: "Flock Capital"
+type: "Organization"
+bio: "Flock Capital is an independent lab for AI alignment and safety, based in Seattle. We also build software: the tooling our research runs on, and products of our"
+company: null
+location: "United States of America"
+website: "https://flock.holdings"
+email: "contact@flock.holdings"
+accounts: {}
+github_stats:
+  public_repos: 7
+  followers: 9
+  following: 0
+  created_at: "2026-08-23T09:24:24Z"
+  updated_at: "2026-11-08T00:15:02Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "education"
+    - "ai"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

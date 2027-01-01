@@ -1,0 +1,30 @@
+github: "huaier007"
+github_url: "https://github.com/huaier007"
+name: "懐尓🥕"
+type: "User"
+bio: null
+company: null
+location: "AshGrey's heart"
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 7
+  followers: 11
+  following: 21
+  created_at: "2024-08-15T05:41:15Z"
+  updated_at: "2026-12-29T10:42:25Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+  confidence: "low"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

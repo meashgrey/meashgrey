@@ -1,0 +1,59 @@
+github: "Andre-HJR"
+github_url: "https://github.com/Andre-HJR"
+name: "Mangyu"
+type: "User"
+bio: null
+company: null
+location: "Hangzhou, China"
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 89
+  followers: 3
+  following: 2
+  created_at: "2018-10-19T05:30:07Z"
+  updated_at: "2026-12-19T16:20:34Z"
+direction:
+  primary: "scientific"
+  labels:
+    - "scientific"
+    - "devtools"
+    - "embedded"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name search only; no exact-name match was confirmed."
+  candidates:
+    - openalex_id: "A5019594363"
+      display_name: "Mangyu Choe"
+      works_count: 15
+      cited_by_count: 428
+      institutions:
+        - "The University of Texas Southwestern Medical Center"
+        - "Children's Medical Center"
+      topics:
+        - "Bacterial Genetics and Biotechnology"
+        - "Microbial Metabolic Engineering and Bioproduction"
+        - "Escherichia coli research studies"
+        - "Biochemical and Molecular Research"
+        - "Fungal and yeast genetics research"
+    - openalex_id: "A5108945408"
+      display_name: "Mangyu Kong"
+      works_count: 7
+      cited_by_count: 55
+      institutions:
+        - "Yonsei University"
+      topics:
+        - "3D Shape Modeling and Analysis"
+        - "Robotics and Sensor-Based Localization"
+        - "3D Surveying and Cultural Heritage"
+        - "Reinforcement Learning in Robotics"
+        - "Robot Manipulation and Learning"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

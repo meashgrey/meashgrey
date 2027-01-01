@@ -1,0 +1,60 @@
+github: "ValKmjolnir"
+github_url: "https://github.com/ValKmjolnir"
+name: "ValK"
+type: "User"
+bio: "@antgroup, codeinsight/@codefuse-ai; Previous: @alibaba / Nanjing University of Aeronautics and Astronautics(NUAA) CCST-CSE. Compiler & Interpreter enthusiast."
+company: "@antgroup"
+location: "Hangzhou Zhejiang, China"
+website: null
+email: "lhk101lhk101@qq.com"
+accounts: {}
+github_stats:
+  public_repos: 49
+  followers: 113
+  following: 98
+  created_at: "2019-03-24T02:18:13Z"
+  updated_at: "2026-11-17T12:57:34Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "ai"
+    - "systems"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name search only; no exact-name match was confirmed."
+  candidates:
+    - openalex_id: "A5103252713"
+      display_name: "Paul van der Valk"
+      works_count: 478
+      cited_by_count: 35550
+      institutions:
+        - "Medisch Spectrum Twente"
+      topics:
+        - "Multiple Sclerosis Research Studies"
+        - "Neuroinflammation and Neurodegeneration Mechanisms"
+        - "Lymphoma Diagnosis and Treatment"
+        - "Chronic Obstructive Pulmonary Disease (COPD) Research"
+        - "Viral-associated cancers and disorders"
+    - openalex_id: "A5073710610"
+      display_name: "Peter J.M. Valk"
+      works_count: 456
+      cited_by_count: 29458
+      institutions:
+        - "Erasmus MC"
+        - "Erasmus MC Cancer Institute"
+        - "Erasmus University Rotterdam"
+      topics:
+        - "Acute Myeloid Leukemia Research"
+        - "Retinoids in leukemia and cellular processes"
+        - "Chronic Myeloid Leukemia Treatments"
+        - "Acute Lymphoblastic Leukemia research"
+        - "Hematopoietic Stem Cell Transplantation"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

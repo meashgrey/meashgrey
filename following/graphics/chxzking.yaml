@@ -1,0 +1,32 @@
+github: "chxzking"
+github_url: "https://github.com/chxzking"
+name: "红笺画文"
+type: "User"
+bio: "Bird"
+company: null
+location: null
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 11
+  followers: 5
+  following: 2
+  created_at: "2021-10-21T15:11:53Z"
+  updated_at: "2026-12-30T12:16:24Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "embedded"
+    - "mobile"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

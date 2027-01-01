@@ -1,0 +1,32 @@
+github: "tuxnode"
+github_url: "https://github.com/tuxnode"
+name: "tunux"
+type: "User"
+bio: "Low-level systems, computer architecture, and security research."
+company: null
+location: null
+website: "https://tuxnode.github.io"
+email: "tuxnode@outlook.com"
+accounts: {}
+github_stats:
+  public_repos: 35
+  followers: 16
+  following: 25
+  created_at: "2025-08-12T14:17:26Z"
+  updated_at: "2026-12-14T21:26:31Z"
+direction:
+  primary: "security"
+  labels:
+    - "security"
+    - "systems"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

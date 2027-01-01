@@ -1,0 +1,32 @@
+github: "Tendourisu"
+github_url: "https://github.com/Tendourisu"
+name: "Zhu HaoDong"
+type: "User"
+bio: null
+company: null
+location: "286G+3H3 海淀区 中国北京市"
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 56
+  followers: 15
+  following: 15
+  created_at: "2024-03-03T01:37:30Z"
+  updated_at: "2026-12-30T14:19:53Z"
+direction:
+  primary: "education"
+  labels:
+    - "education"
+    - "embedded"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

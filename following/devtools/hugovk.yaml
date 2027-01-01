@@ -1,0 +1,57 @@
+github: "hugovk"
+github_url: "https://github.com/hugovk"
+name: "Hugo van Kemenade"
+type: "User"
+bio: "Python 3.14 & 3.15 release manager, core developer, Sovereign Tech Fellow, PSF Fellow, open-source maintainer, PEP editor, NaNoGenMo organiser"
+company: null
+location: "Helsinki, Finland"
+website: "https://hugovk.dev"
+email: null
+accounts:
+  linkedin: "https://linkedin.com/in/hugovk"
+  bluesky: "https://bsky.app/profile/hugovk.dev"
+  mastodon: "https://mastodon.social/@hugovk"
+github_stats:
+  public_repos: 1427
+  followers: 1232
+  following: 262
+  created_at: "2012-01-12T09:14:31Z"
+  updated_at: "2026-12-27T12:40:16Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "data"
+    - "scientific"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name match only; institution/field not verified."
+  candidates:
+    - openalex_id: "A5051401133"
+      display_name: "Hugo van Kemenade"
+      works_count: 8
+      cited_by_count: 649
+      institutions: []
+      topics:
+        - "Computational Physics and Python Applications"
+        - "Scientific Computing and Data Management"
+        - "Undergraduate Neuroscience Education and Research"
+        - "Genetic diversity and population structure"
+        - "Genomics and Phylogenetic Studies"
+    - openalex_id: "A5157962571"
+      display_name: "Hugo van Kemenade"
+      works_count: 1
+      cited_by_count: 128
+      institutions: []
+      topics:
+        - "Astrophysics and Cosmic Phenomena"
+        - "Gamma-ray bursts and supernovae"
+        - "Astronomy and Astrophysical Research"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

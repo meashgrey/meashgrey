@@ -1,0 +1,32 @@
+github: "sinclairzx81"
+github_url: "https://github.com/sinclairzx81"
+name: null
+type: "User"
+bio: null
+company: null
+location: null
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 38
+  followers: 1195
+  following: 5
+  created_at: "2012-12-15T07:24:54Z"
+  updated_at: "2026-11-12T17:19:44Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "compilers"
+    - "systems"
+  confidence: "high"
+  basis: "non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

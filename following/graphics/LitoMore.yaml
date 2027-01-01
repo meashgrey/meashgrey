@@ -1,0 +1,37 @@
+github: "LitoMore"
+github_url: "https://github.com/LitoMore"
+name: "LitoMore"
+type: "User"
+bio: "Open-Sourcerer. Available for hiring."
+company: "Formerly @marswaveai @insightfinder @nextbillion-ai @appannie @douban @grab | Ambassador @Raycast"
+location: "Universal"
+website: "https://litomore.me"
+email: null
+accounts:
+  x: "https://x.com/LitoMore"
+  linkedin: "https://linkedin.com/in/litomore"
+  bluesky: "https://bsky.app/profile/litomore.me"
+  mastodon: "https://mastodon.social/@LitoMore"
+  instagram: "https://instagram.com/instomore"
+github_stats:
+  public_repos: 631
+  followers: 640
+  following: 46
+  created_at: "2014-07-17T03:49:41Z"
+  updated_at: "2026-12-27T14:04:18Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "devtools"
+    - "ai"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

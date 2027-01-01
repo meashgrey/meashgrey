@@ -1,0 +1,36 @@
+github: "H-J-Granger"
+github_url: "https://github.com/H-J-Granger"
+name: "Mirai Kuriyama"
+type: "User"
+bio: "Half-Mathematician-Half-Computer-Scientist, Half-Baked."
+company: "School of the Gifted Young, University of Science and Technology of China"
+location: "No.96, Jinzhai Road Baohe District, Hefei, Anhui, 230026, P.R.China."
+website: "http://kuriyama.site/"
+email: "hermione_granger@foxmail.com"
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://zhihu.com/people/hermionegranger-11"
+      display_name: "https://www.zhihu.com/people/hermionegranger-11"
+github_stats:
+  public_repos: 75
+  followers: 21
+  following: 19
+  created_at: "2019-06-11T12:17:59Z"
+  updated_at: "2026-12-12T01:06:00Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "systems"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

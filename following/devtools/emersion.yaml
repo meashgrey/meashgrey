@@ -1,0 +1,40 @@
+github: "emersion"
+github_url: "https://github.com/emersion"
+name: "Simon Ser"
+type: "User"
+bio: "I work on open-source software. \r\n\r\nMost of my other contributions are on Codeberg and gitlab.freedesktop.org."
+company: null
+location: "France"
+website: "https://emersion.fr"
+email: "contact@emersion.fr"
+accounts:
+  mastodon: "https://hachyderm.io/@emersion"
+  other:
+    - provider: "generic"
+      url: "https://codeberg.org/emersion"
+      display_name: "https://codeberg.org/emersion"
+    - provider: "generic"
+      url: "https://gitlab.freedesktop.org/emersion"
+      display_name: "https://gitlab.freedesktop.org/emersion"
+github_stats:
+  public_repos: 283
+  followers: 2208
+  following: 68
+  created_at: "2010-12-02T17:55:50Z"
+  updated_at: "2026-12-08T15:49:21Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "systems"
+    - "security"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

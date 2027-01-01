@@ -1,0 +1,54 @@
+github: "Splines"
+github_url: "https://github.com/Splines"
+name: "Splines"
+type: "User"
+bio: "Computer Science (B.Sc.) & Physics (B.Sc.). Studying physics (Master) at Heidelberg University right now. Love science, coding, nature and to make music."
+company: "Uni Heidelberg, ex @SAP"
+location: null
+website: "https://splines.me"
+email: null
+accounts:
+  linkedin: "https://linkedin.com/in/splines"
+  youtube:
+    - "https://youtube.com/@splines"
+    - "https://youtube.com/@splience"
+  orcid: "https://orcid.org/0009-0008-5812-7326"
+github_stats:
+  public_repos: 47
+  followers: 87
+  following: 50
+  created_at: "2018-03-07T22:08:33Z"
+  updated_at: "2026-12-07T09:16:25Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "scientific"
+    - "graphics"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name search only; no exact-name match was confirmed."
+  candidates:
+    - openalex_id: "A5011651398"
+      display_name: "Bayesian P-splines"
+      works_count: 1
+      cited_by_count: 2
+      institutions: []
+      topics: []
+    - openalex_id: "A5046746385"
+      display_name: "Deformable Splines"
+      works_count: 1
+      cited_by_count: 0
+      institutions: []
+      topics:
+        - "Computer Graphics and Visualization Techniques"
+        - "3D Shape Modeling and Analysis"
+        - "Advanced Numerical Analysis Techniques"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,32 @@
+github: "Azure-stars"
+github_url: "https://github.com/Azure-stars"
+name: "Firefly"
+type: "User"
+bio: null
+company: null
+location: null
+website: null
+email: "Azure_stars@126.com"
+accounts: {}
+github_stats:
+  public_repos: 32
+  followers: 57
+  following: 6
+  created_at: "2022-03-07T09:18:39Z"
+  updated_at: "2026-11-21T09:04:41Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "education"
+    - "compilers"
+  confidence: "high"
+  basis: "non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

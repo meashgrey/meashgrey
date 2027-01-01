@@ -1,0 +1,38 @@
+github: "hyoban"
+github_url: "https://github.com/hyoban"
+name: "Stephen Zhou"
+type: "User"
+bio: "Do what you like "
+company: null
+location: "Anywhere"
+website: "https://hyoban.cc"
+email: "hi@hyoban.cc"
+accounts:
+  x: "https://x.com/hyoban_cc"
+  bluesky: "https://bsky.app/profile/hyoban.cc"
+  other:
+    - provider: "npm"
+      url: "https://npmjs.com/~hyoban"
+      display_name: "hyoban"
+github_stats:
+  public_repos: 177
+  followers: 593
+  following: 184
+  created_at: "2018-04-18T09:40:28Z"
+  updated_at: "2026-12-31T01:49:17Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "web"
+    - "embedded"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

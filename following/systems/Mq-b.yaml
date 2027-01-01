@@ -1,0 +1,40 @@
+github: "Mq-b"
+github_url: "https://github.com/Mq-b"
+name: "mq白"
+type: "User"
+bio: "卢瑟帝国国王"
+company: "Shandong Nanxiang"
+location: "卢瑟帝国"
+website: null
+email: "guli74029@gmail.com"
+accounts:
+  youtube: "https://youtube.com/channel/UCey35Do4RGewqr-6EiaCJrg"
+  other:
+    - provider: "generic"
+      url: "https://space.bilibili.com/1292761396"
+      display_name: "https://space.bilibili.com/1292761396/"
+    - provider: "generic"
+      url: "https://zhihu.com/people/o4ze4r"
+      display_name: "https://www.zhihu.com/people/o4ze4r"
+github_stats:
+  public_repos: 75
+  followers: 1048
+  following: 2
+  created_at: "2022-01-12T07:57:20Z"
+  updated_at: "2026-12-31T16:09:24Z"
+direction:
+  primary: "systems"
+  labels:
+    - "systems"
+    - "graphics"
+    - "mobile"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

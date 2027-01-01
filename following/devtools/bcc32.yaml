@@ -1,0 +1,32 @@
+github: "bcc32"
+github_url: "https://github.com/bcc32"
+name: "Aaron Zeng"
+type: "User"
+bio: null
+company: "@janestreet"
+location: null
+website: "https://blag.bcc32.com"
+email: "me@bcc32.com"
+accounts: {}
+github_stats:
+  public_repos: 170
+  followers: 195
+  following: 54
+  created_at: "2011-12-04T02:50:36Z"
+  updated_at: "2026-11-25T14:25:49Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "compilers"
+    - "systems"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

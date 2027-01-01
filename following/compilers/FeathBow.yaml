@@ -1,0 +1,36 @@
+github: "FeathBow"
+github_url: "https://github.com/FeathBow"
+name: "Salt Sato"
+type: "User"
+bio: "codes for fun, learns for passion, and creates for impact. \r\nI use python, Rust, c++, and more to build awesome stuff that can make a difference."
+company: "University"
+location: "Hot desk"
+website: null
+email: "feathbow@gmail.com"
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://codeforces.com/profile/rucaco"
+      display_name: "https://codeforces.com/profile/rucaco"
+github_stats:
+  public_repos: 21
+  followers: 35
+  following: 25
+  created_at: "2022-08-08T13:24:58Z"
+  updated_at: "2026-11-01T22:09:15Z"
+direction:
+  primary: "compilers"
+  labels:
+    - "compilers"
+    - "scientific"
+    - "systems"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

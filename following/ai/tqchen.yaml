@@ -1,0 +1,36 @@
+github: "tqchen"
+github_url: "https://github.com/tqchen"
+name: "Tianqi Chen"
+type: "User"
+bio: "Machine Learning and Systems"
+company: "CMU, NVIDIA"
+location: null
+website: "https://tqchen.com/"
+email: null
+accounts:
+  x: "https://twitter.com/tqchenml"
+  google_scholar:
+    - "https://scholar.google.com/citations?hl=en&user=7nlvOMQAAAAJ"
+    - "https://scholar.google.com/citations?user=7nlvOMQAAAAJ"
+github_stats:
+  public_repos: 50
+  followers: 12957
+  following: 128
+  created_at: "2012-10-17T02:36:54Z"
+  updated_at: "2026-12-22T22:53:16Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "devtools"
+    - "systems"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

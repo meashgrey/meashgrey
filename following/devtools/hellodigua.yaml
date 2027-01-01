@@ -1,0 +1,33 @@
+github: "hellodigua"
+github_url: "https://github.com/hellodigua"
+name: "digua"
+type: "User"
+bio: "AI Full-Stack Engineer who likes creating interesting things."
+company: null
+location: "Auckland"
+website: "https://digua.moe"
+email: "hello@digua.me"
+accounts:
+  x: "https://x.com/hellodigua"
+github_stats:
+  public_repos: 21
+  followers: 360
+  following: 76
+  created_at: "2014-11-25T06:18:21Z"
+  updated_at: "2026-12-25T09:35:23Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "web"
+    - "systems"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

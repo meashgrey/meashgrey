@@ -1,0 +1,35 @@
+github: "SukkaW"
+github_url: "https://github.com/SukkaW"
+name: "Sukka"
+type: "User"
+bio: "Vibe Code Cleanup Specialist. All opinions are my own. Literally all of them."
+company: "@Manus-AI"
+location: "City of Science which may or may not in China"
+website: "https://skk.moe"
+email: "github@skk.moe"
+accounts:
+  x: "https://x.com/isukkaw"
+  bluesky: "https://bsky.app/profile/skk.moe"
+  mastodon: "https://acg.mn/@sukka"
+github_stats:
+  public_repos: 385
+  followers: 4365
+  following: 373
+  created_at: "2018-06-30T10:38:38Z"
+  updated_at: "2026-12-05T07:37:46Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "systems"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

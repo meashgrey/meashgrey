@@ -1,0 +1,32 @@
+github: "ayangweb"
+github_url: "https://github.com/ayangweb"
+name: "ayangweb"
+type: "User"
+bio: "Code is my tool, ideas are my fuel."
+company: null
+location: "Qinghai, China"
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 42
+  followers: 1413
+  following: 55
+  created_at: "2020-11-25T10:18:54Z"
+  updated_at: "2026-12-31T14:28:35Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "education"
+    - "systems"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

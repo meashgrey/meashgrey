@@ -1,0 +1,33 @@
+github: "ice1000"
+github_url: "https://github.com/ice1000"
+name: "Tesla Zhang‮"
+type: "User"
+bio: "Type theory daisuki"
+company: "@plctlab"
+location: "Pennsylvania, Gensokyo"
+website: "https://ice1000.org"
+email: "ice1000kotlin@foxmail.com"
+accounts:
+  orcid: "https://orcid.org/0000-0002-9050-846X"
+github_stats:
+  public_repos: 37
+  followers: 4090
+  following: 767
+  created_at: "2015-12-22T08:33:46Z"
+  updated_at: "2026-12-08T13:57:53Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "education"
+    - "compilers"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

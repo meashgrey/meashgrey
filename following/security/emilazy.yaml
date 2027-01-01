@@ -1,0 +1,31 @@
+github: "emilazy"
+github_url: "https://github.com/emilazy"
+name: "Emily"
+type: "User"
+bio: "she/her"
+company: null
+location: null
+website: "https://emily.moe/"
+email: "hello@emily.moe"
+accounts: {}
+github_stats:
+  public_repos: 85
+  followers: 387
+  following: 45
+  created_at: "2016-04-18T16:23:43Z"
+  updated_at: "2026-12-28T00:23:27Z"
+direction:
+  primary: "security"
+  labels:
+    - "security"
+    - "education"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

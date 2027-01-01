@@ -1,0 +1,43 @@
+github: "NN708"
+github_url: "https://github.com/NN708"
+name: "NN708"
+type: "User"
+bio: "PhD Candidate at Tsinghua University | @Vanilla-OS Developer | @flathub Package Maintainer"
+company: "Tsinghua University"
+location: "Beijing, China"
+website: null
+email: "nn708@outlook.com"
+accounts:
+  x: "https://x.com/nn708cn"
+  other:
+    - provider: "generic"
+      url: "https://space.bilibili.com/225286659"
+      display_name: "https://space.bilibili.com/225286659"
+    - provider: "generic"
+      url: "https://liberapay.com/NN708"
+      display_name: "https://liberapay.com/NN708"
+    - provider: "generic"
+      url: "https://ko-fi.com/nn708"
+      display_name: "https://ko-fi.com/nn708"
+github_stats:
+  public_repos: 17
+  followers: 75
+  following: 31
+  created_at: "2016-07-19T08:39:16Z"
+  updated_at: "2026-12-29T10:02:08Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "scientific"
+    - "education"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

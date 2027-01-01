@@ -1,0 +1,37 @@
+github: "lucifer1004"
+github_url: "https://github.com/lucifer1004"
+name: "Gabriel Wu"
+type: "User"
+bio: "DevTech Compute @ NVIDIA"
+company: "@NVIDIA"
+location: "Beijing, China"
+website: "https://cp-wiki.gabriel-wu.com/"
+email: null
+accounts:
+  x: "https://x.com/gabriel_wzh"
+  other:
+    - provider: "generic"
+      url: "https://dev.to/lucifer1004"
+      display_name: "https://dev.to/lucifer1004"
+github_stats:
+  public_repos: 326
+  followers: 681
+  following: 259
+  created_at: "2015-07-31T06:39:19Z"
+  updated_at: "2026-10-21T11:33:15Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "mobile"
+    - "scientific"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,32 @@
+github: "asukaminato0721"
+github_url: "https://github.com/asukaminato0721"
+name: "Asuka Minato"
+type: "User"
+bio: null
+company: "dify"
+location: "kanagawa"
+website: "https://asukaminato.eu.org/"
+email: "i@asukaminato.eu.org"
+accounts: {}
+github_stats:
+  public_repos: 211
+  followers: 665
+  following: 267
+  created_at: "2017-07-09T15:22:42Z"
+  updated_at: "2026-10-03T11:29:31Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "ai"
+    - "devtools"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,31 @@
+github: "iamkun"
+github_url: "https://github.com/iamkun"
+name: null
+type: "User"
+bio: " internet noob  (╯' - ')╯ ┻━┻"
+company: "@ElemeFE "
+location: "Shanghai, China"
+website: null
+email: "kunhello@outlook.com"
+accounts: {}
+github_stats:
+  public_repos: 3
+  followers: 1990
+  following: 11
+  created_at: "2016-03-06T02:15:10Z"
+  updated_at: "2026-10-09T06:05:43Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "web"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

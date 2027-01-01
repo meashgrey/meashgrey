@@ -1,0 +1,70 @@
+github: "junyang-zh"
+github_url: "https://github.com/junyang-zh"
+name: "Junyang Zhang"
+type: "User"
+bio: "A mediocre Ph.D. student who quits ICPC and joins systems research."
+company: "PKU / Ant Group; Formerly XJTU / ByteDance"
+location: "Beijing"
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 49
+  followers: 104
+  following: 36
+  created_at: "2017-08-13T10:36:54Z"
+  updated_at: "2026-12-14T15:47:02Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "devtools"
+    - "systems"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name match only; institution/field not verified."
+  candidates:
+    - openalex_id: "A5102935903"
+      display_name: "Junyang Zhang"
+      works_count: 72
+      cited_by_count: 1544
+      institutions:
+        - "Harbin Institute of Technology"
+        - "North China Institute of Aerospace Engineering"
+        - "Henan Institute of Science and Technology"
+        - "Yunnan University"
+        - "China Automotive Technology and Research Center"
+        - "Inner Mongolia University of Technology"
+        - "Ministry of Industry and Information Technology"
+      topics:
+        - "Advanced Photocatalysis Techniques"
+        - "Advanced oxidation water treatment"
+        - "Asymmetric Synthesis and Catalysis"
+        - "Membrane Separation Technologies"
+        - "Wind Turbine Control Systems"
+    - openalex_id: "A5036540493"
+      display_name: "Junyang Zhang"
+      works_count: 83
+      cited_by_count: 695
+      institutions:
+        - "Chongqing Normal University"
+        - "Zhejiang University of Technology"
+        - "University of Science and Technology of China"
+        - "The University of Queensland"
+        - "Dow Centre for Sustainable Engineering Innovation"
+        - "Peking University"
+        - "Zhengzhou University"
+      topics:
+        - "Finite Group Theory Research"
+        - "Advanced Graph Theory Research"
+        - "Mathematics and Applications"
+        - "Graph theory and applications"
+        - "Parallel Computing and Optimization Techniques"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,38 @@
+github: "AlpinDale"
+github_url: "https://github.com/AlpinDale"
+name: null
+type: "User"
+bio: "All things ML."
+company: null
+location: null
+website: "https://pygmalion.chat"
+email: null
+accounts:
+  x: "https://x.com/AlpinDale"
+  discord: "https://discord.gg/pygmalionai"
+  other:
+    - provider: "generic"
+      url: "https://huggingface.co/AlpinDale"
+      display_name: "https://huggingface.co/AlpinDale"
+github_stats:
+  public_repos: 121
+  followers: 589
+  following: 10
+  created_at: "2019-06-21T15:02:52Z"
+  updated_at: "2026-12-24T09:53:06Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "devtools"
+    - "data"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

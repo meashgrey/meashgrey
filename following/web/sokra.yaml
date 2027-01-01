@@ -1,0 +1,32 @@
+github: "sokra"
+github_url: "https://github.com/sokra"
+name: "Tobias Koppers"
+type: "User"
+bio: "At Vercel working on Turbopack/Next.js.\r\nAuthor of webpack"
+company: "@vercel"
+location: "Germany"
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 132
+  followers: 9629
+  following: 8
+  created_at: "2012-01-22T02:18:14Z"
+  updated_at: "2026-11-17T06:52:43Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "data"
+    - "education"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

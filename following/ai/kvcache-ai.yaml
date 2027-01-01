@@ -1,0 +1,32 @@
+github: "kvcache-ai"
+github_url: "https://github.com/kvcache-ai"
+name: "kvcache.ai"
+type: "Organization"
+bio: "KVCache.AI is an open source organization between MADSys and top industry collaborators, focusing on efficient Agent/LLM serving."
+company: null
+location: null
+website: "https://kvcache.ai/"
+email: "zhang_mingxing@mail.tsinghua.edu.cn"
+accounts:
+  x: "https://x.com/KVCache_AI"
+github_stats:
+  public_repos: 25
+  followers: 1554
+  following: 0
+  created_at: "2024-05-28T02:56:05Z"
+  updated_at: "2026-12-20T02:08:44Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "education"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

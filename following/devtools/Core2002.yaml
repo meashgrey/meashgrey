@@ -1,0 +1,36 @@
+github: "Core2002"
+github_url: "https://github.com/Core2002"
+name: "钟小白Core"
+type: "User"
+bio: "✨ Do you remember the days which we spent together?"
+company: null
+location: "Kernel"
+website: null
+email: null
+accounts:
+  other:
+    - provider: "generic"
+      url: "https://space.bilibili.com/30924239"
+      display_name: "https://space.bilibili.com/30924239"
+github_stats:
+  public_repos: 69
+  followers: 58
+  following: 88
+  created_at: "2018-08-29T07:10:16Z"
+  updated_at: "2026-12-07T15:13:39Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "systems"
+    - "graphics"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

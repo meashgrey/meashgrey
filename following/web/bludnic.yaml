@@ -1,0 +1,32 @@
+github: "bludnic"
+github_url: "https://github.com/bludnic"
+name: null
+type: "User"
+bio: "Building @Open-Trader, a powerful open-source crypto trading bot 🤖"
+company: null
+location: null
+website: "https://opentrader.pro"
+email: null
+accounts: {}
+github_stats:
+  public_repos: 49
+  followers: 3161
+  following: 135690
+  created_at: "2017-02-16T22:24:51Z"
+  updated_at: "2026-11-17T22:44:06Z"
+direction:
+  primary: "web"
+  labels:
+    - "web"
+    - "mobile"
+    - "security"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

@@ -1,0 +1,86 @@
+github: "rasbt"
+github_url: "https://github.com/rasbt"
+name: "Sebastian Raschka"
+type: "User"
+bio: "AI Research Engineer working on LLMs."
+company: null
+location: null
+website: "https://sebastianraschka.com"
+email: null
+accounts:
+  x: "https://x.com/rasbt"
+  linkedin: "https://linkedin.com/in/sebastianraschka"
+  youtube:
+    - "https://youtube.com/@SebastianRaschka"
+    - "https://youtube.com/c/SebastianRaschka"
+  google_scholar: "https://scholar.google.com/citations?user=X4RCC0IAAAAJ"
+github_stats:
+  public_repos: 152
+  followers: 41974
+  following: 41
+  created_at: "2013-10-05T16:06:10Z"
+  updated_at: "2026-10-31T18:44:00Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "education"
+    - "scientific"
+  confidence: "high"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "verified"
+  openalex_id: "A5053156269"
+  display_name: "Sebastian Raschka"
+  institutions:
+    - name: "University of Wisconsin–Madison"
+      country: null
+      ror: null
+      type: null
+    - name: "Michigan State University"
+      country: null
+      ror: null
+      type: null
+  topics:
+    - "Computational Drug Discovery Methods"
+    - "Data Mining and Machine Learning Applications"
+    - "Machine Learning and Data Classification"
+    - "Artificial Intelligence Applications"
+    - "Computational Physics and Python Applications"
+  papers:
+    - title: "Model Evaluation, Model Selection, and Algorithm Selection in Machine Learning"
+      year: 2018
+      doi: "https://doi.org/10.48550/arxiv.1811.12808"
+      venue: "arXiv"
+      cited_by_count: 2138
+      type: "preprint"
+    - title: "Machine Learning in Python: Main Developments and Technology Trends in Data Science, Machine Learning, and Artificial Intelligence"
+      year: 2020
+      doi: "https://doi.org/10.3390/info11040193"
+      venue: "Information"
+      cited_by_count: 1270
+      type: "article"
+    - title: "Python Machine Learning"
+      year: 2015
+      doi: null
+      venue: null
+      cited_by_count: 1088
+      type: "book"
+    - title: "MLxtend: Providing machine learning and data science utilities and extensions to Python’s scientific computing stack"
+      year: 2018
+      doi: "https://doi.org/10.21105/joss.00638"
+      venue: "The Journal of Open Source Software"
+      cited_by_count: 817
+      type: "article"
+    - title: "Rank consistent ordinal regression for neural networks with application to age estimation"
+      year: 2020
+      doi: "https://doi.org/10.1016/j.patrec.2020.11.008"
+      venue: "Pattern Recognition Letters"
+      cited_by_count: 767
+      type: "article"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

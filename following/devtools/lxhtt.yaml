@@ -1,0 +1,43 @@
+github: "lxhtt"
+github_url: "https://github.com/lxhtt"
+name: "落雪无痕"
+type: "User"
+bio: "Life is about changing the world for the better."
+company: "AcmeCloud Group / ExtraLink LLC"
+location: "China"
+website: "https://www.lxhtt.cn"
+email: "im@lxhtt.cn"
+accounts:
+  linkedin: "https://linkedin.com/in/dorian-zhuang"
+  other:
+    - provider: "generic"
+      url: "https://space.bilibili.com/488011295"
+      display_name: "https://space.bilibili.com/488011295"
+    - provider: "generic"
+      url: "https://bonjour.bio/lxhtt"
+      display_name: "https://bonjour.bio/lxhtt"
+    - provider: "generic"
+      url: "https://tokens.ci/u/lxhtt"
+      display_name: "https://tokens.ci/u/lxhtt"
+github_stats:
+  public_repos: 29
+  followers: 149
+  following: 55
+  created_at: "2022-01-21T09:24:44Z"
+  updated_at: "2026-12-21T06:18:49Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "systems"
+    - "compilers"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

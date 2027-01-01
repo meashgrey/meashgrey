@@ -1,0 +1,32 @@
+github: "TrueNine"
+github_url: "https://github.com/TrueNine"
+name: "赵日天"
+type: "User"
+bio: null
+company: null
+location: "中国"
+website: null
+email: null
+accounts: {}
+github_stats:
+  public_repos: 48
+  followers: 37
+  following: 86
+  created_at: "2020-02-16T23:09:40Z"
+  updated_at: "2026-12-25T07:48:06Z"
+direction:
+  primary: "mobile"
+  labels:
+    - "mobile"
+    - "web"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

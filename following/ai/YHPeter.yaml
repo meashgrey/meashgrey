@@ -1,0 +1,34 @@
+github: "YHPeter"
+github_url: "https://github.com/YHPeter"
+name: null
+type: "User"
+bio: "Boson AI, Mila, McGill"
+company: null
+location: "Canada"
+website: "https://yhpeter.github.io/"
+email: null
+accounts:
+  linkedin: "https://linkedin.com/in/haoy"
+  google_scholar: "https://scholar.google.com/citations?user=5Z10ts4AAAAJ"
+github_stats:
+  public_repos: 24
+  followers: 18
+  following: 3
+  created_at: "2018-10-14T00:27:28Z"
+  updated_at: "2026-12-30T00:24:18Z"
+direction:
+  primary: "ai"
+  labels:
+    - "ai"
+    - "web"
+    - "devtools"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

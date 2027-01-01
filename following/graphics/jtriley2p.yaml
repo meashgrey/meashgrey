@@ -1,0 +1,33 @@
+github: "jtriley2p"
+github_url: "https://github.com/jtriley2p"
+name: "Riley"
+type: "User"
+bio: "foss maxxing"
+company: null
+location: null
+website: null
+email: null
+accounts:
+  x: "https://x.com/jtriley2p"
+github_stats:
+  public_repos: 146
+  followers: 978
+  following: 140
+  created_at: "2018-07-31T21:24:32Z"
+  updated_at: "2026-12-21T16:29:42Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "devtools"
+    - "systems"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

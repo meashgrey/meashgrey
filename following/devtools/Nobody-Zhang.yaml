@@ -1,0 +1,59 @@
+github: "Nobody-Zhang"
+github_url: "https://github.com/Nobody-Zhang"
+name: "Gongbo Zhang"
+type: "User"
+bio: "Second-year master's student @PKU-YuanGroup"
+company: "Peking University"
+location: "Shanghai"
+website: "https://gongbozhang.com"
+email: "imgongbozhang@gmail.com"
+accounts:
+  google_scholar: "https://scholar.google.com/citations?user=0Rsl2Q8AAAAJ"
+  orcid: "https://orcid.org/0009-0007-7193-7967"
+github_stats:
+  public_repos: 13
+  followers: 73
+  following: 60
+  created_at: "2018-11-17T06:09:54Z"
+  updated_at: "2026-12-29T14:03:43Z"
+direction:
+  primary: "devtools"
+  labels:
+    - "devtools"
+    - "education"
+  confidence: "low"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "candidate"
+  note: "Name match only; institution/field not verified."
+  candidates:
+    - openalex_id: "A5005232556"
+      display_name: "Gongbo Zhang"
+      works_count: 27
+      cited_by_count: 3256
+      institutions:
+        - "Columbia University"
+      topics:
+        - "Biomedical Text Mining and Ontologies"
+        - "Topic Modeling"
+        - "Meta-analysis and systematic reviews"
+        - "Artificial Intelligence in Healthcare and Education"
+        - "Neural Networks and Applications"
+    - openalex_id: "A5082836333"
+      display_name: "Gongbo Zhang"
+      works_count: 27
+      cited_by_count: 319
+      institutions:
+        - "Beihang University"
+      topics:
+        - "Simulation Techniques and Applications"
+        - "Advanced Bandit Algorithms Research"
+        - "Optimal Experimental Design Methods"
+        - "Reinforcement Learning in Robotics"
+        - "Artificial Intelligence in Games"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"

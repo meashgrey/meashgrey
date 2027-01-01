@@ -1,0 +1,33 @@
+github: "maximedrn"
+github_url: "https://github.com/maximedrn"
+name: "Maxime"
+type: "User"
+bio: "AI & Full-Stack Developer | Master's student in AI & Computer Graphics in France."
+company: null
+location: "France"
+website: null
+email: "me@maximedrn.com"
+accounts:
+  linkedin: "https://linkedin.com/in/maximedrean"
+github_stats:
+  public_repos: 49
+  followers: 88
+  following: 2
+  created_at: "2021-09-27T13:15:24Z"
+  updated_at: "2026-12-17T11:27:35Z"
+direction:
+  primary: "graphics"
+  labels:
+    - "graphics"
+    - "ai"
+    - "web"
+  confidence: "medium"
+  basis: "GitHub bio/company/location and non-fork repository topics/languages"
+research:
+  status: "none"
+sources:
+  - "github-rest"
+  - "github-graphql"
+  - "public-website"
+  - "openalex"
+last_checked: "2027-01-01"
